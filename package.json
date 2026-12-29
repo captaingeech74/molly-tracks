@@ -1,0 +1,15 @@
+{
+  "name": "molly-tracks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily digest of US state data-privacy legislation",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "email": "node scripts/email.mjs",
+    "email:preview": "node scripts/email.mjs --dry",
+    "fixture": "node scripts/dev-fixture.mjs"
+  }
+}

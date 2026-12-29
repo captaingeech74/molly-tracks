@@ -1,0 +1,47 @@
+name: Email digest
+
+# Sends the digest on the days and hour set in config.json (email.days, email.hourLocal).
+# Two UTC slots cover 7am Central in both winter and summer; the script sends once.
+# If email.hourLocal changes, change these hours to match.
+on:
+  schedule:
+    - cron: '0 12,13 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Send now, ignoring the schedule'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: molly-data
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Send
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          DIGEST_EMAIL_TO: ${{ secrets.DIGEST_EMAIL_TO }}
+          DIGEST_EMAIL_FROM: ${{ vars.DIGEST_EMAIL_FROM }}
+          FORCE_SEND: ${{ inputs.force }}
+        run: node scripts/email.mjs
+      - name: Record the send
+        run: |
+          git config user.name "captaingeech74"
+          git config user.email "223563118+captaingeech74@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing sent"; exit 0; fi
+          git commit -m "Email digest sent $(date -u +%F)"
+          git pull --rebase origin main
+          git push

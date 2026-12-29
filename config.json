@@ -1,0 +1,99 @@
+{
+  "site": {
+    "name": "Molly Tracks",
+    "tagline": "US state data-privacy legislation, tracked daily",
+    "url": "https://molly-tracks.vercel.app",
+    "timezone": "America/Chicago"
+  },
+  "email": {
+    "enabled": true,
+    "days": ["Mon", "Wed", "Fri"],
+    "hourLocal": 7
+  },
+  "limits": {
+    "maxBillFetchesPerRun": 500,
+    "monthlyQueryBudget": 9000,
+    "minRelevance": 50,
+    "maxResultsPerQuery": 400,
+    "introducedWindowDays": 30,
+    "upcomingWindowDays": 21
+  },
+  "topics": [
+    {
+      "slug": "daniels-law",
+      "name": "Daniel's Law",
+      "long": "Daniel's Law and protected-person privacy",
+      "blurb": "Laws shielding the home addresses and personal details of judges, officers and other protected people.",
+      "queries": [
+        "\"Daniel's Law\"",
+        "\"judicial officer\" AND \"home address\"",
+        "\"judicial privacy\"",
+        "\"public official\" AND \"home address\" AND \"personal information\""
+      ],
+      "strong": [
+        "daniel'?s law",
+        "judicial (privacy|security)",
+        "(judicial officer|judge|justice|court personnel|court employee|public official|public servant|law enforcement officer|peace officer|election (official|worker)|protected (individual|person)|covered person)s?[^.]{0,120}(home address|personal(ly)? identif|personal information|personal data|residential address)",
+        "(home address|personal(ly)? identif\\w* information|personal information|residential address)[^.]{0,120}(judicial officer|judge|justice|court personnel|public official|public servant|law enforcement officer|peace officer|election (official|worker)|protected (individual|person)|covered person)"
+      ]
+    },
+    {
+      "slug": "data-brokers",
+      "name": "Data brokers",
+      "long": "Data broker registries and deletion rights",
+      "blurb": "Registration, disclosure and delete-request rules for companies that sell personal data.",
+      "queries": [
+        "\"data broker\"",
+        "\"data brokers\""
+      ],
+      "strong": [
+        "data[- ]brokers?",
+        "data brokerage"
+      ]
+    },
+    {
+      "slug": "alpr",
+      "name": "ALPR",
+      "long": "Automated license plate readers",
+      "blurb": "Rules on license plate reader use, data retention and sharing.",
+      "queries": [
+        "\"license plate reader\"",
+        "\"automated license plate\"",
+        "\"automatic license plate\"",
+        "\"license plate recognition\""
+      ],
+      "strong": [
+        "licen[sc]e[- ]plate (reader|recognition|reading|scanner|camera|detection|data)",
+        "automat(ed|ic) licen[sc]e[- ]plate",
+        "\\bALPRs?\\b",
+        "\\bLPRs?\\b",
+        "plate (reader|recognition)s?"
+      ]
+    },
+    {
+      "slug": "comprehensive",
+      "name": "Comprehensive privacy",
+      "long": "Comprehensive consumer data privacy",
+      "blurb": "Broad consumer privacy acts: rights to access, delete and opt out, and duties on controllers and processors.",
+      "queries": [
+        "\"consumer data privacy\"",
+        "\"consumer privacy act\"",
+        "\"data privacy act\"",
+        "\"consumer data protection\"",
+        "\"personal data privacy\"",
+        "\"personal data\" AND controller AND processor AND consumer"
+      ],
+      "strong": [
+        "consumer (data |personal data |online |information )?privacy",
+        "data privacy (act|protection|and protection|rights)",
+        "consumer data protection",
+        "personal data (privacy|protection|rights)",
+        "comprehensive (data |consumer )?privacy",
+        "controllers? (and|or) processors?",
+        "personal data[^.]{0,120}(controller|processor)s?",
+        "(controller|processor)s?[^.]{0,120}personal data",
+        "privacy (rights|protection) act"
+      ]
+    }
+  ]
+}

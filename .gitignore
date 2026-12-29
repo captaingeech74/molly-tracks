@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.vercel/
+.env*
+.DS_Store
+.fixture/
+email-preview.html
+.claude/
