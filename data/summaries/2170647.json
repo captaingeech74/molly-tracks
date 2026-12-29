@@ -1,0 +1,11 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "summary": "Creates a Wyoming Personal Data Ownership Act treating personal data as intangible property, sorted into tiers. Establishes owner rights and data custodian duties, requires data broker registration, and provides a civil cause of action and civil penalties.",
+  "why": "Data custodians and brokers would face new duties, registration and lawsuit exposure. The property-ownership approach differs from the rights-based model in most state privacy laws, so advocates should examine it closely.",
+  "hash": "0ece16b959b4987c2cb959090d3b8e70",
+  "updatedAt": "2026-12-29T16:53:46.156Z"
+}

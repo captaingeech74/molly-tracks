@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Defines which entities may use automatic license plate reader systems, sets guidelines for law enforcement use of the data, and allows the transportation department to permit certain government cameras on noninterstate highway rights of way.",
+  "why": "Only listed entities could run plate readers, and police would need to follow data use guidelines. Advocates should compare it with other South Carolina plate reader bills.",
+  "hash": "5bbe24361816ca5f095d2b60aeaefe08",
+  "updatedAt": "2026-12-29T16:53:46.156Z"
+}

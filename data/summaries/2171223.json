@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Prohibits users of license plate readers from selling, sharing, transferring or giving access to plate data to other state or local jurisdictions to investigate or enforce laws that deny or interfere with reproductive or other lawful health care.",
+  "why": "Plate reader users would need controls on out-of-jurisdiction data requests. It matters for health privacy advocates concerned about location data being used to pursue people seeking care.",
+  "hash": "7a9593567b6f3add2364df2ea6e49354",
+  "updatedAt": "2026-12-29T16:53:46.156Z"
+}

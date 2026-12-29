@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Prohibits government entities from using automatic license plate reader systems or captured plate data except for certain purposes.",
+  "why": "Public agencies would need to limit plate reader use to allowed purposes. Advocates should watch which exceptions the text permits.",
+  "hash": "b0d7212bb5adac66d79fa9085e924f95",
+  "updatedAt": "2026-12-29T16:53:46.156Z"
+}

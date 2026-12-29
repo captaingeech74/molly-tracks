@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Adds sentencing guidelines for the offense of misusing license plate reader data. It is tied to HB 6541, which creates the penalties.",
+  "why": "It matters mainly alongside HB 6541: together they would set how misuse of plate data is punished in Michigan.",
+  "hash": "24609a571cb6ddc7f8612606ad5b2323",
+  "updatedAt": "2026-12-29T16:53:46.156Z"
+}

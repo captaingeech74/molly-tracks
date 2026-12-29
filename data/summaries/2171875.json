@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Amends federal criminal law to prohibit unauthorized access to surveillance cameras, under a title referring to license plate and tracking exploitation.",
+  "why": "It could create federal liability for breaking into camera systems. Operators should check the text for how it treats license plate readers and authorized access.",
+  "hash": "91a793248d0b44280491c3f6e080dca7",
+  "updatedAt": "2026-12-29T16:53:46.156Z"
+}
