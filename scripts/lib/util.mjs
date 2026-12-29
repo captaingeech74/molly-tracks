@@ -135,12 +135,12 @@ export const statusInfo = (code) => STATUS[code] || { label: 'In progress', stag
 
 // Digest sections, in reading order.
 export const SECTIONS = [
-  { key: 'enacted', label: 'Signed & vetoed', one: 'signed or vetoed' },
-  { key: 'advanced', label: 'Advanced', one: 'advanced' },
-  { key: 'hearings', label: 'Hearings & amendments', one: 'in committee' },
-  { key: 'introduced', label: 'Introduced', one: 'introduced' },
-  { key: 'failed', label: 'Stalled or failed', one: 'stalled' },
-  { key: 'other', label: 'Other activity', one: 'other' },
+  { key: 'enacted', label: 'Signed & vetoed', short: 'Signed or vetoed', one: 'signed or vetoed' },
+  { key: 'advanced', label: 'Advanced', short: 'Advanced', one: 'advanced' },
+  { key: 'hearings', label: 'Hearings & amendments', short: 'In committee', one: 'in committee' },
+  { key: 'introduced', label: 'Introduced', short: 'Introduced', one: 'introduced' },
+  { key: 'failed', label: 'Stalled or failed', short: 'Stalled', one: 'stalled' },
+  { key: 'other', label: 'Other activity', short: 'Other', one: 'other' },
 ];
 export const SECTION_RANK = Object.fromEntries(SECTIONS.map((s, i) => [s.key, i]));
 

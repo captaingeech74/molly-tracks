@@ -1,5 +1,5 @@
 // Page layout and reusable components. Everything interpolated goes through esc().
-import { esc, fmtDate, truncate, safeUrl, STATES, STAGES, plural } from './util.mjs';
+import { esc, fmtDate, truncate, safeUrl, STATES, STAGES, plural, addDays } from './util.mjs';
 
 export const stateName = (code) => STATES[code] || code;
 
@@ -8,7 +8,7 @@ const link = (href, label, cls = '') => {
   return url ? `<a${cls ? ` class="${cls}"` : ''} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>` : '';
 };
 
-export function layout(store, { title, description, path, active = '', body, head = '' }) {
+export function layout(store, { title, description, path, active = '', body, wide = false }) {
   const { site } = store.config;
   const full = title ? `${title} · ${site.name}` : `${site.name}: ${site.tagline}`;
   const nav = [
@@ -22,21 +22,22 @@ export function layout(store, { title, description, path, active = '', body, hea
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(description || site.tagline)}">
 <meta property="og:title" content="${esc(full)}">
 <meta property="og:description" content="${esc(description || site.tagline)}">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="${esc(site.url + (path === '/' ? '' : path))}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}if(document.visibilityState==='visible'&&!document.prerendering)document.documentElement.classList.add('anim')</script>
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
-${head}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -52,18 +53,21 @@ ${head}
     </div>
   </div>
 </header>
-<main id="main">
+<main id="main"${wide ? ' class="wide"' : ''}>
 ${body}
 </main>
 <footer class="foot">
-  <p>${footStatus(store)}</p>
-  <p>Legislative data from <a href="https://legiscan.com" target="_blank" rel="noopener noreferrer">LegiScan</a>, licensed CC BY 4.0. Summaries are automated and may contain errors: follow the source link before relying on anything here. Not legal advice. <a href="/about">How this works</a></p>
+  <div class="foot-in">
+    <p>${footStatus(store)}</p>
+    <p>Legislative data from <a href="https://legiscan.com" target="_blank" rel="noopener noreferrer">LegiScan</a>, licensed CC BY 4.0. Summaries are automated and may contain errors: follow the source link before relying on anything here. Not legal advice. <a href="/about">How this works</a></p>
+  </div>
 </footer>
 <dialog class="palette" aria-label="Search">
   <input type="search" placeholder="Search bills, states, topics…" autocomplete="off" spellcheck="false" aria-label="Search">
   <ul role="listbox"></ul>
   <p class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> move <kbd>↵</kbd> open <kbd>esc</kbd> close</p>
 </dialog>
+<div class="toast" role="status" aria-live="polite"></div>
 <script src="/assets/app.js" defer></script>
 </body>
 </html>
@@ -77,8 +81,9 @@ function footStatus(store) {
   const stamp = when
     ? new Intl.DateTimeFormat('en-US', { timeZone: store.config.site.timezone, month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }).format(new Date(when))
     : 'never';
-  const health = s.ok ? '' : ' <strong class="warn">The most recent run had errors, so today may be incomplete.</strong>';
-  return `Last checked ${esc(stamp)} · ${plural(store.confirmed.length, 'bill')} tracked across ${plural(new Set(store.confirmed.map((b) => b.state)).size, 'state')}.${health}`;
+  const health = s.ok ? '<span class="live" aria-hidden="true"></span>' : '';
+  const warn = s.ok ? '' : ' <strong class="warn">The most recent run had errors, so today may be incomplete.</strong>';
+  return `${health}Last checked ${esc(stamp)} · ${plural(store.confirmed.length, 'bill')} tracked across ${plural(new Set(store.confirmed.map((b) => b.state)).size, 'state')}.${warn}`;
 }
 
 // ---------- small pieces ----------
@@ -95,6 +100,7 @@ export function topicTags(store, slugs) {
 const topicDots = (store, slugs) =>
   slugs.map((slug) => `<i class="dot t-${esc(slug)}" title="${esc(store.topicMap.get(slug)?.name || slug)}"></i>`).join('');
 
+// Compact four-step bar used in rows and panels.
 export function progress(bill) {
   const { stage, label } = bill.info;
   const dead = bill.status === 5 || bill.status === 6;
@@ -104,47 +110,61 @@ export function progress(bill) {
   </div>`;
 }
 
+// Large labelled stepper for the bill page.
+export function stepper(bill) {
+  const { stage, label } = bill.info;
+  const dead = bill.status === 5 || bill.status === 6;
+  return `<ol class="stepper${dead ? ' dead' : ''}" aria-label="Status: ${esc(label)}">
+    ${STAGES.map((name, i) => `<li class="${i < stage ? 'done' : i === stage ? 'now' : ''}"><span class="node" aria-hidden="true"></span><span class="lbl">${esc(i === stage && dead ? label : name)}</span></li>`).join('')}
+  </ol>`;
+}
+
 export function billLinks(bill, { history = true } = {}) {
   const text = [...bill.texts].reverse().find((t) => safeUrl(t.stateUrl) || safeUrl(t.url));
   return [
-    link(bill.stateUrl, 'Official bill page'),
-    text ? link(text.stateUrl || text.url, 'Bill text') : '',
-    link(bill.url, 'LegiScan'),
-    history ? `<a href="${esc(bill.path)}">Full history <span aria-hidden="true">→</span></a>` : '',
+    link(bill.stateUrl, 'Official page', 'btn primary'),
+    text ? link(text.stateUrl || text.url, 'Bill text', 'btn') : '',
+    link(bill.url, 'LegiScan', 'btn'),
+    history ? `<a class="btn" href="${esc(bill.path)}">Full history <span aria-hidden="true">→</span></a>` : '',
   ].filter(Boolean).join('');
 }
 
-const hearingLine = (h) =>
+export const hearingLine = (h) =>
   [fmtDate(h.date, 'weekday'), h.time, h.description || h.type, h.location].filter(Boolean).map(esc).join(' · ');
 
 // ---------- digest item ----------
 
-export function eventItem(store, e) {
+export function eventItem(store, e, i = 0) {
   const b = e.bill;
   const blurb = b.summary || (b.description && b.description.toLowerCase() !== b.title.toLowerCase() ? truncate(b.description, 520) : '');
   const next = b.calendar.filter((c) => c.date >= store.today).sort((x, y) => x.date.localeCompare(y.date))[0];
-  return `<details class="item k-${esc(e.kind)}" data-topics="${esc(e.topics.join(' '))}" id="b${b.id}">
+  return `<details class="item k-${esc(e.kind)}" style="--i:${Math.min(i, 14)}" data-topics="${esc(e.topics.join(' '))}" data-state="${esc(b.state)}" data-key="${esc(`${e.day || ''}:${b.id}`)}" id="b${b.id}">
   <summary>
     <span class="st" title="${esc(stateName(b.state))}">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 150))}</span>
-      <span class="meta"><b>${esc(b.number)}</b> ${esc(e.headline)}${e.actionDate ? ` <time datetime="${esc(e.actionDate)}">${esc(fmtDate(e.actionDate, 'short'))}</time>` : ''}</span>
+      <span class="meta"><b>${esc(b.number)}</b>${esc(e.headline)}${e.actionDate ? ` <time datetime="${esc(e.actionDate)}">${esc(fmtDate(e.actionDate, 'short'))}</time>` : ''}</span>
     </span>
-    <span class="dots">${topicDots(store, e.topics)}</span>
+    <span class="side">${topicDots(store, e.topics)}<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   </summary>
   <div class="body">
-    ${blurb ? `<p class="sum">${esc(blurb)}</p>` : ''}
-    ${b.why ? `<p class="why"><b>Why it matters</b> ${esc(b.why)}</p>` : ''}
-    ${e.actions.length ? `<ul class="acts">${[...e.actions].reverse().map((a) => `<li><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, 'short'))}</time><span>${esc(a.action)}${a.chamber ? ` <i>${esc(a.chamber)}</i>` : ''}</span></li>`).join('')}</ul>` : ''}
-    ${e.newTexts?.length ? `<p class="fact"><b>New text</b> ${e.newTexts.map((t) => link(t.stateUrl || t.url, t.type || 'Updated version') || esc(t.type)).join(', ')}</p>` : ''}
-    ${next ? `<p class="fact"><b>Next</b> ${hearingLine(next)}</p>` : ''}
-    <div class="row">${progress(b)}<span class="tags">${topicTags(store, e.topics)}</span></div>
-    <p class="links">${billLinks(b)}</p>
+    <div class="body-main">
+      ${blurb ? `<p class="sum">${esc(blurb)}</p>` : ''}
+      ${b.why ? `<p class="why"><b>Why it matters</b>${esc(b.why)}</p>` : ''}
+      ${e.actions.length ? `<ul class="acts">${[...e.actions].reverse().map((a) => `<li><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, 'short'))}</time><span>${esc(a.action)}${a.chamber ? ` <i>${esc(a.chamber)}</i>` : ''}</span></li>`).join('')}</ul>` : ''}
+    </div>
+    <div class="body-side">
+      <div class="fact"><b>Status</b>${progress(b)}</div>
+      ${next ? `<div class="fact"><b>Next</b><span>${hearingLine(next)}</span></div>` : ''}
+      ${e.newTexts?.length ? `<div class="fact"><b>New text</b><span>${e.newTexts.map((t) => link(t.stateUrl || t.url, t.type || 'Updated version') || esc(t.type)).join(', ')}</span></div>` : ''}
+      <div class="fact"><b>Topic</b><span class="tags">${topicTags(store, e.topics)}</span></div>
+    </div>
+    <p class="links">${billLinks(b)}<button class="btn ghost" type="button" data-copy="${esc(`${store.config.site.url}/d/${e.day || ''}#b${b.id}`)}">Copy link</button></p>
   </div>
 </details>`;
 }
 
-// ---------- bill row (lists) ----------
+// ---------- rows ----------
 
 export function billRow(store, b) {
   const last = b.lastAction;
@@ -152,10 +172,15 @@ export function billRow(store, b) {
     <span class="st">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 130))}</span>
-      <span class="meta"><b>${esc(b.number)}</b> ${esc(b.info.label)}${last ? ` · ${esc(truncate(last.action, 80))} <time>${esc(fmtDate(last.date, 'short'))}</time>` : ''}</span>
+      <span class="meta"><b>${esc(b.number)}</b>${last ? `${esc(truncate(last.action, 90))} <time>${esc(fmtDate(last.date, 'short'))}</time>` : esc(b.info.label)}</span>
     </span>
-    <span class="dots">${topicDots(store, b.topics)}</span>
+    <span class="side">${miniStage(b)}${topicDots(store, b.topics)}</span>
   </a>`;
+}
+
+function miniStage(b) {
+  const dead = b.status === 5 || b.status === 6;
+  return `<span class="mini${dead ? ' dead' : ''}" title="${esc(b.info.label)}" aria-label="${esc(b.info.label)}">${STAGES.map((_, i) => `<i class="${i <= b.info.stage ? 'on' : ''}"></i>`).join('')}</span>`;
 }
 
 export function hearingRow(store, h) {
@@ -164,21 +189,67 @@ export function hearingRow(store, h) {
     <span class="st">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 120))}</span>
-      <span class="meta"><b>${esc(b.number)}</b> ${hearingLine(h)}</span>
+      <span class="meta"><b>${esc(b.number)}</b>${hearingLine(h)}</span>
     </span>
-    <span class="dots">${topicDots(store, b.topics)}</span>
+    <span class="side">${topicDots(store, b.topics)}</span>
   </a>`;
 }
 
-export function topicFilter(store, counts) {
+export function topicFilter(store, counts, { total = 0 } = {}) {
   const chips = store.config.topics
     .filter((t) => counts[t.slug])
-    .map((t) => `<button type="button" class="chip t-${esc(t.slug)}" data-filter="${esc(t.slug)}" aria-pressed="false"><i class="dot t-${esc(t.slug)}"></i>${esc(t.name)} <span>${counts[t.slug]}</span></button>`);
+    .map((t) => `<button type="button" class="chip t-${esc(t.slug)}" data-filter="${esc(t.slug)}" aria-pressed="false"><i class="dot t-${esc(t.slug)}"></i>${esc(t.name)}<span>${counts[t.slug]}</span></button>`);
   if (chips.length < 2) return '';
-  return `<div class="filters" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-filter="" aria-pressed="true">All</button>${chips.join('')}</div>`;
+  return `<div class="filters" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-filter="" aria-pressed="true">All${total ? `<span>${total}</span>` : ''}</button>${chips.join('')}</div>`;
 }
 
 export const countTopics = (items, get = (x) => x.topics) =>
   items.reduce((acc, it) => { for (const t of get(it)) acc[t] = (acc[t] || 0) + 1; return acc; }, {});
+
+// ---------- US tile map ----------
+// A square per state on a 12 x 8 grid, laid out roughly geographically.
+const TILES = {
+  AK: [0, 0], ME: [11, 0],
+  VT: [10, 1], NH: [11, 1],
+  WA: [1, 2], ID: [2, 2], MT: [3, 2], ND: [4, 2], MN: [5, 2], IL: [6, 2], WI: [7, 2], MI: [8, 2], NY: [9, 2], RI: [10, 2], MA: [11, 2],
+  OR: [1, 3], NV: [2, 3], WY: [3, 3], SD: [4, 3], IA: [5, 3], IN: [6, 3], OH: [7, 3], PA: [8, 3], NJ: [9, 3], CT: [10, 3],
+  CA: [1, 4], UT: [2, 4], CO: [3, 4], NE: [4, 4], MO: [5, 4], KY: [6, 4], WV: [7, 4], VA: [8, 4], MD: [9, 4], DE: [10, 4],
+  AZ: [2, 5], NM: [3, 5], KS: [4, 5], AR: [5, 5], TN: [6, 5], NC: [7, 5], SC: [8, 5],
+  OK: [4, 6], LA: [5, 6], MS: [6, 6], AL: [7, 6], GA: [8, 6],
+  HI: [0, 7], TX: [4, 7], FL: [9, 7],
+};
+
+// info(code) -> { cls, label, href?, filter?, attrs? } describes each tile.
+export function tileMap(info, { label }) {
+  return `<div class="tilemap" role="group" aria-label="${esc(label)}">
+    ${Object.entries(TILES).map(([code, [x, y]]) => {
+      const t = info(code) || {};
+      const pos = `style="grid-column:${x + 1};grid-row:${y + 1}${t.bg ? `;--tile:${t.bg}` : ''}"`;
+      const common = `class="tile ${esc(t.cls || '')}" ${pos} title="${esc(t.label || stateName(code))}" ${t.attrs || ''}`;
+      return t.filter
+        ? `<button type="button" ${common} data-state-filter="${code}" aria-pressed="false">${code}</button>`
+        : `<a ${common} href="${esc(t.href || `/state/${code.toLowerCase()}`)}">${code}</a>`;
+    }).join('')}
+  </div>`;
+}
+
+// ---------- day strip: recent days as bars, tallest = busiest ----------
+export function dayStrip(store, current, span = 35) {
+  const byDate = new Map(store.days.map((d) => [d.date, d.main.length]));
+  const end = store.days.at(-1)?.date || store.today;
+  const max = Math.max(1, ...store.days.map((d) => d.main.length));
+  const cells = [];
+  for (let i = span - 1; i >= 0; i--) {
+    const date = addDays(end, -i);
+    const n = byDate.get(date);
+    const h = n === undefined ? 0 : Math.max(10, Math.round((n / max) * 100));
+    const monday = new Date(`${date}T12:00:00Z`).getUTCDay() === 1;
+    const tip = `${fmtDate(date, 'weekday')}${n === undefined ? '' : `: ${plural(n, 'change')}`}`;
+    cells.push(n === undefined
+      ? `<span class="bar none${monday ? ' wk' : ''}" title="${esc(tip)}"><i></i></span>`
+      : `<a class="bar${date === current ? ' now' : ''}${monday ? ' wk' : ''}${n ? '' : ' zero'}" href="/d/${date}" title="${esc(tip)}"${date === current ? ' aria-current="date"' : ''}><i style="--h:${h}%"></i><span class="vh">${esc(tip)}</span></a>`);
+  }
+  return `<nav class="strip" aria-label="Recent days">${cells.join('')}</nav>`;
+}
 
 export { link };

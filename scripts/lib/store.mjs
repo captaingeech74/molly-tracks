@@ -50,7 +50,7 @@ export async function loadStore(config, today) {
     const events = (day.events || [])
       .map((e) => ({ ...e, bill: bills.get(e.billId) }))
       .filter((e) => e.bill && !e.bill.hidden)
-      .map((e) => ({ ...e, topics: e.bill.topics, confirmed: e.bill.confirmed }))
+      .map((e) => ({ ...e, day: day.date, topics: e.bill.topics, confirmed: e.bill.confirmed }))
       .sort((a, b) => SECTION_RANK[a.kind] - SECTION_RANK[b.kind] || a.state.localeCompare(b.state) || a.number.localeCompare(b.number, 'en', { numeric: true }));
     days.push({
       date: day.date,

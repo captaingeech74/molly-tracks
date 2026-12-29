@@ -6,3 +6,4 @@ node_modules/
 .fixture/
 email-preview.html
 .claude/
+.vercel

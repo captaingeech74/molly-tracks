@@ -1,54 +1,143 @@
-// Molly Tracks: theme, topic filters, keyboard navigation and the search palette.
+// Molly Tracks: theme, filters, map, section tracking, keyboard navigation and search.
 (() => {
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+  const store = {
+    get(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } },
+    set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} },
+  };
+
+  // ---------- toast ----------
+  const toastEl = $('.toast');
+  let toastTimer;
+  function toast(message) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1800);
+  }
 
   // ---------- theme ----------
-  $('[data-theme-toggle]')?.addEventListener('click', () => {
+  function toggleTheme() {
     const root = document.documentElement;
     const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
     root.dataset.theme = dark ? 'light' : 'dark';
     try { localStorage.setItem('theme', root.dataset.theme); } catch {}
-  });
+  }
+  $('[data-theme-toggle]')?.addEventListener('click', toggleTheme);
 
-  // ---------- filters (topic chips + selects) ----------
-  const state = { topic: '', state: '', status: '' };
+  // ---------- filters: topic chips, state (map or select), status ----------
+  const filter = { topic: '', state: '', status: '' };
+  const statePill = $('[data-state-pill]');
+
   function applyFilters() {
     const rows = $$('.item, .brow[data-topics]');
     let shown = 0;
     for (const el of rows) {
       const topics = (el.dataset.topics || '').split(' ');
-      let ok = !state.topic || topics.includes(state.topic);
-      if (ok && state.state && el.dataset.state) ok = el.dataset.state === state.state;
-      if (ok && state.status && el.dataset.status !== undefined) {
-        ok = state.status === 'open' ? el.dataset.open === '1' : el.dataset.status === state.status;
+      let ok = !filter.topic || topics.includes(filter.topic);
+      if (ok && filter.state && el.dataset.state) ok = el.dataset.state === filter.state;
+      if (ok && filter.status && el.dataset.status !== undefined) {
+        ok = filter.status === 'open' ? el.dataset.open === '1' : el.dataset.status === filter.status;
       }
       el.classList.toggle('filtered', !ok);
       if (ok) shown++;
     }
-    // Hide section headings left with nothing under them.
     for (const sec of $$('.sec')) {
       const kids = $$('.item, .brow[data-topics]', sec);
       if (kids.length) sec.classList.toggle('filtered', kids.every((k) => k.classList.contains('filtered')));
     }
+    for (const a of $$('.toc a')) {
+      const target = document.getElementById(a.dataset.spy);
+      a.classList.toggle('filtered', !!target?.classList.contains('filtered'));
+    }
+    for (const c of $$('[data-filter]')) c.setAttribute('aria-pressed', String(c.dataset.filter === filter.topic));
+    for (const t of $$('[data-state-filter]')) t.setAttribute('aria-pressed', String(t.dataset.stateFilter === filter.state));
+    if (statePill) {
+      statePill.hidden = !filter.state;
+      const name = $(`[data-state-filter="${filter.state}"]`)?.title.split(':')[0];
+      $('span', statePill).textContent = filter.state ? `Showing ${name || filter.state}` : '';
+    }
     const none = $('[data-none]');
-    if (none) none.hidden = shown > 0;
+    if (none) none.hidden = shown > 0 || rows.length === 0;
   }
+
   for (const chip of $$('[data-filter]')) {
-    chip.addEventListener('click', () => {
-      state.topic = chip.dataset.filter;
-      for (const c of $$('[data-filter]')) c.setAttribute('aria-pressed', String(c.dataset.filter === state.topic));
+    chip.addEventListener('click', () => { filter.topic = chip.dataset.filter; applyFilters(); });
+  }
+  for (const tile of $$('[data-state-filter]')) {
+    tile.addEventListener('click', () => {
+      filter.state = filter.state === tile.dataset.stateFilter ? '' : tile.dataset.stateFilter;
       applyFilters();
+      if (filter.state) $('.feed')?.scrollIntoView({ block: 'start' });
     });
   }
   for (const sel of $$('[data-select]')) {
-    sel.addEventListener('change', () => { state[sel.dataset.select] = sel.value; applyFilters(); });
+    sel.addEventListener('change', () => { filter[sel.dataset.select] = sel.value; applyFilters(); });
+  }
+  $('[data-clear-state]')?.addEventListener('click', () => { filter.state = ''; applyFilters(); });
+  for (const btn of $$('[data-clear-all]')) {
+    btn.addEventListener('click', () => {
+      filter.topic = filter.state = filter.status = '';
+      for (const sel of $$('[data-select]')) sel.value = '';
+      applyFilters();
+    });
+  }
+
+  // ---------- states page: recolour the map by topic ----------
+  const stateMap = $('[data-state-map]');
+  for (const chip of $$('[data-map-topic]')) {
+    chip.addEventListener('click', () => {
+      const topic = chip.dataset.mapTopic;
+      for (const c of $$('[data-map-topic]')) c.setAttribute('aria-pressed', String(c === chip));
+      for (const tile of $$('.tile', stateMap)) {
+        const has = (list) => { const items = (list || '').split(' ').filter(Boolean); return topic ? items.includes(topic) : items.length > 0; };
+        const enacted = has(tile.dataset.enacted);
+        tile.classList.toggle('e', enacted);
+        tile.classList.toggle('m', !enacted && has(tile.dataset.moving));
+      }
+    });
+  }
+
+  // ---------- section tracking for the rail ----------
+  const spies = $$('.toc a[data-spy]');
+  if (spies.length && 'IntersectionObserver' in window) {
+    const visible = new Set();
+    const mark = () => {
+      const first = spies.find((a) => visible.has(a.dataset.spy)) || null;
+      for (const a of spies) a.classList.toggle('here', a === first);
+    };
+    const io = new IntersectionObserver((entries) => {
+      for (const en of entries) en.isIntersecting ? visible.add(en.target.id) : visible.delete(en.target.id);
+      mark();
+    }, { rootMargin: '-15% 0px -55% 0px' });
+    for (const a of spies) { const el = document.getElementById(a.dataset.spy); if (el) io.observe(el); }
+  }
+
+  // ---------- remember which items have been opened ----------
+  const seen = new Set(store.get('seen', []));
+  for (const item of $$('.item[data-key]')) {
+    if (seen.has(item.dataset.key)) item.classList.add('seen');
+    item.addEventListener('toggle', () => {
+      if (!item.open || seen.has(item.dataset.key)) return;
+      seen.add(item.dataset.key);
+      item.classList.add('seen');
+      store.set('seen', [...seen].slice(-600));
+    });
+  }
+
+  // ---------- copy link ----------
+  for (const btn of $$('[data-copy]')) {
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copy); toast('Link copied'); } catch { toast('Could not copy'); }
+    });
   }
 
   // Open the item named in the URL (#b12345), e.g. from a state page or the email.
   function openFromHash() {
     const el = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
-    if (el?.matches('details')) {
+    if (el?.matches?.('details.item')) {
       el.closest('details.related')?.setAttribute('open', '');
       el.open = true;
       el.scrollIntoView({ block: 'center' });
@@ -65,15 +154,19 @@
   let index = null;
   let results = [];
   let cursor = 0;
+  const actions = [
+    { k: 'action', t: 'Switch theme', d: 'Light or dark', run: toggleTheme, x: 'dark light mode appearance' },
+    { k: 'action', t: 'Expand all', d: 'Open or close every item on this page', run: () => expandAll(), x: 'collapse open' },
+  ];
 
   async function openSearch() {
     if (dialog.open) return;
     dialog.showModal();
     input.value = '';
-    render([]);
+    search('');
     input.focus();
     if (!index) {
-      try { index = await (await fetch('/search.json')).json(); } catch { index = []; }
+      try { index = (await (await fetch('/search.json')).json()).concat(actions); } catch { index = actions; }
       search(input.value);
     }
   }
@@ -94,21 +187,18 @@
 
   function search(q) {
     const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-    if (!index) return render([]);
+    const all = index || [];
     results = terms.length
-      ? index.map((e) => [score(e, terms), e]).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0]).slice(0, 40).map(([, e]) => e)
-      : index.filter((e) => e.k === 'topic').concat(index.filter((e) => e.k === 'day').slice(0, 5));
+      ? all.map((e) => [score(e, terms), e]).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0]).slice(0, 40).map(([, e]) => e)
+      : [...all.filter((e) => e.k === 'page'), ...all.filter((e) => e.k === 'topic'), ...all.filter((e) => e.k === 'action')];
     cursor = 0;
-    render(results);
-  }
-
-  function render(items) {
-    list.replaceChildren(...items.map((e, i) => {
+    list.replaceChildren(...results.map((e, i) => {
       const li = document.createElement('li');
       li.setAttribute('role', 'option');
-      li.setAttribute('aria-selected', String(i === cursor));
+      li.setAttribute('aria-selected', String(i === 0));
       const a = document.createElement('a');
-      a.href = e.u;
+      a.href = e.u || '#';
+      if (e.run) a.addEventListener('click', (ev) => { ev.preventDefault(); choose(e); });
       const b = document.createElement('b');
       b.textContent = e.t;
       const span = document.createElement('span');
@@ -117,6 +207,10 @@
       li.append(a);
       return li;
     }));
+  }
+
+  function choose(entry) {
+    if (entry.run) { dialog.close(); entry.run(); } else location.href = entry.u;
   }
 
   function move(delta) {
@@ -132,7 +226,7 @@
   input.addEventListener('keydown', (ev) => {
     if (ev.key === 'ArrowDown') { ev.preventDefault(); move(1); }
     else if (ev.key === 'ArrowUp') { ev.preventDefault(); move(-1); }
-    else if (ev.key === 'Enter' && results[cursor]) { ev.preventDefault(); location.href = results[cursor].u; }
+    else if (ev.key === 'Enter' && results[cursor]) { ev.preventDefault(); choose(results[cursor]); }
   });
   dialog.addEventListener('click', (ev) => { if (ev.target === dialog) dialog.close(); });
   for (const btn of $$('[data-open-search]')) btn.addEventListener('click', openSearch);
@@ -147,26 +241,40 @@
     next.focus({ preventScroll: true });
     next.scrollIntoView({ block: 'nearest' });
   }
+  function expandAll() {
+    const items = $$('.item:not(.filtered)');
+    if (!items.length) return;
+    const open = !items.every((d) => d.open);
+    if (open) $('details.related')?.setAttribute('open', '');
+    for (const d of items) d.open = open;
+  }
 
   addEventListener('keydown', (ev) => {
     if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); dialog.open ? dialog.close() : openSearch(); return; }
     if (dialog.open || ev.metaKey || ev.ctrlKey || ev.altKey) return;
-    if (ev.target.closest('input, textarea, select, [contenteditable]')) return;
+    if (ev.target.closest?.('input, textarea, select, [contenteditable]')) return;
     const focused = document.activeElement;
     switch (ev.key) {
       case '/': ev.preventDefault(); openSearch(); break;
       case 'j': step(1); break;
       case 'k': step(-1); break;
-      case 'o': if (focused?.matches('.item > summary')) { ev.preventDefault(); focused.click(); } break;
-      case 'e': {
-        const items = $$('.item:not(.filtered)');
-        const open = !items.every((d) => d.open);
-        if (open) $('details.related')?.setAttribute('open', '');
-        for (const d of items) d.open = open;
-        break;
-      }
+      case 'o': if (focused?.matches?.('.item > summary')) { ev.preventDefault(); focused.click(); } break;
+      case 'e': expandAll(); break;
+      case 'Escape': if (filter.topic || filter.state) { filter.topic = filter.state = ''; applyFilters(); } break;
       case 'ArrowLeft': $('a[rel="prev"]')?.click(); break;
       case 'ArrowRight': $('a[rel="next"]')?.click(); break;
     }
   });
+
+  // ---------- swipe between days on touch screens ----------
+  let touch = null;
+  addEventListener('touchstart', (ev) => { touch = ev.touches.length === 1 ? { x: ev.touches[0].clientX, y: ev.touches[0].clientY } : null; }, { passive: true });
+  addEventListener('touchend', (ev) => {
+    if (!touch || !$('[data-digest]')) return;
+    const dx = ev.changedTouches[0].clientX - touch.x;
+    const dy = ev.changedTouches[0].clientY - touch.y;
+    touch = null;
+    if (Math.abs(dx) < 90 || Math.abs(dy) > 50) return;
+    $(dx > 0 ? 'a[rel="prev"]' : 'a[rel="next"]')?.click();
+  }, { passive: true });
 })();
