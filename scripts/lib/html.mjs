@@ -315,9 +315,10 @@ export function watchRows(store, { heading = false } = {}) {
 }
 
 // Time period: one dropdown, shown with the other filters. It filters rows by the date in their margin.
-export function timeSelect() {
-  const opts = [['', 'Any time'], ['7', 'This week'], ['30', '30 days'], ['90', '90 days'], ['year', 'This year'], ['custom', 'Custom…']];
-  return `<label class="time-pick">When<select data-time-select>${opts.map(([v, label]) => `<option value="${v}">${label}</option>`).join('')}</select></label>`;
+// all: what the unfiltered choice covers. A digest passes its own date range, since "Any time" would be untrue there.
+export function timeSelect({ all = 'Any time' } = {}) {
+  const opts = [['', all], ['7', 'This week'], ['30', '30 days'], ['90', '90 days'], ['year', 'This year'], ['custom', 'Custom…']];
+  return `<label class="time-pick">When<select data-time-select>${opts.map(([v, label]) => `<option value="${v}"${v ? '' : ` data-all="${esc(label)}"`}>${esc(label)}</option>`).join('')}</select></label>`;
 }
 
 // What the dropdown needs below it: custom dates, and a line saying what the chosen period covers.

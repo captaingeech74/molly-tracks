@@ -119,6 +119,8 @@
       const name = $(`[data-state-filter="${filter.state}"]`)?.title.split(':')[0];
       $('span', statePill).textContent = filter.state ? `Showing ${name || filter.state}` : '';
     }
+    // The unfiltered choice names the dates the bills cover; articles are not bound by them.
+    for (const o of $$('[data-time-select] option[data-all]')) o.textContent = watch ? 'Any time' : o.dataset.all;
     for (const s of $$('[data-time-select]')) s.value = filter.time;
     for (const box of $$('[data-time-custom]')) box.hidden = filter.time !== 'custom';
     for (const note of $$('[data-time-note]')) {

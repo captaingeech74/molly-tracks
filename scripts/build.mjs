@@ -94,7 +94,7 @@ function digestBody(day, i, { home = false } = {}) {
   <div class="cols">
     <aside class="rail">
       ${sections.length ? `<nav class="toc" aria-label="Sections">${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
-      ${day.main.length ? `<div class="times">${timeSelect()}${timeExtras({ link: true })}</div>` : ''}
+      ${day.main.length ? `<div class="times">${timeSelect(win ? { all: fmtRange(win.from, win.to, { year: false }) } : {})}${timeExtras({ link: true })}</div>` : ''}
       ${topicFilter(store, countTopics(day.main), { total: day.main.length, watch: true })}
       <p class="state-filter" data-state-pill hidden><span></span><button type="button" data-clear-state aria-label="Clear state filter">Clear</button></p>
     </aside>
