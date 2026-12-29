@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Prohibits data brokers from selling geolocation information on Department of Defense locations.",
+  "why": "Brokers dealing in location data would need to identify and exclude military sites from what they sell.",
+  "hash": "3dfb6de543a0a23a3d9dcc18aeb8e93e",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

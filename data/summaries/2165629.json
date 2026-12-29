@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Prohibits the use of automated traffic enforcement systems and automated license plate readers in Missouri.",
+  "why": "A prohibition would end affected plate reader programs and vendor deployments; check the text for any exceptions.",
+  "hash": "04c1731610d8283253730032321c39e8",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

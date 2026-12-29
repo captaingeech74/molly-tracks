@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Limits which entities may use automatic license plate reader systems, sets where they may be installed and how collected information may be used, and penalizes violations.",
+  "why": "Current or prospective plate reader operators in South Carolina would need to confirm they are permitted users and follow location and data-use limits.",
+  "hash": "be2b0b0a8aa95330436b8f547839214b",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

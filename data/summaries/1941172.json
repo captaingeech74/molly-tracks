@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Creates an Illinois Consumer Data Privacy Act covering businesses handling data of 100,000 or more consumers, or 25,000 plus over 25% of revenue from data sales, with access, correction, deletion and opt-out rights.",
+  "why": "Covered controllers and processors would need rights-request and opt-out processes; the thresholds determine which businesses must comply.",
+  "hash": "31425a2fe3fefcc2d0d3b9e2ace4f7a8",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

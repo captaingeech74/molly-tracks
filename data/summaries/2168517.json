@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Prohibits certain persons from using automated license plate reader systems or collecting data with them, bans buying, selling or sharing that data, and provides a penalty.",
+  "why": "A ban on buying, selling or sharing plate data would affect vendors and data recipients; check which persons the use prohibition covers.",
+  "hash": "d3dca828f09f32503748910a406e27b7",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

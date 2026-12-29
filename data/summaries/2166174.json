@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Federal bill requiring a warrant to access automated license plate reader data.",
+  "why": "A warrant requirement would change how agencies obtain plate data and how vendors respond to access requests.",
+  "hash": "740716544ddd23afe7dfff9d1013d1c7",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

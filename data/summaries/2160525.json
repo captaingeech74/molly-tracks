@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Bars controllers and processors from setting online consumer prices based on a device's hardware, software or precise geolocation used to infer traits about the consumer, with certain exemptions.",
+  "why": "Retailers and pricing vendors covered by Virginia's Consumer Data Protection Act would need to remove these device signals from price setting.",
+  "hash": "ad4cdf91ab847e6dbb50f73373a87f24",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

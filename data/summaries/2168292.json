@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Children's data privacy measure requiring impact assessments and privacy by default, restricting collection, retention, processing and sale of certain personal data, requiring prominent privacy policies, and creating a cause of action.",
+  "why": "Services handling children's data would need design and assessment changes, and a cause of action raises litigation exposure.",
+  "hash": "4ac0f05277ee1bc0415b7623a594a74e",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

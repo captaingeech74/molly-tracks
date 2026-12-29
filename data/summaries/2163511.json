@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Governs how employers of Texas peace officers or firefighters collect, use, retain, disclose and audit automated license plate reader data.",
+  "why": "Affected public employers and their vendors would need retention, disclosure and audit procedures; check the text for specific limits.",
+  "hash": "b76af1b3b5f9e63f077072c9430c887b",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

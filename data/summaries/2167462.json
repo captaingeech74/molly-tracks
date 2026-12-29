@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Addresses requests that registered Texas data brokers delete an individual's data and stop collecting it, and authorizes a fee.",
+  "why": "Registered data brokers could face a process for deletion and stop-collection requests; watch how requests are submitted and who pays the fee.",
+  "hash": "66c9a678f37946900ace768fd6c1944c",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}

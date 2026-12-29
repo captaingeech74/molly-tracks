@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Federal bill to prohibit unlawful access to information collected by automated license plate readers, amending the federal criminal code.",
+  "why": "Anyone accessing plate reader data could face federal criminal exposure for unauthorized access; check how unlawful access is defined.",
+  "hash": "8b53120dfd3d7ec017d3019c71a9cd4e",
+  "updatedAt": "2026-12-29T19:54:10.729Z"
+}
