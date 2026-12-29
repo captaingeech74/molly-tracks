@@ -251,6 +251,17 @@ export function topicFilter(store, counts, { total = 0 } = {}) {
   return `<div class="filters" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-filter="" aria-pressed="true">All${total ? `<span>${total}</span>` : ''}</button>${chips.join('')}</div>`;
 }
 
+// Time period chips, shown with the topic filter. They filter rows by the date in their margin.
+// link: on a digest, which only holds that day's changes, also point to the full bill list for the period.
+export function timeFilter({ link = false } = {}) {
+  const opts = [['', 'Any time'], ['7', 'This week'], ['30', '30 days'], ['90', '90 days'], ['year', 'This year'], ['custom', 'Custom']];
+  return `<div class="times">
+    <div class="filters" role="group" aria-label="Filter by time">${opts.map(([v, label]) => `<button type="button" class="chip" data-time="${v}" aria-pressed="${v === ''}">${label}</button>`).join('')}</div>
+    <div class="time-custom" data-time-custom hidden><label>From<input type="date" data-time-from></label><label>To<input type="date" data-time-to></label></div>
+    <p class="time-note" data-time-note hidden><span></span>${link ? '<a href="/bills" data-time-link>Every bill active in this period →</a>' : ''}</p>
+  </div>`;
+}
+
 export const countTopics = (items, get = (x) => x.topics) =>
   items.reduce((acc, it) => { for (const t of get(it)) acc[t] = (acc[t] || 0) + 1; return acc; }, {});
 

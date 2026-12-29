@@ -198,6 +198,21 @@ a.bar:hover i { background: var(--ink); transform: scaleY(1.06); }
 .state-filter { display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-size: .84rem; padding: .5rem .7rem; border-radius: 8px; background: color-mix(in srgb, var(--accent) 9%, transparent); }
 .state-filter button, .linkish { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font-size: inherit; }
 .state-filter button:hover, .linkish:hover { text-decoration: underline; }
+/* Time period: chips, optional custom dates, and a line saying what the period covers. */
+.times { display: grid; gap: .6rem; }
+.list .times { margin-bottom: 1.25rem; }
+.rail .times { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.time-custom { display: flex; flex-wrap: wrap; gap: .5rem .9rem; font-size: .8rem; color: var(--muted); }
+.time-custom[hidden], .time-note[hidden] { display: none; }
+.time-custom label { display: inline-flex; align-items: center; justify-content: space-between; gap: .45rem; }
+.rail .time-custom { flex-direction: column; padding: 0 .7rem; }
+.rail .time-custom label { flex-direction: column; align-items: stretch; gap: .2rem; }
+.rail .time-custom input { width: 100%; min-width: 0; }
+input[type="date"] { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .28rem .4rem; }
+.time-note { display: grid; gap: .3rem; font-size: .78rem; line-height: 1.45; color: var(--muted); }
+.rail .time-note { padding: 0 .7rem; }
+.time-note a { color: var(--accent); text-decoration: none; }
+.time-note a:hover { text-decoration: underline; }
 .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin-bottom: 1.25rem; }
 .selects { display: flex; gap: 1rem; font-size: .82rem; color: var(--muted); }
 .selects label { display: inline-flex; align-items: center; gap: .45rem; }

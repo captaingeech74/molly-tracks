@@ -28,15 +28,34 @@
   $('[data-theme-toggle]')?.addEventListener('click', toggleTheme);
 
   // ---------- filters: topic chips, state (map or select), status ----------
-  const filter = { topic: '', state: '', status: '' };
+  const filter = { topic: '', state: '', status: '', time: '', from: '', to: '' };
   const statePill = $('[data-state-pill]');
+  const isYmd = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '');
+  const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const nice = (s) => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${s}T00:00:00Z`));
+
+  // The chosen period as [from, to] dates; either end may be open.
+  function timeRange() {
+    const now = new Date();
+    if (filter.time === 'custom') return [filter.from, filter.to];
+    if (filter.time === 'year') return [`${now.getFullYear()}-01-01`, ''];
+    if (!filter.time) return ['', ''];
+    now.setDate(now.getDate() - (Number(filter.time) - 1));
+    return [ymd(now), ''];
+  }
 
   function applyFilters() {
     const rows = $$('.item, .brow[data-topics]');
+    const [from, to] = timeRange();
+    const timed = !!(from || to);
     let shown = 0;
     for (const el of rows) {
       const topics = (el.dataset.topics || '').split(' ');
       let ok = !filter.topic || topics.includes(filter.topic);
+      if (ok && timed && el.dataset.date !== undefined) {
+        const d = el.dataset.date;
+        ok = !!d && (!from || d >= from) && (!to || d <= to);
+      }
       if (ok && filter.state && el.dataset.state) ok = el.dataset.state === filter.state;
       if (ok && filter.status && el.dataset.status !== undefined) {
         ok = filter.status === 'open' ? el.dataset.open === '1' : el.dataset.status === filter.status;
@@ -67,8 +86,40 @@
       const name = $(`[data-state-filter="${filter.state}"]`)?.title.split(':')[0];
       $('span', statePill).textContent = filter.state ? `Showing ${name || filter.state}` : '';
     }
+    for (const c of $$('[data-time]')) c.setAttribute('aria-pressed', String(c.dataset.time === filter.time));
+    for (const box of $$('[data-time-custom]')) box.hidden = filter.time !== 'custom';
+    for (const note of $$('[data-time-note]')) {
+      note.hidden = !timed;
+      const span = from && to ? `${nice(from)} – ${nice(to)}` : from ? `Since ${nice(from)}` : to ? `Up to ${nice(to)}` : '';
+      $('span', note).textContent = `${span} · ${shown} of ${rows.length}`;
+      const more = $('[data-time-link]', note);
+      if (more) more.href = filter.time === 'custom' ? `/bills?from=${from}&to=${to}` : `/bills?t=${filter.time}`;
+    }
     const none = $('[data-none]');
     if (none) none.hidden = shown > 0 || rows.length === 0;
+  }
+
+  for (const chip of $$('[data-time]')) {
+    chip.addEventListener('click', () => { filter.time = chip.dataset.time; applyFilters(); });
+  }
+  for (const input of $$('[data-time-from], [data-time-to]')) {
+    input.addEventListener('change', () => {
+      filter[input.hasAttribute('data-time-from') ? 'from' : 'to'] = isYmd(input.value) ? input.value : '';
+      applyFilters();
+    });
+  }
+  // A period can arrive in the address, e.g. /bills?t=30 from a digest.
+  if ($('[data-time]')) {
+    const q = new URLSearchParams(location.search);
+    if (['7', '30', '90', 'year'].includes(q.get('t'))) filter.time = q.get('t');
+    else if (isYmd(q.get('from')) || isYmd(q.get('to'))) {
+      filter.time = 'custom';
+      filter.from = isYmd(q.get('from')) ? q.get('from') : '';
+      filter.to = isYmd(q.get('to')) ? q.get('to') : '';
+      for (const i of $$('[data-time-from]')) i.value = filter.from;
+      for (const i of $$('[data-time-to]')) i.value = filter.to;
+    }
+    if (filter.time) applyFilters();
   }
 
   for (const chip of $$('[data-filter]')) {
@@ -87,8 +138,8 @@
   $('[data-clear-state]')?.addEventListener('click', () => { filter.state = ''; applyFilters(); });
   for (const btn of $$('[data-clear-all]')) {
     btn.addEventListener('click', () => {
-      filter.topic = filter.state = filter.status = '';
-      for (const sel of $$('[data-select]')) sel.value = '';
+      filter.topic = filter.state = filter.status = filter.time = filter.from = filter.to = '';
+      for (const sel of $$('[data-select], [data-time-from], [data-time-to]')) sel.value = '';
       applyFilters();
     });
   }

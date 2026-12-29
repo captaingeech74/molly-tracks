@@ -3,7 +3,7 @@ import { cp, rm, mkdir } from 'node:fs/promises';
 import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
 import { buildEmail } from './lib/mail.mjs';
 import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
-import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
+import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, timeFilter, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
 
 const config = await loadConfig();
 const today = todayIn(config.site.timezone);
@@ -88,6 +88,7 @@ function digestBody(day, i, { home = false } = {}) {
     <aside class="rail">
       ${sections.length ? `<nav class="toc" aria-label="Sections">${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
       ${topicFilter(store, countTopics(day.main), { total: day.main.length })}
+      ${day.main.length ? timeFilter({ link: true }) : ''}
       <p class="state-filter" data-state-pill hidden><span></span><button type="button" data-clear-state aria-label="Clear state filter">Clear</button></p>
     </aside>
     <div class="feed">
@@ -191,6 +192,7 @@ function billList(list, { states = true } = {}) {
       <label>Status<select data-select="status"><option value="">All</option><option value="open">Still moving</option><option value="4">Enacted</option><option value="5">Vetoed</option><option value="6">Failed</option></select></label>
     </div>
   </div>
+  ${timeFilter()}
   <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
   <p class="empty" data-none hidden>Nothing matches those filters. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>`;
 }
