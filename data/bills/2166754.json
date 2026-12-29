@@ -1,0 +1,63 @@
+{
+  "id": 2166754,
+  "hash": "db518ffb35450c94f610de4ddb6aeeeb",
+  "state": "CA",
+  "number": "SB30",
+  "title": "Consumer privacy: personal information: training artificial intelligence systems.",
+  "description": "An act to add Section 1798.123 to the Civil Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/SB30/2027",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB30",
+  "session": {
+    "id": 2290,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-08",
+      "action": "From printer. May be acted upon on or after January 7.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3470208,
+      "date": "2026-12-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB30/id/3470208",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB30#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Steve Padilla",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

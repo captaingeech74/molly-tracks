@@ -1,0 +1,141 @@
+{
+  "id": 2076393,
+  "hash": "a881ccec0c4b261c40d3752ecde31650",
+  "state": "NJ",
+  "number": "S2316",
+  "title": "Regulates data brokers, data collectors, and collection and dissemination of certain sensitive information.",
+  "description": "Regulates data brokers, data collectors, and collection and dissemination of certain sensitive information.",
+  "url": "https://legiscan.com/NJ/bill/S2316/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S2316",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Reported from Senate Committee as a Substitute, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Referred to Senate Budget and Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-28",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Substituted by A5328 (1R)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3313414,
+      "date": "2026-01-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S2316/id/3313414",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S2500/2316_I1.HTM"
+    },
+    {
+      "docId": 3438560,
+      "date": "2026-05-19",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/S2316/id/3438560",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S2500/2316_U1.HTM"
+    },
+    {
+      "docId": 3451332,
+      "date": "2026-06-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S2316/id/3451332",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S2500/2316_R1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 6, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Commerce Hearing"
+    },
+    {
+      "date": "2026-06-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Committee Room 4, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Budget and Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "John McKeon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Britnee Timberlake",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-05-18",
+      "desc": "Senate Commerce Committee: Reported with Substitution",
+      "yea": 3,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S2316/id/1699583"
+    },
+    {
+      "date": "2026-06-28",
+      "desc": "Senate Budget and Appropriations Committee: Reported with Amendments",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S2316/id/1712238"
+    }
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

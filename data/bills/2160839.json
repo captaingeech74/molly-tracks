@@ -1,0 +1,118 @@
+{
+  "id": 2160839,
+  "hash": "02b72c319f6e83eff7cb3c87149ccb25",
+  "state": "VA",
+  "number": "HB638",
+  "title": "Data brokers; regulation, civil penalties.",
+  "description": "Regulation of data brokers; civil penalties. Prohibits a person from acquiring personally identifiable information, defined in the bill, through fraudulent means or acquiring and using such information for the purpose of (i) stalking or harassing another person; (ii) committing a fraud, including identity theft, financial fraud, or email fraud; or (iii) engaging in unlawful discrimination, including employment discrimination or housing discrimination. The bill requires a data broker, defined in the bill, to develop, implement, and maintain a comprehensive information security program that includes certain features and technical elements. The bill also requires a data broker operating in the Commonwealth, beginning on December 1, 2027, and annually thereafter, to register with the Secretary of the Commonwealth. The bill provides that a violation of its provisions constitutes a prohibited practice under the Virginia Consumer Protection Act. The bill has a delayed effective date of July 1, 2027.",
+  "url": "https://legiscan.com/VA/bill/HB638/2027",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB638",
+  "session": {
+    "id": 2270,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Communications, Technology and Innovation",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26105301D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Assigned HST sub: Technology and Innovation",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Subcommittee recommends continuing to (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-21",
+      "action": "Continued from last session",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Left in Committee Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3463354,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB638/id/3463354",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB638/text/HB638"
+    },
+    {
+      "docId": 3463355,
+      "date": "2026-02-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB638/id/3463355",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB638/text/HB638HC1"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michelle Maldonado",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Bonita Anthony",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rozia Henson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

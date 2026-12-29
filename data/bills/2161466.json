@@ -1,0 +1,57 @@
+{
+  "id": 2161466,
+  "hash": "547e7ccc2b5507030ce5fad6629fd3ee",
+  "state": "NJ",
+  "number": "A5815",
+  "title": "Redefines covered person under Daniel's Law protection to include persons employed in other states.",
+  "description": "Redefines covered person under Daniel's Law protection to include persons employed in other states.",
+  "url": "https://legiscan.com/NJ/bill/A5815/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5815",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-16",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-11-16",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3466390,
+      "date": "2026-11-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5815/id/3466390",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5815_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Dawn Fantasia",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

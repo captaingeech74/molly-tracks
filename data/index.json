@@ -1,0 +1,310 @@
+{
+  "baselineDone": false,
+  "baselineStarted": "2026-12-29",
+  "bills": {
+    "1908910": {
+      "hash": "7759d97252cc98d21aa62f5d275eaca3",
+      "state": "PA",
+      "number": "HB78",
+      "status": 2,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "1959996": {
+      "hash": "b2f1bb92b5103ff0f882b4187087fd16",
+      "state": "IL",
+      "number": "HB3144",
+      "status": 4,
+      "topics": [
+        "daniels-law"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "1967346": {
+      "hash": "ad40aa4a2525fb7caf2408d6f4789029",
+      "state": "VT",
+      "number": "H0211",
+      "status": 4,
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "1970450": {
+      "hash": "cf868aceaf4717655562efc22396c570",
+      "state": "CA",
+      "number": "SB361",
+      "status": 4,
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "1973283": {
+      "hash": "f80380ee742499a82fd6163f068531d5",
+      "state": "VT",
+      "number": "S0071",
+      "status": 4,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2021893": {
+      "hash": "2b1bdaca3b32fb3d050f4bd508db5b30",
+      "state": "WI",
+      "number": "AB172",
+      "status": 6,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2042710": {
+      "hash": "c12d935605fba474fdbb1bf8ada32ef5",
+      "state": "PA",
+      "number": "HB1822",
+      "status": 1,
+      "topics": [
+        "daniels-law",
+        "data-brokers"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2067501": {
+      "hash": "f8dabdd59e1dccbdcf9ef862606f8a14",
+      "state": "WA",
+      "number": "SB6002",
+      "status": 4,
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2076393": {
+      "hash": "a881ccec0c4b261c40d3752ecde31650",
+      "state": "NJ",
+      "number": "S2316",
+      "status": 1,
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2101395": {
+      "hash": "53f768075cb2f594c79690aed975e2b1",
+      "state": "OR",
+      "number": "SB1516",
+      "status": 4,
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2103337": {
+      "hash": "113e4cffbfed87854f1a76608a50553c",
+      "state": "UT",
+      "number": "HB0450",
+      "status": 4,
+      "topics": [
+        "alpr",
+        "comprehensive"
+      ],
+      "match": "weak",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2107315": {
+      "hash": "01aaec5f92905003ca42eca88fa20bd9",
+      "state": "CO",
+      "number": "HB1091",
+      "status": 6,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2118635": {
+      "hash": "fd3734ca57d8ee3cbf8fdb82ad2db607",
+      "state": "CA",
+      "number": "AB2021",
+      "status": 1,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2120709": {
+      "hash": "8c20e5052aec36491569b03c14644604",
+      "state": "CA",
+      "number": "AB2235",
+      "status": 2,
+      "topics": [
+        "daniels-law",
+        "data-brokers"
+      ],
+      "match": "weak",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2160839": {
+      "hash": "02b72c319f6e83eff7cb3c87149ccb25",
+      "state": "VA",
+      "number": "HB638",
+      "status": 1,
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2161466": {
+      "hash": "547e7ccc2b5507030ce5fad6629fd3ee",
+      "state": "NJ",
+      "number": "A5815",
+      "status": 1,
+      "topics": [
+        "daniels-law"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2161655": {
+      "hash": "4aab4d4286d2681e329f029d2bc27809",
+      "state": "TN",
+      "number": "SB0003",
+      "status": 1,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2163704": {
+      "hash": "52176ff51fa7082973fc5045e8ba79ad",
+      "state": "MT",
+      "number": "SB23",
+      "status": 1,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2164642": {
+      "hash": "b6839e1cdff1a6a2c115d1cc4928c39b",
+      "state": "NJ",
+      "number": "S5045",
+      "status": 1,
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2166464": {
+      "hash": "c2882b4cae6e6b47dd60bed7ab122921",
+      "state": "UT",
+      "number": "HB0040",
+      "status": 0,
+      "topics": [
+        "daniels-law",
+        "alpr"
+      ],
+      "match": "weak",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2166754": {
+      "hash": "db518ffb35450c94f610de4ddb6aeeeb",
+      "state": "CA",
+      "number": "SB30",
+      "status": 1,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2169566": {
+      "hash": "9beea89b800603e7099c1540098ad915",
+      "state": "FL",
+      "number": "H0069",
+      "status": 1,
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2170102": {
+      "hash": "ef5a6ae8fc0f3253706d36dbc518ae64",
+      "state": "WA",
+      "number": "HB1107",
+      "status": 0,
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2170127": {
+      "hash": "96869e978fea12ccb124d4cba925852d",
+      "state": "IN",
+      "number": "HB1054",
+      "status": 1,
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "2170289": {
+      "hash": "bfd32b2cf83d4f6f0c05f4ee763fd35e",
+      "state": "UT",
+      "number": "HB0140",
+      "status": 0,
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    }
+  }
+}

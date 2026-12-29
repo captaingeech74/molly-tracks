@@ -1,0 +1,399 @@
+{
+  "id": 1959996,
+  "hash": "b2f1bb92b5103ff0f882b4187087fd16",
+  "state": "IL",
+  "number": "HB3144",
+  "title": "JUDICIAL PRIVACY-ADMIN JUDGES",
+  "description": "Amends the Judicial Privacy Act. Adds administrative law judges to the definition of judicial officer in the Judicial Privacy Act.",
+  "url": "https://legiscan.com/IL/bill/HB3144/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3144&GAID=18&DocTypeID=HB&LegId=161545&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-08-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-06",
+      "action": "Filed with the Clerk by Rep. Eva-Dina Delgado",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Added Co-Sponsor Rep. Curtis J. Tarver, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Added Co-Sponsor Rep. Kevin John Olickal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Judiciary - Civil Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-07",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "Added Co-Sponsor Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Do Pass / Short Debate Judiciary - Civil Committee; 019-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Third Reading - Short Debate - Passed 112-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added Co-Sponsor Rep. Daniel J. Ugaste",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Chief Senate Sponsor Sen. Elgie R. Sims, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Willie Preston",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Assigned to Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Added as Alternate Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Added as Alternate Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Do Pass Judiciary; 007-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Placed on Calendar Order of 2nd Reading May 6, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Placed on Calendar Order of 3rd Reading May 8, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Added as Alternate Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-20",
+      "action": "Placed on Calendar Order of 3rd Reading **",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Third Reading - Passed; 058-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-20",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Effective Date January 1, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Public Act . . . . . . . . . 104-0278",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3105816,
+      "date": "2025-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB3144/id/3105816",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201333&DocName=10400HB3144&DocNum=3144&DocTypeID=HB&LegID=161545&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3181614,
+      "date": "2025-03-19",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB3144/id/3181614",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201333&DocName=10400HB3144eng&DocNum=3144&DocTypeID=HB&LegID=161545&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3245861,
+      "date": "2025-05-27",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB3144/id/3245861",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201333&DocName=10400HB3144enr&DocNum=3144&DocTypeID=HB&LegID=161545&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "16:30",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Judiciary Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Eva Dina Delgado",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Curtis Tarver",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kevin Olickal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lilian Jimenez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Will Guzzardi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Ugaste",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elgie Sims",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Willie Preston",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Javier Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [
+    {
+      "date": "2025-04-08",
+      "desc": "Third Reading in House",
+      "yea": 112,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3144/id/1540276"
+    },
+    {
+      "date": "2025-05-22",
+      "desc": "Motion in Senate",
+      "yea": 58,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3144/id/1576560"
+    },
+    {
+      "date": "2025-03-12",
+      "desc": "House Judiciary - Civil Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3144/id/1716816"
+    },
+    {
+      "date": "2025-04-30",
+      "desc": "Senate Judiciary Committee",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3144/id/1716817"
+    }
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

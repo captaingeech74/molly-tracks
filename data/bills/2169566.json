@@ -1,0 +1,57 @@
+{
+  "id": 2169566,
+  "hash": "9beea89b800603e7099c1540098ad915",
+  "state": "FL",
+  "number": "H0069",
+  "title": "Automated License Plate Recognition Systems on Private Property",
+  "description": "Requires operators of automated license plate recognition systems on private property to post clear & conspicuous signs at each point of ingress to property; provides minimum sign specifications; prohibits capture of automated license plate recognition data from vehicles traversing public rights-of-way; provides prohibitions & requirements for such operators; provides criminal penalties.",
+  "url": "https://legiscan.com/FL/bill/H0069/2027",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2027/69",
+  "session": {
+    "id": 2267,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-16",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472981,
+      "date": "2026-12-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/H0069/id/3472981",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2027/69/BillText/Filed/PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nathan Boyles",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

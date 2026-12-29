@@ -1,0 +1,87 @@
+{
+  "id": 2170127,
+  "hash": "96869e978fea12ccb124d4cba925852d",
+  "state": "IN",
+  "number": "HB1054",
+  "title": "Automated license plate readers.",
+  "description": "Automated license plate readers. Allows a worksite speed control system to take a photograph of the front license plate of a motor vehicle. Provides that a law enforcement agency may use an automated license plate reader system (ALPRS) only for the following purposes: (1) As part of a criminal investigation into an alleged violation of law where there is a reasonable suspicion that a crime was committed. (2) To apprehend an individual with an outstanding warrant. (3) As part of an active investigation to locate a missing or endangered individual. (4) To locate a vehicle that was reported stolen. (5) As part of an investigation into a documented, imminent threat to the life or safety of an individual. Establishes requirements regarding the retention and ownership of data obtained from an automated license plate reader (ALPR). Requires a law enforcement agency to adopt a written policy governing its use of an ALPRS. Requires a law enforcement agency to maintain a public transparency portal providing certain information about the law enforcement agency's ALPRS. Provides purposes for which a state agency and a city or town may use an ALPR and an ALPRS. Requires the state police department to create and publish a list of approved ALPRS vendors.",
+  "url": "https://legiscan.com/IN/bill/HB1054/2027",
+  "stateUrl": "https://iga.in.gov/legislative/2027/bills/house/1054/details",
+  "session": {
+    "id": 2281,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2027-01-11",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Roads and Transportation",
+  "history": [
+    {
+      "date": "2027-01-11",
+      "action": "Coauthored by Representatives Shonkwiler, Lawson, Judy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2027-01-11",
+      "action": "Authored by Representative Pressel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2027-01-11",
+      "action": "First reading: referred to Committee on Roads and Transportation",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3473484,
+      "date": "2026-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IN/text/HB1054/id/3473484",
+      "stateUrl": "https://iga.in.gov/pdf-documents/125/2027/house/bills/HB1054/HB1054.01.INTR.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jim Pressel",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Alaina Shonkwiler",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ethan Lawson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Judy",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

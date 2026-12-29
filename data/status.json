@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "date": "2026-12-29",
+  "startedAt": "2026-12-29T16:45:48.101Z",
+  "usage": {
+    "month": "2026-12",
+    "queries": 57
+  },
+  "queriesRun": 57,
+  "searchHits": 851,
+  "fetched": 25,
+  "pending": 826,
+  "events": 0,
+  "errors": [],
+  "finishedAt": "2026-12-29T16:46:02.641Z",
+  "billsTracked": 25,
+  "statesCovered": 15,
+  "baselineDone": false,
+  "lastSuccess": "2026-12-29T16:46:02.641Z"
+}

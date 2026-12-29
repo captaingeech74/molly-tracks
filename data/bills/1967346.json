@@ -1,0 +1,696 @@
+{
+  "id": 1967346,
+  "hash": "ad40aa4a2525fb7caf2408d6f4789029",
+  "state": "VT",
+  "number": "H0211",
+  "title": "An act relating to data brokers and personal information",
+  "description": "An act relating to data brokers and personal information",
+  "url": "https://legiscan.com/VT/bill/H0211/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.211",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-29",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-12",
+      "action": "Read first time and referred to the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Notice Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Referred to Committee on Ways and Means per Rule 35(a)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Pending entry on Notice Calendar, referred to Committee on Appropriations per Rule 35(a)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Notice Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Action Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Rep. Priestley of Bradford reported for the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Rep. Burkhardt of South Burlington recommended for the Committee on Ways and Means",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Rep. Mrowicki of Putney recommended for the Committee on Appropriations",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Report of Committee on Commerce and Economic Development agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Third Reading ordered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Action Calendar: Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Read third time and passed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Read 1st time & referred to Committee on Economic Development, Housing and General Affairs",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Rules suspended on motion of Senator Baruth",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Referred to Committee on Finance per Senate Rule 31",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Rules suspended on motion of Senator Baruth",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Referred to Committee on Appropriations per Senate Rule 31",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Rules suspended & taken up for immediate consideration, on motion of Senator Baruth",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Read 2nd time, reported favorably with proposal of amendment by Senator Chittenden for Committee on Economic Development, Housing and General Affairs",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Reported favorably by Senator Chittenden for Committee on Finance",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Reported favorably by Senator Brennan for Committee on Appropriations with proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Proposal of amendment by Committee on Economic Development, Housing and General Affairs amended as recommended by Committee on Appropriations",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Proposal of amendment by Committee on Economic Development, Housing and General Affairs, as amended, agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "3rd reading ordered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Rules suspended & bill placed on all remaining stages of passage, on motion of Senator Baruth",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Read 3rd time & passed in concurrence with proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Rules suspended & messaged to House forthwith, on motion of Senator Baruth",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Senate Message: Passed in concurrence with proposal of amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Notice Calendar: Senate Proposal of Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Rules suspended and taken up for immediate consideration as moved by Rep. McCoy of Poultney",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Senate proposal of amendment concurred in",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Rep. McCoy of Poultney moved to deliver the bill to the Governor forthwith, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "House message: House concurred in Senate proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Delivered to the Governor on June 10, 2026",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Signed by Governor on June 16, 2026",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-29",
+      "action": "House message: Governor approved bill on June 16, 2026",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3115963,
+      "date": "2025-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0211/id/3115963",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0211/H-0211%20As%20Introduced.pdf"
+    },
+    {
+      "docId": 3405924,
+      "date": "2026-03-26",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/VT/text/H0211/id/3405924",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0211/H-0211%20As%20passed%20by%20the%20House%20Official.pdf"
+    },
+    {
+      "docId": 3446599,
+      "date": "2026-06-08",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VT/text/H0211/id/3446599",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0211/H-0211%20As%20Passed%20by%20Both%20House%20and%20Senate%20Official.pdf"
+    },
+    {
+      "docId": 3449209,
+      "date": "2026-06-18",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VT/text/H0211/id/3449209",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT138/ACT138%20As%20Enacted.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-08",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-01-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "13:05",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "11:20",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-10",
+      "time": "13:05",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-11",
+      "time": "14:45",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-12",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-12",
+      "time": "13:35",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-13",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-13",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-13",
+      "time": "14:45",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 45",
+      "description": "House Committee on Ways and Means Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room 9",
+      "description": "House Committee on Appropriations Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "14:45",
+      "type": "Hearing",
+      "location": "Room 9",
+      "description": "House Committee on Appropriations Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "14:15",
+      "type": "Hearing",
+      "location": "Room 9",
+      "description": "House Committee on Appropriations Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "11:30",
+      "type": "Hearing",
+      "location": "Room 45",
+      "description": "House Committee on Ways and Means Hearing"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "11:15",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:40",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "09:55",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "09:15",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "09:25",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-21",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-22",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-22",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "09:10",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 27",
+      "description": "Senate Committee on Economic Development, Housing and General Affairs Hearing"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 6",
+      "description": "Senate Committee on Finance Hearing"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "12:15",
+      "type": "Hearing",
+      "location": "Room 6",
+      "description": "Senate Committee on Finance Hearing"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "14:45",
+      "type": "Hearing",
+      "location": "Room 5",
+      "description": "Senate Committee on Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "14:20",
+      "type": "Hearing",
+      "location": "Room 35",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Monique Priestley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Marcotte",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Arsenault",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarita Austin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daisy Berbeco",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Bos-Lun",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Bosch",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Boutin",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lucy Boyden",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jana Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mollie Burke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Burrows",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 53,
+  "votes": [],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

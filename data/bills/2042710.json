@@ -1,0 +1,214 @@
+{
+  "id": 2042710,
+  "hash": "c12d935605fba474fdbb1bf8ada32ef5",
+  "state": "PA",
+  "number": "HB1822",
+  "title": "Providing for protection of personal data of certain public servants; imposing duties on data brokers regarding personal data; and providing for civil enforcement.",
+  "description": "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, providing for protection of personal data of certain public servants; imposing duties on data brokers regarding personal data; and providing for civil enforcement.",
+  "url": "https://legiscan.com/PA/bill/HB1822/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb1822",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-08-26",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-08-26",
+      "action": "Referred to Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Amended in House Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-27",
+      "action": "Reported as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-27",
+      "action": "First consideration",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-27",
+      "action": "Laid on the table",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3266352,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB1822/id/3266352",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1822/PN2243"
+    },
+    {
+      "docId": 3270667,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB1822/id/3270667",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1822/PN2332"
+    },
+    {
+      "docId": 3274758,
+      "date": "2025-10-27",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB1822/id/3274758",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1822/PN2520"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-09-22",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 140 Main Capitol",
+      "description": "Judiciary (h) Hearing"
+    },
+    {
+      "date": "2025-10-15",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 140 Main Capitol",
+      "description": "Judiciary (h) Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Timothy Briggs",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeanne McNeill",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Hill-Evans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Danielle Otten",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kristine Howard",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Borowski",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "La'Tasha Mayes",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Patrick Gallagher",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melissa Shusterman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Heather Boyd",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 15,
+  "votes": [
+    {
+      "date": "2025-09-22",
+      "desc": "House Judiciary: Adopt Amendment A01726",
+      "yea": 14,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB1822/id/1603051"
+    },
+    {
+      "date": "2025-10-15",
+      "desc": "House Judiciary: PN2332 A01889, Adopt Amendment",
+      "yea": 14,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB1822/id/1603935"
+    },
+    {
+      "date": "2025-10-15",
+      "desc": "House Judiciary: PN2243, Report Bill As Amended",
+      "yea": 14,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB1822/id/1603936"
+    },
+    {
+      "date": "2025-10-15",
+      "desc": "House Judiciary: PN2332, Reported As Amended",
+      "yea": 14,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB1822/id/1604203"
+    }
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,406 @@
+{
+  "id": 2067501,
+  "hash": "f8dabdd59e1dccbdcf9ef862606f8a14",
+  "state": "WA",
+  "number": "SB6002",
+  "title": "Concerning driver privacy protections.",
+  "description": "Concerning driver privacy protections.",
+  "url": "https://legiscan.com/WA/bill/SB6002/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=6002&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-07",
+      "action": "Prefiled for introduction.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "First reading, referred to Law & Justice.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Public hearing in the Senate Committee on Law & Justice at 8:00 AM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Executive action taken in the Senate Committee on Law & Justice at 10:30 AM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "LAW - Majority; 1st substitute bill be substituted, do pass.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Minority; without recommendation.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Passed to Rules Committee for second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Placed on second reading by Rules Committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "1st substitute bill substituted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Floor amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Rules suspended. Placed on Third Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Third reading, passed; yeas, 40; nays, 9; absent, 0; excused, 0.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First reading, referred to Civil Rights & Judiciary.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Public hearing in the House Committee on Civil Rights & Judiciary at 8:00 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Executive action taken in the House Committee on Civil Rights & Judiciary at 10:30 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "CRJ - Majority; do pass with amendment",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Minority; without recommendation.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Referred to Rules 2 Review.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Rules Committee relieved of further consideration. Placed on second reading.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Committee amendment not adopted.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Floor amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Rules suspended. Placed on Third Reading.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Third reading, passed; yeas, 84; nays, 10; absent, 0; excused, 4.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate concurred in House amendments.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Passed final passage; yeas, 39; nays, 10; absent, 0; excused, 0.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "President signed.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Speaker signed.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Delivered to Governor.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Governor signed.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Chapter 239, 2026 Laws.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Effective date 3/30/2026.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3302018,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/SB6002/id/3302018",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6002.pdf"
+    },
+    {
+      "docId": 3331136,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/WA/text/SB6002/id/3331136",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6002-S.pdf"
+    },
+    {
+      "docId": 3349018,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/WA/text/SB6002/id/3349018",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6002-S.E.pdf"
+    },
+    {
+      "docId": 3390611,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/WA/text/SB6002/id/3390611",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Passed%20Legislature/6002-S.PL.pdf"
+    },
+    {
+      "docId": 3410453,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/WA/text/SB6002/id/3410453",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6002-S.SL.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-20",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Committee on Law & Justice",
+      "description": "Senate Committee on Law & Justice Public Hearing"
+    },
+    {
+      "date": "2026-01-22",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Senate Committee on Law & Justice",
+      "description": "Senate Committee on Law & Justice Executive Session"
+    },
+    {
+      "date": "2026-02-18",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee on Civil Rights & Judiciary",
+      "description": "House Committee on Civil Rights & Judiciary Public Hearing"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Committee on Civil Rights & Judiciary",
+      "description": "House Committee on Civil Rights & Judiciary Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Yasmin Trudeau",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jeff Holy",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Emily Alvarado",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jessica Bateman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Chapman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steven Conway",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Manka Dhingra",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Noel Frame",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Hasegawa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Claudia Kauffman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Liz Lovelett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "T'wina Nobles",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 17,
+  "votes": [
+    {
+      "date": "2026-01-22",
+      "desc": "Senate Committee on Law & Justice: 1st substitute bill be substituted, do pass",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6002/id/1616732"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Senate 3rd Reading & Final Passage",
+      "yea": 40,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6002/id/1623941"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "House Committee on Civil Rights & Judiciary: do pass with amendment(s)",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/SB6002/id/1645539"
+    },
+    {
+      "date": "2026-03-05",
+      "desc": "House Final Passage as Amended by the House",
+      "yea": 84,
+      "nay": 10,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/SB6002/id/1655833"
+    },
+    {
+      "date": "2026-03-10",
+      "desc": "Senate Final Passage as Amended by the House",
+      "yea": 39,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6002/id/1658193"
+    }
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

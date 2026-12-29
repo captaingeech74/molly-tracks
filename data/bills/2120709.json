@@ -1,0 +1,291 @@
+{
+  "id": 2120709,
+  "hash": "8c20e5052aec36491569b03c14644604",
+  "state": "CA",
+  "number": "AB2235",
+  "title": "The Judicial Home Security Act.",
+  "description": "An act to add Chapter 3.4 (commencing with Section 6225) to Division 7 of Title 1 of the Government Code, relating to confidentiality.",
+  "url": "https://legiscan.com/CA/bill/AB2235/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2235",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-05-22",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "From printer. May be heard in committee March 22.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 12. Noes 0.) (April 7).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-13",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Joint Rule 62(a), file notice suspended. (Page 5030.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "From committee: Do pass. (Ayes 15. Noes 0.) (May 14).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 72. Noes 0. Page 5266.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Referred to Coms. on JUD. and PUB. S.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-24",
+      "action": "From committee: Do pass and re-refer to Com. on PUB. S. (Ayes 13. Noes 0.) (June 23). Re-referred to Com. on PUB. S.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-01",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 6. Noes 0.) (June 30).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-03",
+      "action": "In committee: Referred to APPR. suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "In committee: Held under submission.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3369136,
+      "date": "2026-02-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2235/id/3369136",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2235#99INT"
+    },
+    {
+      "docId": 3415590,
+      "date": "2026-04-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2235/id/3415590",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2235#98AMD"
+    },
+    {
+      "docId": 3452123,
+      "date": "2026-07-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2235/id/3452123",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2235#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-24",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-23",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Public Safety Hearing"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Blanca Pacheco",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rick Zbur",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-04-07",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2235/id/1678254"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "Do pass",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2235/id/1698999"
+    },
+    {
+      "date": "2026-05-22",
+      "desc": "AB 2235 Pacheco Assembly Third Reading",
+      "yea": 72,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2235/id/1701470"
+    },
+    {
+      "date": "2026-06-23",
+      "desc": "Do pass, but first be re-referred to the Committee on [Public Safety]",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB2235/id/1711637"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB2235/id/1713622"
+    },
+    {
+      "date": "2026-08-03",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB2235/id/1716274"
+    }
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

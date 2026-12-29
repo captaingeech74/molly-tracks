@@ -1,0 +1,137 @@
+{
+  "id": 2163704,
+  "hash": "52176ff51fa7082973fc5045e8ba79ad",
+  "state": "MT",
+  "number": "SB23",
+  "title": "Generally revise privacy laws",
+  "description": "Generally revise privacy laws",
+  "url": "https://legiscan.com/MT/bill/SB23/2027",
+  "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0504",
+  "session": {
+    "id": 2285,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Energy and Telecommunications",
+  "history": [
+    {
+      "date": "2026-09-25",
+      "action": "(LC) Drafter Assigned",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-01",
+      "action": "(LC) Draft in Legal Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-01",
+      "action": "(LC) Draft in Edit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-07",
+      "action": "(LC) Drafter Assigned",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-08",
+      "action": "(LC) Draft in Edit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-26",
+      "action": "(LC) Draft in Input/Proofing",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-28",
+      "action": "(LC) Draft in Final Drafter Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-28",
+      "action": "(LC) Draft in Assembly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-29",
+      "action": "(LC) Draft Ready for Delivery",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-09",
+      "action": "(LC) Draft Delivered to Requester",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-16",
+      "action": "(S) Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-18",
+      "action": "(S) Referred to Committee (S) Energy and Telecommunications",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-18",
+      "action": "(S) Hearing (S) Energy and Telecommunications",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3466457,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MT/text/SB23/id/3466457",
+      "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0504?open_tab=docs#16809557"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2027-01-05",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room 317",
+      "description": "Senate Energy and Telecommunications Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Daniel Zolnikov",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

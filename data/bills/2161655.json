@@ -1,0 +1,64 @@
+{
+  "id": 2161655,
+  "hash": "4aab4d4286d2681e329f029d2bc27809",
+  "state": "TN",
+  "number": "SB0003",
+  "title": "AN ACT to amend Tennessee Code Annotated, Section 1-3-105; Title 10; Title 43 and Title 47, relative to agricultural data.",
+  "description": "As introduced, enacts the \"Agricultural Data Privacy Act\"; requires persons to obtain consent from an agricultural producer before selling the producer's agricultural data. - Amends TCA Section 1-3-105; Title 10; Title 43 and Title 47.",
+  "url": "https://legiscan.com/TN/bill/SB0003/2027",
+  "stateUrl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB0003&ga=115",
+  "session": {
+    "id": 2277,
+    "name": "115th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "action": "Filed for introduction",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3464320,
+      "date": "2026-11-09",
+      "type": "Draft",
+      "url": "https://legiscan.com/TN/text/SB0003/id/3464320",
+      "stateUrl": "https://www.capitol.tn.gov/Bills/115/Bill/SB0003.pdf"
+    },
+    {
+      "docId": 3467430,
+      "date": "2026-11-24",
+      "type": "Draft",
+      "url": "https://legiscan.com/TN/text/SB0003/id/3467430",
+      "stateUrl": "https://www.capitol.tn.gov/Bills/115/Bill/SB0003.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Page Walley",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

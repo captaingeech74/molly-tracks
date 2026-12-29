@@ -1,0 +1,135 @@
+{
+  "id": 2164642,
+  "hash": "b6839e1cdff1a6a2c115d1cc4928c39b",
+  "state": "NJ",
+  "number": "S5045",
+  "title": "Modifies laws on data brokers and disclosure of personal information.",
+  "description": "Modifies laws on data brokers and disclosure of personal information.",
+  "url": "https://legiscan.com/NJ/bill/S5045/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-07",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-07",
+      "action": "Referred to Senate Budget and Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Reported from Senate Committee as a Substitute, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Substituted by A5828 (ACS)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469076,
+      "date": "2026-12-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S5045/id/3469076",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S5500/5045_I1.HTM"
+    },
+    {
+      "docId": 3469756,
+      "date": "2026-12-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S5045/id/3469756",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S5500/5045_R1.HTM"
+    },
+    {
+      "docId": 3472494,
+      "date": "2026-12-15",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/S5045/id/3472494",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S5500/5045_U1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 6, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Commerce Hearing"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Committee Room 4, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Budget and Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "John McKeon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-12-07",
+      "desc": "Senate Commerce Committee: Reported with Amendments",
+      "yea": 3,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S5045/id/1729942"
+    },
+    {
+      "date": "2026-12-14",
+      "desc": "Senate Budget and Appropriations Committee: Reported with Substitution",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S5045/id/1730154"
+    }
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

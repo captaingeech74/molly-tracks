@@ -1,0 +1,341 @@
+{
+  "id": 1908910,
+  "hash": "7759d97252cc98d21aa62f5d275eaca3",
+  "state": "PA",
+  "number": "HB78",
+  "title": "Providing for consumer data privacy, for duties of controllers and for duties of processors; and imposing penalties.",
+  "description": "An Act providing for consumer data privacy, for duties of controllers and for duties of processors; and imposing penalties.",
+  "url": "https://legiscan.com/PA/bill/HB78/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb78",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-10-01",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-14",
+      "action": "Referred to Commerce",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Reported as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "First consideration",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Laid on the table",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Removed from table",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Second consideration, with amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Re-committed to Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-01",
+      "action": "Re-reported as committed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-01",
+      "action": "Third consideration and final passage (127-76)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-01",
+      "action": "In the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-03",
+      "action": "Referred to Consumer Protection & Professional Licensure",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Reported as committed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Re-referred to Communications & Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-24",
+      "action": "Re-reported as amended",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-24",
+      "action": "First consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "Second consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-10-06",
+      "action": "Laid on the table",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-10-06",
+      "action": "Removed from table",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3055447,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB78/id/3055447",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0078/PN0065"
+    },
+    {
+      "docId": 3180075,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB78/id/3180075",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0078/PN1024"
+    },
+    {
+      "docId": 3219806,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB78/id/3219806",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0078/PN1476"
+    },
+    {
+      "docId": 3450350,
+      "date": "2026-06-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB78/id/3450350",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0078/PN3688"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-04",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 8E-A East Wing (LIVE STREAMED)",
+      "description": "Consumer Protection & Professional Licensure (s) Hearing"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 8E-A East Wing (LIVE STREAMED)",
+      "description": "Communications & Technology (s) Hearing"
+    },
+    {
+      "date": "2026-06-24",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 8E-B East Wing (LIVE STREAMED)",
+      "description": "Communications & Technology (s) Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ed Neilson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Stephenie Scialabba",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kristine Howard",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Mentzer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Leadbeter",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Hill-Evans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jose Giral",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Frankel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tarik Khan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Armanini",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Perry Warren",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 26,
+  "votes": [
+    {
+      "date": "2025-03-18",
+      "desc": "House Commerce: Adopt Amendment A00126",
+      "yea": 26,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1519360"
+    },
+    {
+      "date": "2025-03-18",
+      "desc": "House Commerce: Report Bill As Amended",
+      "yea": 26,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1519361"
+    },
+    {
+      "date": "2025-04-23",
+      "desc": "House Floor: HB 78 PN 1024, 2025 A174",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1555075"
+    },
+    {
+      "date": "2025-09-30",
+      "desc": "House Appropriations: PN1476, Re-report Bill As Committed",
+      "yea": 36,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1603387"
+    },
+    {
+      "date": "2025-10-01",
+      "desc": "House Floor: PN1476, FINAL PASSAGE",
+      "yea": 127,
+      "nay": 76,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1603388"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Senate Consumer Protection &amp; Professional Licensure: PN1476, Reported as Committed",
+      "yea": 14,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1622884"
+    },
+    {
+      "date": "2026-06-24",
+      "desc": "Senate Communications &amp; Technology: PN1476 A03914, Adopt Amendment",
+      "yea": 7,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1711411"
+    },
+    {
+      "date": "2026-06-24",
+      "desc": "Senate Communications &amp; Technology: PN1476, Reported as Amended",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/HB78/id/1711412"
+    }
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

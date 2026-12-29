@@ -1,0 +1,132 @@
+{
+  "id": 2107315,
+  "hash": "01aaec5f92905003ca42eca88fa20bd9",
+  "state": "CO",
+  "number": "HB1091",
+  "title": "Homeowner's Insurance Data Privacy Protections",
+  "description": "Concerning data privacy protections relating to homeowner's insurance transactions.",
+  "url": "https://legiscan.com/CO/bill/HB1091/2026",
+  "stateUrl": "https://leg.colorado.gov/bills/HB26-1091",
+  "session": {
+    "id": 2243,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-11",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-03",
+      "action": "Introduced In House - Assigned to Business Affairs & Labor",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "House Committee on Business Affairs & Labor Postpone Indefinitely",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3347778,
+      "date": "1969-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CO/text/HB1091/id/3347778",
+      "stateUrl": "https://leg.colorado.gov/bill_files/111185/download"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room 0112",
+      "description": "House Business Affairs &amp; Labor Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Sheila Lieder",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Naquetta Ricks",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-03-11",
+      "desc": "House Business Affairs &amp; Labor: Postpone House Bill 26-1091 indefinitely using a reversal of the previous roll call. There was no objection to the use of the reverse roll call, therefore, the bill was postponed indefinitely.",
+      "yea": 8,
+      "nay": 5,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1091/id/1660087"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "House Business Affairs &amp; Labor: Adopt amendment L.002",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1091/id/1664492"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "House Business Affairs &amp; Labor: Adopt amendment L.003",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1091/id/1664493"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "House Business Affairs &amp; Labor: Adopt amendment L.004",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1091/id/1664494"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "House Business Affairs &amp; Labor: Postpone House Bill 26-1091 indefinitely.",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1091/id/1664495"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "House Business Affairs &amp; Labor: Refer House Bill 26-1091, as amended, to the Committee on Appropriations.",
+      "yea": 5,
+      "nay": 8,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1091/id/1664496"
+    }
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

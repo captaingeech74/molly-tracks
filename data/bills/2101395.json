@@ -1,0 +1,271 @@
+{
+  "id": 2101395,
+  "hash": "53f768075cb2f594c79690aed975e2b1",
+  "state": "OR",
+  "number": "SB1516",
+  "title": "Relating to public safety; and declaring an emergency.",
+  "description": "The Act puts limits on law enforcement's use of ALPRs. The Act allows a person to sue an ALPR vendor for misuse or improper release of the person's data. The Act says that a standing order on pretrial release does not affect how the court makes the release decision. The Act also makes changes to the Justice Equity Reinvestment Program. The Act goes into effect when the Governor signs it. (Flesch Readability Score: 64.9). [Digest: The Act changes a crime to include subjecting a public official to alarm by conveying a threat. The Act also says that a standing order on pretrial release does not affect how the court makes the release decision. The Act goes into effect when the Governor signs it. (Flesch Readability Score: 63.6).] [Expands the crime of aggravated harassment to include threats concerning public officials in specified circumstances. Punishes by a maximum of five years' imprisonment, a fine of up to $125,000, or both.] Provides that standing pretrial release orders do not affect the authority of a magistrate to consider the primary and secondary release criteria when making a release decision. Restricts law enforcement agencies' use of automated license plate recognition systems except for specified authorized uses. Limits retention of captured license plate data to no more than 30 days unless the captured license plate data is related to an ongoing criminal investigation or court proceeding. Requires law enforcement agencies to adopt policies for ALPR vendor contracts and the use of ALPRs and captured license plate data. Limits sharing of captured license plate data with non-Oregon law enforcement agencies. Prohibits ALPR vendors from accessing, selling or disclosing captured license plate data. Provides exemptions. Authorizes the imposition of civil penalties for intentional or grossly negligent violations. Authorizes civil actions for violations. Removes the named administrator of and technical assistance provider for the Justice Reinvestment Equity Program and requires the Oregon Criminal Justice Commission to select a technical assistance provider according to specified criteria. Declares an emergency, effective on passage.",
+  "url": "https://legiscan.com/OR/bill/SB1516/2026",
+  "stateUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1516",
+  "session": {
+    "id": 2252,
+    "name": "2026 Legislative Measures",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Introduction and first reading. Referred to President's desk.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Referred to Judiciary.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Public Hearing held.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Public Hearing held.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Work Session held.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Recommendation: Do pass with amendments. (Printed A-Eng.)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Third reading. Carried by Prozanski. Passed. Ayes, 27; Excused, 3--Drazan, Linthicum, Sollman.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "First reading. Referred to Speaker's desk.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Referred to Rules.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Public Hearing held.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Work Session held.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Recommendation: Do pass.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Second reading.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Third reading. Carried by Kropf. Passed. Ayes, 54; Nays, 3--Chaichi, Munoz, Sanchez; Excused, 3--Hartman, Levy B, Valderrama.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Vote explanation(s) filed by Nathanson.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "President signed.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Speaker signed.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Governor signed.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Chapter 77, 2026 Laws.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Effective date, March 31, 2026.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3340579,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OR/text/SB1516/id/3340579",
+      "stateUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1516/Introduced"
+    },
+    {
+      "docId": 3367065,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OR/text/SB1516/id/3367065",
+      "stateUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1516/Senate%20Amendments%20to%20Introduced"
+    },
+    {
+      "docId": 3367066,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OR/text/SB1516/id/3367066",
+      "stateUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1516/A-Engrossed"
+    },
+    {
+      "docId": 3386683,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OR/text/SB1516/id/3386683",
+      "stateUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1516/Enrolled"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-09",
+      "time": "12:45",
+      "type": "Hearing",
+      "location": "HR C",
+      "description": "Senate Judiciary Public Hearing"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "12:45",
+      "type": "Hearing",
+      "location": "HR C",
+      "description": "Senate Judiciary Work Session"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "12:45",
+      "type": "Hearing",
+      "location": "HR C",
+      "description": "Senate Judiciary Public Hearing"
+    },
+    {
+      "date": "2026-02-16",
+      "time": "12:45",
+      "type": "Hearing",
+      "location": "HR C",
+      "description": "Senate Judiciary Work Session"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "HR D",
+      "description": "House Rules Public Hearing"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "HR D",
+      "description": "House Rules Work Session"
+    }
+  ],
+  "sponsors": [],
+  "sponsorCount": 0,
+  "votes": [
+    {
+      "date": "2026-02-16",
+      "desc": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OR/rollcall/SB1516/id/1634992"
+    },
+    {
+      "date": "2026-02-20",
+      "desc": "Senate Third Reading",
+      "yea": 27,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OR/rollcall/SB1516/id/1640032"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "House Committee Do Pass the A-Eng bill",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OR/rollcall/SB1516/id/1651795"
+    },
+    {
+      "date": "2026-03-05",
+      "desc": "House Third Reading",
+      "yea": 54,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OR/rollcall/SB1516/id/1654899"
+    }
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

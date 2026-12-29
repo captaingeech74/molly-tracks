@@ -1,0 +1,193 @@
+{
+  "id": 2021893,
+  "hash": "2b1bdaca3b32fb3d050f4bd508db5b30",
+  "state": "WI",
+  "number": "AB172",
+  "title": "Consumer data protection and providing a penalty. (FE)",
+  "description": "An Act to repeal 100.80 (9) (b) 1.; to renumber and amend 100.80 (9) (b) 2.; to create 100.80 of the statutes; Relating to: consumer data protection and providing a penalty. (FE)",
+  "url": "https://legiscan.com/WI/bill/AB172/2025",
+  "stateUrl": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab172",
+  "session": {
+    "id": 2197,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-23",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-04-09",
+      "action": "Introduced",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Read first time and referred to Committee on Consumer Protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Fiscal estimate received",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-16",
+      "action": "Withdrawn from committee on Consumer Protection and referred to committee on State Affairs pursuant to Assembly Rule 42 3(c)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "Public hearing held",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Executive action taken",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Report passage recommended by Committee on State Affairs, Ayes 10, Noes 0",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Referred to committee on Rules",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Failed to pass pursuant to Senate Joint Resolution 1",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3206382,
+      "date": "2025-04-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WI/text/AB172/id/3206382",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB172.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-08",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "400 Northeast",
+      "description": "CANCELLED Assembly Consumer Protection Public Hearing"
+    },
+    {
+      "date": "2026-01-21",
+      "time": "09:31",
+      "type": "Hearing",
+      "location": "300 Northeast",
+      "description": "Assembly State Affairs Public Hearing"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "225 Northwest",
+      "description": "Assembly State Affairs Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Shannon Zimmerman",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Shae Sortwell",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Scott Allen",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "David Armstrong",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Elijah Behnke",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Barbara Dittrich",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cindi Duchow",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joy Goeben",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nate Gustafson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Dan Knodl",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rob Kreibich",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Scott Krug",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 32,
+  "votes": [],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

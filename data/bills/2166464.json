@@ -1,0 +1,76 @@
+{
+  "id": 2166464,
+  "hash": "c2882b4cae6e6b47dd60bed7ab122921",
+  "state": "UT",
+  "number": "HB0040",
+  "title": "First Responder Mental Health Adjustments",
+  "description": "First Responder Mental Health Adjustments",
+  "url": "https://legiscan.com/UT/bill/HB0040/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/HB0040.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0040 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0040 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469505,
+      "date": "2026-12-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0040/id/3469505",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/HB0040.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ryan Wilcox",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 100,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}
