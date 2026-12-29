@@ -285,6 +285,15 @@
     }
   }
 
+  // ---------- about ----------
+  const about = $('dialog.about');
+  const openAbout = () => { if (about && !about.open) about.showModal(); };
+  if (about) {
+    for (const btn of $$('[data-open-about]')) btn.addEventListener('click', openAbout);
+    $('[data-close-about]', about).addEventListener('click', () => about.close());
+    about.addEventListener('click', (ev) => { if (ev.target === about) about.close(); });
+  }
+
   // ---------- search palette ----------
   const dialog = $('.palette');
   const input = $('input', dialog);
@@ -296,6 +305,7 @@
     { k: 'action', t: 'Switch theme', d: 'Light or dark', run: toggleTheme, x: 'dark light mode appearance' },
     { k: 'action', t: 'Expand all', d: 'Open or close every item on this page', run: () => expandAll(), x: 'collapse open' },
     ...(mail ? [{ k: 'action', t: 'Preview email', d: "See today's email digest", run: openMail, x: 'mail newsletter' }] : []),
+    ...(about ? [{ k: 'action', t: 'About', d: 'What this tracks and why', run: openAbout, x: 'purpose criteria topics' }] : []),
   ];
 
   async function openSearch() {

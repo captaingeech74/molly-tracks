@@ -78,7 +78,7 @@ h1, h2, h3, p { margin: 0; }
 .top nav a[aria-current] { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
 .tools, .tools-items { display: flex; align-items: center; gap: .4rem; }
 /* On phones the three tools fold into a menu button; see the narrow-screen rules. */
-.tools .menu-btn, .icon-btn .lbl { display: none; }
+.tools .menu-btn, .tools .about-btn, .icon-btn .lbl { display: none; }
 .mail-btn { display: inline-flex; align-items: center; gap: .45rem; height: 2.1rem; padding: 0 .85rem; font-size: .85rem; }
 .mail-btn:hover { color: var(--ink); border-color: var(--faint); }
 .search-btn, .icon-btn, .mail-btn { color: var(--muted); background: color-mix(in srgb, var(--surface) 70%, transparent); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; transition: color .15s, border-color .15s, transform .15s; }
@@ -397,6 +397,22 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
 .warn { color: var(--bad); font-weight: 500; }
 .live { display: inline-block; width: .45rem; height: .45rem; border-radius: 50%; background: var(--good); margin-right: .5rem; box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 60%, transparent); animation: pulse 2.4s infinite; vertical-align: .08em; }
 
+/* ---------- about ---------- */
+.about { width: min(34rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.6rem 1.7rem 1.5rem; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--ink); box-shadow: 0 40px 120px -20px rgb(0 0 0 / .55); font-size: .92rem; line-height: 1.5; }
+.anim .about[open] { animation: palette .26s var(--ease); }
+.about::backdrop { background: color-mix(in srgb, var(--bg) 55%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.about > .icon-btn { position: absolute; top: 1rem; right: 1rem; }
+.about .kicker { margin-bottom: .6rem; }
+.about h2 { font: 400 2rem/1.05 var(--serif); letter-spacing: -.015em; }
+.about-for { margin-top: .3rem; color: var(--muted); }
+.about h3 { margin: 1.2rem 0 .4rem; font: 500 .68rem/1 var(--mono); letter-spacing: .13em; text-transform: uppercase; color: var(--muted); }
+.about ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .4rem; }
+.about li { display: flex; gap: .55rem; }
+.about li .dot { flex: none; margin-top: .5em; }
+.about .plainlist li { display: block; }
+.about-more { margin-top: 1.1rem; font-size: .85rem; }
+.about-more a { color: var(--accent); text-decoration: none; }
+
 /* ---------- email preview ---------- */
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 2rem; font-size: .82rem; color: var(--muted); }
 .mail { width: min(62rem, calc(100vw - 2rem)); height: min(54rem, calc(100dvh - 4rem)); max-width: none; max-height: none; padding: 0; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--ink); box-shadow: 0 40px 120px -20px rgb(0 0 0 / .55); overflow: hidden; }
@@ -480,6 +496,7 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   main { padding-inline: 1rem; }
   .tools { position: relative; }
   .tools .menu-btn { display: grid; }
+  .tools .about-btn { display: flex; margin-top: .3rem; padding-top: .85rem; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; cursor: pointer; }
   .tools-items { display: none; position: absolute; right: 0; top: calc(100% + .6rem); width: 13rem; padding: .4rem; flex-direction: column; align-items: stretch; gap: .1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
   .tools.open .tools-items { display: flex; }
   .anim .tools.open .tools-items { animation: palette .2s var(--ease); }

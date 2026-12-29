@@ -43,6 +43,32 @@ function mailDialog(store, mail) {
 </dialog>`;
 }
 
+// A short statement of what the tracker is for and what gets a bill onto it, opened from the menu.
+// It is written from config.json, so it stays true when topics or limits are tuned.
+function aboutDialog(store) {
+  const { site, topics, limits } = store.config;
+  return `<dialog class="about" aria-labelledby="about-title">
+  <button class="icon-btn" type="button" data-close-about aria-label="Close"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <p class="kicker">About</p>
+  <h2 id="about-title">${esc(site.name)}</h2>
+  ${site.builtFor ? `<p class="about-for">Built for ${esc(site.builtFor)}.</p>` : ''}
+  <h3>Purpose</h3>
+  <p>A daily read on US data-privacy legislation, from introduction to enactment, for compliance and advocacy work.</p>
+  <h3>Topics</h3>
+  <ul>${topics.map((t) => `<li><i class="dot t-${esc(t.slug)}"></i><span><b>${esc(t.name)}.</b> ${esc(t.blurb)}</span></li>`).join('')}</ul>
+  <h3>Criteria</h3>
+  <ul class="plainlist">
+    <li><b>Where.</b> All 50 states, DC and Congress.</li>
+    <li><b>Included.</b> The bill's title or official summary names a topic.</li>
+    <li><b>Possibly related.</b> A topic appears only in the bill's full text.</li>
+    <li><b>Left out.</b> The automated review finds the bill off-topic.</li>
+    <li><b>Reported.</b> Introductions (last ${limits.introducedWindowDays} days), hearings, amendments, votes, signings, vetoes, failures.</li>
+    <li><b>Email.</b> ${esc(scheduleLine(store.config))}.</li>
+  </ul>
+  <p class="about-more"><a href="/about">How it works, in full <span aria-hidden="true">→</span></a></p>
+</dialog>`;
+}
+
 export function layout(store, { title, description, path, active = '', body, wide = false, mail = null }) {
   const { site } = store.config;
   const full = title ? `${title} · ${site.name}` : `${site.name}: ${site.tagline}`;
@@ -88,6 +114,7 @@ export function layout(store, { title, description, path, active = '', body, wid
         ${mail ? `<button class="mail-btn" type="button" data-open-mail aria-label="Preview the email digest" title="${esc(scheduleLine(store.config))}">${mailIcon}<span>Email</span></button>` : ''}
         <button class="search-btn" type="button" data-open-search aria-label="Search bills"><span>Search</span><kbd>⌘K</kbd></button>
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark"><span class="theme-ico" aria-hidden="true"></span><span class="lbl">Light or dark</span></button>
+        <button class="about-btn" type="button" data-open-about><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 7.2v3.6M8 5.1v.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>About</span></button>
       </div>
     </div>
   </div>
@@ -98,7 +125,7 @@ ${body}
 <footer class="foot">
   <div class="foot-in">
     <p>${footStatus(store)}</p>
-    <p>Legislative data from <a href="https://legiscan.com" target="_blank" rel="noopener noreferrer">LegiScan</a>, licensed CC BY 4.0. Summaries are automated and may contain errors: follow the source link before relying on anything here. Not legal advice. <a href="/about">How this works</a></p>
+    <p>Legislative data from <a href="https://legiscan.com" target="_blank" rel="noopener noreferrer">LegiScan</a>, licensed CC BY 4.0. Summaries are automated and may contain errors: follow the source link before relying on anything here. Not legal advice. <button type="button" class="linkish" data-open-about>About</button> · <a href="/about">How this works</a></p>
   </div>
 </footer>
 <dialog class="palette" aria-label="Search">
@@ -107,6 +134,7 @@ ${body}
   <p class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> move <kbd>↵</kbd> open <kbd>esc</kbd> close</p>
 </dialog>
 ${mail ? mailDialog(store, mail) : ''}
+${aboutDialog(store)}
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="/assets/app.js?v=${esc(store.assetVersion || '')}" defer></script>
 </body>

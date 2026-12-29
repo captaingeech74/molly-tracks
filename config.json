@@ -4,6 +4,7 @@
     "tagline": "US state data-privacy legislation, tracked daily",
     "url": "https://molly-tracks.vercel.app",
     "repo": "captaingeech74/molly-tracks",
+    "builtFor": "Molly Maurer",
     "timezone": "America/Chicago"
   },
   "email": {
