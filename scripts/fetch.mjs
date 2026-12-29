@@ -126,6 +126,7 @@ for (const item of queue) {
     const bill = normalizeBill(await api.getBill(item.id));
     const prev = await readJson(join(DATA, 'bills', `${bill.id}.json`));
     const { topics, match } = classifyTopics(bill, [...item.topics], compiled);
+    bill.searchTopics = [...item.topics];
     bill.topics = topics;
     bill.match = match;
     bill.relevance = item.relevance;

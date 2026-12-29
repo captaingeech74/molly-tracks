@@ -103,7 +103,7 @@ const topicDots = (store, slugs) =>
 // Compact four-step bar used in rows and panels.
 export function progress(bill) {
   const { stage, label } = bill.info;
-  const dead = bill.status === 5 || bill.status === 6;
+  const dead = bill.status === 5 || bill.status === 6 || bill.info.died;
   return `<div class="progress${dead ? ' dead' : ''}" role="img" aria-label="Status: ${esc(label)}">
     ${STAGES.map((name, i) => `<span class="${i <= stage ? 'on' : ''}" title="${esc(name)}"></span>`).join('')}
     <em>${esc(label)}</em>
@@ -113,7 +113,7 @@ export function progress(bill) {
 // Large labelled stepper for the bill page.
 export function stepper(bill) {
   const { stage, label } = bill.info;
-  const dead = bill.status === 5 || bill.status === 6;
+  const dead = bill.status === 5 || bill.status === 6 || bill.info.died;
   return `<ol class="stepper${dead ? ' dead' : ''}" aria-label="Status: ${esc(label)}">
     ${STAGES.map((name, i) => `<li class="${i < stage ? 'done' : i === stage ? 'now' : ''}"><span class="node" aria-hidden="true"></span><span class="lbl">${esc(i === stage && dead ? label : name)}</span></li>`).join('')}
   </ol>`;
@@ -179,7 +179,7 @@ export function billRow(store, b) {
 }
 
 function miniStage(b) {
-  const dead = b.status === 5 || b.status === 6;
+  const dead = b.status === 5 || b.status === 6 || b.info.died;
   return `<span class="mini${dead ? ' dead' : ''}" title="${esc(b.info.label)}" aria-label="${esc(b.info.label)}">${STAGES.map((_, i) => `<i class="${i <= b.info.stage ? 'on' : ''}"></i>`).join('')}</span>`;
 }
 

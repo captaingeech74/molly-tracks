@@ -7,7 +7,11 @@
   },
   "email": {
     "enabled": true,
-    "days": ["Mon", "Wed", "Fri"],
+    "days": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
     "hourLocal": 7
   },
   "limits": {
@@ -32,7 +36,7 @@
       ],
       "strong": [
         "daniel'?s law",
-        "judicial (privacy|security)",
+        "judicial (home |officer |personnel )?(privacy|security)",
         "(judicial officer|judge|justice|court personnel|court employee|public official|public servant|law enforcement officer|peace officer|election (official|worker)|protected (individual|person)|covered person)s?[^.]{0,120}(home address|personal(ly)? identif|personal information|personal data|residential address)",
         "(home address|personal(ly)? identif\\w* information|personal information|residential address)[^.]{0,120}(judicial officer|judge|justice|court personnel|public official|public servant|law enforcement officer|peace officer|election (official|worker)|protected (individual|person)|covered person)"
       ]
@@ -67,7 +71,8 @@
         "automat(ed|ic) licen[sc]e[- ]plate",
         "\\bALPRs?\\b",
         "\\bLPRs?\\b",
-        "plate (reader|recognition)s?"
+        "plate (reader|recognition)s?",
+        "driver privacy"
       ]
     },
     {
@@ -92,7 +97,10 @@
         "controllers? (and|or) processors?",
         "personal data[^.]{0,120}(controller|processor)s?",
         "(controller|processor)s?[^.]{0,120}personal data",
-        "privacy (rights|protection) act"
+        "privacy (rights|protection) act",
+        "\\bdata privacy\\b",
+        "consumer privacy",
+        "privacy laws?\\b"
       ]
     }
   ]

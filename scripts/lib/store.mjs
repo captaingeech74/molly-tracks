@@ -1,8 +1,15 @@
 // Loads everything under data/ into one in-memory model for the site and email builders.
-import { DATA, join, listJson, readJson, statusInfo, addDays, SECTIONS, SECTION_RANK } from './util.mjs';
+import { DATA, join, listJson, readJson, statusInfo, addDays, truncate, SECTIONS, SECTION_RANK } from './util.mjs';
+import { compileTopics, classifyTopics } from './classify.mjs';
+
+// "HB0450" -> "HB 450", "H0211" -> "H 211"
+const prettyNumber = (n) => String(n || '').replace(/^([A-Za-z]+)[\s.-]*0*(\d)/, '$1 $2');
+const CHAMBERS = { H: 'House', S: 'Senate', A: 'Assembly', J: 'Joint', C: 'Council' };
+const chamberName = (c) => CHAMBERS[c] || c || '';
 
 export async function loadStore(config, today) {
   const topicMap = new Map(config.topics.map((t) => [t.slug, t]));
+  const compiled = compileTopics(config);
   const status = await readJson(join(DATA, 'status.json'));
   const index = (await readJson(join(DATA, 'index.json'))) || { baselineDone: false, bills: {} };
 
@@ -19,6 +26,13 @@ export async function loadStore(config, today) {
     const b = await readJson(join(DATA, 'bills', f));
     if (!b?.id) continue;
     const s = summaries.get(b.id) || {};
+    // Topic rules are applied here, not frozen at fetch time, so a rule change covers every bill.
+    Object.assign(b, classifyTopics(b, b.searchTopics || b.topics || [], compiled));
+    b.number = prettyNumber(b.number);
+    // Some states title every bill "AN ACT to amend ..."; their description is the readable caption.
+    if (/^an act to amend\b/i.test(b.title) && b.description && b.description.length > 20) b.title = truncate(b.description, 200);
+    for (const h of b.history) h.chamber = chamberName(h.chamber);
+    for (const v of b.votes) v.chamber = chamberName(v.chamber);
     b.summary = s.summary || '';
     b.why = s.why || '';
     if (Array.isArray(s.topics) && s.topics.length) b.topics = s.topics.filter((t) => topicMap.has(t));
@@ -27,6 +41,8 @@ export async function loadStore(config, today) {
     b.hidden = s.relevant === false;
     b.confirmed = !b.hidden && (b.match === 'strong' || s.relevant === true);
     b.info = statusInfo(b.status);
+    // A bill that had not passed when its session adjourned for good is dead, whatever its last status.
+    if (b.session.sineDie && b.status <= 2) b.info = { ...b.info, label: 'Died when session ended', open: false, died: true };
     b.lastAction = b.history.at(-1) || null;
     bills.set(b.id, b);
   }
@@ -50,7 +66,7 @@ export async function loadStore(config, today) {
     const events = (day.events || [])
       .map((e) => ({ ...e, bill: bills.get(e.billId) }))
       .filter((e) => e.bill && !e.bill.hidden)
-      .map((e) => ({ ...e, day: day.date, topics: e.bill.topics, confirmed: e.bill.confirmed }))
+      .map((e) => ({ ...e, day: day.date, number: e.bill.number, title: e.bill.title, topics: e.bill.topics, confirmed: e.bill.confirmed }))
       .sort((a, b) => SECTION_RANK[a.kind] - SECTION_RANK[b.kind] || a.state.localeCompare(b.state) || a.number.localeCompare(b.number, 'en', { numeric: true }));
     days.push({
       date: day.date,
