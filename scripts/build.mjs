@@ -11,6 +11,9 @@ const today = todayIn(config.site.timezone);
 const store = await loadStore(config, today);
 // Stylesheet and script links carry a hash of their contents, so a browser never pairs a new page with old styles.
 store.assetVersion = createHash('sha1').update(await readFile(join(ROOT, 'site', 'styles.css'))).update(await readFile(join(ROOT, 'site', 'app.js'))).digest('hex').slice(0, 10);
+// Each build gets an id. A page compares its own with /build.json when it is shown again, and reloads
+// if the site has moved on, so a tab the phone restored from memory never stays on an old build.
+store.build = `${store.assetVersion}-${Date.now().toString(36)}`;
 const { days, confirmed, visible, upcoming } = store;
 
 await rm(DIST, { recursive: true, force: true });
@@ -85,8 +88,8 @@ function digestBody(day, i, { home = false } = {}) {
   <div class="cols">
     <aside class="rail">
       ${sections.length ? `<nav class="toc" aria-label="Sections">${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
-      ${topicFilter(store, countTopics(day.main), { total: day.main.length })}
       ${day.main.length ? `<div class="times">${timeSelect()}${timeExtras({ link: true })}</div>` : ''}
+      ${topicFilter(store, countTopics(day.main), { total: day.main.length })}
       <p class="state-filter" data-state-pill hidden><span></span><button type="button" data-clear-state aria-label="Clear state filter">Clear</button></p>
     </aside>
     <div class="feed">
@@ -184,12 +187,12 @@ const stateOptions = [...new Set(confirmed.map((b) => b.state))].sort();
 function billList(list, { states = true } = {}) {
   if (!list.length) return empty('No bills here yet.');
   return `<div class="controls">
-    ${topicFilter(store, countTopics(list), { total: list.length })}
     <div class="selects">
+      ${timeSelect()}
       ${states ? `<label>State<select data-select="state"><option value="">All</option>${stateOptions.filter((s) => list.some((b) => b.state === s)).map((s) => `<option value="${s}">${esc(stateName(s))}</option>`).join('')}</select></label>` : ''}
       <label>Status<select data-select="status"><option value="">All</option><option value="open">Still moving</option><option value="4">Enacted</option><option value="5">Vetoed</option><option value="6">Failed</option></select></label>
-      ${timeSelect()}
     </div>
+    ${topicFilter(store, countTopics(list), { total: list.length })}
   </div>
   <div class="times">${timeExtras()}</div>
   <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
@@ -374,6 +377,7 @@ const searchIndex = [
   ...[['Today', '/'], ['All bills', '/bills'], ['States', '/states'], ['Upcoming hearings', '/upcoming'], ['Archive', '/archive'], ['How this works', '/about']].map(([t, u]) => ({ k: 'page', t, d: 'Page', u, x: '' })),
 ];
 await writeText(join(DIST, 'search.json'), JSON.stringify(searchIndex));
+await writeText(join(DIST, 'build.json'), JSON.stringify({ build: store.build }));
 
 await writeText(join(DIST, '404.html'), layout(store, {
   title: 'Not found', path: '/404', wide: true, mail,

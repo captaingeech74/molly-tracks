@@ -54,7 +54,7 @@ export function layout(store, { title, description, path, active = '', body, wid
     ['/archive', 'Archive', 'archive'],
   ];
   return `<!doctype html>
-<html lang="en">
+<html lang="en" data-build="${esc(store.build || '')}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -236,7 +236,7 @@ function miniStage(b) {
 
 export function hearingRow(store, h) {
   const b = h.bill;
-  return `<a class="brow plain" href="${esc(b.path)}" data-topics="${esc(b.topics.join(' '))}">
+  return `<a class="brow" href="${esc(b.path)}" data-topics="${esc(b.topics.join(' '))}">
     <span class="st">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 120))}</span>

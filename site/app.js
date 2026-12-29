@@ -27,6 +27,22 @@
   }
   $('[data-theme-toggle]')?.addEventListener('click', toggleTheme);
 
+  // ---------- stay current ----------
+  // A phone can restore a tab from memory hours later. When a page is shown again, compare its build
+  // with the live one and reload once if the site has been rebuilt since.
+  const build = document.documentElement.dataset.build;
+  async function checkBuild() {
+    if (!build || document.visibilityState !== 'visible') return;
+    try {
+      const live = (await (await fetch('/build.json', { cache: 'no-store' })).json()).build;
+      if (!live || live === build || sessionStorage.getItem('reloaded-for') === live) return;
+      sessionStorage.setItem('reloaded-for', live);
+      location.reload();
+    } catch { /* offline: keep showing what we have */ }
+  }
+  window.addEventListener('pageshow', (ev) => { if (ev.persisted) checkBuild(); });
+  document.addEventListener('visibilitychange', checkBuild);
+
   // ---------- phone menu: Email, Search and theme fold behind one button ----------
   const tools = $('[data-menu]');
   const menuBtn = $('[data-menu-toggle]');

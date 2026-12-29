@@ -78,7 +78,7 @@ h1, h2, h3, p { margin: 0; }
 .top nav a[aria-current] { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
 .tools, .tools-items { display: flex; align-items: center; gap: .4rem; }
 /* On phones the three tools fold into a menu button; see the narrow-screen rules. */
-.menu-btn, .icon-btn .lbl { display: none; }
+.tools .menu-btn, .icon-btn .lbl { display: none; }
 .mail-btn { display: inline-flex; align-items: center; gap: .45rem; height: 2.1rem; padding: 0 .85rem; font-size: .85rem; }
 .mail-btn:hover { color: var(--ink); border-color: var(--faint); }
 .search-btn, .icon-btn, .mail-btn { color: var(--muted); background: color-mix(in srgb, var(--surface) 70%, transparent); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; transition: color .15s, border-color .15s, transform .15s; }
@@ -232,14 +232,19 @@ select { font: inherit; color: var(--ink); background: var(--surface); border: 1
 
 /* ---------- items ---------- */
 .item { border-bottom: 1px solid var(--line); transition: margin .28s var(--ease), border-color .2s; }
+/* A row is a flex line: date, state, text, extras. Each piece sizes itself, so a row still lays out
+   correctly when a piece is absent (hearing rows have no date; an older cached page has none either). */
 .item > summary, .brow {
-  display: grid; grid-template-columns: 2.3rem 2.6rem minmax(0, 1fr) auto; gap: 1rem; align-items: start;
+  display: flex; gap: 1rem; align-items: flex-start;
   padding: 1.05rem .75rem; margin: 0 -.75rem; border-radius: 12px; cursor: pointer; list-style: none;
   text-decoration: none; transition: background .15s;
 }
 .item > summary::-webkit-details-marker { display: none; }
 .item > summary:hover, .brow:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
-.brow.plain { grid-template-columns: 2.6rem minmax(0, 1fr) auto; }
+.dt { flex: none; width: 2.3rem; }
+.st { flex: none; width: 2.6rem; }
+.main { flex: 1 1 0; }
+.side { flex: none; }
 /* The date an item happened, in the margin: month over day. A date that repeats the row above is dimmed. */
 .dt { display: grid; justify-items: center; gap: .2rem; font-family: var(--mono); color: var(--muted); transition: opacity .2s; }
 .dt span { font-size: .6rem; line-height: 1; letter-spacing: .1em; text-transform: uppercase; }
@@ -474,7 +479,7 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   .top-in { gap: .5rem; padding: .55rem 1rem; }
   main { padding-inline: 1rem; }
   .tools { position: relative; }
-  .menu-btn { display: grid; }
+  .tools .menu-btn { display: grid; }
   .tools-items { display: none; position: absolute; right: 0; top: calc(100% + .6rem); width: 13rem; padding: .4rem; flex-direction: column; align-items: stretch; gap: .1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
   .tools.open .tools-items { display: flex; }
   .anim .tools.open .tools-items { animation: palette .2s var(--ease); }
@@ -490,8 +495,9 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   .stat { padding: 0; margin: 0; border: 0; }
   .stat b { font-size: 2.1rem; }
   .top nav { mask-image: linear-gradient(90deg, #000 80%, transparent); }
-  .item > summary, .brow { grid-template-columns: 1.9rem 2.3rem minmax(0, 1fr) auto; gap: .65rem; }
-  .brow.plain { grid-template-columns: 2.3rem minmax(0, 1fr) auto; }
+  .item > summary, .brow { gap: .65rem; }
+  .dt { width: 1.9rem; }
+  .st { width: 2.3rem; }
   .dt b { font-size: .95rem; }
   .item[open] { margin-inline: -.5rem; padding-inline: .5rem; }
   .body { grid-template-columns: 1fr; padding-left: 0; }
