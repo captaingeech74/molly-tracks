@@ -71,6 +71,7 @@ export async function loadStore(config, today) {
     days.push({
       date: day.date,
       generatedAt: day.generatedAt,
+      title: digest.title || '',
       lede: digest.lede || '',
       events,
       main: events.filter((e) => e.confirmed),
@@ -90,6 +91,15 @@ export async function loadStore(config, today) {
     .sort((a, b) => a.date.localeCompare(b.date) || a.bill.state.localeCompare(b.bill.state));
 
   return { config, topicMap, status, index, bills, visible, confirmed, days, upcoming, today };
+}
+
+// The dates a set of events actually happened on: { from, to }, or null when there are none.
+// Prefiled bills can carry a future date (the day their session opens), so the window stops at cap when it can.
+export function windowOf(events, cap) {
+  const dates = events.map((e) => e.actionDate).filter(Boolean).sort();
+  const past = dates.filter((d) => d <= cap);
+  const use = past.length ? past : dates;
+  return use.length ? { from: use[0], to: use.at(-1) } : null;
 }
 
 export function sectionsOf(events) {

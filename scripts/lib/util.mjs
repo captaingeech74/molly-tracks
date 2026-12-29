@@ -77,6 +77,13 @@ export function fmtDate(ymd, style = 'long') {
   return new Intl.DateTimeFormat('en-US', { ...opts, timeZone: 'UTC' }).format(asUtc(ymd));
 }
 
+// "Dec 15 – Dec 28, 2026", or a single date when both ends match.
+export function fmtRange(from, to) {
+  if (!from || !to) return '';
+  if (from === to) return fmtDate(to, 'medium');
+  return `${fmtDate(from, from.slice(0, 4) === to.slice(0, 4) ? 'short' : 'medium')} – ${fmtDate(to, 'medium')}`;
+}
+
 // ---------- text ----------
 
 export function esc(value) {

@@ -30,6 +30,7 @@ for (const f of await listJson(join(DATA, 'digests'))) {
   let d;
   try { d = await readJson(join(DATA, 'digests', f)); } catch (err) { problems.push(`${where}: ${err.message}`); continue; }
   if (!isYmd(f.replace('.json', ''))) problems.push(`${where}: file name must be a date`);
+  if (!plain(d.title) || words(d.title) < 2 || words(d.title) > 10) problems.push(`${where}: "title" must be 2-10 words of plain text`);
   if (!plain(d.lede) || words(d.lede) < 5 || words(d.lede) > 40) problems.push(`${where}: "lede" must be 5-40 words of plain text`);
 }
 

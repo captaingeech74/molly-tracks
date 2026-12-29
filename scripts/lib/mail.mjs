@@ -1,7 +1,7 @@
 // Renders the email digest. Shared by scripts/email.mjs (which sends it) and
 // scripts/build.mjs (which publishes the same HTML as the on-site preview).
-import { addDays, esc, fmtDate, truncate, plural, safeUrl } from './util.mjs';
-import { sectionsOf, countsLine } from './store.mjs';
+import { addDays, esc, fmtDate, fmtRange, truncate, plural, safeUrl } from './util.mjs';
+import { sectionsOf, countsLine, windowOf } from './store.mjs';
 
 // Tables and inline styles throughout: email clients ignore modern CSS.
 const C = { ink: '#15151a', muted: '#666672', faint: '#a09faa', line: '#e8e5de', bg: '#faf9f6', accent: '#1f3fd1', good: '#157a43' };
@@ -65,6 +65,12 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
     ? `Molly Tracks · ${range}: ${counts.slice(0, 3).join(', ')}`
     : `Molly Tracks · ${range}: no changes`;
   const sections = sectionsOf(events);
+  // Top of the email: the latest day's headline, then a TL;DR with the dates the items actually happened on.
+  const stateCount = new Set(events.map((e) => e.state)).size;
+  const headline = [...days].reverse().find((d) => d.title)?.title
+    || (events.length ? `${plural(events.length, 'change')} in ${plural(stateCount, 'state')}` : 'No changes');
+  const ledes = [...days].reverse().filter((d) => d.lede);
+  const win = windowOf(events, today);
   const head = (label, n) => `<tr><td style="font:500 11px ${mono};letter-spacing:1.5px;text-transform:uppercase;color:${C.muted};padding:28px 0 8px;border-bottom:1px solid ${C.line};">${esc(label)} <span style="color:${C.faint};">${n}</span></td></tr>`;
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only">${preview ? '<meta name="robots" content="noindex"><base target="_blank">' : ''}<title>${esc(subject)}</title></head>
@@ -72,9 +78,11 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
 <div style="display:none;max-height:0;overflow:hidden;">${esc(counts.join(' · ') || 'No tracked bills changed.')}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.bg};"><tr><td align="center" style="padding:32px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
-  <tr><td style="font:500 11px ${mono};letter-spacing:1.5px;text-transform:uppercase;color:${C.muted};">Molly Tracks · ${esc(days.length > 1 ? `${days.length} days` : 'Daily digest')}</td></tr>
-  <tr><td style="font:400 34px/1.1 Georgia,'Times New Roman',serif;color:${C.ink};padding:10px 0 6px;">${esc(range)}</td></tr>
-  <tr><td style="font:400 15px/1.5 ${font};color:${C.muted};padding-bottom:8px;">${events.length ? `${esc(counts.join(' · '))} · ${plural(new Set(events.map((e) => e.state)).size, 'state')}` : 'No tracked bills changed in this period. Every source was checked.'}</td></tr>
+  <tr><td style="font:500 11px ${mono};letter-spacing:1.5px;text-transform:uppercase;color:${C.muted};">Molly Tracks · ${esc(fmtDate(today, 'weekday'))}${days.length > 1 ? ` · ${days.length} days` : ''}</td></tr>
+  <tr><td style="font:400 30px/1.12 Georgia,'Times New Roman',serif;color:${C.ink};padding:10px 0 4px;">${esc(headline)}</td></tr>
+  <tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding:14px 0 6px;"><span style="color:#ffffff;background:${C.ink};padding:3px 6px;border-radius:4px;">TL;DR</span>${win ? ` &nbsp;Activity from ${esc(fmtRange(win.from, win.to))}` : ''}</td></tr>
+  ${ledes.map((d) => `<tr><td style="font:400 16px/1.5 ${font};color:${C.ink};padding-bottom:6px;">${ledes.length > 1 ? `<b>${esc(fmtDate(d.date, 'short'))}:</b> ` : ''}${esc(d.lede)}</td></tr>`).join('')}
+  <tr><td style="font:400 14px/1.5 ${font};color:${C.muted};padding:2px 0 8px;">${events.length ? `${esc(counts.join(' · '))} · ${plural(new Set(events.map((e) => e.state)).size, 'state')}` : 'No tracked bills changed in this period. Every source was checked.'}</td></tr>
   ${sections.map((s) => `${head(s.label, s.items.length)}${s.items.map(item).join('')}`).join('')}
   ${store.upcoming.length ? `${head('Coming up', store.upcoming.length)}
   ${store.upcoming.slice(0, 8).map((h) => `<tr><td style="font:400 14px/1.5 ${font};color:${C.ink};padding:10px 0;border-bottom:1px solid ${C.line};"><span style="font:500 12px ${mono};color:${C.muted};">${esc(fmtDate(h.date, 'weekday'))}</span> &nbsp; <a href="${esc(site + h.bill.path)}" style="color:${C.ink};text-decoration:none;"><b>${esc(h.bill.state)} ${esc(h.bill.number)}</b> ${esc(truncate(h.bill.title, 80))}</a></td></tr>`).join('')}` : ''}
@@ -84,6 +92,9 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
 
   const text = [
     `Molly Tracks · ${range}`,
+    headline,
+    ...(win ? [`TL;DR (activity from ${fmtRange(win.from, win.to)})`] : []),
+    ...ledes.map((d) => (ledes.length > 1 ? `${fmtDate(d.date, 'short')}: ` : '') + d.lede),
     counts.join(' · ') || 'No tracked bills changed.',
     '',
     ...sections.flatMap((s) => [s.label.toUpperCase(), ...s.items.map((e) => `- ${e.actionDate ? `${fmtDate(e.actionDate, 'short')} · ` : ''}${e.bill.state} ${e.bill.number}: ${truncate(e.bill.title, 100)}\n  ${e.headline}\n  ${site}/d/${e.day}#b${e.bill.id}`), '']),

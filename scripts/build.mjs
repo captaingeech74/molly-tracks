@@ -1,8 +1,8 @@
 // Static site generator: reads data/ and writes dist/. No dependencies.
 import { cp, rm, mkdir } from 'node:fs/promises';
-import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
+import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
 import { buildEmail, scheduleLine } from './lib/mail.mjs';
-import { loadStore, sectionsOf, countsLine } from './lib/store.mjs';
+import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
 import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
 
 const config = await loadConfig();
@@ -44,10 +44,10 @@ const tileBg = (slugs) => {
   const step = 100 / list.length;
   return `linear-gradient(135deg, ${list.map((s, i) => `${topicVar(s)} ${i * step}% ${(i + 1) * step}%`).join(', ')})`;
 };
-const hero = ({ kicker, title, lede = '', extra = '', side = '', small = false }) => `<header class="hero${side ? ' split' : ''}">
+const hero = ({ kicker, title, lede = '', extra = '', side = '', small = false, head = false }) => `<header class="hero${side ? ' split' : ''}">
     <div class="hero-text">
       <p class="kicker">${kicker}</p>
-      <h1${small ? ' class="small"' : ''}>${title}</h1>
+      <h1${small ? ' class="small"' : head ? ' class="head"' : ''}>${title}</h1>
       ${lede ? `<p class="lede">${lede}</p>` : ''}
       ${extra}
     </div>
@@ -62,10 +62,19 @@ function digestBody(day, i, { home = false } = {}) {
   const sections = sectionsOf(day.main);
   const stateCount = new Set(day.main.map((e) => e.state)).size;
   const top = day.main[0];
+  // Headline and TL;DR come from the summaries task when it has run; otherwise they are built from the events.
+  const title = day.title
+    || (day.baseline && !day.lede ? 'Tracking begins' : '')
+    || (top && ['enacted', 'advanced'].includes(top.kind) ? `${stateName(top.state)} ${top.number}: ${truncate(top.headline, 60)}` : '')
+    || (day.main.length ? `${plural(day.main.length, 'change')} in ${plural(stateCount, 'state')}` : 'A quiet day');
   const lede = day.lede
     || (day.baseline ? `Tracking began today with ${plural(confirmed.length, 'bill')} on file.${day.main.length ? ' Below is everything that moved in the two weeks before, as a starting point.' : ' Changes will appear here from tomorrow.'}` : '')
-    || (top && ['enacted', 'advanced'].includes(top.kind) ? `${stateName(top.state)} ${top.number}: ${top.headline}` : '')
-    || (day.main.length ? '' : 'No tracked bills changed. Every source was checked.');
+    || (day.main.length ? `${countsLine(day.main).join(', ')} across ${plural(stateCount, 'state')}.` : 'No tracked bills changed. Every source was checked.');
+  const win = windowOf(day.main, day.date);
+  const stamp = (opts) => new Intl.DateTimeFormat('en-US', { timeZone: config.site.timezone, ...opts }).format(new Date(day.generatedAt));
+  const kicker = home
+    ? `Latest digest<span class="sep">·</span>${day.generatedAt ? `Updated ${esc(stamp({ weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}` : esc(fmtDate(day.date, 'weekday'))}`
+    : `Digest<span class="sep">·</span>${esc(fmtDate(day.date, 'long'))}${day.generatedAt ? `<span class="sep">·</span>Updated ${esc(stamp({ hour: 'numeric', minute: '2-digit' }))}` : ''}`;
 
   const byState = new Map();
   for (const e of day.main) byState.set(e.state, [...(byState.get(e.state) || []), e]);
@@ -79,10 +88,10 @@ function digestBody(day, i, { home = false } = {}) {
   let n = 0;
   return `<article class="digest" data-digest="${day.date}">
   ${hero({
-    kicker: `${home ? 'Latest digest' : 'Daily digest'}${day.generatedAt ? `<span class="sep">·</span>Updated ${esc(new Intl.DateTimeFormat('en-US', { timeZone: config.site.timezone, hour: 'numeric', minute: '2-digit' }).format(new Date(day.generatedAt)))}` : ''}`,
-    title: `<span class="vt-day">${esc(fmtDate(day.date, 'long').replace(/, \d{4}$/, ''))}</span><span class="yr">${esc(day.date.slice(0, 4))}</span>`,
-    lede: esc(lede),
-    extra: `${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}${home ? `<div class="hero-actions"><button class="btn" type="button" data-open-mail>${mailIcon}Preview today's email</button><span>${esc(scheduleLine(config))}</span></div>` : ''}`,
+    kicker,
+    title: `<span class="vt-day">${esc(title)}</span>`,
+    head: true,
+    extra: `<div class="tldr"><p class="tldr-head"><b>TL;DR</b>${win ? `<span>Activity from ${esc(fmtRange(win.from, win.to))}</span>` : ''}</p><p class="lede">${esc(lede)}</p></div>${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}${home ? `<div class="hero-actions"><button class="btn" type="button" data-open-mail>${mailIcon}Preview today's email</button><span>${esc(scheduleLine(config))}</span></div>` : ''}`,
     side: `${map}<p class="map-note">${byState.size ? 'Coloured states had activity. Select one to filter.' : 'No activity on the map for this day.'}</p>`,
   })}
   <div class="scrub">

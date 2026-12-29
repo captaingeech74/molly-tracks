@@ -100,6 +100,12 @@ main { max-width: var(--page); margin: 0 auto; padding: clamp(2.2rem, 6vw, 4.5re
 h1 { font: 400 clamp(2.9rem, 8vw, 5.4rem)/.98 var(--serif); letter-spacing: -.025em; text-wrap: balance; }
 h1 .yr { color: var(--faint); font-style: italic; margin-left: .28em; font-size: .5em; vertical-align: .42em; letter-spacing: 0; }
 h1.small { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.08; letter-spacing: -.015em; max-width: 52rem; }
+/* Digest headline: a sentence, so smaller than a one-word page title. */
+h1.head { font-size: clamp(2.2rem, 4.8vw, 3.6rem); line-height: 1.03; letter-spacing: -.02em; max-width: 46rem; }
+.tldr { margin-top: 1.6rem; }
+.tldr-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; font: 500 .72rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.tldr-head b { font-weight: 500; color: var(--bg); background: var(--ink); padding: .3rem .5rem; border-radius: 6px; }
+.tldr .lede { margin-top: .75rem; }
 .vt-day { view-transition-name: day-title; }
 .lede { margin-top: 1.5rem; font-size: 1.16rem; line-height: 1.55; max-width: 38rem; text-wrap: pretty; }
 .lede a { color: var(--accent); }
