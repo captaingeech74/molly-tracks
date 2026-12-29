@@ -147,6 +147,26 @@
   addEventListener('hashchange', openFromHash);
   openFromHash();
 
+  // ---------- email preview ----------
+  const mail = $('dialog.mail');
+  function openMail() {
+    if (!mail || mail.open) return;
+    const frame = $('iframe', mail);
+    if (!frame.src) frame.src = frame.dataset.src; // loaded on first open only
+    mail.showModal();
+  }
+  if (mail) {
+    for (const btn of $$('[data-open-mail]')) btn.addEventListener('click', openMail);
+    $('[data-close-mail]', mail).addEventListener('click', () => mail.close());
+    mail.addEventListener('click', (ev) => { if (ev.target === mail) mail.close(); });
+    for (const btn of $$('[data-mail-size]', mail)) {
+      btn.addEventListener('click', () => {
+        $('.mail-stage', mail).classList.toggle('phone', btn.dataset.mailSize === 'phone');
+        for (const b of $$('[data-mail-size]', mail)) b.setAttribute('aria-pressed', String(b === btn));
+      });
+    }
+  }
+
   // ---------- search palette ----------
   const dialog = $('.palette');
   const input = $('input', dialog);
@@ -157,6 +177,7 @@
   const actions = [
     { k: 'action', t: 'Switch theme', d: 'Light or dark', run: toggleTheme, x: 'dark light mode appearance' },
     { k: 'action', t: 'Expand all', d: 'Open or close every item on this page', run: () => expandAll(), x: 'collapse open' },
+    ...(mail ? [{ k: 'action', t: 'Preview email', d: "See today's email digest", run: openMail, x: 'mail newsletter' }] : []),
   ];
 
   async function openSearch() {
@@ -251,7 +272,7 @@
 
   addEventListener('keydown', (ev) => {
     if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); dialog.open ? dialog.close() : openSearch(); return; }
-    if (dialog.open || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    if (dialog.open || mail?.open || ev.metaKey || ev.ctrlKey || ev.altKey) return;
     if (ev.target.closest?.('input, textarea, select, [contenteditable]')) return;
     const focused = document.activeElement;
     switch (ev.key) {

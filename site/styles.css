@@ -359,6 +359,24 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
 .warn { color: var(--bad); font-weight: 500; }
 .live { display: inline-block; width: .45rem; height: .45rem; border-radius: 50%; background: var(--good); margin-right: .5rem; box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 60%, transparent); animation: pulse 2.4s infinite; vertical-align: .08em; }
 
+/* ---------- email preview ---------- */
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 2rem; font-size: .82rem; color: var(--muted); }
+.mail { width: min(62rem, calc(100vw - 2rem)); height: min(54rem, calc(100dvh - 4rem)); max-width: none; max-height: none; padding: 0; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--ink); box-shadow: 0 40px 120px -20px rgb(0 0 0 / .55); overflow: hidden; }
+.mail[open] { display: flex; flex-direction: column; animation: palette .26s var(--ease); }
+.mail::backdrop { background: color-mix(in srgb, var(--bg) 55%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.mail-bar { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem 2rem; padding: 1.25rem 1.4rem 1.1rem; border-bottom: 1px solid var(--line); }
+.mail-meta { min-width: 0; }
+.mail-meta .kicker { margin-bottom: .55rem; }
+.mail-meta h2 { font: 500 1.02rem/1.35 var(--sans); letter-spacing: -.008em; text-wrap: pretty; }
+.mail-sub { margin-top: .3rem; font-size: .82rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .15rem .5rem; }
+.mail-tools { display: flex; align-items: center; gap: .5rem; flex: none; }
+.seg { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--raise); }
+.seg button { border: 0; background: transparent; cursor: pointer; font-size: .8rem; font-weight: 500; color: var(--muted); padding: .38rem .8rem; border-radius: 999px; transition: color .15s, background .2s, box-shadow .2s; }
+.seg button[aria-pressed="true"] { color: var(--ink); background: var(--surface); box-shadow: 0 1px 3px rgb(0 0 0 / .14); }
+.mail-stage { flex: 1; min-height: 0; display: flex; justify-content: center; padding: 1.5rem; background: var(--raise); background-image: radial-gradient(color-mix(in srgb, var(--ink) 9%, transparent) 1px, transparent 1px); background-size: 18px 18px; }
+.mail-stage iframe { width: 100%; max-width: 44rem; height: 100%; border: 1px solid var(--line); border-radius: 14px; background: #faf9f6; box-shadow: var(--shadow); transition: max-width .45s var(--ease), border-radius .45s var(--ease), border-width .3s; }
+.mail-stage.phone iframe { max-width: 390px; border-radius: 34px; border: 8px solid light-dark(#1b1b20, #2c2c34); }
+
 /* ---------- search palette ---------- */
 .palette { width: min(38rem, calc(100vw - 2rem)); margin-top: 12vh; padding: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--ink); box-shadow: 0 40px 100px -20px rgb(0 0 0 / .5); overflow: hidden; }
 .palette[open] { animation: palette .22s var(--ease); }
@@ -425,6 +443,10 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   .btn.ghost { margin-left: 0; }
   .drow { grid-template-columns: 5.2rem 1fr auto; }
   .keys { display: none; }
+  .mail { width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
+  .mail-bar { flex-direction: column; gap: .9rem; padding: 1rem; }
+  .mail-tools { width: 100%; justify-content: space-between; }
+  .mail-stage { padding: .75rem; }
   .timeline::before, .timeline li::before { display: none; }
   .timeline li { grid-template-columns: 1fr; gap: 0; }
   .stepper { font-size: .72rem; }
@@ -437,7 +459,7 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   @view-transition { navigation: none; }
 }
 @media print {
-  .top, .rail, .aside, .scrub, .hero-side, .palette, .toast { display: none; }
+  .top, .rail, .aside, .scrub, .hero-side, .hero-actions, .palette, .mail, .toast { display: none; }
   .cols { display: block; }
   .item::details-content { block-size: auto; opacity: 1; content-visibility: visible; }
   body::before { display: none; }
