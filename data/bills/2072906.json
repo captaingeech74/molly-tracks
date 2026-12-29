@@ -1,0 +1,182 @@
+{
+  "id": 2072906,
+  "hash": "d3811fd8a6eebd84cdbf2cf6b122446f",
+  "state": "VA",
+  "number": "HB654",
+  "title": "Consumer Data Protection Act; definition of \"biometric data\"; consent required for processing.",
+  "description": "Consumer Data Protection Act; definition of \"biometric data\"; consent required for processing biometric data. Provides that, under the Consumer Data Protection Act, no consumer, controller, processor, or affiliate of the controller or processor shall process biometric data, defined separately in the bill, concerning an individual without obtaining the individual's consent, or, in the case of the processing of biometric data concerning a known child, without processing such data in accordance with the federal Children's Online Privacy Protection Act.",
+  "url": "https://legiscan.com/VA/bill/HB654/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB654",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Communications, Technology and Innovation",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26103138D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Assigned HST sub: Technology and Innovation",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Subcommittee recommends laying on the table (7-Y 3-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Left in Committee Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3308198,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB654/id/3308198",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB654/text/HB654"
+    },
+    {
+      "docId": 3348484,
+      "date": "2026-02-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB654/id/3348484",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB654/text/HB654HC1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "House South Subcommittee Room - 210",
+      "description": "House Communications, Technology and Innovation: Technology and Innovation Hearing"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "House South Subcommittee Room - 210",
+      "description": "House Communications, Technology and Innovation: Technology and Innovation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Michelle Maldonado",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Irene Shin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jessica Anderson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bonita Anthony",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nadarius Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicole Cole",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Feggans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Guzman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rozia Henson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marcia Price",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sam Rasoul",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [
+    {
+      "date": "2026-02-04",
+      "desc": "Subcommittee recommends laying on the table (7-Y 3-N)",
+      "yea": 7,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB654/id/1622783"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

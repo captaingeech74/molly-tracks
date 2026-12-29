@@ -1,0 +1,310 @@
+{
+  "id": 2051493,
+  "hash": "abef7a7a00bf9a13b3cff702c82e5164",
+  "state": "OH",
+  "number": "HB565",
+  "title": "Enact the Grand Jury Privacy and Protection Act",
+  "description": "To amend section 149.43 of the Revised Code to exempt from disclosure under Public Records Law, the name and address of a grand juror and petit juror and the signature of a grand-jury foreperson, and to restrict harassing or disruptive public records requests.",
+  "url": "https://legiscan.com/OH/bill/HB565/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb565",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-12-28",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-11-04",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-11-05",
+      "action": "Referred to committee: Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Reported: Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Referred to committee: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Passed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Concurred in Senate amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Reported - Substitute: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-21",
+      "action": "Sent To The Governor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-28",
+      "action": "Signed By The Governor",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3282989,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB565/id/3282989",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/00_IN/pdf/"
+    },
+    {
+      "docId": 3439415,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB565/id/3439415",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/01_RH/pdf/"
+    },
+    {
+      "docId": 3439879,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB565/id/3439879",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/02_PH/pdf/"
+    },
+    {
+      "docId": 3473127,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB565/id/3473127",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/03_RS/pdf/"
+    },
+    {
+      "docId": 3473275,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB565/id/3473275",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/04_PS/pdf/"
+    },
+    {
+      "docId": 3474724,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OH/text/HB565/id/3474724",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/05_EN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-04",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 122",
+      "description": "House Judiciary Odioso, 1st Hearing, Sponsor Testimony"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 122",
+      "description": "House Judiciary Odioso, 2nd Hearing, Proponent Testimony"
+    },
+    {
+      "date": "2026-02-18",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 122",
+      "description": "House Judiciary Odioso, 3rd Hearing, Opponent/Interested Party Testimony"
+    },
+    {
+      "date": "2026-11-17",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary (Cont.) 2nd Hearing, Proponent"
+    },
+    {
+      "date": "2026-11-18",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 3rd Hearing, Opponent/Interested Party"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 4th Hearing, Proponent/Opponent/Interested Party"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Dontavius Jarrells",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mike Odioso",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Willis Blackshear",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jerry Cirino",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Hearcel Craig",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "William DeMora",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Theresa Gavarone",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Paula Hicks-Hudson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Catherine Ingram",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Terry Johnson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Al Landis",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Sandra O'Brien",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 58,
+  "votes": [
+    {
+      "date": "2026-05-20",
+      "desc": "House Favorable Passage",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB565/id/1700828"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "House Passed",
+      "yea": 96,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB565/id/1700829"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Senate Passed",
+      "yea": 32,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB565/id/1730385"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Senate Favorable Passage",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB565/id/1730386"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "House Passed",
+      "yea": 86,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB565/id/1730666"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

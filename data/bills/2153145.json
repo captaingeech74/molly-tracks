@@ -1,0 +1,60 @@
+{
+  "id": 2153145,
+  "hash": "1eb9c635e2256fe1f8dc2cbbf39efef7",
+  "state": "MA",
+  "number": "H5479",
+  "title": "Amendment H.5479",
+  "description": "Text of House amendments to the Senate Bill establishing the Massachusetts data privacy act (being the text of House document numbered 5472, published as amended). June 4, 2026.",
+  "url": "https://legiscan.com/MA/bill/H5479/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H5479",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-06-04",
+      "action": "H5472, published as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-05",
+      "action": "See S2619",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3446249,
+      "date": "2026-06-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H5479/id/3446249",
+      "stateUrl": "https://malegislature.gov/Bills/194/H5479.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [],
+  "sponsorCount": 0,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

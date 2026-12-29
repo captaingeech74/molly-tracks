@@ -1,0 +1,105 @@
+{
+  "id": 1934454,
+  "hash": "5be8e683b037b3ba876f380631b6691f",
+  "state": "NE",
+  "number": "LB602",
+  "title": "Adopt the Data Elimination and Limiting Extensive Tracking and Exchange Act",
+  "description": "Adopt the Data Elimination and Limiting Extensive Tracking and Exchange Act",
+  "url": "https://legiscan.com/NE/bill/LB602/2025",
+  "stateUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=59563",
+  "session": {
+    "id": 2185,
+    "name": "109th Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-04-17",
+  "body": "L",
+  "currentBody": "L",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-22",
+      "action": "Date of introduction",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "Referred to Banking, Commerce and Insurance Committee",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2025-01-27",
+      "action": "Notice of hearing for February 03, 2025",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "Title printed. Carryover bill",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Spivey name added",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Indefinitely postponed",
+      "chamber": "L",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3071687,
+      "date": "2025-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NE/text/LB602/id/3071687",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB602.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Banking, Commerce and Insurance Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Margo Juarez",
+      "party": "N",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,84 @@
+{
+  "id": 2167588,
+  "hash": "954ac31840f6e13086405ac7394b51a6",
+  "state": "CA",
+  "number": "AB78",
+  "title": "Surveillance pricing.",
+  "description": "An act relating to consumer protection.",
+  "url": "https://legiscan.com/CA/bill/AB78/2027",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB78",
+  "session": {
+    "id": 2290,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-11",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "action": "Introduced. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-12",
+      "action": "From printer. May be heard in committee January 11.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471023,
+      "date": "2026-12-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB78/id/3471023",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB78#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Josh Lowenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Chris Ward",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jerry McNerney",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Liz Ortega",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

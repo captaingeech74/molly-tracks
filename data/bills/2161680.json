@@ -1,0 +1,59 @@
+{
+  "id": 2161680,
+  "hash": "dbdd36533012b1a8593c3a333e62e199",
+  "state": "MA",
+  "number": "S3299",
+  "title": "Amendment S.3299",
+  "description": "Amendment S.3299",
+  "url": "https://legiscan.com/MA/bill/S3299/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S3299",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-05",
+      "action": "Text of S3290, reprinted as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-05",
+      "action": "See H5700",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3464345,
+      "date": "2026-11-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S3299/id/3464345",
+      "stateUrl": "https://malegislature.gov/Bills/194/S3299.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [],
+  "sponsorCount": 0,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 71,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

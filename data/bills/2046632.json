@@ -1,0 +1,1049 @@
+{
+  "id": 2046632,
+  "hash": "59ae76740fac87863e48e9ef927bb0b4",
+  "state": "IL",
+  "number": "SB2715",
+  "title": "OPEN MTGS-STATEWIDE ASSOC",
+  "description": "If and only if Senate Bill 243 of the 104th General Assembly, as amended by House Amendment No. 1, becomes law, then the Open Meetings Act is amended to allow a public body to hold closed meetings to consider self evaluation, practices and procedures, or professional ethics, when meeting with a representative of a statewide association (rather than a statewide or regional association) of which the public body is a member. Effective upon becoming law or on the date Senate Bill 243 of the 104th General Assembly takes effect, whichever is later.",
+  "url": "https://legiscan.com/IL/bill/SB2715/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2715&GAID=18&DocTypeID=SB&LegId=164394&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-12-18",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-10-15",
+      "action": "Filed with Secretary by Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-15",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Postponed - Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate Committee Amendment No. 1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Do Pass as Amended Executive; 008-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Placed on Calendar Order of 2nd Reading February 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Placed on Calendar Order of 3rd Reading February 26, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Placed on Calendar Order of 3rd Reading ** April 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Third Reading - Passed; 057-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Chief House Sponsor Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "House Committee Amendment No. 1 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "House Committee Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Committee Deadline Extended-Rule 9(b) May 15, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "House Committee Amendment No. 1 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "House Committee Amendment No. 1 Adopted in Executive Committee; by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Do Pass as Amended / Short Debate Executive Committee; 011-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 2 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 2 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 3 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 3 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 4 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 4 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 5 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 5 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 6 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 6 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 2 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 3 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 4 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 5 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "House Floor Amendment No. 6 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "House Floor Amendment No. 7 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "House Floor Amendment No. 7 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "House Floor Amendment No. 8 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "House Floor Amendment No. 8 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Third Reading/Final Action Deadline Extended-9(b) May 31, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "House Floor Amendment No. 7 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "House Floor Amendment No. 8 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "House Floor Amendment No. 2 Recommends Be Adopted Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "House Floor Amendment No. 3 Recommends Be Adopted Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "House Floor Amendment No. 4 Recommends Be Adopted Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "House Floor Amendment No. 6 Recommends Be Adopted Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "House Floor Amendment No. 7 Recommends Be Adopted Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Emanuel \"Chris\" Welch",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 2 Adopted by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 3 Adopted by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 4 Adopted by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 6 Adopted by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 7 Adopted by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Third Reading - Short Debate - Passed 117-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 5 Tabled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Floor Amendment No. 8 Tabled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Anthony DeLuca",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Secretary's Desk - Concurrence House Amendment(s) 1, 2, 3, 4, 6, 7",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Placed on Calendar Order of Concurrence House Amendment(s) 1, 2, 3, 4, 6, 7 - May 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Pursuant to Senate Rule 3-9(b) / Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-09-21",
+      "action": "Added as Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-10-05",
+      "action": "Added as Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-12",
+      "action": "Added as Co-Sponsor Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Secretary's Desk - Concurrence House Amendment(s) 1, 2, 3, 4, 6, 7",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Placed on Calendar Order of Concurrence House Amendment(s) 1, 2, 4, 6, 7, 3 - November 17, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Committee Amendment No. 1 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Committee Amendment No. 1 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 2 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 2 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 3 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 3 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 4 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 4 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 6 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 6 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 7 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "House Floor Amendment No. 7 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Committee Amendment No. 1 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 2 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 3 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 4 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 6 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 7 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Committee Amendment No. 1 Motion To Concur Recommended Do Adopt Executive; 012-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 2 Motion To Concur Recommended Do Adopt Executive; 012-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 3 Motion To Concur Recommended Do Adopt Executive; 012-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 4 Motion To Concur Recommended Do Adopt Executive; 012-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 6 Motion To Concur Recommended Do Adopt Executive; 012-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 7 Motion To Concur Recommended Do Adopt Executive; 012-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added as Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Committee Amendment No. 1 Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 2 Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 3 Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 4 Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 6 Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "House Floor Amendment No. 7 Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Concurs 054-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added as Co-Sponsor Sen. David Koehler",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "Public Act . . . . . . . . . 104-0858",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3273569,
+      "date": "2025-10-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2715/id/3273569",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205688&DocName=10400SB2715&DocNum=2715&DocTypeID=SB&LegID=164394&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3420638,
+      "date": "2026-04-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB2715/id/3420638",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205688&DocName=10400SB2715eng&DocNum=2715&DocTypeID=SB&LegID=164394&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3466619,
+      "date": "2026-11-18",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB2715/id/3466619",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205688&DocName=10400SB2715enr&DocNum=2715&DocTypeID=SB&LegID=164394&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-18",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "122 and Virtual Room 3",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "122 and Virtual Room 3",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-22",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mary Edly-Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ram Villivalam",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mark Walker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "David Koehler",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emanuel Welch",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony DeLuca",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [
+    {
+      "date": "2026-02-18",
+      "desc": "Senate Executive Committee",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719073"
+    },
+    {
+      "date": "2026-02-18",
+      "desc": "Senate Executive Committee",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719074"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "House Executive Committee",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719075"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719076"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719077"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719078"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719079"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719080"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "House Third Reading",
+      "yea": 117,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1719081"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729431"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729432"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729433"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729434"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729435"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729436"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Concurrence",
+      "yea": 54,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729437"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Concurrence",
+      "yea": 54,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729438"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Concurrence",
+      "yea": 54,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729439"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Concurrence",
+      "yea": 54,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729440"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Concurrence",
+      "yea": 54,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729441"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Concurrence",
+      "yea": 54,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2715/id/1729442"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

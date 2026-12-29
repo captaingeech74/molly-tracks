@@ -1,0 +1,103 @@
+{
+  "id": 2065737,
+  "hash": "82054aa6cd6883b7e03c625a91ae3a48",
+  "state": "FL",
+  "number": "H1027",
+  "title": "Disclosure of Public Servants' Personal Information",
+  "description": "Authorizes certain public employees & officials to provide written notice to data broker to prevent disclosure of specified personal data concerning themselves & related persons; prohibits data broker from disclosing or redisclosing certain data after receipt of such notice; authorizes data brokers to provide e-mail addresses for receipt of such notice under specified conditions; provides for civil actions against data broker for failure to comply; provides standard of fault in such actions; provides that it is not defense that protected information was available through specified means; provides that it is affirmative defense to assert that person is not covered person; provides exceptions; provides for damages & costs.",
+  "url": "https://legiscan.com/FL/bill/H1027/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1027",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-06",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Industries & Professional Activities Subcommittee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Government Operations Subcommittee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Judiciary Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Commerce Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Now in Industries & Professional Activities Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "1st Reading (Original Filed Version)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Died in Industries & Professional Activities Subcommittee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3300170,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/H1027/id/3300170",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1027/BillText/Filed/PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Juan Porras",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

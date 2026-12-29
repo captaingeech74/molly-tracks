@@ -1,0 +1,116 @@
+{
+  "id": 1950394,
+  "hash": "92ea7246c1c54713023f1e86a74a86d5",
+  "state": "IL",
+  "number": "SB1489",
+  "title": "FOIA-CRIM JUSTICE AGENCY",
+  "description": "Amends the Freedom of Information Act. Exempts from inspection and copying a law enforcement record created for law enforcement purposes and contained in a shared electronic record management system if the law enforcement agency or criminal justice agency (rather than only the law enforcement agency) that is the recipient of the request did not create the record, did not participate in or have a role in any of the events which are the subject of the record, and only has access to the record through the shared electronic record management system.",
+  "url": "https://legiscan.com/IL/bill/SB1489/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1489&GAID=18&DocTypeID=SB&LegId=160060&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-31",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-01-31",
+      "action": "Filed with Secretary by Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-31",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-31",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "To Government Operations",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 2-10 Committee Deadline Established As April 11, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3093704,
+      "date": "2025-01-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB1489/id/3093704",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199848&DocName=10400SB1489&DocNum=1489&DocTypeID=SB&LegID=160060&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Edly-Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

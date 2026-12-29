@@ -1,0 +1,121 @@
+{
+  "id": 1980299,
+  "hash": "085c3d5f4fccce83a5f669844957d647",
+  "state": "CA",
+  "number": "AB1402",
+  "title": "Fresh Start Grants: Personal Income Tax Law: credits.",
+  "description": "An act to amend Sections 17052, 17052.1, and 17052.2 of the Revenue and Taxation Code, and to add Chapter 10.5 (commencing with Section 18946) to Part 6 of Division 9 of the Welfare and Institutions Code, relating to Fresh Start Grants, and making an appropriation therefor.",
+  "url": "https://legiscan.com/CA/bill/AB1402/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1402",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-21",
+      "action": "Introduced. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-22",
+      "action": "From printer. May be heard in committee March 24.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-24",
+      "action": "Read first time.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Referred to Coms. on HUM. S. and Rev. & Tax.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on HUM. S. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-24",
+      "action": "Re-referred to Com. on HUM. S.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-31",
+      "action": "Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3137086,
+      "date": "2025-02-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1402/id/3137086",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1402#99INT"
+    },
+    {
+      "docId": 3220290,
+      "date": "2025-04-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1402/id/3220290",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1402#98AMD"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tina McKinnor",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Heath Flora",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pilar Schiavo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

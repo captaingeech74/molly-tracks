@@ -1,0 +1,87 @@
+{
+  "id": 1997770,
+  "hash": "736d377172de5a511cb1ba7d6234c226",
+  "state": "MA",
+  "number": "S29",
+  "title": "To establish the Massachusetts Data Privacy Act",
+  "description": "For legislation to establish the Massachusetts Data Privacy Protection Act. Advanced Information Technology, the Internet and Cybersecurity.",
+  "url": "https://legiscan.com/MA/bill/S29/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S29",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "House concurred",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Hearing scheduled for 04/09/2025 from 01:00 PM-05:00 PM in A-1",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-12",
+      "action": "Accompanied a new draft, see S2516",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3163001,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S29/id/3163001",
+      "stateUrl": "https://malegislature.gov/Bills/194/S29.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-09",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-1",
+      "description": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Cynthia Creem",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2135286,
+  "hash": "abb516972c5d7caaed5af9de0c1ee15b",
+  "state": "MN",
+  "number": "SF4574",
+  "title": "Minnesota Age-Appropriate Design Code Act establishment",
+  "description": "Minnesota Age-Appropriate Design Code Act establishment",
+  "url": "https://legiscan.com/MN/bill/SF4574/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4574/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-18",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce and Consumer Protection",
+  "history": [
+    {
+      "date": "2026-03-18",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Referred to Commerce and Consumer Protection",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3397348,
+      "date": "2026-03-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF4574/id/3397348",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4574/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Erin Maye Quade",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

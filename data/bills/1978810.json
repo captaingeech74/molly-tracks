@@ -1,0 +1,428 @@
+{
+  "id": 1978810,
+  "hash": "75a7ae0a341d3380418064163a96e89d",
+  "state": "CA",
+  "number": "SB577",
+  "title": "Public entities.",
+  "description": "An act to add Section 6095.2 to the Business and Professions Code, to amend Section 1431.2 of the Civil Code, to amend Sections 340.1, 340.11, 864, and 1038 of, and to add Section 340.12 to, the Code of Civil Procedure, to amend Sections 41320, 41329.52, and 41329.53 of, and to add Chapter 5 (commencing with Section 14560) to Part 9 of Division 1 of Title 1 of, the Education Code, to add Section 50035 to the Government Code, to add Sections 1526.76, 1534.2, and 1534.3 to the Health and Safety Code, to amend Section 11165.7 of, amend, repeal, and add Section 832.7 of, and to add Section 11054.6 to, the Penal Code, and to add Sections 2203, 16166.5, and 16500.2 to, and to add and repeal Section 16545.5 of, the Welfare and Institutions Code, relating to public entities.",
+  "url": "https://legiscan.com/CA/bill/SB577/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB577",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-21",
+      "action": "From printer. May be acted upon on or after March 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Re-referred to Coms. on JUD. and APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Set for hearing April 22.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-24",
+      "action": "From committee: Do pass as amended and re-refer to Com. on APPR. (Ayes 13. Noes 0. Page 836.) (April 22).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-02",
+      "action": "Set for hearing May 12.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-12",
+      "action": "May 12 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Set for hearing May 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "From committee: Do pass. (Ayes 5. Noes 0. Page 1205.) (May 23).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Read third time. Passed. (Ayes 35. Noes 0. Page 1286.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-28",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-07-09",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-07-16",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 11. Noes 1.) (July 15). Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-08-20",
+      "action": "August 20 set for first hearing. Placed on APPR. suspense file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-08-29",
+      "action": "From committee: Do pass. (Ayes 14. Noes 1.) (August 29).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-09-02",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "Ordered to inactive file on request of Assembly Member Aguiar-Curry.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Assembly Rule 78 suspended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "From inactive file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Joint Rule 61(b)(16) suspended. (Ayes 58. Noes 1. Page 6727.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Read third time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-30",
+      "action": "Read third time. Passed. (Ayes 49. Noes 20. Page 6889.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-30",
+      "action": "In Senate. Concurrence in Assembly amendments pending.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-30",
+      "action": "Assembly amendments concurred in. (Ayes 24. Noes 10. Page 6145.) Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-09-08",
+      "action": "Enrolled and presented to the Governor at 4 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Chaptered by Secretary of State. Chapter 971, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3134972,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB577/id/3134972",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#99INT"
+    },
+    {
+      "docId": 3191158,
+      "date": "2025-03-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB577/id/3191158",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#98AMD"
+    },
+    {
+      "docId": 3223655,
+      "date": "2025-04-28",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB577/id/3223655",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#97AMD"
+    },
+    {
+      "docId": 3261186,
+      "date": "2025-07-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB577/id/3261186",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#96AMD"
+    },
+    {
+      "docId": 3457033,
+      "date": "2026-08-27",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB577/id/3457033",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#95AMD"
+    },
+    {
+      "docId": 3457662,
+      "date": "2026-09-01",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB577/id/3457662",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#94ENR"
+    },
+    {
+      "docId": 3461203,
+      "date": "2026-09-30",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB577/id/3461203",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB577#93CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-22",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-08-20",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-08-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Benjamin Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "John Laird",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Tina McKinnor",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chris Ward",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1556162"
+    },
+    {
+      "date": "2025-05-12",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1569860"
+    },
+    {
+      "date": "2025-05-23",
+      "desc": "Do pass",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1577581"
+    },
+    {
+      "date": "2025-05-28",
+      "desc": "Senate 3rd Reading SB577 Laird et al",
+      "yea": 35,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1580539"
+    },
+    {
+      "date": "2025-07-15",
+      "desc": "Do pass and be re-referred to the Committee on [Appropriations]",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1598451"
+    },
+    {
+      "date": "2025-08-29",
+      "desc": "Do pass",
+      "yea": 14,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1600481"
+    },
+    {
+      "date": "2026-08-30",
+      "desc": "Unfinished Business SB577 Laird et al. Concurrence",
+      "yea": 24,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1727368"
+    },
+    {
+      "date": "2026-08-30",
+      "desc": "SB 577 Laird Senate Third Reading By McKinnor",
+      "yea": 49,
+      "nay": 20,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB577/id/1727369"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

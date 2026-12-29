@@ -1,0 +1,60 @@
+{
+  "id": 2097495,
+  "hash": "421264365b37d7da17c5acbeec23976f",
+  "state": "NJ",
+  "number": "A2503",
+  "title": "Prohibits disclosure of certain information of probation officers.",
+  "description": "Prohibits disclosure of certain information of probation officers.",
+  "url": "https://legiscan.com/NJ/bill/A2503/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2503",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3336557,
+      "date": "2026-01-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2503/id/3336557",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3000/2503_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "William Spearman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

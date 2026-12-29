@@ -1,0 +1,60 @@
+{
+  "id": 2097880,
+  "hash": "3f320e39a1a11d4414e9b09cc9ccc67d",
+  "state": "NJ",
+  "number": "A2982",
+  "title": "Clarifies that electronic public records do not have to be converted to different electronic formats under the State's open public records law.",
+  "description": "Clarifies that electronic public records do not have to be converted to different electronic formats under the State's open public records law.",
+  "url": "https://legiscan.com/NJ/bill/A2982/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2982",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3336944,
+      "date": "2026-01-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2982/id/3336944",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3000/2982_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Erik Peterson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

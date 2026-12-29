@@ -1,0 +1,158 @@
+{
+  "id": 1906162,
+  "hash": "804586a9d8a2b692a5ef5b1264afc26f",
+  "state": "IL",
+  "number": "HB1028",
+  "title": "RESTORES PRE-P.A. 101-652",
+  "description": "Amends, repeals, and reenacts various Acts. Restores the statutes to the form in which they existed before their amendment by Public Acts 101-652, 102-28, and 102-1104. Makes other technical changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB1028/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1028&GAID=18&DocTypeID=HB&LegId=156706&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2024-12-17",
+      "action": "Prefiled with Clerk by Rep. John M. Cabello",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-09",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-09",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Added Co-Sponsor Rep. Jennifer Sanalitro",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Added Co-Sponsor Rep. Kevin Schmidt",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-07-23",
+      "action": "Added Co-Sponsor Rep. Tom Weber",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-26",
+      "action": "Added Co-Sponsor Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "Added Co-Sponsor Rep. Michael J. Coffey, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Added Co-Sponsor Rep. Wayne A. Rosenthal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Added Co-Sponsor Rep. Chris Miller",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3045015,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1028/id/3045015",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=196472&DocName=10400HB1028&DocNum=1028&DocTypeID=HB&LegID=156706&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "John Cabello",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Sanalitro",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kevin Schmidt",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tom Weber",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony McCombie",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Coffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Wayne Rosenthal",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chris Miller",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

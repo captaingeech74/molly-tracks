@@ -1,0 +1,304 @@
+{
+  "id": 2122682,
+  "hash": "86ff11820a0e88ef4caa57eba03bb4bb",
+  "state": "KY",
+  "number": "HB692",
+  "title": "AN ACT relating to data privacy.",
+  "description": "Amend KRS 367.3611, relating to the Kentucky Consumer Data Protection Act, to define \"automatic content recognition\" and \"smart monitor\" and to include automatic content recognition data in the definition of \"sensitive data\"; EFFECTIVE July 1, 2027.",
+  "url": "https://legiscan.com/KY/bill/HB692/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb692.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-23",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "to Small Business & Information Technology (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "reported favorably, 1st reading, to Calendar",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "2nd reading, to Rules",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "posted for passage in the Regular Orders of the Day for Friday, March 13 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "3rd reading, passed 92-0",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "received in Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "to Committee on Committees (S)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-24",
+      "action": "to Economic Development, Tourism, & Labor (S)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-24",
+      "action": "taken from Economic Development, Tourism, & Labor (S)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "1st reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "returned to Economic Development, Tourism, & Labor (S)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "taken from Economic Development, Tourism, & Labor (S)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "2nd reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "returned to Economic Development, Tourism, & Labor (S)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "reported favorably, to Rules with Committee Substitute (1) as a consent bill",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "posted for passage in the Consent Orders of the Day for Friday, March 27 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "posted for passage in the Consent Orders of the Day for Tuesday, March 31 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "3rd reading, passed 38-0 with Committee Substitute (1)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "received in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "to Rules (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "posted for passage for concurrence in Senate Committee Substitute (1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "House concurred in Committee Substitute (1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "passed 88-0",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "enrolled, signed by Speaker of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-01",
+      "action": "enrolled, signed by President of the Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-01",
+      "action": "delivered to Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "signed by Governor (Acts Ch. 118)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3372826,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB692/id/3372826",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb692/orig_bill.pdf"
+    },
+    {
+      "docId": 3394413,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/KY/text/HB692/id/3394413",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb692/bill.pdf"
+    },
+    {
+      "docId": 3409612,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/KY/text/HB692/id/3409612",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb692/bill.pdf"
+    },
+    {
+      "docId": 3443181,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/KY/text/HB692/id/3443181",
+      "stateUrl": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0118.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-11",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "Annex Room 149",
+      "description": "House Committee On Small Business And Information Technology"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Annex Room 169",
+      "description": "Senate Committee On Economic Development, Tourism, And Labor"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Joshua Branscum",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Steve Bratcher",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Lawrence",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-03-13",
+      "desc": "House: Veto Override RCS# 248",
+      "yea": 92,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KY/rollcall/HB692/id/1662529"
+    },
+    {
+      "date": "2026-03-31",
+      "desc": "Senate: Third Reading RSN# 4063",
+      "yea": 38,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KY/rollcall/HB692/id/1674544"
+    },
+    {
+      "date": "2026-03-31",
+      "desc": "House: Veto Override RCS# 401",
+      "yea": 88,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KY/rollcall/HB692/id/1674545"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

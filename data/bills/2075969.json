@@ -1,0 +1,120 @@
+{
+  "id": 2075969,
+  "hash": "91f290586ce5f9ef672be72c52397806",
+  "state": "NJ",
+  "number": "S1290",
+  "title": "Prohibits sharing automated license plate reader information for interstate investigation concerning reproductive health care services that are legal in NJ.",
+  "description": "Prohibits sharing automated license plate reader information for interstate investigation concerning reproductive health care services that are legal in NJ.",
+  "url": "https://legiscan.com/NJ/bill/S1290/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S1290",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Budget and Appropriations",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Reported from Senate Committee, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Referred to Senate Budget and Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312991,
+      "date": "2025-12-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S1290/id/3312991",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1500/1290_I1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-19",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Committee Room 10, 3rd Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Law and Public Safety Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gordon Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Zwicker",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Renee Burgess",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [
+    {
+      "date": "2026-02-19",
+      "desc": "Senate Law and Public Safety Committee: Reported Favorably",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S1290/id/1638608"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,134 @@
+{
+  "id": 2035124,
+  "hash": "5560388c9497ea4ba8d5b1e97ac3b590",
+  "state": "NY",
+  "number": "A08779",
+  "title": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+  "description": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+  "url": "https://legiscan.com/NY/bill/A08779/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A8779",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-06-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-06-02",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "amend and recommit to consumer affairs and protection",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "print number 8779a",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "amend and recommit to consumer affairs and protection",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "print number 8779b",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3250084,
+      "date": "2025-06-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A08779/id/3250084",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08779&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08779"
+    },
+    {
+      "docId": 3350218,
+      "date": "2025-06-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A08779/id/3350218",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08779&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08779A"
+    },
+    {
+      "docId": 3380399,
+      "date": "2025-06-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A08779/id/3380399",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08779&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08779B"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nily Rozic",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rebecca Seawright",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dana Levenberg",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony Simone",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Otis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Burdick",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2113290,
+  "hash": "93bcbe3b63c3d56d38604216abd0eb0f",
+  "state": "KS",
+  "number": "HB2772",
+  "title": "Enacting the Kansas age-appropriate design code act to require businesses to assess and mitigate risks of compulsive use in minors; enacting the Kansas stopping likeness abuse by nonconsensual digital replicas act to create a private right of action for the unauthorized digital replication and distribution of individuals' digital likenesses; enacting the Kansas saving human connection act to prohibit deceptive practices and ensure transparency in chatbot interactions.",
+  "description": "Enacting the Kansas age-appropriate design code act to require businesses to assess and mitigate risks of compulsive use in minors; enacting the Kansas stopping likeness abuse by nonconsensual digital replicas act to create a private right of action for the unauthorized digital replication and distribution of individuals' digital likenesses; enacting the Kansas saving human connection act to prohibit deceptive practices and ensure transparency in chatbot interactions.",
+  "url": "https://legiscan.com/KS/bill/HB2772/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/hb2772/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Federal and State Affairs",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "action": "House Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "House Referred to Committee on Federal and State Affairs",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3357660,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/HB2772/id/3357660",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2772_00_0000.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Federal and State Affairs",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

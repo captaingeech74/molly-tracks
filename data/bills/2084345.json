@@ -1,0 +1,108 @@
+{
+  "id": 2084345,
+  "hash": "4f5941a6b53f97f652a9f47d99cdeda7",
+  "state": "RI",
+  "number": "S2154",
+  "title": "Requires law enforcement agencies to obtain search warrants for electronic information, data, location information and other identifying information of subscribers and customers, except in specified circumstances.",
+  "description": "CRIMINAL PROCEDURE -- ELECTRONIC INFORMATION AND DATA PRIVACY ACT - Requires law enforcement agencies to obtain search warrants for electronic information, data, location information and other identifying information of subscribers and customers, except in specified circumstances.",
+  "url": "https://legiscan.com/RI/bill/S2154/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-16",
+      "action": "Introduced, referred to Senate Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Scheduled for hearing and/or consideration (04/02/2026)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3321568,
+      "date": "2026-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/S2154/id/3321568",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2154.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-02",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jessica de la Cruz",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Frank Ciccone",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Burke",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Gordon Rogers",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2026-04-02",
+      "desc": "Senate Committee on Judiciary: Be held for further study",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/RI/rollcall/S2154/id/1715326"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2148025,
+  "hash": "5f2fcb4d3e4454c9d18ca9688d6987c2",
+  "state": "US",
+  "number": "HB8652",
+  "title": "YODA You Own the Data Act",
+  "description": "To affirm user ownership of their data, prohibit entities from requiring the transfer or monetization of private data in exchange for services, prohibit the collection of third-party contact information without written consent, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB8652/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8652/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-05-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Energy And Commerce",
+  "history": [
+    {
+      "date": "2026-05-04",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3431080,
+      "date": "2026-05-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB8652/id/3431080",
+      "stateUrl": "https://www.congress.gov/119/bills/hr8652/BILLS-119hr8652ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michael Cloud",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

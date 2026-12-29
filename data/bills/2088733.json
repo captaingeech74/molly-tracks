@@ -1,0 +1,134 @@
+{
+  "id": 2088733,
+  "hash": "44a4c17bdc070559297be1e69006495f",
+  "state": "RI",
+  "number": "H7208",
+  "title": "Requires law enforcement agencies to obtain search warrants for electronic information, data, location information and other identifying information of subscribers and customers, except in specified circumstances.",
+  "description": "CRIMINAL PROCEDURE -- ELECTRONIC INFORMATION AND DATA PRIVACY ACT - Requires law enforcement agencies to obtain search warrants for electronic information, data, location information and other identifying information of subscribers and customers, except in specified circumstances.",
+  "url": "https://legiscan.com/RI/bill/H7208/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-21",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "Introduced, referred to House Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Scheduled for hearing and/or consideration (02/11/2026)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3326462,
+      "date": "2026-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/H7208/id/3326462",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7208.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Leonela Felix",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "David Place",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Hagan McEntee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Morales",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Lombardi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Teresa Tanzi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rebecca Kislak",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brandon Potter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cherie Cruz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joshua Giraldo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

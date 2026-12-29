@@ -1,0 +1,67 @@
+{
+  "id": 2115804,
+  "hash": "7422dc1e63ac980f514570e4f1d5b8d1",
+  "state": "NJ",
+  "number": "A4436",
+  "title": "Expands \"Daniel's Law\" protections; requires Office of Information Privacy to establish portal for prohibiting disclosure of personal information by private entities and establishes penalties for failure to comply.",
+  "description": "Expands \"Daniel's Law\" protections; requires Office of Information Privacy to establish portal for prohibiting disclosure of personal information by private entities and establishes penalties for failure to comply.",
+  "url": "https://legiscan.com/NJ/bill/A4436/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4436",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3370469,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4436/id/3370469",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4436_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Louis Greenwald",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rosy Bagolie",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "comprehensive"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

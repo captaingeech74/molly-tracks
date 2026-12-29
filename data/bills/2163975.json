@@ -1,0 +1,67 @@
+{
+  "id": 2163975,
+  "hash": "62dac19d0bd1b454b855d1f1354b6ea3",
+  "state": "US",
+  "number": "SB5692",
+  "title": "Ban Flock Act",
+  "description": "A bill to prohibit the use of automatic license plate readers by the Federal Government without explicit statutory authorization, to withhold grants awarded by certain agencies from State and local governments that use automatic license plate readers, and to prohibit the use of Federal funds to purchase automatic license plate readers.",
+  "url": "https://legiscan.com/US/bill/SB5692/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5692/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Homeland Security And Governmental Affairs",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3466699,
+      "date": "2026-11-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB5692/id/3466699",
+      "stateUrl": "https://www.congress.gov/119/bills/s5692/BILLS-119s5692is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bernard Sanders",
+      "party": "I",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jeff Merkley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

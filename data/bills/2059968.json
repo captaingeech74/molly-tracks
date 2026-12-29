@@ -1,0 +1,96 @@
+{
+  "id": 2059968,
+  "hash": "aa21dcd9c2c7db4b5cafb4bcd35f7707",
+  "state": "SC",
+  "number": "H4809",
+  "title": "Digital forms of identification",
+  "description": "Amend The South Carolina Code Of Laws By Adding Article 29 To Title 1, Chapter 1, So As To Define A \"digital Form Of Identification\", And Provide That A Public Entity Is Not Authorized To Use Such Forms Of Identification; By Adding Section 56-1-560, So As To Define \"mobile Driver's License\", And Provide That A Person Is Not Required To Obtain A Mobile Driver's License; And By Adding Section 39-1-100, So As To Allow A Private Entity To Use A Digital Form Of Identification When Interacting With A Person, To Provide That For The Protection Of Personal Data, And To Provide Circumstances When A Person May Bring A Cause Of Action In A Court Of Competent Jurisdiction.",
+  "url": "https://legiscan.com/SC/bill/H4809/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4809&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Education and Public Works",
+  "history": [
+    {
+      "date": "2025-12-16",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-16",
+      "action": "Referred to Committee on Education and Public Works",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Education and Public Works",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3292026,
+      "date": "2025-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H4809/id/3292026",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4809_20251217.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lee Gilreath",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "April Cromer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Chumley",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarita Edgerton",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

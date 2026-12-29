@@ -1,0 +1,66 @@
+{
+  "id": 2170647,
+  "hash": "0ece16b959b4987c2cb959090d3b8e70",
+  "state": "WY",
+  "number": "SF0028",
+  "title": "Wyoming Personal Data Ownership Act.",
+  "description": "AN ACT relating to property, conveyances and security transactions; classifying personal data as intangible personal property; classifying personal data into tiers; specifying protections for personal data; establishing ownership rights in personal data; providing access authority for personal data; establishing rights of data owners; providing duties of data custodians; requiring registration of data brokers; providing a civil cause of action; specifying and authorizing remedies; providing civil penalties; amending the Wyoming Governmental Claims Act; providing definitions; making conforming amendments; requiring rulemaking; specifying applicability; and providing for effective dates.",
+  "url": "https://legiscan.com/WY/bill/SF0028/2027",
+  "stateUrl": "https://www.wyoleg.gov/Legislation/2027/SF0028",
+  "session": {
+    "id": 2318,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "action": "Bill Number Assigned",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-28",
+      "action": "Received for Introduction",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3474328,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WY/text/SF0028/id/3474328",
+      "stateUrl": "https://www.wyoleg.gov/2027/Introduced/SF0028.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Blockchain, Financial Technology and Digital Innovation Technology",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

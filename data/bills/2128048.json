@@ -1,0 +1,102 @@
+{
+  "id": 2128048,
+  "hash": "660bf90cad6bd082f15bd5e5820c0e11",
+  "state": "OH",
+  "number": "HB725",
+  "title": "Restrict commercial use of license plate recognition data",
+  "description": "To enact section 4549.07 of the Revised Code to restrict the collection, use, sale, transfer, and sharing of data collected from an automated license plate recognition system for commercial purposes.",
+  "url": "https://legiscan.com/OH/bill/HB725/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb725",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Public Safety",
+  "history": [
+    {
+      "date": "2026-03-03",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Referred to committee: Public Safety",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3382165,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB725/id/3382165",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb725/00_IN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-11",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety K., 1st Hearing, Sponsor Testimony"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety K., 2nd Hearing, Proponent Testimony"
+    },
+    {
+      "date": "2026-11-10",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety K., 3rd Hearing"
+    },
+    {
+      "date": "2026-11-17",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety K., 4th Hearing, Prop/Opp/IP Testimony"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety K., 5th Hearing, Prop/Opp/IP Testimony"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kevin Miller",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

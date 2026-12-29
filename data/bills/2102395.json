@@ -1,0 +1,279 @@
+{
+  "id": 2102395,
+  "hash": "04936aa62bc68c072a0a968e3333a9e9",
+  "state": "CA",
+  "number": "SB930",
+  "title": "Student Test Taker Privacy Protection Act: end-to-end encryption.",
+  "description": "An act to amend Section 22588 of the Business and Professions Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/SB930/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB930",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "From printer. May be acted upon on or after March 1.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Set for hearing April 6.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "From committee: Do pass. (Ayes 9. Noes 0. Page 3741.) (April 6).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Read third time. Passed. (Ayes 37. Noes 0. Page 4065.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-27",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Referred to Coms. on P. & C.P. and ED.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-17",
+      "action": "From committee: Do pass and re-refer to Com. on ED. with recommendation: To consent calendar. (Ayes 15. Noes 0.) (June 16). Re-referred to Com. on ED.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "From committee: Do pass as amended. (Ayes 8. Noes 0.) (July 1).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Read second time and amended. Ordered to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-03",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-06",
+      "action": "Read third time. Passed. (Ayes 75. Noes 0. Page 6080.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-06",
+      "action": "In Senate. Concurrence in Assembly amendments pending.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-17",
+      "action": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5485.) Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Enrolled and presented to the Governor at 3 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Chaptered by Secretary of State. Chapter 989, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341949,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB930/id/3341949",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB930#99INT"
+    },
+    {
+      "docId": 3405015,
+      "date": "2026-03-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB930/id/3405015",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB930#98AMD"
+    },
+    {
+      "docId": 3452139,
+      "date": "2026-07-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB930/id/3452139",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB930#97AMD"
+    },
+    {
+      "docId": 3456194,
+      "date": "2026-08-19",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB930/id/3456194",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB930#96ENR"
+    },
+    {
+      "docId": 3461274,
+      "date": "2026-09-30",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB930/id/3461274",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB930#95CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-06",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-16",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 447",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-07-01",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Education Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Eloise Reyes",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-06",
+      "desc": "Do pass",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB930/id/1678138"
+    },
+    {
+      "date": "2026-04-27",
+      "desc": "Senate 3rd Reading SB930 Reyes",
+      "yea": 37,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB930/id/1690174"
+    },
+    {
+      "date": "2026-06-16",
+      "desc": "Do pass and be re-referred to the Committee on [Education] with recommendation: To Consent Calendar",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB930/id/1709765"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "Do pass as amended",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB930/id/1713541"
+    },
+    {
+      "date": "2026-08-06",
+      "desc": "SB 930 Reyes Senate Third Reading By Pellerin",
+      "yea": 75,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB930/id/1716615"
+    },
+    {
+      "date": "2026-08-17",
+      "desc": "Unfinished Business SB930 Reyes Concurrence",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB930/id/1725298"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

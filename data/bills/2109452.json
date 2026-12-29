@@ -1,0 +1,106 @@
+{
+  "id": 2109452,
+  "hash": "735f9930017ba954e15d0f970761bd8c",
+  "state": "IL",
+  "number": "HB5231",
+  "title": "VEH CD-ALPR",
+  "description": "Amends the Illinois Vehicle Code. Provides that the Chief Procurement Office for General Services shall determine the automatic license plate readers and ALPR systems for use in the State. Allows a law enforcement agency to enter into a contract with a vendor for the installation, use, or maintenance of ALPR systems approved by the Chief Procurement Office. Provides that a law enforcement agency may use ALPR systems only: (1) as part of a criminal investigation into an alleged violation of State law or any ordinance of any county, city, or town where there is a reasonable suspicion that a crime was committed; (2) as part of an active investigation related to a missing or endangered person, including whether to issue an alert for the person, or a person associated with human trafficking; or (3) to receive notifications related to a missing or endangered person, a person with an outstanding warrant, a person associated with human trafficking, a stolen vehicle, or a stolen license plate. Provides that system data shall be purged after 21 days of the date of its capture and audit trail data shall be purged after 2 years of the date of its capture. Sets forth provisions on the disclosure of system of data and audit trail data. Requires a law enforcement agency that uses ALPR systems to maintain records sufficient to facilitate public reporting, the production of an audit trail, and discovery in criminal and civil proceedings, appeals, and post-conviction proceedings. Sets forth policies for law enforcement agencies to establish in the use of ALPR systems. Requires a law enforcement agency to report on its use of the ALPR systems to the Illinois State Police, the Governor, the General Assembly, and the Illinois Criminal Justice Information Authority. Provides that a notification by ALPR systems does not, by itself, constitute reasonable suspicion as grounds for a law enforcement agency to stop a vehicle. Provides that any person who willfully and intentionally queries, accesses, or uses ALPR systems for a specified purpose, or who willfully and intentionally sells, shares, or disseminates system data or audit trail data, is guilty of a Class 1 misdemeanor. Requires a law enforcement agency to take measures to promote public awareness on the use of ALPR systems. Makes other changes. Makes a conforming change in the Freedom of Information Act.",
+  "url": "https://legiscan.com/IL/bill/HB5231/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5231&GAID=18&DocTypeID=HB&LegId=166908&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with the Clerk by Rep. Jaime M. Andrade, Jr.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355305,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5231/id/3355305",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208254&DocName=10400HB5231&DocNum=5231&DocTypeID=HB&LegID=166908&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jaime Andrade",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,109 @@
+{
+  "id": 2014519,
+  "hash": "2130b4c6dc0864b22f9c2a1f32abf93c",
+  "state": "NC",
+  "number": "S757",
+  "title": "Consumer Privacy Act",
+  "description": "Consumer Privacy Act",
+  "url": "https://legiscan.com/NC/bill/S757/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S757",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-03-25",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules and Operations of the Senate",
+  "history": [
+    {
+      "date": "2025-03-25",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3188556,
+      "date": "2025-03-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S757/id/3188556",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S757v0.pdf"
+    },
+    {
+      "docId": 3190248,
+      "date": "2025-03-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S757/id/3190248",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S757v1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "DeAndrea Salvador",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bobby Hanig",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Timothy Moffitt",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Woodson Bradley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Garrett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kandie Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

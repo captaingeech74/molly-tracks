@@ -1,0 +1,84 @@
+{
+  "id": 2054341,
+  "hash": "9df64c29d89a3ff1e9bc789310acbdfb",
+  "state": "US",
+  "number": "HB6292",
+  "title": "Don’t Sell Kids’ Data Act of 2025",
+  "description": "To prohibit data brokers from collecting, using, or maintaining the personal data of certain minors, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB6292/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6292/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-11-25",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-11-25",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-11-25",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-11-25",
+      "action": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-12-11",
+      "action": "Subcommittee Consideration and Mark-up Session Held",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-11",
+      "action": "Forwarded by Subcommittee to Full Committee in the Nature of a Substitute (Amended) by Voice Vote.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3286680,
+      "date": "2025-12-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB6292/id/3286680",
+      "stateUrl": "https://www.congress.gov/119/bills/hr6292/BILLS-119hr6292ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Frank Pallone",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

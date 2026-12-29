@@ -1,0 +1,368 @@
+{
+  "id": 1981539,
+  "hash": "e4cb01d2033d27615dda67019ffd55df",
+  "state": "VT",
+  "number": "H0342",
+  "title": "An act relating to protecting the personal information of certain public servants",
+  "description": "An act relating to protecting the personal information of certain public servants",
+  "url": "https://legiscan.com/VT/bill/H0342/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.342",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2025-03-28",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2025-02-25",
+      "action": "Read first time and referred to the Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Rep. LaLonde of South Burlington moved that the Committee on Judiciary be relieved of the bill and that the same be committed to the Committee on Commerce and Economic Development, which was agreed to",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Notice Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Action Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Rep. Priestley of Bradford reported for the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Rep. Headrick of Burlington demanded yeas and nays",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Report of Committee on Commerce and Economic Development agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Which was agreed to on a Roll Call Passed -- Needed 72 of 144 to Pass -- Yeas = 99, Nays = 45",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Third Reading ordered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Action Calendar: Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Rep. Marcotte of Coventry moved to postpone action until 3/21/2025, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Action Calendar: Action postponed until 3/21/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rep. Marcotte of Coventry moved to postpone action until 3/25/2025, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Action Calendar: Action postponed until 3/25/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Rep. Marcotte of Coventry moved to postpone action until 3/27/2025, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Action Calendar: Action postponed until 3/27/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Action Calendar: Action postponed until 3/27/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Rep. Marcotte of Coventry moved to postpone action until 3/28/2025, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Action Calendar: Action postponed until 3/28/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Rep. Marcotte of Coventry, Carris-Duncan of Whitingham, Duke of Burlington, Graning of Jericho, Olson of Starksboro, Priestley of Bradford, and White of Bethel moved to amend the bill",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Rep. Harvey of Castleton demanded yeas and nays",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Which was agreed to on a Roll Call Passed -- Needed 72 of 144 to Pass -- Yeas = 106, Nays = 38",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Read third time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Rep. Harvey of Castleton demanded yeas and nays",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Rep. Harvey of Castleton withdrew demand for yeas and nays",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Passed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Read 1st time & referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3138670,
+      "date": "2025-02-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0342/id/3138670",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0342/H-0342%20As%20Introduced.pdf"
+    },
+    {
+      "docId": 3197237,
+      "date": "2025-04-01",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/VT/text/H0342/id/3197237",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0342/H-0342%20As%20passed%20by%20the%20House%20Official.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Judiciary Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Judiciary Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-21",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-25",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-25",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Judiciary Hearing"
+    },
+    {
+      "date": "2025-03-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-04-16",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Judiciary Hearing"
+    },
+    {
+      "date": "2025-04-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Monique Priestley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Conor Casey",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Voranus Coffin IV",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Troy Headrick",
+      "party": "I",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Howard",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Mrowicki",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kate Nugent",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kirk White",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2025-03-19",
+      "desc": "Roll Call Results Passed -- Needed 72 of 144 to Pass -- Yeas = 99, Nays = 45",
+      "yea": 99,
+      "nay": 45,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VT/rollcall/H0342/id/1521292"
+    },
+    {
+      "date": "2025-03-28",
+      "desc": "Roll Call Results Passed -- Needed 72 of 144 to Pass -- Yeas = 106, Nays = 38",
+      "yea": 106,
+      "nay": 38,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VT/rollcall/H0342/id/1529873"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

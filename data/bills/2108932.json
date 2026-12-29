@@ -1,0 +1,152 @@
+{
+  "id": 2108932,
+  "hash": "7ad515bc667c1eba587b4f7891cb1781",
+  "state": "IL",
+  "number": "SB3548",
+  "title": "CONSUMER DATA PRIVACY ACT",
+  "description": "Creates the Consumer Data Privacy Act. Establishes certain consumer rights relating to personal data, including the rights to confirm whether data is being processed, to correct any inaccuracies in the consumer's personal data, to delete personal data provided by the consumer, to obtain a copy of the consumer's personal data that was previously provided, and to opt out of targeted advertising, the sale of data, or profiling of the consumer. Defines terms. Applies to persons who conduct business in Illinois or produce products or services that are targeted to Illinois residents and that during the a calendar year control or process person data of at least 100,000 consumers or 25,0000 consumers and derives over 50% of gross revenue from the sale of personal data. Makes requirements for persons or entities that control and process consumer data and also exempts certain persons or entities from the statutory provisions of the Act. Provides that the Attorney General has exclusive authority to enforce the consumer data privacy rights. Creates the Consumer Privacy Fund to be administered by the Office of the Attorney General. Amends the Freedom of Information Act. Exempts from disclosure data protection impact assessments done under the Illinois Consumer Data Privacy Act. Makes a conforming change in the State Finance Act.",
+  "url": "https://legiscan.com/IL/bill/SB3548/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3548&GAID=18&DocTypeID=SB&LegId=166593&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with Secretary by Sen. Sue Rezin",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Sue Rezin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate Committee Amendment No. 1 To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Senate Committee Amendment No. 1 Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355046,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3548/id/3355046",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207939&DocName=10400SB3548&DocNum=3548&DocTypeID=SB&LegID=166593&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Susan Rezin",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

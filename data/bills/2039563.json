@@ -1,0 +1,66 @@
+{
+  "id": 2039563,
+  "hash": "dcb81e1aa5b18928025b71c776457950",
+  "state": "US",
+  "number": "HB4402",
+  "title": "DASHBOARD Act of 2025 Designing Accounting Safeguards to Help Broaden Oversight And Regulations on Data Act of 2025",
+  "description": "To require the Securities and Exchange Commission to promulgate regulations relating to the disclosure of certain commercial data, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB4402/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4402/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-07-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Energy And Commerce",
+  "history": [
+    {
+      "date": "2025-07-15",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-07-15",
+      "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3262582,
+      "date": "2025-07-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB4402/id/3262582",
+      "stateUrl": "https://www.congress.gov/119/bills/hr4402/BILLS-119hr4402ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bill Foster",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

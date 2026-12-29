@@ -1,0 +1,243 @@
+{
+  "id": 2078218,
+  "hash": "a2abebe9c04a240006ad1894c8ea6503",
+  "state": "VA",
+  "number": "HB936",
+  "title": "Parking violations; enforcement by certain counties, parking ordinances or regulations, sunset.",
+  "description": "Enforcement of parking violations; certain counties; pilot program. Allows counties operating under the county manager plan of government to use authorized equipment, defined in the bill, to enforce such county's parking ordinances and regulations and to issue a parking ticket for a violation of such a parking ordinance or regulation by mail. The bill provides that a certificate, or a facsimile thereof, sworn to or affirmed by an employee of the authorized county, based upon inspection of information collected by authorized equipment, is prima facie evidence of the facts contained therein and that such prima facie evidence of a violation of a parking ordinance or regulation, together with proof that the defendant was at the time of such violation the owner, lessee, or renter of the vehicle, constitutes a rebuttable presumption in the prosecution of such violation. The bill provides procedures for the use of authorized equipment, including requirements for data retention and the use of collected information. The bill requires any county using authorized equipment to conduct a public awareness campaign prior to or upon implementation of such use. The bill also authorizes such counties to contract with private vendors for the operation of authorized equipment. The bill has an expiration date of July 1, 2029.",
+  "url": "https://legiscan.com/VA/bill/HB936/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB936",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-16",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26105205D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Transportation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Assigned HTRAN sub: Innovations (Ad Hoc)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Subcommittee recommends reporting with substitute (5-Y 2-N 1-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Reported from Transportation with substitute (14-Y 6-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Committee substitute printed 26107165D-H1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Passed by for the day",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "committee substitute agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by House - committee substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Read third time and passed House (48-Y 37-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Constitutional reading dispensed (on 1st reading)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Committee on Transportation",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Failed to report from Transportation with substitute (6-Y 7-N)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3315212,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB936/id/3315212",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB936/text/HB936"
+    },
+    {
+      "docId": 3350938,
+      "date": "2026-02-05",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB936/id/3350938",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB936/text/HB936HC1"
+    },
+    {
+      "docId": 3351058,
+      "date": "2026-02-05",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB936/id/3351058",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB936/text/HB936HC2"
+    },
+    {
+      "docId": 3356751,
+      "date": "2026-02-10",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB936/id/3356751",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB936/text/HB936H1"
+    },
+    {
+      "docId": 3378988,
+      "date": "2026-02-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB936/id/3378988",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB936/text/HB936SC1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-05",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "House South Subcommittee Room - 210",
+      "description": "House Transportation: Innovations (Ad Hoc) Hearing"
+    },
+    {
+      "date": "2026-02-10",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House Transportation Hearing"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate Transportation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Alfonso Lopez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-05",
+      "desc": "Subcommittee recommends reporting with substitute (5-Y 2-N 1-A)",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB936/id/1624914"
+    },
+    {
+      "date": "2026-02-10",
+      "desc": "Reported from Transportation with substitute (14-Y 6-N)",
+      "yea": 14,
+      "nay": 6,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB936/id/1628074"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Read third time and passed House (48-Y 37-N 0-A)",
+      "yea": 48,
+      "nay": 37,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB936/id/1635330"
+    },
+    {
+      "date": "2026-02-26",
+      "desc": "Failed to report from Transportation with substitute (6-Y 7-N)",
+      "yea": 6,
+      "nay": 7,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB936/id/1647716"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

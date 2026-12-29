@@ -1,0 +1,60 @@
+{
+  "id": 2169282,
+  "hash": "13022438b840f28dab73d18f92e52697",
+  "state": "TX",
+  "number": "HB1506",
+  "title": "Relating to requests for data brokers registered in this state to delete and cease collection of an individual's data; authorizing a fee.",
+  "description": "Relating to requests for data brokers registered in this state to delete and cease collection of an individual's data; authorizing a fee.",
+  "url": "https://legiscan.com/TX/bill/HB1506/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1506",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-16",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472709,
+      "date": "2026-12-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/HB1506/id/3472709",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01506I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Terry Canales",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

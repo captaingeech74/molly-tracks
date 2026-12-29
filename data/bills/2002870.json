@@ -1,0 +1,99 @@
+{
+  "id": 2002870,
+  "hash": "83c3f6202aa4425d2c682e3b1c73f647",
+  "state": "MA",
+  "number": "H104",
+  "title": "Establishing the Massachusetts Data Privacy Act",
+  "description": "For legislation to establish the Massachusetts data privacy act. Advanced Information Technology, the Internet and Cybersecurity.",
+  "url": "https://legiscan.com/MA/bill/H104/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H104",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Senate concurred",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Hearing scheduled for 04/09/2025 from 01:00 PM-05:00 PM in A-1",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-07-30",
+      "action": "Reporting date extended to Wednesday, November 12, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-11-17",
+      "action": "Accompanied a new draft, see H4746",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3168935,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H104/id/3168935",
+      "stateUrl": "https://malegislature.gov/Bills/194/H104.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-09",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-1",
+      "description": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Andres Vargas",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "David Rogers",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

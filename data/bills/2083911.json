@@ -1,0 +1,74 @@
+{
+  "id": 2083911,
+  "hash": "b2ae837dc2b928bd6d61d00f07f74fba",
+  "state": "VT",
+  "number": "S0263",
+  "title": "An act relating to the use of automated traffic law enforcement (ATLE) systems by municipalities",
+  "description": "An act relating to the use of automated traffic law enforcement (ATLE) systems by municipalities",
+  "url": "https://legiscan.com/VT/bill/S0263/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/S.263",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2026-01-16",
+      "action": "Read 1st time & referred to Committee on Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3321111,
+      "date": "2026-01-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/S0263/id/3321111",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0263/S-0263%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-26",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 3",
+      "description": "Senate Committee on Transportation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Andrew Perchlik",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Thomas Chittenden",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

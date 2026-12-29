@@ -1,0 +1,114 @@
+{
+  "id": 2084020,
+  "hash": "577763ba9b506a18920acf76315a6731",
+  "state": "RI",
+  "number": "S2129",
+  "title": "Classifies, research, intent and interest in healthcare services as protected healthcare data. Adds responsibilities for regulated entities that seek to collect and share consumer data including a requirement for specific and conspicuous consumer consent.",
+  "description": "HEALTH AND SAFETY -- REPRODUCTIVE FREEDOM AND GENDER AFFIRMING CARE HEALTH DATA PRIVACY ACT - Classifies, research, intent and interest in healthcare services as protected healthcare data. Adds responsibilities for regulated entities that seek to collect and share consumer data including a requirement for specific and conspicuous consumer consent.",
+  "url": "https://legiscan.com/RI/bill/S2129/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-16",
+      "action": "Introduced, referred to Senate Judiciary",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3321247,
+      "date": "2026-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/S2129/id/3321247",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2129.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Matthew LaMountain",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Melissa Murray",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Victoria Gu",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Burke",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mark McKenney",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Britto",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lori Urso",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jonathon Acosta",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jacob Bissaillon",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lammis Vargas",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

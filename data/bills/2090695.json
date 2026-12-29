@@ -1,0 +1,183 @@
+{
+  "id": 2090695,
+  "hash": "39211bb83ffad4e1f68bfcd8ee6deceb",
+  "state": "UT",
+  "number": "HB0327",
+  "title": "License Plate Reader Amendments",
+  "description": "License Plate Reader Amendments",
+  "url": "https://legiscan.com/UT/bill/HB0327/2026",
+  "stateUrl": "https://le.utah.gov/~2026/bills/static/HB0327.html",
+  "session": {
+    "id": 2214,
+    "name": "2026 General Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-22",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0327 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0327 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "House/ received bill from Legislative Research in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "House/ 1st reading (Introduced) in House Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ fiscal note sent to sponsor for HB0327 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ fiscal note publicly available for HB0327 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "House/ received fiscal note from Fiscal Analyst in House Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "House/ to standing committee in House Law Enforcement and Criminal Justice Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0327S01 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0327S01 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "House Comm - Not Considered in House Law Enforcement and Criminal Justice Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "LFA/ fiscal note sent to sponsor for HB0327S01 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "LFA/ fiscal note publicly available for HB0327S01 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "House Comm - Recommends Returned to Rules in House Law Enforcement and Criminal Justice Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "House/ comm rpt/ sent to Rules in House Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ strike enacting clause in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ filed in House file for bills not passed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3328842,
+      "date": "2026-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0327/id/3328842",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/HB0327.pdf"
+    },
+    {
+      "docId": 3367550,
+      "date": "2026-02-18",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/HB0327/id/3367550",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/HB0327S01.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-19",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Law Enforcement and Criminal Justice Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kristen Chevrier",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

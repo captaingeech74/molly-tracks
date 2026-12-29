@@ -1,0 +1,86 @@
+{
+  "id": 1996963,
+  "hash": "b7e1b59ca87ca142a1c58a5df19edf34",
+  "state": "MA",
+  "number": "S33",
+  "title": "Establishing the Comprehensive Massachusetts Consumer Data Privacy Act",
+  "description": "For legislation to establish the comprehensive Massachusetts consumer data privacy act. Advanced Information Technology, the Internet and Cybersecurity.",
+  "url": "https://legiscan.com/MA/bill/S33/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S33",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "House concurred",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Hearing scheduled for 04/09/2025 from 01:00 PM-05:00 PM in A-1",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-12",
+      "action": "Accompanied a new draft, see S2516",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3162113,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S33/id/3162113",
+      "stateUrl": "https://malegislature.gov/Bills/194/S33.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-09",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-1",
+      "description": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Driscoll",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

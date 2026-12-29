@@ -1,0 +1,78 @@
+{
+  "id": 2167331,
+  "hash": "d0ee622b42b79810c448dec6c32492b8",
+  "state": "UT",
+  "number": "HB0087",
+  "title": "Secretary of State Amendments",
+  "description": "Secretary of State Amendments",
+  "url": "https://legiscan.com/UT/bill/HB0087/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/HB0087.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0087 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0087 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3470739,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0087/id/3470739",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/HB0087.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lisa Shepherd",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

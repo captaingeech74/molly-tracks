@@ -1,0 +1,111 @@
+{
+  "id": 2108408,
+  "hash": "09933993bed2a33716ca6ba9a8f6249c",
+  "state": "MD",
+  "number": "SB616",
+  "title": "Business Regulation - Data Broker Registry",
+  "description": "Establishing a data broker registry; requiring certain data brokers to register each year with the Comptroller; requiring by January 31 each year, a business entity that acted as a data broker during the previous calendar year to submit a certain form to the Comptroller and pay a fee determined by the Comptroller; requiring the Comptroller to make the information submitted by business entities publicly available on the Office's website; requiring the Comptroller to report certain information to the General Assembly by December 31 annually; etc.",
+  "url": "https://legiscan.com/MD/bill/SB616/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0616?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "First Reading Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Hearing 2/26 at 1:00 p.m.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3351457,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/SB616/id/3351457",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0616f.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-26",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Katie Hester",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Dawn Gile",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "William Ferguson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sara Love",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Shelly Hettleman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Clarence Lam",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nancy King",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,132 @@
+{
+  "id": 2153895,
+  "hash": "bd69f9a45983263ec5a65719dc0eb1fe",
+  "state": "US",
+  "number": "HB9314",
+  "title": "DHS Surveillance Technology Moratorium Act of 2026",
+  "description": "To enact a moratorium on certain Department of Homeland Security contracts relating to the use and implementation of surveillance and data analytics technologies pending public audits and reporting requirements, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB9314/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9314/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Subcommittee on Oversight, Investigations, and Accountability",
+  "history": [
+    {
+      "date": "2026-06-15",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Referred to the Subcommittee on Counterterrorism and Intelligence.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3450054,
+      "date": "2026-06-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB9314/id/3450054",
+      "stateUrl": "https://www.congress.gov/119/bills/hr9314/BILLS-119hr9314ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Goldman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nydia Velazquez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Yvette Clarke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shri Thanedar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Adelita Grijalva",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jesus Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nikema Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gil Cisneros",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rashida Tlaib",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

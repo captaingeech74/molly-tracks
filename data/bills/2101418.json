@@ -1,0 +1,111 @@
+{
+  "id": 2101418,
+  "hash": "b6f286cfd6164a8383feef2de1fbae82",
+  "state": "CO",
+  "number": "SB071",
+  "title": "Use of Surveillance Technology by Law Enforcement",
+  "description": "Concerning the regulation of law enforcement surveillance technologies to protect citizens.",
+  "url": "https://legiscan.com/CO/bill/SB071/2026",
+  "stateUrl": "https://leg.colorado.gov/bills/SB26-071",
+  "session": {
+    "id": 2243,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-05-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-28",
+      "action": "Introduced In Senate - Assigned to Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Senate Committee on Judiciary Lay Over Unamended - Amendment(s) Failed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Senate Committee on Judiciary Postpone Indefinitely",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3340602,
+      "date": "1969-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CO/text/SB071/id/3340602",
+      "stateUrl": "https://leg.colorado.gov/bill_files/111033/download"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-23",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Old Supreme Court",
+      "description": "Senate Judiciary Committee Hearing"
+    },
+    {
+      "date": "2026-04-08",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Old Supreme Court",
+      "description": "Senate Judiciary Committee Hearing"
+    },
+    {
+      "date": "2026-04-27",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Old Supreme Court",
+      "description": "Senate Judiciary Committee Hearing"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Old Supreme Court",
+      "description": "Senate Judiciary Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Lynda Zamora Wilson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Judiciary: Postpone Senate Bill 26-071 indefinitely.",
+      "yea": 6,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB071/id/1694668"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

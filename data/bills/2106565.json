@@ -1,0 +1,126 @@
+{
+  "id": 2106565,
+  "hash": "d50c4dc85204026ec324daf7e56c2dd9",
+  "state": "WA",
+  "number": "HB2724",
+  "title": "Establishing a tax on millionaires.",
+  "description": "Establishing a tax on millionaires.",
+  "url": "https://legiscan.com/WA/bill/HB2724/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=2724&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "First reading, referred to Finance.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3346971,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB2724/id/3346971",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2724.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joe Fitzgibbon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "April Berg",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharlett Mena",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gerry Pollet",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steve Bergquist",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lillian Ortiz-Self",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Ramel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chipalo Street",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Berry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Davina Duerr",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Debra Lekanoff",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 37,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

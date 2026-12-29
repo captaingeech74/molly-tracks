@@ -1,0 +1,318 @@
+{
+  "id": 1981175,
+  "hash": "a5e22863782c77ce4c359ad216fc2288",
+  "state": "OH",
+  "number": "HB127",
+  "title": "Permit schools to withhold directory information",
+  "description": "To amend sections 149.381, 149.43, 3301.16, 3313.753, 3319.2210, 3319.24, 3319.316, 3319.321, 3319.391, and 3327.10 and to enact sections 2307.59, 3301.165, 3301.166, and 3323.015 of the Revised Code regarding student directory information, \"cheating\" resources, RAPBACK notifications, out-of-state educator license reading coursework, IEP teams, nonpublic school chartering, and student cellular telephone use.",
+  "url": "https://legiscan.com/OH/bill/HB127/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb127",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 3,
+  "statusDate": "2026-12-16",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-24",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Referred to committee: Education",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Reported - Substitute: Education",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-03",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-04",
+      "action": "Referred to committee: Education",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Reported - Substitute: Education",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Passed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Concurred in Senate amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-21",
+      "action": "Sent To The Governor",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3138325,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB127/id/3138325",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/00_IN/pdf/"
+    },
+    {
+      "docId": 3237138,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB127/id/3237138",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/01_RH/pdf/"
+    },
+    {
+      "docId": 3247063,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB127/id/3247063",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/02_PH/pdf/"
+    },
+    {
+      "docId": 3472466,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB127/id/3472466",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/03_RS/pdf/"
+    },
+    {
+      "docId": 3473270,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB127/id/3473270",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/04_PS/pdf/"
+    },
+    {
+      "docId": 3474324,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/OH/text/HB127/id/3474324",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/05_CH/pdf/"
+    },
+    {
+      "docId": 3475124,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OH/text/HB127/id/3475124",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/06_EN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-25",
+      "time": "11:15",
+      "type": "Hearing",
+      "location": "Room 121",
+      "description": "House Education A., Odioso, 1st Hearing, Sponsor Testimony"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "14:15",
+      "type": "Hearing",
+      "location": "Room 121",
+      "description": "House Education A., Odioso, 2nd Hearing, Proponent Testimony"
+    },
+    {
+      "date": "2025-05-13",
+      "time": "14:15",
+      "type": "Hearing",
+      "location": "Room 121",
+      "description": "House Education A., Odioso, 3rd Hearing, Prop/Opp/IP Testimony PV"
+    },
+    {
+      "date": "2025-06-10",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "South Hearing Room",
+      "description": "Senate Education A./Odioso, 1st Hearing, Sponsor"
+    },
+    {
+      "date": "2025-06-17",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "South Hearing Room",
+      "description": "Senate Education (cont.) A./Odioso, 2nd Hearing, Proponent"
+    },
+    {
+      "date": "2025-09-30",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "South Hearing Room",
+      "description": "Senate Education A./Odioso, 3rd Hearing, Opponent/Interested Party"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "South Hearing Room",
+      "description": "Senate Education A./Odioso, 4th Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Adam Mathews",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mike Odioso",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jerry Cirino",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Timothy Schaffer",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cindy Abrams",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Adam Bird",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jamie Callender",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gary Click",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jack Daniels",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kellie Deeter",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Dovilla",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sarah Fowler Arthur",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 44,
+  "votes": [
+    {
+      "date": "2025-05-14",
+      "desc": "House Favorable Passage",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB127/id/1571252"
+    },
+    {
+      "date": "2025-05-28",
+      "desc": "House Passed",
+      "yea": 91,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB127/id/1580318"
+    },
+    {
+      "date": "2026-12-15",
+      "desc": "Senate Favorable Passage",
+      "yea": 4,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB127/id/1730227"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Senate Passed",
+      "yea": 22,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB127/id/1730377"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "House Passed",
+      "yea": 63,
+      "nay": 29,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB127/id/1730714"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 77,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

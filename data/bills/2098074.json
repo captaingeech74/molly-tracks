@@ -1,0 +1,60 @@
+{
+  "id": 2098074,
+  "hash": "ce2202e802bc2adc895d5c4ecdc73fa8",
+  "state": "NJ",
+  "number": "A2863",
+  "title": "Creates searchable website for certain records available through open public records request.",
+  "description": "Creates searchable website for certain records available through open public records request.",
+  "url": "https://legiscan.com/NJ/bill/A2863/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2863",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3337137,
+      "date": "2026-01-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2863/id/3337137",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3000/2863_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Alex Sauickie",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

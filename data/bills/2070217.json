@@ -1,0 +1,142 @@
+{
+  "id": 2070217,
+  "hash": "123f3fe2d00d9ce51f5b35faba92147b",
+  "state": "VA",
+  "number": "SB195",
+  "title": "Gaming Commission; established, penalties, report.",
+  "description": "Virginia Gaming Commission established; penalties. Establishes the Virginia Gaming Commission as an independent agency of the Commonwealth, exclusive of the legislative, executive, or judicial branches of government, to oversee and regulate all forms of legal gambling in the Commonwealth except for the state lottery. The bill sets eligibility requirements for the appointment of a Commissioner and Virginia Gaming Commission Board members, provides powers and duties of such Commissioner and Board members, and provides for the transfer of current employees of relevant state agencies to the Commission. The bill contains numerous technical amendments.",
+  "url": "https://legiscan.com/VA/bill/SB195/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB195",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-09",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100714D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Fiscal Impact statement From VCSC (1/12/2026 11:24 am)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Assigned GL&T sub: Gaming",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Incorporates SB558 (Reeves)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Reported from General Laws and Technology with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Incorporated by Finance and Appropriations (SB609-Lucas) (12-Y 3-N)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB195)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3305127,
+      "date": "2026-01-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB195/id/3305127",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB195/text/SB195"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-23",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology-Gaming Hearing"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Lashrecse Aird",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bryce Reeves",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Reported from General Laws and Technology with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB195/id/1619526"
+    },
+    {
+      "date": "2026-02-10",
+      "desc": "Incorporated by Finance and Appropriations (SB609-Lucas) (12-Y 3-N)",
+      "yea": 12,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB195/id/1628204"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

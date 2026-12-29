@@ -1,0 +1,72 @@
+{
+  "id": 2159098,
+  "hash": "c4516703b9bb21cf31fa657ceb37bd23",
+  "state": "US",
+  "number": "HB10606",
+  "title": "FLAFO Act Facilitating Liberty and Accountability for Flock Observations Act",
+  "description": "To prohibit the use of automated license plate reader surveillance systems by governmental entities, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB10606/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10606/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Oversight And Government Reform",
+  "history": [
+    {
+      "date": "2026-09-24",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-24",
+      "action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3460827,
+      "date": "2026-09-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10606/id/3460827",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10606/BILLS-119hr10606ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Greg Steube",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Anna Luna",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

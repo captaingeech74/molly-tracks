@@ -1,0 +1,150 @@
+{
+  "id": 1941008,
+  "hash": "fd92bf7f646383dcf5867815333b063d",
+  "state": "IL",
+  "number": "SB0362",
+  "title": "COURTS-TECH",
+  "description": "Amends the Judicial Privacy Act. Makes a technical change in a Section concerning the short title.",
+  "url": "https://legiscan.com/IL/bill/SB0362/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=362&GAID=18&DocTypeID=SB&LegId=157888&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-24",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-01-24",
+      "action": "Filed with Secretary by Sen. Don Harmon",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-24",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass Executive; 011-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar Order of 2nd Reading March 20, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Placed on Calendar Order of 3rd Reading April 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Third Reading Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3078649,
+      "date": "2025-01-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB0362/id/3078649",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197678&DocName=10400SB0362&DocNum=362&DocTypeID=SB&LegID=157888&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Don Harmon",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-03-19",
+      "desc": "Senate Executive Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0362/id/1718419"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

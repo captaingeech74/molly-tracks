@@ -1,0 +1,87 @@
+{
+  "id": 2043456,
+  "hash": "4aaa8f4e4e63fb735f979863c616b655",
+  "state": "OH",
+  "number": "SB256",
+  "title": "Provide for licensure of debt services providers",
+  "description": "To amend section 9.79; to enact new sections 4710.01, 4710.02, 4710.03, and 4710.04 and sections 4710.05, 4710.06, 4710.07, 4710.08, 4710.09, 4710.10, 4710.11, 4710.12, 4710.13, 4710.14, 4710.15, 4710.16, 4710.17, 4710.18, and 4710.19; and to repeal sections 4710.01, 4710.02, 4710.03, 4710.04, and 4710.99 of the Revised Code to provide for the licensure of debt services providers.",
+  "url": "https://legiscan.com/OH/bill/SB256/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/sb256",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-09-08",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Financial Institutions, Insurance and Technology",
+  "history": [
+    {
+      "date": "2025-09-08",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-01",
+      "action": "Referred to committee: Financial Institutions, Insurance and Technology",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3268111,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/SB256/id/3268111",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb256/00_IN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-03",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Finance Hearing Room",
+      "description": "Senate Financial Institutions, Insurance and Technology 1st Hearing, Sponsor"
+    },
+    {
+      "date": "2026-06-09",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Finance Hearing Room",
+      "description": "Senate Financial Institutions, Insurance and Technology 2nd Hearing, Proponent"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "George Lang",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Andrew Brenner",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

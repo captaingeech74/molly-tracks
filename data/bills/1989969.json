@@ -1,0 +1,60 @@
+{
+  "id": 1989969,
+  "hash": "0ed22aa5ed080448a9c15c1a33324f6f",
+  "state": "MN",
+  "number": "HF1848",
+  "title": "Bail posting data held by law enforcement agencies defined as public, and notices required.",
+  "description": "Bail posting data held by law enforcement agencies defined as public, and notices required.",
+  "url": "https://legiscan.com/MN/bill/HF1848/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1848/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary Finance and Civil Law",
+  "history": [
+    {
+      "date": "2025-03-03",
+      "action": "Introduction and first reading, referred to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3150270,
+      "date": "2025-03-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF1848/id/3150270",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1848/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jimmy Gordon",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2096579,
+  "hash": "ef0ca69ac1b1a31ea7674d5b269437f0",
+  "state": "NJ",
+  "number": "A3816",
+  "title": "Establishes New Jersey Revenue Advisory Board; modifies executive State budget presentation; updates State revenue and expenditure reporting and disclosure requirements; and requires annual State financial stress testing.",
+  "description": "Establishes New Jersey Revenue Advisory Board; modifies executive State budget presentation; updates State revenue and expenditure reporting and disclosure requirements; and requires annual State financial stress testing.",
+  "url": "https://legiscan.com/NJ/bill/A3816/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A3816",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3335632,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A3816/id/3335632",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3816_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Aura Dunn",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

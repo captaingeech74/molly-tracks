@@ -1,0 +1,78 @@
+{
+  "id": 2168437,
+  "hash": "f1c9b4c366c8f7f2d11f67866cff389a",
+  "state": "UT",
+  "number": "HB0113",
+  "title": "Wildlife Amendments",
+  "description": "Wildlife Amendments",
+  "url": "https://legiscan.com/UT/bill/HB0113/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/HB0113.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0113 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0113 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471986,
+      "date": "2026-12-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0113/id/3471986",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/HB0113.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Stephanie Gricius",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

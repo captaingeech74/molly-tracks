@@ -1,0 +1,340 @@
+{
+  "id": 2067853,
+  "hash": "a83b287ad92a1e5affb71c6743b8c3de",
+  "state": "KY",
+  "number": "HB58",
+  "title": "AN ACT relating to privacy protection.",
+  "description": "Create a new section of KRS Chapter 189 to define terms related to automated license plate readers; restrict use of automated license plate readers; establish limitations on use and sale of data captured by automated license plate readers; provide that captured license plate data may be retained longer than 90 days only if it is being used in a criminal or insurance investigation or has become subject to a preservation of evidence notification; require law enforcement agencies to adopt and make public a written policy governing use of automated license plate readers; provide that any recorded images or data captured by an automated license plate reader may be made available to the National Insurance Crime Bureau or its successor organization; require the Transportation Cabinet to establish a permit process for installation of automated license plate readers on highway rights-of-way and to promulgate administrative regulations; amend KRS 189.990 to establish penalty for violation.",
+  "url": "https://legiscan.com/KY/bill/HB58/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb58.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-07",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-14",
+      "action": "to Judiciary (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "reported favorably, 1st reading, to Calendar with Committee Substitute (1)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "floor amendment (1) filed to Committee Substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "2nd reading, to Rules",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "floor amendment (2) filed to Committee Substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "posted for passage in the Regular Orders of the Day for Wednesday, February 18 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "3rd reading, passed 89-9 with Committee Substitute (1) and Floor Amendment (1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "received in Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "to Committee on Committees (S)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "to Transportation (S)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "reported favorably, 1st reading, to Calendar with Committee Substitute (1)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "2nd reading, to Rules",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "floor amendment (1) filed to Committee Substitute",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "posted for passage in the Regular Orders of the Day for Tuesday, March 24 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "3rd reading, passed 34-3 with Committee Substitute (1) and Floor Amendment (1)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "received in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "to Rules (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "posted for passage for concurrence in Senate Floor Amendment (1) and Committee Substitute (1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "House concurred in Committee Substitute (1) and Floor Amendment (1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "passed 70-19",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "enrolled, signed by Speaker of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "enrolled, signed by President of the Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "delivered to Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "signed by Governor (Acts Ch. 71)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3302365,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB58/id/3302365",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb58/orig_bill.pdf"
+    },
+    {
+      "docId": 3366998,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/KY/text/HB58/id/3366998",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb58/bill.pdf"
+    },
+    {
+      "docId": 3408625,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/KY/text/HB58/id/3408625",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb58/bill.pdf"
+    },
+    {
+      "docId": 3442835,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/KY/text/HB58/id/3442835",
+      "stateUrl": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0071.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-11",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Annex Room 149",
+      "description": "House Committee On Judiciary"
+    },
+    {
+      "date": "2026-03-18",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Annex Room 169",
+      "description": "Senate Committee On Transportation"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "John Hodgson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Henson Decker",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shane Baker",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kimberly Banta",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jared Bauman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ryan Bivens",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steve Bratcher",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Josh Bray",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "George Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lindsey Burke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emily Callaway",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Duvall",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 23,
+  "votes": [
+    {
+      "date": "2026-02-18",
+      "desc": "House: Veto Override RCS# 113",
+      "yea": 89,
+      "nay": 9,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KY/rollcall/HB58/id/1637603"
+    },
+    {
+      "date": "2026-03-24",
+      "desc": "Senate: Third Reading RSN# 3979",
+      "yea": 34,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KY/rollcall/HB58/id/1669307"
+    },
+    {
+      "date": "2026-03-31",
+      "desc": "House: Veto Override RCS# 361",
+      "yea": 70,
+      "nay": 19,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KY/rollcall/HB58/id/1674521"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

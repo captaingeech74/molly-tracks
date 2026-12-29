@@ -1,0 +1,452 @@
+{
+  "id": 1978599,
+  "hash": "ac6901f02998b41b7579c878070d2a2d",
+  "state": "CA",
+  "number": "AB1064",
+  "title": "Leading Ethical AI Development (LEAD) for Kids Act.",
+  "description": "An act to add Chapter 25.1 (commencing with Section 22757.20) to Division 8 of the Business and Professions Code, relating to artificial intelligence.",
+  "url": "https://legiscan.com/CA/bill/AB1064/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1064",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 5,
+  "statusDate": "2025-10-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-21",
+      "action": "From printer. May be heard in committee March 23.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "Referred to Coms. on P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-28",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Coauthors revised.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee: Do pass and re-refer to Com. on JUD. (Ayes 10. Noes 3.) (April 22). Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 9. Noes 3.) (April 29).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Assembly Rule 63 suspended. (Ayes 51. Noes 16. Page 1644.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 11. Noes 3.) (May 23).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 59. Noes 12. Page 1935.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-03",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-11",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-16",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 11. Noes 1.) (July 15).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-17",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-18",
+      "action": "In committee: Referred to suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-29",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 5. Noes 2.) (August 29).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-29",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-02",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-05",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-08",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 6. Page 2800.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-09-11",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 60. Noes 8. Page 3334.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-09-23",
+      "action": "Enrolled and presented to the Governor at 4 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-13",
+      "action": "Vetoed by Governor.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-10-13",
+      "action": "Consideration of Governor's veto pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Consideration of Governor's veto stricken from file.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3134765,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3134765",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#99INT"
+    },
+    {
+      "docId": 3209252,
+      "date": "2025-04-10",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3209252",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#98AMD"
+    },
+    {
+      "docId": 3227472,
+      "date": "2025-05-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3227472",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#97AMD"
+    },
+    {
+      "docId": 3245364,
+      "date": "2025-05-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3245364",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#96AMD"
+    },
+    {
+      "docId": 3262126,
+      "date": "2025-07-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3262126",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#95AMD"
+    },
+    {
+      "docId": 3266957,
+      "date": "2025-08-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3266957",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#94AMD"
+    },
+    {
+      "docId": 3267991,
+      "date": "2025-09-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3267991",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#93AMD"
+    },
+    {
+      "docId": 3269436,
+      "date": "2025-09-15",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB1064/id/3269436",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064#92ENR"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-14",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-08-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-08-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Rebecca Bauer-Kahan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gail Pellerin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass and be re-referred to the Committee on [Judiciary]",
+      "yea": 10,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1555954"
+    },
+    {
+      "date": "2025-04-29",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 9,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1561185"
+    },
+    {
+      "date": "2025-05-23",
+      "desc": "Do pass as amended",
+      "yea": 11,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1577203"
+    },
+    {
+      "date": "2025-06-02",
+      "desc": "AB 1064 Bauer-Kahan Assembly Third Reading",
+      "yea": 59,
+      "nay": 12,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1583454"
+    },
+    {
+      "date": "2025-07-15",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1598678"
+    },
+    {
+      "date": "2025-08-18",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1599649"
+    },
+    {
+      "date": "2025-08-29",
+      "desc": "Do pass as amended",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1600686"
+    },
+    {
+      "date": "2025-09-10",
+      "desc": "Assembly 3rd Reading AB1064 Bauer-Kahan et al. By Ashby",
+      "yea": 31,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1601731"
+    },
+    {
+      "date": "2025-09-11",
+      "desc": "AB 1064 Bauer-Kahan Concurrence in Senate Amendments",
+      "yea": 60,
+      "nay": 8,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1064/id/1602530"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

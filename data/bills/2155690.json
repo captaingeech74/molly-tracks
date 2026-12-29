@@ -1,0 +1,109 @@
+{
+  "id": 2155690,
+  "hash": "cab4ffd34f0dbd4f25b5603aec205752",
+  "state": "PA",
+  "number": "SB1396",
+  "title": "In preliminary provisions, providing for public servant data privacy.",
+  "description": "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, in preliminary provisions, providing for public servant data privacy.",
+  "url": "https://legiscan.com/PA/bill/SB1396/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/sb1396",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-10",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Law & Justice",
+  "history": [
+    {
+      "date": "2026-07-10",
+      "action": "Referred to Law & Justice",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3452923,
+      "date": "2026-07-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/SB1396/id/3452923",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1396/PN1887"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Amanda Cappelletti",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Maria Collett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jay Costa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Christine Tartaglione",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Arthur Haywood",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Timothy Kearney",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Kane",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Elder Vogel",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Judy Schwank",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

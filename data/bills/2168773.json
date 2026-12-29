@@ -1,0 +1,144 @@
+{
+  "id": 2168773,
+  "hash": "cc8bcc586e921f6304f961bafdc2a46c",
+  "state": "MI",
+  "number": "HB6541",
+  "title": "Crimes: penalties; penalties for misuse of license plate reader data; provide for. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 494a.",
+  "description": "Crimes: penalties; penalties for misuse of license plate reader data; provide for. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 494a.",
+  "url": "https://legiscan.com/MI/bill/HB6541/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6541",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "action": "Introduced By Representative Rep. Erin Byrnes",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Referred To Committee On Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Bill Electronically Reproduced 12/15/2026",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472329,
+      "date": "2026-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB6541/id/3472329",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6541.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Reggie Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jason Morgan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Morgan Foreman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon MacDonell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Natalie Price",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joey Andrews",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Glanville",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jennifer Conlin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jasper Martus",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

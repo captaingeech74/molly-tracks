@@ -1,0 +1,60 @@
+{
+  "id": 2158069,
+  "hash": "03f65c83c2e31dd51c9d7c4a36ee7cb2",
+  "state": "NJ",
+  "number": "A5481",
+  "title": "Limits retention period for automated license plate reader data.",
+  "description": "Limits retention period for automated license plate reader data.",
+  "url": "https://legiscan.com/NJ/bill/A5481/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5481",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458651,
+      "date": "2026-09-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5481/id/3458651",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5481_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

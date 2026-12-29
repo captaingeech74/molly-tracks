@@ -1,0 +1,132 @@
+{
+  "id": 2164056,
+  "hash": "689483b96d822acaa1525419fd4cdf91",
+  "state": "IL",
+  "number": "HB5840",
+  "title": "STOP CAMPAIGN AUTO-MESSAGING",
+  "description": "Creates the Stop Campaign Auto-Messaging Misuse Act. Requires covered vendors that sell, transfer, manage, or transmit telephone number data for political solicitation to register annually with the Attorney General. Requires the Attorney General to establish and maintain a free, secure Illinois Political Text Suppression Registry allowing residents to indicate they do not consent to receive unsolicited covered mass political texts. Prohibits vendors and political committees from knowingly selling, transferring, or using a suppressed telephone number. Further prohibits the use of opt-out responses to verify active telephone numbers. Requires covered vendors to provide clients with a list provenance report detailing the origin, history, and quality of telephone number lists before sale or transfer. Requires covered vendors to maintain compliance records for 3 years. Authorizes the Attorney General to restrict the use of certain telephone number lists based on high complaint, opt-out, or wrong-number rates. Requires covered mass political texts to clearly identify the paying entity and the transmitting vendor, and to provide an opt-out method that must be processed within 24 hours. Provides for enforcement by the Attorney General and establishes civil penalties. Creates a limited private right of action for Illinois residents for knowing or repeated violations, subject to a 30-day notice and right to cure. Establishes a safe harbor defense for isolated technical errors. Amends the Election Code. Requires political committees paying for covered mass political texts to comply with the new Act's disclosure requirements and retain records for at least 3 years. Authorizes the State Board of Elections to investigate violations and refer them to the Attorney General. Amends the State Finance Act. Creates the Illinois Political Text Suppression Fund as a special fund in the State treasury to receive civil penalties and fund the administration of the Illinois Political Text Suppression Registry and enforcement of the Act. Amends the Consumer Fraud and Deceptive Business Practices Act. Provides that a violation of the Stop Campaign Auto-Messaging Misuse Act constitutes an unlawful practice. Contains severability provisions. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB5840/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5840&GAID=18&DocTypeID=HB&LegId=169198&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-11-17",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-11-17",
+      "action": "Filed with the Clerk by Rep. Bob Morgan",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added Chief Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added Chief Co-Sponsor Rep. Rita Mayfield",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added Chief Co-Sponsor Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added Chief Co-Sponsor Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Added Co-Sponsor Rep. Joyce Mason",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3466764,
+      "date": "2026-11-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5840/id/3466764",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=211923&DocName=10400HB5840&DocNum=5840&DocTypeID=HB&LegID=169198&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bob Morgan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rita Mayfield",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jennifer Gong-Gershowitz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joyce Mason",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

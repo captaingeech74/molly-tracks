@@ -1,0 +1,73 @@
+{
+  "id": 2112201,
+  "hash": "f1643cb9f7ae390c6f6378cc2cf750c9",
+  "state": "MA",
+  "number": "H5059",
+  "title": "Relative to judicial security",
+  "description": "Relative to judicial security",
+  "url": "https://legiscan.com/MA/bill/H5059/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H5059",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2026-02-09",
+      "action": "Reported from the committee on The Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "New draft of H1766",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Bill reported favorably by committee and referred to the committee on House Ways and Means",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3353530,
+      "date": "2026-02-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H5059/id/3353530",
+      "stateUrl": "https://malegislature.gov/Bills/194/H5059.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joint Committee on the Judiciary",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

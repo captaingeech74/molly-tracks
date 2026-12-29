@@ -1,0 +1,96 @@
+{
+  "id": 2133474,
+  "hash": "2eff3f46337c66b624520683a1efca06",
+  "state": "US",
+  "number": "HB7901",
+  "title": "Government Surveillance Reform Act of 2026",
+  "description": "To implement reforms relating to foreign intelligence surveillance authorities, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB7901/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7901/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-03-12",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3442703,
+      "date": "2026-05-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB7901/id/3442703",
+      "stateUrl": "https://www.congress.gov/119/bills/hr7901/BILLS-119hr7901ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Warren Davidson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Zoe Lofgren",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pramila Jayapal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sara Jacobs",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jerrold Nadler",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Rulli",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,184 @@
+{
+  "id": 2013329,
+  "hash": "0cc0657f5d11a93834ed7233e3776c1f",
+  "state": "ME",
+  "number": "LD1224",
+  "title": "An Act to Comprehensively Protect Consumer Privacy",
+  "description": "An Act to Comprehensively Protect Consumer Privacy",
+  "url": "https://legiscan.com/ME/bill/LD1224/2025",
+  "stateUrl": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1224&snum=132",
+  "session": {
+    "id": 2181,
+    "name": "132nd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2025-06-17",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-25",
+      "action": "Committee on Judiciary suggested and ordered printed.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "The Bill was REFERRED to the Committee on JUDICIARY.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Sent for concurrence. ORDERED SENT FORTHWITH.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "The Bill was REFERRED to the Committee on JUDICIARY in concurrence",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Work Session Held: TABLED",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Work Session Held",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Voted: ONTP",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Reported Out: ONTP",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Pursuant to Joint Rule 310.3 Placed in Legislative Files (DEAD)",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3186068,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/ME/text/LD1224/id/3186068",
+      "stateUrl": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0799&item=1&snum=132"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-14",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Tiffany Roberts-Lovell",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joseph Baldacci",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "William Bridgeo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amanda Collamore",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edward Crockett",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James Dill",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stacey Guerin",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Henderson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marianne Moore",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Holly Stover",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

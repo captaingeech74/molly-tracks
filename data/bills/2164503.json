@@ -1,0 +1,60 @@
+{
+  "id": 2164503,
+  "hash": "80f729332e219d39940842565963d2f3",
+  "state": "TN",
+  "number": "HB0019",
+  "title": "AN ACT to amend Tennessee Code Annotated, Section 1-3-105; Title 10; Title 43 and Title 47, relative to agricultural data.",
+  "description": "As introduced, enacts the \"Agricultural Data Privacy Act\"; requires persons to obtain consent from an agricultural producer before selling the producer's agricultural data. - Amends TCA Section 1-3-105; Title 10; Title 43 and Title 47.",
+  "url": "https://legiscan.com/TN/bill/HB0019/2027",
+  "stateUrl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB0019&ga=115",
+  "session": {
+    "id": 2277,
+    "name": "115th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-24",
+      "action": "Filed for introduction",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3467418,
+      "date": "2026-11-24",
+      "type": "Draft",
+      "url": "https://legiscan.com/TN/text/HB0019/id/3467418",
+      "stateUrl": "https://www.capitol.tn.gov/Bills/115/Bill/HB0019.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Renea Jones",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

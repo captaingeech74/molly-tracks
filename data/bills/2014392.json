@@ -1,0 +1,121 @@
+{
+  "id": 2014392,
+  "hash": "6cfb2fad60eba84b179c55233ded00d9",
+  "state": "NC",
+  "number": "S722",
+  "title": "Children's Online Safety Act/Funds",
+  "description": "Children's Online Safety Act/Funds",
+  "url": "https://legiscan.com/NC/bill/S722/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S722",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-03-25",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Appropriations/Base Budget",
+  "history": [
+    {
+      "date": "2025-03-25",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Re-ref Com On Appropriations/Base Budget",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3188047,
+      "date": "2025-03-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S722/id/3188047",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S722v0.pdf"
+    },
+    {
+      "docId": 3189810,
+      "date": "2025-03-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S722/id/3189810",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S722v1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michael Garrett",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Sydney Batch",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Terence Everitt",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Woodson Bradley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kandie Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joyce Waddell",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

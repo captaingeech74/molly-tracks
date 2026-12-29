@@ -1,0 +1,60 @@
+{
+  "id": 2159990,
+  "hash": "7528643c2d91a3b4a3df2ffd446d9814",
+  "state": "NJ",
+  "number": "A5631",
+  "title": "Exempts law enforcement body worn camera recordings from disclosure under State's open public records law under certain circumstances.",
+  "description": "Exempts law enforcement body worn camera recordings from disclosure under State's open public records law under certain circumstances.",
+  "url": "https://legiscan.com/NJ/bill/A5631/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5631",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-15",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-10-15",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462606,
+      "date": "2026-10-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5631/id/3462606",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5631_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Heather Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

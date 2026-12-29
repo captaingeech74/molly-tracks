@@ -1,0 +1,60 @@
+{
+  "id": 2044501,
+  "hash": "c6b6f76e3b37198c89ce27d12a507c68",
+  "state": "US",
+  "number": "SB2851",
+  "title": "Protecting Americans from Doxing and Political Violence Act",
+  "description": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB2851/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2851/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-09-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Homeland Security And Governmental Affairs",
+  "history": [
+    {
+      "date": "2025-09-17",
+      "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3271864,
+      "date": "2025-10-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB2851/id/3271864",
+      "stateUrl": "https://www.congress.gov/119/bills/s2851/BILLS-119s2851is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

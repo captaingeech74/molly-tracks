@@ -1,0 +1,134 @@
+{
+  "id": 2126617,
+  "hash": "a496ca9b6ea1e641c582c4694ecd6fd3",
+  "state": "RI",
+  "number": "H8077",
+  "title": "Provides for municipal and state police authorities to acquire and to utilize automated license plate readers and identify what data may be collected and in what ways the data can be used.",
+  "description": "CRIMINAL PROCEDURE -- AUTOMATED LICENSE PLATE READERS - Provides for municipal and state police authorities to acquire and to utilize automated license plate readers and identify what data may be collected and in what ways the data can be used.",
+  "url": "https://legiscan.com/RI/bill/H8077/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-27",
+      "action": "Introduced, referred to House Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Scheduled for hearing and/or consideration (03/24/2026)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3379556,
+      "date": "2026-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/H8077/id/3379556",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/HouseText26/H8077.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-24",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Matthew Dawson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Boylan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jenni Azanero Furtado",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephen Casey",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jennifer Stewart",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Terri-Denise Cortvriend",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "June Speakman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tina Spears",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle McGaw",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Arthur Handy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

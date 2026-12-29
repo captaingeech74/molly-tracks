@@ -1,0 +1,170 @@
+{
+  "id": 2134519,
+  "hash": "1af3b833990ad925757c34dc1c1e5bd4",
+  "state": "GA",
+  "number": "HB1553",
+  "title": "Forest Park, City of; Municipal Court; authorize assessment and collection of a technology fee",
+  "description": "A BILL to be entitled an Act to authorize the assessment and collection of a technology fee by the Municipal Court of the City of Forest Park; to identify the authorized uses of such technology fee; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/HB1553/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/74098",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-11",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-16",
+      "action": "House Hopper",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "House First Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "House Second Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "House Committee Favorably Reported",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "House Third Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "House Passed/Adopted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Senate Read and Referred",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Senate Committee Favorably Reported",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Senate Passed/Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "House Sent to Governor",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "House Date Signed by Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Act 592",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Effective Date 2026-05-11",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3395923,
+      "date": "2026-03-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/HB1553/id/3395923",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/245949"
+    },
+    {
+      "docId": 3410562,
+      "date": "2026-04-01",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/GA/text/HB1553/id/3410562",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/248273"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rhonda Burnough",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sandra Scott",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Yasmin Neal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-03-23",
+      "desc": "Local Calendar : House Vote #739",
+      "yea": 158,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/GA/rollcall/HB1553/id/1668379"
+    },
+    {
+      "date": "2026-03-31",
+      "desc": "Local Consent Calendar: Senate Vote #873",
+      "yea": 45,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/GA/rollcall/HB1553/id/1674279"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,91 @@
+{
+  "id": 1973356,
+  "hash": "e899d80351ab4551da41686f7495a70e",
+  "state": "VT",
+  "number": "S0070",
+  "title": "An act relating to data brokers and personal information",
+  "description": "An act relating to data brokers and personal information",
+  "url": "https://legiscan.com/VT/bill/S0070/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/S.70",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-18",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Economic Development, Housing and General Affairs",
+  "history": [
+    {
+      "date": "2025-02-18",
+      "action": "Read 1st time & referred to Committee on Economic Development, Housing and General Affairs",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3127728,
+      "date": "2025-02-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/S0070/id/3127728",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0070/S-0070%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Alison Clarkson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Wendy Harrison",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nader Hashim",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joseph Major",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tanya Vyhovsky",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rebecca White",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

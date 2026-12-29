@@ -1,0 +1,66 @@
+{
+  "id": 1976154,
+  "hash": "51111e6fd8f8f7238230dfa235e65163",
+  "state": "MN",
+  "number": "SF1696",
+  "title": "Automated license plate readers placed in certain highway rights-of-way authorization provision",
+  "description": "Automated license plate readers placed in certain highway rights-of-way authorization provision",
+  "url": "https://legiscan.com/MN/bill/SF1696/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1696/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-20",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3131421,
+      "date": "2025-02-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF1696/id/3131421",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1696/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rich Draheim",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2115545,
+  "hash": "c65cbf710159d4171e1f4cf29ea4a166",
+  "state": "NJ",
+  "number": "S3605",
+  "title": "Expands \"Daniel's Law\" protections; requires Office of Information Privacy to establish portal for prohibiting disclosure of personal information by private entities and establishes penalties for failure to comply.",
+  "description": "Expands \"Daniel's Law\" protections; requires Office of Information Privacy to establish portal for prohibiting disclosure of personal information by private entities and establishes penalties for failure to comply.",
+  "url": "https://legiscan.com/NJ/bill/S3605/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S3605",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3369953,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S3605/id/3369953",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S4000/3605_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Gordon Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "comprehensive"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

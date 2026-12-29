@@ -1,0 +1,127 @@
+{
+  "id": 2006457,
+  "hash": "1a7fa59be2c7abaf0e17445f5acd6625",
+  "state": "MN",
+  "number": "HF2300",
+  "title": "Judiciary finance bill.",
+  "description": "Judiciary finance bill.",
+  "url": "https://legiscan.com/MN/bill/HF2300/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2300/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2025-03-13",
+      "action": "Introduction and first reading, referred to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Author added Curran",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Committee report, to adopt as amended and re-refer to Ways and Means",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3173478,
+      "date": "2025-03-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF2300/id/3173478",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2300/versions/0/pdf/"
+    },
+    {
+      "docId": 3216867,
+      "date": "2025-04-21",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2300/id/3216867",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2300/versions/1/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-03",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-03",
+      "time": "16:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-10",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Peggy Scott",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tina Liebling",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brion Curran",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,158 @@
+{
+  "id": 2015821,
+  "hash": "cf2fa9101d70c32bd7c25c69024d4060",
+  "state": "WI",
+  "number": "SB166",
+  "title": "Consumer data protection and providing a penalty. (FE)",
+  "description": "An Act to repeal 100.80 (9) (b) 1.; to renumber and amend 100.80 (9) (b) 2.; to create 100.80 of the statutes; Relating to: consumer data protection and providing a penalty. (FE)",
+  "url": "https://legiscan.com/WI/bill/SB166/2025",
+  "stateUrl": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb166",
+  "session": {
+    "id": 2197,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-27",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Read first time and referred to Committee on Licensing, Regulatory Reform, State and Federal Affairs",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Fiscal estimate received",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Public hearing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Failed to pass pursuant to Senate Joint Resolution 1",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3191830,
+      "date": "2025-03-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WI/text/SB166/id/3191830",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/SB166.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-27",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "411 South",
+      "description": "Senate Licensing, Regulatory Reform, State and Federal Affairs Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Romaine Quinn",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Steve Nass",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kelda Roys",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Howard Marklein",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Shannon Zimmerman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shae Sortwell",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Scott Allen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Armstrong",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elijah Behnke",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Barbara Dittrich",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cindi Duchow",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joy Goeben",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 32,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,313 @@
+{
+  "id": 2081346,
+  "hash": "d3a1519620b147d379a6028a10505f6f",
+  "state": "OK",
+  "number": "SB1877",
+  "title": "State government; directing submission of certain reports to utilize certain centralized filing system; directing the Office of the Secretary of State to create and maintain certain centralized filing system. Effective date.",
+  "description": "State government; directing submission of certain reports to utilize certain centralized filing system; directing the Office of the Secretary of State to create and maintain certain centralized filing system. Effective date.",
+  "url": "https://legiscan.com/OK/bill/SB1877/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=sb1877&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Authored by Senator Hall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Second Reading referred to Rules Committee then to Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Coauthored by Representative Caldwell (Trey) (principal House author)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Reported Do Pass, amended by committee substitute Rules committee; CR filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Referred to Appropriations",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Withdrawn from Appropriations committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Placed on General Order",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "General Order, Considered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Measure passed: Ayes: 40 Nays: 4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Referred for engrossment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Engrossed to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Second Reading referred to Government Oversight",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Referred to General Government",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Policy recommendation to the Government Oversight committee; Do Pass General Government",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "CR; Do Pass Government Oversight Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "General Order",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Third Reading, Measure passed: Ayes: 88 Nays: 4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Signed, returned to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Referred for enrollment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Enrolled, to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Signed, returned to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Sent to Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Approved by Governor 05/22/2026",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3318475,
+      "date": "2026-01-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/SB1877/id/3318475",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/SB/SB1877%20INT.PDF"
+    },
+    {
+      "docId": 3384442,
+      "date": "2026-03-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OK/text/SB1877/id/3384442",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/SCS/SB1877%20CS.PDF"
+    },
+    {
+      "docId": 3386600,
+      "date": "2026-03-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/SB1877/id/3386600",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/SB1877%20SFLR.PDF"
+    },
+    {
+      "docId": 3401665,
+      "date": "2026-03-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/SB1877/id/3401665",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/SB/SB1877%20ENGR.PDF"
+    },
+    {
+      "docId": 3421714,
+      "date": "2026-04-18",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/SB1877/id/3421714",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/HFLR/SB1877%20HFLR.PDF"
+    },
+    {
+      "docId": 3432924,
+      "date": "2026-05-07",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OK/text/SB1877/id/3432924",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1877%20ENR.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-04",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 535",
+      "description": "Senate Rules 2ND REVISED Hearing"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 4s5",
+      "description": "House General Government Hearing"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 206",
+      "description": "House Government Oversight Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chuck Hall",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Trey Caldwell",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-03-04",
+      "desc": "Senate: Rules Committee: DO PASS AMENDED CS",
+      "yea": 18,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB1877/id/1652786"
+    },
+    {
+      "date": "2026-03-17",
+      "desc": "Senate: THIRD READING",
+      "yea": 40,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB1877/id/1664144"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House: General Government Committee: DO PASS",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB1877/id/1677408"
+    },
+    {
+      "date": "2026-04-15",
+      "desc": "House: Government Oversight Committee: DO PASS",
+      "yea": 14,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB1877/id/1683296"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "House: THIRD READING",
+      "yea": 88,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB1877/id/1695053"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 73,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

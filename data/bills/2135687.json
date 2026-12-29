@@ -1,0 +1,60 @@
+{
+  "id": 2135687,
+  "hash": "dea5c5e7d1478c76105eacfdd95e13f0",
+  "state": "MN",
+  "number": "HF4475",
+  "title": "Mandatory privacy notices required to be titled as surveillance notices.",
+  "description": "Mandatory privacy notices required to be titled as surveillance notices.",
+  "url": "https://legiscan.com/MN/bill/HF4475/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4475/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-18",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce Finance & Policy",
+  "history": [
+    {
+      "date": "2026-03-18",
+      "action": "Introduction and first reading, referred to Commerce Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3398213,
+      "date": "2026-03-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4475/id/3398213",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4475/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Larry Kraft",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

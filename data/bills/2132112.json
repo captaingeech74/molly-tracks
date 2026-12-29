@@ -1,0 +1,113 @@
+{
+  "id": 2132112,
+  "hash": "538a83088a95155c78e9b1494d9cc40b",
+  "state": "MN",
+  "number": "SF4377",
+  "title": "Certain transit and bicycle related parking enforcement authorization through the use of transit obstruction camera",
+  "description": "Certain transit and bicycle related parking enforcement authorization through the use of transit obstruction camera",
+  "url": "https://legiscan.com/MN/bill/SF4377/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4377/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-11",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules and Administration",
+  "history": [
+    {
+      "date": "2026-03-11",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Comm report: No recommendation, re-referred to Judiciary and Public Safety",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Comm report: To pass and re-referred to Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Pursuant to Senate Concurrent Resolution No. 6, referred to Rules and Administration",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3390546,
+      "date": "2026-03-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF4377/id/3390546",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4377/versions/0/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-23",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Transportation"
+    },
+    {
+      "date": "2026-03-23",
+      "time": "15:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Transportation"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "18:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary and Public Safety"
+    },
+    {
+      "date": "2026-04-17",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary and Public Safety"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David Dibble",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

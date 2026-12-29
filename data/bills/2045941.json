@@ -1,0 +1,74 @@
+{
+  "id": 2045941,
+  "hash": "9a0fcd75fda0090228fc90ed5660d680",
+  "state": "NY",
+  "number": "S08524",
+  "title": "Enacts the New York privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+  "description": "Enacts the New York privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+  "url": "https://legiscan.com/NY/bill/S08524/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S8524",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-10-08",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Internet and Technology",
+  "history": [
+    {
+      "date": "2025-10-08",
+      "action": "REFERRED TO RULES",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3272305,
+      "date": "2025-10-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S08524/id/3272305",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08524&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S08524"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kristen Gonzalez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kevin Parker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

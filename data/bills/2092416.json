@@ -1,0 +1,644 @@
+{
+  "id": 2092416,
+  "hash": "bcb1215011c734122facb9480cbd644b",
+  "state": "UT",
+  "number": "SB0194",
+  "title": "Election Modifications",
+  "description": "Election Modifications",
+  "url": "https://legiscan.com/UT/bill/SB0194/2026",
+  "stateUrl": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+  "session": {
+    "id": 2214,
+    "name": "2026 General Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-23",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senate/ received bill from Legislative Research in Waiting for Introduction in the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senate/ 1st reading (Introduced) in Senate Rules Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Senate/ to standing committee in Senate Government Operations and Political Subdivisions Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194S01 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194S01 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Senate Comm - Substitute Recommendation in Senate Government Operations and Political Subdivisions Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Senate Comm - Favorable Recommendation in Senate Government Operations and Political Subdivisions Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ comm rpt/ substituted in Senate Government Operations and Political Subdivisions Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ placed on 2nd Reading Calendar in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194S01 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194S02 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194S02 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194S02 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-15",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194S03 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-15",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194S03 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "LFA/ fiscal note publicly available for SB0194S02 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ 2nd reading in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ substituted in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ floor amendment in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ passed 2nd reading in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate/ 3rd reading in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate/ circled in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate/ uncircled in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate/ passed 3rd reading in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate/ to House in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "House/ received from Senate in Clerk of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "House/ 1st reading (Introduced) in House Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194S03 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "LFA/ fiscal note publicly available for SB0194S03 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "House/ to standing committee in House Government Operations Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194S04 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194S04 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "House Comm - Substitute Recommendation in House Government Operations Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "House Comm - Favorable Recommendation in House Government Operations Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "House/ comm rpt/ substituted in House Government Operations Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "House/ return to Rules due to fiscal impact in House Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194S05 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194S05 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194S04 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "LFA/ fiscal note publicly available for SB0194S04 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194S05 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "LFA/ fiscal note publicly available for SB0194S05 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "House/ Rules to 3rd Reading Calendar in House 3rd Reading Calendar for Senate bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "House/ 2nd reading in House 3rd Reading Calendar for Senate bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ 3rd reading in House 3rd Reading Calendar for Senate bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ substituted in House 3rd Reading Calendar for Senate bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0194S06 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0194S06 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ passed 3rd reading in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ to Senate in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate/ received from House in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate/ placed on Concurrence Calendar in Senate Concurrence Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate/ concurs with House amendment in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate/ to House in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ received from Senate in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ signed by Speaker/ returned to Senate in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House/ to Senate in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "LFA/ fiscal note sent to sponsor for SB0194S06 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "LFA/ fiscal note publicly available for SB0194S06 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate/ received from House in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate/ signed by President/ sent for enrolling in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Bill Received from Senate for Enrolling in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Draft of Enrolled Bill Prepared in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Enrolled Bill Returned to House or Senate in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate/ enrolled bill to Printing in Senate Secretary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Senate/ received enrolled bill from Printing in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Senate/ to Governor in Executive Branch - Governor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Governor Signed in Lieutenant Governor's office for filing",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3331142,
+      "date": "2026-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3331142",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194.pdf"
+    },
+    {
+      "docId": 3334688,
+      "date": "2026-01-28",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3334688",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194S01.pdf"
+    },
+    {
+      "docId": 3356516,
+      "date": "2026-02-10",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3356516",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194S02.pdf"
+    },
+    {
+      "docId": 3363248,
+      "date": "2026-02-15",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3363248",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194S03.pdf"
+    },
+    {
+      "docId": 3364603,
+      "date": "2026-02-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3364603",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/amended/AV_SB0194S03_2026-02-17_11-55-12.pdf"
+    },
+    {
+      "docId": 3378671,
+      "date": "2026-02-26",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3378671",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194S04.pdf"
+    },
+    {
+      "docId": 3381099,
+      "date": "2026-03-02",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3381099",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194S05.pdf"
+    },
+    {
+      "docId": 3387382,
+      "date": "2026-03-06",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3387382",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0194S06.pdf"
+    },
+    {
+      "docId": 3391871,
+      "date": "2026-03-11",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/UT/text/SB0194/id/3391871",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Government Operations and Political Subdivisions Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Government Operations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mike McKell",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jefferson Burton",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Senate Comm - Favorable Recommendation",
+      "yea": 6,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1618646"
+    },
+    {
+      "date": "2026-01-28",
+      "desc": "Senate Comm - Substitute Recommendation",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1618830"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Senate/ passed 2nd reading",
+      "yea": 22,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1634977"
+    },
+    {
+      "date": "2026-02-18",
+      "desc": "Senate/ passed 3rd reading",
+      "yea": 23,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1636632"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "House Comm - Substitute Recommendation",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1647617"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "House Comm - Favorable Recommendation",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1647618"
+    },
+    {
+      "date": "2026-03-06",
+      "desc": "House/ passed 3rd reading",
+      "yea": 63,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1656214"
+    },
+    {
+      "date": "2026-03-06",
+      "desc": "Senate/ concurs with House amendment",
+      "yea": 20,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0194/id/1656548"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

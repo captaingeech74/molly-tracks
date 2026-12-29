@@ -1,0 +1,176 @@
+{
+  "id": 2110582,
+  "hash": "e681b97b547fcf3f8a52058b6be96817",
+  "state": "IL",
+  "number": "HB5464",
+  "title": "PROP TX-INCOME PROPERTY",
+  "description": "Amends the Property Tax Code. Provides that, in counties in which the county board so provides, by ordinance or resolution, owners of income-producing properties in the county shall file physical descriptions of their properties with the chief county assessment officer upon request of the chief county assessment officer. Sets forth the period of time during which those provisions apply. Provides that the request for information shall include an individualized statement specifying all physical description information that the assessor's office has on record or recorded against the property and shall contain a statement that the owner may confirm the information if no changes are required. Imposes certain penalties if the property owner fails to respond to a request for information. Amends the Freedom of Information Act to provide that financial records and data related to real estate income, expenses, and occupancy submitted by or on behalf of a property owner to a chief county assessment officer, except if submitted as part of an assessment appeal, are exempt from disclosure. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB5464/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5464&GAID=18&DocTypeID=HB&LegId=167364&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-06",
+      "action": "Filed with the Clerk by Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Assigned to Revenue & Finance Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Added Co-Sponsor Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3353904,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5464/id/3353904",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208710&DocName=10400HB5464&DocNum=5464&DocTypeID=HB&LegID=167364&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-19",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:04",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Credit and Incentives Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:02",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Property Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:07",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Other Taxes Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:01",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Finance Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:01",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Income Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:06",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Income Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:03",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Sales Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:05",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Finance Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:08",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Sales Tax Subcommittee Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Justin Slaughter",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

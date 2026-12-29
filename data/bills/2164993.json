@@ -1,0 +1,60 @@
+{
+  "id": 2164993,
+  "hash": "38ac38181e98030012ce6df69045181d",
+  "state": "MO",
+  "number": "SB386",
+  "title": "Modifies provisions relating to the offense of tampering with a judicial officer",
+  "description": "Modifies provisions relating to the offense of tampering with a judicial officer",
+  "url": "https://legiscan.com/MO/bill/SB386/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=577",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472565,
+      "date": "2026-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB386/id/3472565",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB386.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jill Carter",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

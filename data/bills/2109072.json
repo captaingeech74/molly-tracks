@@ -1,0 +1,114 @@
+{
+  "id": 2109072,
+  "hash": "5d7f135863a10b41cd53a3c8caf6c611",
+  "state": "IL",
+  "number": "SB3603",
+  "title": "CONSUMERS–DATA PROCESSING",
+  "description": "Amends the Consumer Fraud and Deceptive Business Practices Act. Provides that a consumer may opt out of the processing of personal data for the purpose of targeted advertising by submitting a request using the methods specified in a data processing controller's privacy notice. Sets forth the requirements of a controller's privacy notice. Provides that, if a controller processes personal data for purposes of targeted advertising or sells personal data to third parties for targeted advertising, the controller shall disclose the processing or sale in a privacy notice and provide access to a clear and conspicuous method outside the privacy notice for a consumer to opt out of the processing or sale. Makes other changes. Effective January 1, 2028.",
+  "url": "https://legiscan.com/IL/bill/SB3603/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3603&GAID=18&DocTypeID=SB&LegId=166698&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with Secretary by Sen. Steve Stadelman",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355115,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3603/id/3355115",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208044&DocName=10400SB3603&DocNum=3603&DocTypeID=SB&LegID=166698&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Steve Stadelman",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

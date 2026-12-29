@@ -1,0 +1,155 @@
+{
+  "id": 1976550,
+  "hash": "687eadff2bf9da202d35c86cefea8492",
+  "state": "CA",
+  "number": "SB468",
+  "title": "High-risk artificial intelligence systems: duty to protect personal information.",
+  "description": "An act to add Title 1.81.28 (commencing with Section 1798.91.2) to Part 4 of Division 3 of the Civil Code, relating to artificial intelligence.",
+  "url": "https://legiscan.com/CA/bill/SB468/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB468",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-19",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "From printer. May be acted upon on or after March 22.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Set for hearing April 22.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 11. Noes 0. Page 835.) (April 22). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Set for hearing May 5.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "May 5 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Set for hearing May 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "May 23 hearing: Held in committee and under submission.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Returned to Secretary of Senate pursuant to Joint Rule 56.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3131978,
+      "date": "2025-02-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB468/id/3131978",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB468#99INT"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-22",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Josh Becker",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB468/id/1555963"
+    },
+    {
+      "date": "2025-05-05",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB468/id/1565241"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

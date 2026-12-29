@@ -1,0 +1,72 @@
+{
+  "id": 2075606,
+  "hash": "2d335bff3dc5a133815124fc62d389f5",
+  "state": "NJ",
+  "number": "S847",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal information of members of NJ Legislature.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal information of members of NJ Legislature.",
+  "url": "https://legiscan.com/NJ/bill/S847/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S847",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312633,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S847/id/3312633",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1000/847_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Robert Singer",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joseph Cryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Renee Burgess",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

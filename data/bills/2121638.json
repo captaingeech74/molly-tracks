@@ -1,0 +1,264 @@
+{
+  "id": 2121638,
+  "hash": "cfe03fad7846f1ca9a7497f053dea30b",
+  "state": "CA",
+  "number": "AB2561",
+  "title": "Operating systems and applications: privacy settings.",
+  "description": "An act to add Chapter 23.1 (commencing with Section 22710) to Division 8 of the Business and Professions Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/AB2561/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2561",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-27",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-20",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-21",
+      "action": "From printer. May be heard in committee March 23.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 15. Noes 0.) (April 21).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 77. Noes 0. Page 5039.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-09",
+      "action": "From committee: Do pass. (Ayes 9. Noes 0.) (June 8).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-10",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-20",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-24",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-26",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 5842.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-26",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-26",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 79. Noes 0. Page 6650.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-09-03",
+      "action": "Enrolled and presented to the Governor at 4 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-27",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-27",
+      "action": "Chaptered by Secretary of State - Chapter 478, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3371180,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2561/id/3371180",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2561#99INT"
+    },
+    {
+      "docId": 3425455,
+      "date": "2026-04-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2561/id/3425455",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2561#98AMD"
+    },
+    {
+      "docId": 3456300,
+      "date": "2026-08-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2561/id/3456300",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2561#97AMD"
+    },
+    {
+      "docId": 3457338,
+      "date": "2026-08-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB2561/id/3457338",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2561#96ENR"
+    },
+    {
+      "docId": 3460411,
+      "date": "2026-09-27",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/AB2561/id/3460411",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2561#95CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-07",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-08",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Avelino Valencia",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-21",
+      "desc": "Do pass as amended",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2561/id/1687992"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "AB 2561 Valencia Assembly Third Reading",
+      "yea": 77,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2561/id/1698636"
+    },
+    {
+      "date": "2026-06-08",
+      "desc": "Do pass",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB2561/id/1707649"
+    },
+    {
+      "date": "2026-08-26",
+      "desc": "Assembly 3rd Reading AB2561 Valencia By Jones",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB2561/id/1726299"
+    },
+    {
+      "date": "2026-08-26",
+      "desc": "AB 2561 Valencia Concurrence in Senate Amendments",
+      "yea": 79,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2561/id/1726300"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

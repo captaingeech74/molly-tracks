@@ -1,0 +1,147 @@
+{
+  "id": 2122499,
+  "hash": "611f0180d45355ffe815be485dc75105",
+  "state": "AK",
+  "number": "HB367",
+  "title": "Consumer Data Privacy Act",
+  "description": "An Act relating to the privacy of consumer personal information; establishing the Consumer Personal Information Privacy Act; establishing data broker registration requirements; relating to social security numbers; making certain violations unfair or deceptive trade practices; and providing for an effective date.",
+  "url": "https://legiscan.com/AK/bill/HB367/2025",
+  "stateUrl": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB367",
+  "session": {
+    "id": 2171,
+    "name": "34th Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2026-02-23",
+      "action": "READ THE FIRST TIME - REFERRALS",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "JUD, FIN",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "JUD RPT CS(JUD) NEW TITLE 3DP 2AM",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "DP: MINA, EISCHEID, GRAY",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "AM: COSTELLO, UNDERWOOD",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "FN1: INDETERMINATE(CED)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "FN2: (LAW)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "REFERRED TO FINANCE",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3372562,
+      "date": "2026-02-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AK/text/HB367/id/3372562",
+      "stateUrl": "https://www.akleg.gov/PDF/34/Bills/HB0367A.PDF"
+    },
+    {
+      "docId": 3435307,
+      "date": "2026-05-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/AK/text/HB367/id/3435307",
+      "stateUrl": "https://www.akleg.gov/PDF/34/Bills/HB0367B.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-20",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Gruenberg 120",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-04-13",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Gruenberg 120",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-04-24",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Gruenberg 120",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-05-01",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Gruenberg 120",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Gruenberg 120",
+      "description": "House Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Andrea Story",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

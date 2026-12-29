@@ -1,0 +1,116 @@
+{
+  "id": 2109340,
+  "hash": "a6f81b8206eef57a06b002a965807cbb",
+  "state": "IL",
+  "number": "HB5276",
+  "title": "LAW ENFORCEMENT OFFICER-SAFETY",
+  "description": "Amends the Public Official Safety and Privacy Act. Adds law enforcement officers to the definition of \"public official\".",
+  "url": "https://legiscan.com/IL/bill/HB5276/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5276&GAID=18&DocTypeID=HB&LegId=166990&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with the Clerk by Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Assigned to Ethics & Elections",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "House Committee Amendment No. 1 Filed with Clerk by Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "House Committee Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "House Committee Amendment No. 1 Rules Refers to Ethics & Elections",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "House Committee Amendment No. 1 Rule 19(c) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355193,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5276/id/3355193",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208336&DocName=10400HB5276&DocNum=5276&DocTypeID=HB&LegID=166990&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-24",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Ethics & Elections Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Angelica Guerrero-Cuellar",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

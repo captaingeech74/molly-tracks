@@ -1,0 +1,105 @@
+{
+  "id": 2082556,
+  "hash": "09472c80f6cd208dd4e92e8809230dde",
+  "state": "VA",
+  "number": "HB1295",
+  "title": "Law enforcement; artificial intelligence inventory, civil action.",
+  "description": "Law enforcement; artificial intelligence inventory; civil action. Requires all law-enforcement agencies, defined in the bill as any state or local law-enforcement agency or sheriff's department, to conduct an inventory of any covered artificial intelligence system, defined in the bill, used by such agency and to make such inventory publicly available by November 1 of each year. The bill also provides that the Attorney General may investigate and, if warranted, bring a civil action against any law-enforcement agency to obtain equitable or declaratory relief to enforce the provisions of the bill and provides that a resident of the jurisdiction may bring a civil action against the law-enforcement agency to obtain equitable or declaratory relief to enforce the provisions of the bill. The bill requires such plaintiff to provide written notice of any alleged violation to the law-enforcement agency at least 90 days prior to filing suit, in a manner that is reasonably calculated to enable the law-enforcement agency to cure the alleged violation.",
+  "url": "https://legiscan.com/VA/bill/HB1295/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB1295",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-15",
+      "action": "Presented and ordered printed 26105299D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Assigned HST sub: Communications",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Subcommittee recommends continuing to (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3319739,
+      "date": "2026-01-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB1295/id/3319739",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB1295/text/HB1295"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-02",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation: Communications Hearing"
+    },
+    {
+      "date": "2026-02-02",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Nadarius Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michelle Maldonado",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

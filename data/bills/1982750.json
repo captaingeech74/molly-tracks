@@ -1,0 +1,481 @@
+{
+  "id": 1982750,
+  "hash": "e375fecdf8180f3e3eff6022d7bf7b69",
+  "state": "NC",
+  "number": "H206",
+  "title": "DPS/Other Changes",
+  "description": "DPS/Other Changes",
+  "url": "https://legiscan.com/NC/bill/H206/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/H206",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-07-08",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-25",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Ref to the Com on Judiciary 2, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-31",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-31",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-31",
+      "action": "Placed On Cal For 04/02/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Regular Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Regular Message Received From House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Re-ref to Judiciary. If fav, re-ref to Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Re-ref Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-16",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-16",
+      "action": "Re-ref to Judiciary. If fav, re-ref to Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-17",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-17",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-17",
+      "action": "Re-ref Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-22",
+      "action": "Reptd Fav",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Passed 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Passed 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-24",
+      "action": "Regular Message Sent To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-24",
+      "action": "Regular Message Received For Concurrence in S Com Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "Cal Pursuant 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "Placed On Cal For 06/30/2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Concurred In S Com Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Ordered Enrolled",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Ratified",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Pres. To Gov. 7/2/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Signed by Gov. 7/7/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-08",
+      "action": "Ch. SL 2026-53",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3140372,
+      "date": "2025-02-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/H206/id/3140372",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v0.pdf"
+    },
+    {
+      "docId": 3143813,
+      "date": "2025-02-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H206/id/3143813",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v1.pdf"
+    },
+    {
+      "docId": 3187879,
+      "date": "2025-03-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H206/id/3187879",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v2.pdf"
+    },
+    {
+      "docId": 3445093,
+      "date": "2026-06-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H206/id/3445093",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v3.pdf"
+    },
+    {
+      "docId": 3448953,
+      "date": "2026-06-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H206/id/3448953",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v4.pdf"
+    },
+    {
+      "docId": 3451878,
+      "date": "2026-07-01",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NC/text/H206/id/3451878",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v5.pdf"
+    },
+    {
+      "docId": 3452769,
+      "date": "2026-07-08",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NC/text/H206/id/3452769",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H206v6.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-11",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "421 LOB",
+      "description": "Judiciary 2 Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "421 LOB",
+      "description": "Judiciary 2 Hearing"
+    },
+    {
+      "date": "2025-03-25",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "421 LOB",
+      "description": "Judiciary 2 Hearing"
+    },
+    {
+      "date": "2025-03-25",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "421 LOB",
+      "description": "Judiciary 2 Hearing"
+    },
+    {
+      "date": "2025-03-31",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-03-31",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2026-06-02",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "544 LOB Stream",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-02",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "544 LOB Ended",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-03",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "544 LOB Stream",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-03",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "544 LOB Ended",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-17",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "544 LOB Stream",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-17",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "544 LOB Ended",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-18",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1027/1128 LB Stream",
+      "description": "Rules and Operations of the Senate Hearing"
+    },
+    {
+      "date": "2026-06-18",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1027/1128 LB Ended",
+      "description": "Rules and Operations of the Senate Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Carson Smith",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Celeste Cairns",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Bill Ward",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Charles Miller",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "James Adams",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Brisson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Willis",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2025-04-02",
+      "desc": "Second Reading",
+      "yea": 114,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H206/id/1534132"
+    },
+    {
+      "date": "2026-06-23",
+      "desc": "Second Reading",
+      "yea": 45,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H206/id/1711040"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "M11 Concur",
+      "yea": 108,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H206/id/1713045"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

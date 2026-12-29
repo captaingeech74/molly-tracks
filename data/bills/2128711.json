@@ -1,0 +1,139 @@
+{
+  "id": 2128711,
+  "hash": "79566198c0d7d9777a7b644604c71257",
+  "state": "US",
+  "number": "HB7757",
+  "title": "SCREEN Act Shielding Children’s Retinas from Egregious Exposure on the Net Act Safeguarding Adolescents From Exploitative BOTs Act SAFE BOTs Act Kids Online Safety Act Stop Profiling Youth and Kids Act SPY Kids Act Kids Internet Safety Partnership Act Safe Social Media Act No Fentanyl on Social Media Act Assessing Safety Tools for Parents and Minors Act Promoting a Safe Internet for Minors Act AI Warnings And Resources for Education Act AWARE Act",
+  "description": "To protect children and teens online, empower parents and strengthen families, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB7757/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7757/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-07-13",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-03-03",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Mr. Guthrie moved to suspend the rules and pass the bill, as amended.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Considered under suspension of the rules. (consideration: CR H4280-4296)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "DEBATE - The House proceeded with forty minutes of debate on H.R. 7757.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Considered as unfinished business. (consideration: CR H4302)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 267 - 117 (Roll no. 228). (text: CR H4280-4292)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-13",
+      "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3383732,
+      "date": "2026-03-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB7757/id/3383732",
+      "stateUrl": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757ih.pdf"
+    },
+    {
+      "docId": 3451787,
+      "date": "2026-06-30",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/US/text/HB7757/id/3451787",
+      "stateUrl": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757eh.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brett Guthrie",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Frank Pallone",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-06-29",
+      "desc": "On Motion to Suspend the Rules and Pass, as Amended RC# 228",
+      "yea": 267,
+      "nay": 117,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/US/rollcall/HB7757/id/1712502"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

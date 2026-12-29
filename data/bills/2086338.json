@@ -1,0 +1,672 @@
+{
+  "id": 2086338,
+  "hash": "4760913bcbd6c4a571bfd43a48501d1e",
+  "state": "VA",
+  "number": "SB620",
+  "title": "Va. ABC Authority; permitting of retail tobacco product retailers, etc.",
+  "description": "Virginia Alcoholic Beverage Control Authority; permitting of retail tobacco product retailers; purchase, possession, and sale of retail tobacco products; penalties; report. Transitions and provides a more comprehensive structure for the current licensing and enforcement responsibilities related to liquid nicotine and retail tobacco products from the Department of Taxation to a permitting system administered by the Virginia Alcoholic Beverage Control Authority. The bill requires the Board of Directors of the Virginia Alcoholic Beverage and Control Authority to conduct an unannounced buyer operation at least once every 24 months to verify that a permittee, defined in the bill, is not selling retail tobacco products to persons under 21 years of age. Portions of the bill have a delayed effective date of October 1, 2026. This bill is identical to HB 308.",
+  "url": "https://legiscan.com/VA/bill/SB620/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-22",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26103534D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on Rehabilitation and Social Services",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB620)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Reported from Rehabilitation and Social Services with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Committee substitute printed 26107367D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Reported from Finance and Appropriations with substitute (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Committee substitute printed 26107711D-S2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Passed by for the day Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Rehabilitation and Social Services Substitute rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Finance and Appropriations Substitute agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by Senate - committee substitute Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Constitutional reading dispensed Block Vote (on 3rd reading) (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read third time and passed Senate Block Vote (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB620)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Referred to Committee on General Laws",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Reported from General Laws with substitute and referred to Appropriations (20-Y 1-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "House committee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Assigned HAPP sub: Transportation & Public Safety",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Committee substitute printed 26108777D-H1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Reported from Appropriations (21-Y 1-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Read third time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "committee substitute agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Engrossed by House - committee substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Passed House with substitute (95-Y 3-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "House substitute rejected by Senate (0-Y 40-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "House insisted on substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "House requested conference committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate acceded to request Block Vote (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Conferees appointed by Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate Conferees: VanValkenburg, Salim, Reeves",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Conferees appointed by House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "House Conferees: Hope, Carroll, Fowler",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Conference Report released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Conference report agreed to by Senate (37-Y 2-N 0-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Conference report agreed to by House (93-Y 3-N 0-A)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Bill text as passed Senate and House (SB620ER)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Enrolled Bill communicated to Governor on March 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB620)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-12",
+      "action": "Governor's recommendation received by Senate",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Senate concurred in Governor's recommendation (37-Y 2-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "House concurred in Governor's recommendation (94-Y 4-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Governor's recommendation adopted",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Reenrolled bill text (SB620ER2)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Approved by Governor-Chapter 1021 (Effective - see bill)",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Acts of Assembly Chapter text (CHAP1021)",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3323723,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB620/id/3323723",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620"
+    },
+    {
+      "docId": 3347435,
+      "date": "2026-02-03",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3347435",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620SC1"
+    },
+    {
+      "docId": 3351486,
+      "date": "2026-02-06",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3351486",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620SC2"
+    },
+    {
+      "docId": 3351487,
+      "date": "2026-02-06",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3351487",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620S1"
+    },
+    {
+      "docId": 3358343,
+      "date": "2026-02-11",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3358343",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620S2"
+    },
+    {
+      "docId": 3378409,
+      "date": "2026-02-26",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3378409",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620HC1"
+    },
+    {
+      "docId": 3380571,
+      "date": "2026-02-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3380571",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620H1"
+    },
+    {
+      "docId": 3394705,
+      "date": "2026-03-13",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3394705",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620S3"
+    },
+    {
+      "docId": 3407848,
+      "date": "2026-03-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/SB620/id/3407848",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620ER"
+    },
+    {
+      "docId": 3417666,
+      "date": "2026-04-14",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB620/id/3417666",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620S4"
+    },
+    {
+      "docId": 3424667,
+      "date": "2026-04-22",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/SB620/id/3424667",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/SB620ER2"
+    },
+    {
+      "docId": 3427381,
+      "date": "2026-04-22",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VA/text/SB620/id/3427381",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB620/text/CHAP1021"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-30",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Rehabilitation and Social Services Hearing"
+    },
+    {
+      "date": "2026-02-06",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Rehabilitation and Social Services Hearing"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Finance and Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws Hearing"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Appropriations Committee Room - 1200",
+      "description": "House Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Adam Ebbin",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Schuyler VanValkenburg",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Patrick Hope",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-02-06",
+      "desc": "Reported from Rehabilitation and Social Services with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1625460"
+    },
+    {
+      "date": "2026-02-11",
+      "desc": "Reported from Finance and Appropriations with substitute (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1629820"
+    },
+    {
+      "date": "2026-02-12",
+      "desc": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1632189"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Constitutional reading dispensed Block Vote (on 3rd reading) (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1634807"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Read third time and passed Senate Block Vote (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1634808"
+    },
+    {
+      "date": "2026-02-26",
+      "desc": "Reported from General Laws with substitute and referred to Appropriations (20-Y 1-N)",
+      "yea": 20,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1646908"
+    },
+    {
+      "date": "2026-03-02",
+      "desc": "Reported from Appropriations (21-Y 1-N)",
+      "yea": 21,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1648706"
+    },
+    {
+      "date": "2026-03-05",
+      "desc": "Passed House with substitute (95-Y 3-N 0-A)",
+      "yea": 95,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1654557"
+    },
+    {
+      "date": "2026-03-09",
+      "desc": "House substitute rejected by Senate (0-Y 40-N 0-A)",
+      "yea": 0,
+      "nay": 40,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1657770"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "Senate acceded to request Block Vote (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1660145"
+    },
+    {
+      "date": "2026-03-13",
+      "desc": "Conference report agreed to by Senate (37-Y 2-N 0-A)",
+      "yea": 37,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1662699"
+    },
+    {
+      "date": "2026-03-14",
+      "desc": "Conference report agreed to by House (93-Y 3-N 0-A)",
+      "yea": 93,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1663134"
+    },
+    {
+      "date": "2026-04-22",
+      "desc": "House concurred in Governor's recommendation (94-Y 4-N 0-A)",
+      "yea": 94,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1687794"
+    },
+    {
+      "date": "2026-04-22",
+      "desc": "Senate concurred in Governor's recommendation (37-Y 2-N 0-A)",
+      "yea": 37,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB620/id/1688633"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 76,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

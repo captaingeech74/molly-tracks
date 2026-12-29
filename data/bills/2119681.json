@@ -1,0 +1,72 @@
+{
+  "id": 2119681,
+  "hash": "904bcd6903dba94cb48496460960a818",
+  "state": "CA",
+  "number": "AB2154",
+  "title": "Mortgage applicants.",
+  "description": "An act to add Title 1.81.8 (commencing with Section 1798.400) to Part 4 of Division 3 of the Civil Code, relating to personal information.",
+  "url": "https://legiscan.com/CA/bill/AB2154/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2154",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-18",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Privacy and Consumer Protection",
+  "history": [
+    {
+      "date": "2026-02-18",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "From printer. May be heard in committee March 21.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3367356,
+      "date": "2026-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2154/id/3367356",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2154#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Robert Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

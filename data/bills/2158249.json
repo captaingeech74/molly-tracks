@@ -1,0 +1,97 @@
+{
+  "id": 2158249,
+  "hash": "67d74ba93d7d51cdb6a2a1aba5e9c33d",
+  "state": "OH",
+  "number": "HB1010",
+  "title": "Enact the Ohio Freedom from Mass Surveillance Act",
+  "description": "To enact sections 5507.01, 5507.02, 5507.03, 5507.031, 5507.04, 5507.05, 5507.06, 5507.07, and 5507.99 of the Revised Code to regulate the use of automated license plate recognition systems and mass surveillance technology and to name this act the Ohio Freedom from Mass Surveillance Act.",
+  "url": "https://legiscan.com/OH/bill/HB1010/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb1010",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "General Government",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-10",
+      "action": "Referred to committee: General Government",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3467174,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB1010/id/3467174",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1010/00_IN/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Levi Dean",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ron Ferguson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Gross",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Diane Mullins",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tristan Rader",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michelle Teska",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

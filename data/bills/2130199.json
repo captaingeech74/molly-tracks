@@ -1,0 +1,108 @@
+{
+  "id": 2130199,
+  "hash": "c33b1b12c5275bbdd41c41de5fd519b9",
+  "state": "US",
+  "number": "HB7816",
+  "title": "Protect Liberty and End Warrantless Surveillance Act of 2026 Fourth Amendment Is Not For Sale Act",
+  "description": "To amend the Foreign Intelligence Surveillance Act of 1978 to implement reforms, to amend title 18, United States Code, to prevent law enforcement and intelligence agencies from obtaining certain commercially available information, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB7816/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7816/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-03-05",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3408554,
+      "date": "2026-03-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB7816/id/3408554",
+      "stateUrl": "https://www.congress.gov/119/bills/hr7816/BILLS-119hr7816ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Andy Biggs",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Elijah Crane",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Clyde",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Clay Higgins",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Keith Self",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mark Harris",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Paul Gosar",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Scott Perry",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

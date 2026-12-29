@@ -1,0 +1,74 @@
+{
+  "id": 2104150,
+  "hash": "51146a53583852416d067ae05a4555c4",
+  "state": "IL",
+  "number": "SB3218",
+  "title": "FOIA-LAW ENFORCEMENT RECORDS",
+  "description": "Amends the Freedom of Information Act. Specifies that the Act is not intended to circumvent the process used by the courts to address whether arrest and booking records, mug shots, body-worn camera footage, in-car camera footage, 9-1-1 audio files, crime scene photographs, or other similar law enforcement records are to be made publicly available, except when those records may be relevant to a current or potential case or claim by the requester. Increases the cap on the fee that may be imposed for black and white copies from 15 cents per page to 25 cents per page. Makes changes to the fees public bodies may charge for time spent by personnel in searching for and retrieving a requested record or examining the record for necessary redactions. Exempts from disclosure under the Act specified law enforcement records, except when those records may be relevant to a current or potential case or claim by the requester.",
+  "url": "https://legiscan.com/IL/bill/SB3218/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3218&GAID=18&DocTypeID=SB&LegId=165920&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with Secretary by Sen. Donald P. DeWitte",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354280,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3218/id/3354280",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207266&DocName=10400SB3218&DocNum=3218&DocTypeID=SB&LegID=165920&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Donald DeWitte",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

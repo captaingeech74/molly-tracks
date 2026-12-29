@@ -1,0 +1,437 @@
+{
+  "id": 2093392,
+  "hash": "cfbd4daeebc10bd02c75e6a48c8abf5c",
+  "state": "UT",
+  "number": "SB0195",
+  "title": "Workforce Development",
+  "description": "Workforce Development",
+  "url": "https://legiscan.com/UT/bill/SB0195/2026",
+  "stateUrl": "https://le.utah.gov/~2026/bills/static/SB0195.html",
+  "session": {
+    "id": 2214,
+    "name": "2026 General Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-24",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-26",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0195 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0195 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senate/ received bill from Legislative Research in Waiting for Introduction in the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senate/ 1st reading (Introduced) in Senate Rules Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ fiscal note sent to sponsor for SB0195 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Senate/ to standing committee in Senate Economic Development and Workforce Services Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Senate Comm - Favorable Recommendation in Senate Economic Development and Workforce Services Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0195S01 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0195S01 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "LFA/ fiscal note publicly available for SB0195 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ received fiscal note from Fiscal Analyst in Senate Economic Development and Workforce Services Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ committee report favorable in Senate Economic Development and Workforce Services Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ placed on 2nd Reading Calendar in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "LFA/ fiscal note sent to sponsor for SB0195S01 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "LFA/ fiscal note publicly available for SB0195S01 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Senate/ 2nd reading in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Senate/ substituted in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Senate/ floor amendment in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Senate/ passed 2nd reading in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0195S02 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0195S02 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ 3rd reading in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ substituted in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ passed 3rd reading in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate/ to House in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "LFA/ fiscal note sent to sponsor for SB0195S02 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "House/ received from Senate in Clerk of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "House/ 1st reading (Introduced) in House Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "LFA/ fiscal note publicly available for SB0195S02 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "House/ to standing committee in House Economic Development and Workforce Services Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "House Comm - Favorable Recommendation in House Economic Development and Workforce Services Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "House/ committee report favorable in House Economic Development and Workforce Services Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "House/ 2nd reading in House 3rd Reading Calendar for Senate bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "House/ 3rd reading in House 3rd Reading Calendar for Senate bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "House/ passed 3rd reading in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "House/ signed by Speaker/ returned to Senate in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "House/ to Senate in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Senate/ received from House in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Senate/ signed by President/ sent for enrolling in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Bill Received from Senate for Enrolling in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Draft of Enrolled Bill Prepared in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Enrolled Bill Returned to House or Senate in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate/ enrolled bill to Printing in Senate Secretary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Senate/ received enrolled bill from Printing in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Senate/ to Governor in Executive Branch - Governor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Governor Signed in Lieutenant Governor's office for filing",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3332143,
+      "date": "2026-01-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/SB0195/id/3332143",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0195.pdf"
+    },
+    {
+      "docId": 3336242,
+      "date": "2026-01-28",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0195/id/3336242",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0195S01.pdf"
+    },
+    {
+      "docId": 3362562,
+      "date": "2026-02-13",
+      "type": "Amended",
+      "url": "https://legiscan.com/UT/text/SB0195/id/3362562",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/amended/AV_SB0195S01_2026-02-13_11-47-04.pdf"
+    },
+    {
+      "docId": 3364058,
+      "date": "2026-02-16",
+      "type": "Substitute",
+      "url": "https://legiscan.com/UT/text/SB0195/id/3364058",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/SB0195S02.pdf"
+    },
+    {
+      "docId": 3386313,
+      "date": "2026-03-05",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/UT/text/SB0195/id/3386313",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/enrolled/SB0195.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Economic Development and Workforce Services Hearing"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Economic Development and Workforce Services Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ann Millner",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Karen Peterson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Senate Comm - Favorable Recommendation",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0195/id/1618636"
+    },
+    {
+      "date": "2026-02-13",
+      "desc": "Senate/ passed 2nd reading",
+      "yea": 21,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0195/id/1633531"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Senate/ passed 3rd reading",
+      "yea": 25,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/SB0195/id/1635142"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "House Comm - Favorable Recommendation",
+      "yea": 6,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/UT/rollcall/SB0195/id/1643215"
+    },
+    {
+      "date": "2026-02-26",
+      "desc": "House/ passed 3rd reading",
+      "yea": 55,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/UT/rollcall/SB0195/id/1646586"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 81,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,159 @@
+{
+  "id": 2033072,
+  "hash": "b5101e6e635294c2ad359abf639674f6",
+  "state": "DE",
+  "number": "SCR87",
+  "title": "Directing The Delaware Department Of Transportation, The Division Of Motor Vehicles, The Delaware Department Of Justice, The Delaware State Police, And Other Law Enforcement Agencies In Delaware To Collaborate With Neighborng State And Regional Partners To Address The Growing Issue Of Counterfeit License Plates And Develop A Strategy To Protect Delaware Drivers From Fraudulent Use Of Their Vehicle Registrations.",
+  "description": "Directing The Delaware Department Of Transportation, The Division Of Motor Vehicles, The Delaware Department Of Justice, The Delaware State Police, And Other Law Enforcement Agencies In Delaware To Collaborate With Neighborng State And Regional Partners To Address The Growing Issue Of Counterfeit License Plates And Develop A Strategy To Protect Delaware Drivers From Fraudulent Use Of Their Vehicle Registrations.",
+  "url": "https://legiscan.com/DE/bill/SCR87/2025",
+  "stateUrl": "https://legis.delaware.gov/BillDetail?LegislationId=142339",
+  "session": {
+    "id": 2163,
+    "name": "153rd General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 3,
+  "statusDate": "2025-06-25",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-05-21",
+      "action": "Introduced in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Passed By Senate. Votes: 20 YES 1 ABSENT",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Assigned to Transportation Committee in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Reported Out of Committee (Transportation) in House with 1 Favorable, 5 On Its Merits",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Passed By House. Votes: 39 YES 1 ABSENT 1 VACANT",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3242089,
+      "date": "",
+      "type": "Draft",
+      "url": "https://legiscan.com/DE/text/SCR87/id/3242089",
+      "stateUrl": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=142339&legislationTypeId=3&docTypeId=2&legislationName=SCR87"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-06-18",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "House Majority Caucus Room",
+      "description": "Transportation"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David Sokola",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Edward Osienski",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Hansen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Gerald Hocker",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Russ Huxtable",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Brian Pettyjohn",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Bryan Townsend",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jack Walsh",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeff Hilovsky",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [
+    {
+      "date": "2025-05-21",
+      "desc": "Senate Third Reading",
+      "yea": 20,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/DE/rollcall/SCR87/id/1575250"
+    },
+    {
+      "date": "2025-06-25",
+      "desc": "House Third Reading",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/DE/rollcall/SCR87/id/1595261"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

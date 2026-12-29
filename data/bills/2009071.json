@@ -1,0 +1,485 @@
+{
+  "id": 2009071,
+  "hash": "fae37aa2cee8cddac0fa945377f763b3",
+  "state": "MN",
+  "number": "HF2432",
+  "title": "Judiciary, public safety, and corrections policy and finance bill.",
+  "description": "Judiciary, public safety, and corrections policy and finance bill.",
+  "url": "https://legiscan.com/MN/bill/HF2432/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-17",
+      "action": "Introduction and first reading, referred to Public Safety Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Committee report, to adopt as amended and re-refer to Ways and Means",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Committee report, to adopt as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Second reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-24",
+      "action": "House rule 1.21, placed on Calendar for the Day Friday, April 25, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Point of order raised, ruled not well taken",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Point of order raised, ruled not well taken",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Third reading as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Bill was passed as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Received from House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Referred to Rules and Administration for comparison with SF1417, now on General Orders",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Comm report: Rule 45-amend, subst. General Orders SF1417",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Second reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Special Order: Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Third reading Passed as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Returned from Senate with amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "House refuses to concur, conference committee of 4 requested",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "House conferees Novotny, Moller, Scott, Liebling",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Senate accedes, conference committee of 5 be appointed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Senate conferees Latz; Oumou Verbeten; Seeberger; Westlin; Clark",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "House not concur, conference committee requested",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "House conferees Novotny; Moller; Scott; Liebling",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Senate accedes, CC of 5 be appointed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Senate conferees Latz; Oumou Verbeten; Seeberger; Westlin; Clark",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-18",
+      "action": "Conference committee report, delete everything",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-18",
+      "action": "House adopted conference committee report",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-18",
+      "action": "Third reading as amended by Conference",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-18",
+      "action": "Bill was repassed as amended by Conference",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-18",
+      "action": "House adopted HCC report and repassed bill",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-18",
+      "action": "Conference committee report, delete everything",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-18",
+      "action": "Senate adopted CC report and repassed bill",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-18",
+      "action": "Third Reading Repassed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Senate adopted conference committee report, bill repassed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "Presented to Governor",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Governor approval",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Secretary of State, Filed",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Governor's action Approval",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Secretary of State Chapter 35",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3177662,
+      "date": "2025-03-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF2432/id/3177662",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/versions/0/pdf/"
+    },
+    {
+      "docId": 3209543,
+      "date": "2025-04-10",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2432/id/3209543",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/versions/1/pdf/"
+    },
+    {
+      "docId": 3219169,
+      "date": "2025-04-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2432/id/3219169",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/versions/2/pdf/"
+    },
+    {
+      "docId": 3222869,
+      "date": "2025-04-28",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2432/id/3222869",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/versions/3/pdf/"
+    },
+    {
+      "docId": 3240153,
+      "date": "2025-05-19",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2432/id/3240153",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/versions/4/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-28",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-07",
+      "time": "15:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-08",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-10",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-12",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-13",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-16",
+      "time": "20:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Paul Novotny",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kelly Moller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ronald Latz",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2025-04-25",
+      "desc": "House: Shall the decision of Speaker pro tempore Olson stand as the judgment of the House?",
+      "yea": 67,
+      "nay": 67,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1558746"
+    },
+    {
+      "date": "2025-04-25",
+      "desc": "House: Shall the decision of Speaker pro tempore Olson stand as the judgment of the House?",
+      "yea": 67,
+      "nay": 67,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1558747"
+    },
+    {
+      "date": "2025-04-25",
+      "desc": "House: Rymer - Amendment - H2432A15",
+      "yea": 67,
+      "nay": 67,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1558748"
+    },
+    {
+      "date": "2025-04-25",
+      "desc": "House: Passage, as amended",
+      "yea": 128,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1558749"
+    },
+    {
+      "date": "2025-04-30",
+      "desc": "Senate: Third reading Passed as amended",
+      "yea": 34,
+      "nay": 32,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1563389"
+    },
+    {
+      "date": "2025-05-18",
+      "desc": "Senate: Senate adopted CC report and repassed bill",
+      "yea": 34,
+      "nay": 33,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1573013"
+    },
+    {
+      "date": "2025-05-18",
+      "desc": "Senate: Third Reading Repassed",
+      "yea": 34,
+      "nay": 33,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1573014"
+    },
+    {
+      "date": "2025-05-18",
+      "desc": "House: H.F. NO. 2432",
+      "yea": 131,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MN/rollcall/HF2432/id/1573015"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

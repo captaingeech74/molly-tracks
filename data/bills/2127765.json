@@ -1,0 +1,476 @@
+{
+  "id": 2127765,
+  "hash": "211464be3f66f493e377b01879ba3d24",
+  "state": "CT",
+  "number": "SB00397",
+  "title": "An Act Concerning Democracy And Government Accountability And The Use And Retention Of Data Derived From Automated License Plate Reader Systems.",
+  "description": "To enact statutory provisions providing for the accountable administration and enforcement of law in the state.",
+  "url": "https://legiscan.com/CT/bill/SB00397/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00397&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-03",
+      "action": "Referred to Joint Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Public Hearing 03/09",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Joint Favorable Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Referred to Office of Legislative Research and Office of Fiscal Analysis 04/07/26 5:00 PM",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Favorable Report, Tabled for the Calendar, Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Senate Calendar Number 245",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "File Number 399",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Adopted Senate Amendment Schedule A 4084",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Adopted Senate Amendment Schedule B 4114",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Rejected Senate Amendment Schedule C 4100",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Passed as Amended by Senate Amendment Schedule A,B",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Favorable Report, Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "House Calendar Number 455",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule A 4710",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule B 4698",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule C 4745",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule D 4704",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule E 4990",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule F 4697",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule G 4696",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule H 5004",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule I 5371",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Rejected House Amendment Schedule J 4748",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Bill Passed Temporarily",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "House Adopted Senate Amendment Schedule A,B",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "House Passed as Amended by Senate Amendment Schedule A,B",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "In Concurrence",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-01",
+      "action": "Rules Suspended, Transmitted to the Governor",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Signed by Governor in Original",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Public Act 26-14",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Transmitted to the Secretary of State",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3381597,
+      "date": "2026-03-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/SB00397/id/3381597",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00397-R00-SB.PDF"
+    },
+    {
+      "docId": 3410845,
+      "date": "2026-04-02",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/SB00397/id/3410845",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00397-R01-SB.PDF"
+    },
+    {
+      "docId": 3431704,
+      "date": "2026-05-05",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CT/text/SB00397/id/3431704",
+      "stateUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00014-R00SB-00397-PA.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-09",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Judiciary Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Judiciary Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    },
+    {
+      "name": "Matthew Lesser",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Matt Blumenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Saud Anwar",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joshua Elliott",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jason Doucette",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Travis Simms",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nick Gauthier",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kate Farrar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sujata Gadkar-Wilcox",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Julie Kushner",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Patricia Dillon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 45,
+  "votes": [
+    {
+      "date": "2026-03-23",
+      "desc": "JUD Vote Tally Sheet (Joint Favorable Substitute)",
+      "yea": 30,
+      "nay": 11,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1668414"
+    },
+    {
+      "date": "2026-04-14",
+      "desc": "Senate Roll Call Vote 103",
+      "yea": 24,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1682326"
+    },
+    {
+      "date": "2026-04-14",
+      "desc": "Senate Roll Call Vote 102",
+      "yea": 10,
+      "nay": 23,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1682327"
+    },
+    {
+      "date": "2026-04-14",
+      "desc": "Senate Roll Call Vote 101",
+      "yea": 24,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1682328"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 174 HOUSE AMD J",
+      "yea": 57,
+      "nay": 93,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692306"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 173 HOUSE AMD I",
+      "yea": 64,
+      "nay": 86,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692307"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 172 HOUSE AMD H",
+      "yea": 58,
+      "nay": 92,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692308"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 171 HOUSE AMD G",
+      "yea": 61,
+      "nay": 89,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692309"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 170 HOUSE AMD F",
+      "yea": 59,
+      "nay": 91,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692310"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 169 HOUSE AMD E",
+      "yea": 62,
+      "nay": 88,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692311"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 168 HOUSE AMD D",
+      "yea": 62,
+      "nay": 87,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692312"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 167 HOUSE AMD C",
+      "yea": 60,
+      "nay": 88,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692313"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 166 HOUSE AMD B",
+      "yea": 49,
+      "nay": 100,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692314"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House Roll Call Vote 165 HOUSE AMD A",
+      "yea": 48,
+      "nay": 102,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692315"
+    },
+    {
+      "date": "2026-05-01",
+      "desc": "House Roll Call Vote 175 AS AMENDED",
+      "yea": 91,
+      "nay": 53,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00397/id/1692537"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

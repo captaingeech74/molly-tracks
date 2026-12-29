@@ -1,0 +1,391 @@
+{
+  "id": 2095460,
+  "hash": "487e05fd2644679841b475d85ea09912",
+  "state": "CO",
+  "number": "SB051",
+  "title": "Age Attestation on Computing Devices",
+  "description": "Concerning age attestation for users of computing devices.",
+  "url": "https://legiscan.com/CO/bill/SB051/2026",
+  "stateUrl": "https://leg.colorado.gov/bills/SB26-051",
+  "session": {
+    "id": 2243,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-06-03",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-27",
+      "action": "Introduced In Senate - Assigned to Business, Labor, & Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate Committee on Business, Labor, & Technology Refer Amended - Consent Calendar to Senate Committee of the Whole",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Senate Second Reading Laid Over to 03/02/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Senate Second Reading Passed with Amendments - Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Senate Third Reading Passed - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Introduced In House - Assigned to Business Affairs & Labor",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "House Committee on Business Affairs & Labor Refer Amended to House Committee of the Whole",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-28",
+      "action": "House Second Reading Laid Over Daily - No Amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "House Second Reading Special Order - Passed with Amendments - Committee, Floor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "House Third Reading Passed - No Amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "Senate Considered House Amendments - Result was to Concur - Repass",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Signed by the President of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Signed by the Speaker of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Sent to the Governor",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Governor Signed",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3334403,
+      "date": "1969-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CO/text/SB051/id/3334403",
+      "stateUrl": "https://leg.colorado.gov/bill_files/110990/download"
+    },
+    {
+      "docId": 3381092,
+      "date": "1969-12-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/CO/text/SB051/id/3381092",
+      "stateUrl": "https://leg.colorado.gov/bill_files/112740/download"
+    },
+    {
+      "docId": 3382668,
+      "date": "1969-12-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/CO/text/SB051/id/3382668",
+      "stateUrl": "https://leg.colorado.gov/bill_files/112795/download"
+    },
+    {
+      "docId": 3428386,
+      "date": "1969-12-31",
+      "type": "Amended",
+      "url": "https://legiscan.com/CO/text/SB051/id/3428386",
+      "stateUrl": "https://leg.colorado.gov/bill_files/115451/download"
+    },
+    {
+      "docId": 3429443,
+      "date": "1969-12-31",
+      "type": "Amended",
+      "url": "https://legiscan.com/CO/text/SB051/id/3429443",
+      "stateUrl": "https://leg.colorado.gov/bill_files/115527/download"
+    },
+    {
+      "docId": 3433041,
+      "date": "1969-12-31",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CO/text/SB051/id/3433041",
+      "stateUrl": "https://leg.colorado.gov/bill_files/115998/download"
+    },
+    {
+      "docId": 3445700,
+      "date": "1969-12-31",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CO/text/SB051/id/3445700",
+      "stateUrl": "https://leg.colorado.gov/bill_files/117091/download"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-24",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "SCR 352",
+      "description": "Senate Business, Labor, &amp; Technology Committee Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Third Reading Calendar"
+    },
+    {
+      "date": "2026-04-02",
+      "time": "07:45",
+      "type": "Hearing",
+      "location": "SCR 352",
+      "description": "Senate Joint Technology Committee Hearing"
+    },
+    {
+      "date": "2026-04-02",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 0112",
+      "description": "House Business Affairs &amp; Labor Hearing"
+    },
+    {
+      "date": "2026-04-28",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-30",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Third Reading Calendar"
+    },
+    {
+      "date": "2026-05-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Matt Ball",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Larry Liston",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Amy Paschal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Naquetta Ricks",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nick Hinrichsen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mandy Lindsay",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tammy Story",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2026-02-24",
+      "desc": "Senate Business, Labor, &amp; Technology: Refer Senate Bill 26-051, as amended, to the Committee of the Whole and with a recommendation that it be placed on the consent calendar.",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1643253"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Senate Business, Labor, &amp; Technology: Adopt amendment L.001",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1649471"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "Senate: Third Reading Bill",
+      "yea": 28,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1650632"
+    },
+    {
+      "date": "2026-04-23",
+      "desc": "House Business Affairs &amp; Labor: Refer Senate Bill 26-051, as amended, to the Committee of the Whole.",
+      "yea": 7,
+      "nay": 6,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1689064"
+    },
+    {
+      "date": "2026-04-30",
+      "desc": "House: Third Reading Bill",
+      "yea": 40,
+      "nay": 23,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1692127"
+    },
+    {
+      "date": "2026-05-01",
+      "desc": "Senate: House Amendments Concur",
+      "yea": 33,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1692423"
+    },
+    {
+      "date": "2026-05-01",
+      "desc": "Senate: House Amendments Repass",
+      "yea": 26,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1692424"
+    },
+    {
+      "date": "2026-04-23",
+      "desc": "House Business Affairs &amp; Labor: Adopt amendment L.004 as amended.",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1692540"
+    },
+    {
+      "date": "2026-04-23",
+      "desc": "House Business Affairs &amp; Labor: Adopt amendment L.005",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1692541"
+    },
+    {
+      "date": "2026-04-23",
+      "desc": "House Business Affairs &amp; Labor: Adopt amendment L.006",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB051/id/1692542"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

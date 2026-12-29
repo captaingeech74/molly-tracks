@@ -1,0 +1,60 @@
+{
+  "id": 2162424,
+  "hash": "51b4ae01572f7542f16484652af8050f",
+  "state": "TX",
+  "number": "HB763",
+  "title": "Relating to the use of automatic license plate reader systems.",
+  "description": "Relating to the use of automatic license plate reader systems.",
+  "url": "https://legiscan.com/TX/bill/HB763/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB763",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3464996,
+      "date": "2026-11-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/HB763/id/3464996",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00763I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Gonzalez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

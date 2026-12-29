@@ -1,0 +1,328 @@
+{
+  "id": 2056862,
+  "hash": "a16a10f9b9ae6e76eb387560d7c02fd2",
+  "state": "UT",
+  "number": "HB0019",
+  "title": "Drinking Water Utilities Amendments",
+  "description": "Drinking Water Utilities Amendments",
+  "url": "https://legiscan.com/UT/bill/HB0019/2026",
+  "stateUrl": "https://le.utah.gov/~2026/bills/static/HB0019.html",
+  "session": {
+    "id": 2214,
+    "name": "2026 General Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-09-18",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0019 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0019 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "LFA/ fiscal note sent to sponsor for HB0019 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-12-04",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-12-04",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-08",
+      "action": "LFA/ fiscal note sent to sponsor for HB0019 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "LFA/ fiscal note publicly available for HB0019 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "House/ received bill from Legislative Research in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "House/ received fiscal note from Fiscal Analyst in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "House/ 1st reading (Introduced) in House Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "House/ Rules to 3rd Reading Calendar in House 3rd Reading Calendar for House bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "House/ 2nd reading in House 3rd Reading Calendar for House bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "House/ 3rd reading in House 3rd Reading Calendar for House bills",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "House/ passed 3rd reading in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "House/ to Senate in Senate Secretary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Senate/ received from House in Waiting for Introduction in the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "Senate/ 1st reading (Introduced) in Senate Rules Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Senate/ to standing committee in Senate Natural Resources, Agriculture, and Environment Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Senate Comm - Favorable Recommendation in Senate Natural Resources, Agriculture, and Environment Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ committee report favorable in Senate Natural Resources, Agriculture, and Environment Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Senate/ placed on 2nd Reading Calendar in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Senate/ 2nd reading in Senate 2nd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Senate/ passed 2nd reading in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Senate/ 3rd reading in Senate 3rd Reading Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Senate/ passed 3rd reading in Senate President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Senate/ signed by President/ returned to House in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Senate/ to House in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "House/ received from Senate in House Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "House/ signed by Speaker/ sent for enrolling in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Bill Received from House for Enrolling in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Draft of Enrolled Bill Prepared in Legislative Research and General Counsel / Enrolling",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Enrolled Bill Returned to House or Senate in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "House/ enrolled bill to Printing in Clerk of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "House/ received enrolled bill from Printing in Clerk of the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "House/ to Governor in Executive Branch - Governor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Governor Signed in Lieutenant Governor's office for filing",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3288291,
+      "date": "2025-12-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0019/id/3288291",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/introduced/HB0019.pdf"
+    },
+    {
+      "docId": 3370823,
+      "date": "2026-02-20",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/UT/text/HB0019/id/3370823",
+      "stateUrl": "https://le.utah.gov/Session/2026/bills/enrolled/HB0019.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-27",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Natural Resources, Agriculture, and Environment Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Colin Jack",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Heidi Balderree",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-01-20",
+      "desc": "House/ passed 3rd reading",
+      "yea": 75,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/UT/rollcall/HB0019/id/1614821"
+    },
+    {
+      "date": "2026-01-27",
+      "desc": "Senate Comm - Favorable Recommendation",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/HB0019/id/1618031"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Senate/ passed 2nd reading",
+      "yea": 23,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/HB0019/id/1623714"
+    },
+    {
+      "date": "2026-02-05",
+      "desc": "Senate/ passed 3rd reading",
+      "yea": 28,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/UT/rollcall/HB0019/id/1624842"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

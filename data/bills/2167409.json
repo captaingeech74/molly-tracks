@@ -1,0 +1,66 @@
+{
+  "id": 2167409,
+  "hash": "6032d73eea2a105d0c339a36e4cf7d9f",
+  "state": "US",
+  "number": "HB11364",
+  "title": "SCREEN Act Surveillance Camera Risk Evaluation and Examination of Network Vulnerabilities Act",
+  "description": "To direct the Director of National Intelligence to submit to Congress a report assessing the risks to national security posed by foreign persons accessing network-connected surveillance camera systems and automated license plate reader systems.",
+  "url": "https://legiscan.com/US/bill/HB11364/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11364/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Permanent Select Intelligence",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to the House Permanent Select Committee on Intelligence.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3475489,
+      "date": "2026-12-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB11364/id/3475489",
+      "stateUrl": "https://www.congress.gov/119/bills/hr11364/BILLS-119hr11364ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jefferson Shreve",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

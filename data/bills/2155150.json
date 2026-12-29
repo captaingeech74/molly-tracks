@@ -1,0 +1,60 @@
+{
+  "id": 2155150,
+  "hash": "17b83349af1395b6e68fa335a7503596",
+  "state": "NJ",
+  "number": "A5362",
+  "title": "Prohibits sale of minor's personal data; requires controllers and processors to provide mechanism for requesting deletion of certain personal data.",
+  "description": "Prohibits sale of minor's personal data; requires controllers and processors to provide mechanism for requesting deletion of certain personal data.",
+  "url": "https://legiscan.com/NJ/bill/A5362/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5362",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-10",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Science, Innovation and Technology",
+  "history": [
+    {
+      "date": "2026-09-10",
+      "action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458483,
+      "date": "2026-09-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5362/id/3458483",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5362_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

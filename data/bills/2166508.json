@@ -1,0 +1,78 @@
+{
+  "id": 2166508,
+  "hash": "f61cf9a02435ffdd6d6f0e5a3c238180",
+  "state": "UT",
+  "number": "SB0034",
+  "title": "Law Enforcement Technology Amendments",
+  "description": "Law Enforcement Technology Amendments",
+  "url": "https://legiscan.com/UT/bill/SB0034/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/SB0034.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0034 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0034 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469537,
+      "date": "2026-12-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/SB0034/id/3469537",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/SB0034.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Calvin Musselman",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2165405,
+  "hash": "854179d1fdb0e0a1b2dbc5b2798f72fc",
+  "state": "MO",
+  "number": "HB221",
+  "title": "Modifies the offense of misuse of official information",
+  "description": "Modifies the offense of misuse of official information",
+  "url": "https://legiscan.com/MO/bill/HB221/2027",
+  "stateUrl": "https://house.mo.gov/Bill.aspx?bill=HB221&year=2027&code=R",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled (H)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468212,
+      "date": "2026-12-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/HB221/id/3468212",
+      "stateUrl": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0173H.01I.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "John Voss",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

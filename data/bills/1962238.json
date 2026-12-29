@@ -1,0 +1,144 @@
+{
+  "id": 1962238,
+  "hash": "69eeef72b74c95e5165633b4d53c0d4b",
+  "state": "IL",
+  "number": "SB2273",
+  "title": "HEALTH DATA PRIVACY ACT",
+  "description": "Creates the Protect Health Data Privacy Act. Provides that a regulated entity shall disclose and maintain a health data privacy policy that clearly and conspicuously discloses specified information. Sets forth provisions concerning health data privacy policies. Provides that a regulated entity shall not collect, share, or store health data, except in specified circumstances. Provides that it is unlawful for any person to sell or offer to sell health data concerning an individual without first obtaining valid authorization from the individual. Provides that a valid authorization to sell individual health data must contain specified information; a copy of the signed valid authorization must be provided to the individual; and the seller and purchaser of health data must retain a copy of all valid authorizations for sale of health data for 6 years after the date of its signature or the date when it was last in effect, whichever is later. Sets forth provisions concerning the consent required for collection, sharing, and storage of health data. Provides that an individual has the right to withdraw consent from the processing of the individual's health data. Provides that it is unlawful for a regulated entity to engage in discriminatory practices against individuals solely because they have not provided consent to the processing of their health data or have exercised any other rights provided by the provisions or guaranteed by law. Sets forth provisions concerning an individual's right to confirm whether a regulated entity is collecting, selling, sharing, or storing any of the individual's health data; an individual's right to have the individual's health data that is collected by a regulated entity deleted; prohibitions regarding geofencing; and individual health data security. Provides that any person aggrieved by a violation of the provisions shall have a right of action in a State circuit court or as a supplemental claim in federal district court against an offending party. Provides that the Attorney General may enforce a violation of the provisions as an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Defines terms. Makes a conforming change in the Consumer Fraud and Deceptive Business Practices Act.",
+  "url": "https://legiscan.com/IL/bill/SB2273/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2273&GAID=18&DocTypeID=SB&LegId=162055&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 2-10 Committee Deadline Established As April 11, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Re-assigned to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3108482,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2273/id/3108482",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201843&DocName=10400SB2273&DocNum=2273&DocTypeID=SB&LegID=162055&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Celina Villanueva",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

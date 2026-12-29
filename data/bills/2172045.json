@@ -1,0 +1,53 @@
+{
+  "id": 2172045,
+  "hash": "7c069f252b961f86109dfba18228f068",
+  "state": "NH",
+  "number": "SB223",
+  "title": "Limiting the use of facial verification and facial recognition technology by the department of safety relative to photographs and images collected for driver's licenses or nondriver identification cards.",
+  "description": "Limiting the use of facial verification and facial recognition technology by the department of safety relative to photographs and images collected for driver's licenses or nondriver identification cards.",
+  "url": "https://legiscan.com/NH/bill/SB223/2027",
+  "stateUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1300&sy=2027&sortoption=&txtsessionyear=2027&txtbillnumber=SB223",
+  "session": {
+    "id": 2306,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [],
+  "texts": [
+    {
+      "docId": 3476500,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NH/text/SB223/id/3476500",
+      "stateUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2027&id=1319&txtFormat=html"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Suzanne Prentiss",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

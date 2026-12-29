@@ -1,0 +1,91 @@
+{
+  "id": 2159793,
+  "hash": "4b224abd8024e53f934ded733456b810",
+  "state": "US",
+  "number": "HB10691",
+  "title": "Ban Flock Act",
+  "description": "To prohibit the use of automatic license plate readers by the Federal Government without explicit statutory authorization, to withhold grants awarded by certain agencies from State and local governments that use automatic license plate readers, and to prohibit the use of Federal funds to purchase automatic license plate readers.",
+  "url": "https://legiscan.com/US/bill/HB10691/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10691/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-01",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Subcommittee on Oversight, Investigations, and Accountability",
+  "history": [
+    {
+      "date": "2026-10-01",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-01",
+      "action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, Transportation and Infrastructure, Energy and Commerce, Education and Workforce, Ways and Means, Natural Resources, Financial Services, and Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-10-02",
+      "action": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3461339,
+      "date": "2026-10-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10691/id/3461339",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10691/BILLS-119hr10691ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Alexandria Ocasio-Cortez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Chellie Pingree",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ilhan Omar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James McGovern",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

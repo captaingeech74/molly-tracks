@@ -1,0 +1,281 @@
+{
+  "id": 2061517,
+  "hash": "914d4f3be3f7098ce3d920e70b004242",
+  "state": "IN",
+  "number": "HB1150",
+  "title": "Local regulation.",
+  "description": "Local regulation. Provides that a homeowners association's governing documents may not include a covenant, policy, or similar measure that: (1) prohibits or restricts the use of; (2) distinguishes between types of; or (3) results in differing standards for different types of; motor vehicles or outdoor equipment based on the fuel source that powers the motor vehicle or outdoor equipment. Provides that a homeowners association's governing documents may not include a covenant, policy, or similar measure that prohibits the display of an American flag.Prohibits a homeowners association from installing, maintaining, or operating an automated license plate reader (ALPR), and prohibits a homeowners association from permitting the installation, maintenance, or operation of an ALPR on the property of the homeowners association unless the ALPR is installed by a law enforcement agency and only the law enforcement agency has access to the ALPR data.Prohibits a county or municipality from adopting or enforcing a utility usage data ordinance. Prohibits a county, municipality, or township from adopting or enforcing an ordinance, order, regulation, resolution, policy, or similar measure that: (1) prohibits or restricts the use, sale, or lease of; (2) distinguishes between types of; or (3) results in differing regulatory standards for different types of; motor vehicles or machines other than vehicles, including outdoor equipment, based on the fuel source that powers the motor vehicle or machine. Requires political subdivisions located within five miles of the end of a runway of a publicly owned, public use airport to adopt an airspace overlay zoning ordinance.",
+  "url": "https://legiscan.com/IN/bill/HB1150/2026",
+  "stateUrl": "https://iga.in.gov/legislative/2026/bills/house/1150/details",
+  "session": {
+    "id": 2234,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-02-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-05",
+      "action": "Authored by Representative Pressel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-05",
+      "action": "First reading: referred to Committee on Roads and Transportation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Committee report: amend do pass, adopted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Representatives Soliday, Jordan added as coauthors",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Second reading: ordered engrossed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Senate sponsors: Senators Freeman, Baldwin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Third reading: passed; Roll Call 56: yeas 65, nays 23",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-21",
+      "action": "Referred to the Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "First reading: referred to Committee on Homeland Security and Transportation",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Committee report: do pass, adopted",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Second reading: amended, ordered engrossed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Amendment #4 (Freeman) prevailed; voice vote",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Amendment #3 (Hunley) failed; Division of the Senate: yeas 9, nays 40",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Third reading: passed; Roll Call 158: yeas 37, nays 10",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Returned to the House with amendments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Motion to concur filed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "House concurred with Senate amendments; Roll Call 275: yeas 72, nays 19",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Signed by the Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Signed by the President Pro Tempore",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Signed by the President of the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Signed by the Governor",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Public Law 26",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3294176,
+      "date": "2025-12-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IN/text/HB1150/id/3294176",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1150/HB1150.01.INTR.pdf"
+    },
+    {
+      "docId": 3306325,
+      "date": "2026-01-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/IN/text/HB1150/id/3306325",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1150/HB1150.02.COMH.pdf"
+    },
+    {
+      "docId": 3345375,
+      "date": "2026-02-03",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/IN/text/HB1150/id/3345375",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1150/HB1150.03.COMS.pdf"
+    },
+    {
+      "docId": 3353222,
+      "date": "2026-02-09",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IN/text/HB1150/id/3353222",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1150/HB1150.04.ENGS.pdf"
+    },
+    {
+      "docId": 3367746,
+      "date": "2026-02-19",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IN/text/HB1150/id/3367746",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1150/HB1150.05.ENRS.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-12",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 156-A",
+      "description": "House Roads and Transportation Hearing"
+    },
+    {
+      "date": "2026-02-03",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 233",
+      "description": "Senate Homeland Security and Transportation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jim Pressel",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Edmond Soliday",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jack Jordan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Aaron Freeman",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Scott Baldwin",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2026-01-20",
+      "desc": "House - Third reading",
+      "yea": 65,
+      "nay": 23,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IN/rollcall/HB1150/id/1614416"
+    },
+    {
+      "date": "2026-02-12",
+      "desc": "Senate - Third reading",
+      "yea": 37,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IN/rollcall/HB1150/id/1632010"
+    },
+    {
+      "date": "2026-02-18",
+      "desc": "House - House concurred with Senate amendments",
+      "yea": 72,
+      "nay": 19,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IN/rollcall/HB1150/id/1637695"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

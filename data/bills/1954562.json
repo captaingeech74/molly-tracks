@@ -1,0 +1,108 @@
+{
+  "id": 1954562,
+  "hash": "75ca7e6cc02a519bdaa5a39f2099c659",
+  "state": "IL",
+  "number": "HB2576",
+  "title": "FOIA-TRAFFIC CRASH",
+  "description": "Amends the Freedom of Information Act. Provides that, upon written request for a traffic crash report by an attorney who provides an affidavit confirming representation of an individual in the traffic crash, the public body from whom the traffic crash report is requested shall disclose an unredacted copy of the traffic crash report to the requesting attorney.",
+  "url": "https://legiscan.com/IL/bill/HB2576/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2576&GAID=18&DocTypeID=HB&LegId=160474&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-04",
+      "action": "Filed with the Clerk by Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3098872,
+      "date": "2025-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB2576/id/3098872",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200261&DocName=10400HB2576&DocNum=2576&DocTypeID=HB&LegID=160474&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jay Hoffman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

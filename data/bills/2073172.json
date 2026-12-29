@@ -1,0 +1,132 @@
+{
+  "id": 2073172,
+  "hash": "2c6e3024cccddd91e9b65d882fdf417e",
+  "state": "VA",
+  "number": "HB638",
+  "title": "Data brokers; regulation, civil penalties.",
+  "description": "Regulation of data brokers; civil penalties. Prohibits a person from acquiring personally identifiable information, defined in the bill, through fraudulent means or acquiring and using such information for the purpose of (i) stalking or harassing another person; (ii) committing a fraud, including identity theft, financial fraud, or email fraud; or (iii) engaging in unlawful discrimination, including employment discrimination or housing discrimination. The bill requires a data broker, defined in the bill, to develop, implement, and maintain a comprehensive information security program that includes certain features and technical elements. The bill also requires a data broker operating in the Commonwealth, beginning on December 1, 2027, and annually thereafter, to register with the Secretary of the Commonwealth. The bill provides that a violation of its provisions constitutes a prohibited practice under the Virginia Consumer Protection Act. The bill has a delayed effective date of July 1, 2027.",
+  "url": "https://legiscan.com/VA/bill/HB638/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB638",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26105301D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Assigned HST sub: Technology and Innovation",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Subcommittee recommends continuing to (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3308481,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB638/id/3308481",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB638/text/HB638"
+    },
+    {
+      "docId": 3348679,
+      "date": "2026-02-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB638/id/3348679",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB638/text/HB638HC1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "House South Subcommittee Room - 210",
+      "description": "House Communications, Technology and Innovation: Technology and Innovation Hearing"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "House South Subcommittee Room - 210",
+      "description": "House Communications, Technology and Innovation: Technology and Innovation Hearing"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Michelle Maldonado",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Bonita Anthony",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rozia Henson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

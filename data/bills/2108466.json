@@ -1,0 +1,362 @@
+{
+  "id": 2108466,
+  "hash": "294671e22222ea2ddfb97c2e189b792b",
+  "state": "IL",
+  "number": "HB5151",
+  "title": "AUTO LICENSE PLATE RECOGNITION",
+  "description": "Creates the Automated License Plate Recognition System Act. Sets forth provisions regarding authorized uses of an automated license plate recognition system, data retention, prohibited uses of an automated license plate recognition system, restrictions, requirements for use, preservation and disclosure, required data collection, reporting requirements, admissibility, privacy, penalties, and a private right of action. Makes a conforming change in the Freedom of Information Act. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB5151/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5151&GAID=18&DocTypeID=HB&LegId=166766&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with the Clerk by Rep. Kelly M. Cassidy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Chief Sponsor Changed to Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added Chief Co-Sponsor Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Added Chief Co-Sponsor Rep. Curtis J. Tarver, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Added Chief Co-Sponsor Rep. Carol Ammons",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Added Chief Co-Sponsor Rep. Edgar González, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Added Chief Co-Sponsor Rep. Theresa Mah",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Remove Chief Co-Sponsor Rep. Carol Ammons",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Added Co-Sponsor Rep. Carol Ammons",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Added Co-Sponsor Rep. Kelly M. Cassidy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Do Pass / Short Debate Executive Committee; 008-004-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Rita Mayfield",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Anna Moeller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Diane Blair-Sherlock",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Justin Cochran",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Added Co-Sponsor Rep. Abdelnasser Rashid",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Added Co-Sponsor Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Added Co-Sponsor Rep. Anne Stava",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Aarón M. Ortíz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-09-04",
+      "action": "Added Co-Sponsor Rep. Laura Faver Dias",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-04",
+      "action": "Added Co-Sponsor Rep. Margaret Croke",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-02",
+      "action": "Added Co-Sponsor Rep. Maura Hirschauer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-15",
+      "action": "Added Co-Sponsor Rep. Janet Yang Rohr",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354936,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5151/id/3354936",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208112&DocName=10400HB5151&DocNum=5151&DocTypeID=HB&LegID=166766&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Curtis Tarver",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edgar Gonzalez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Theresa Mah",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Canty",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Ammons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kelly Cassidy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Justin Slaughter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rita Mayfield",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anna Moeller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lilian Jimenez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 25,
+  "votes": [
+    {
+      "date": "2026-03-25",
+      "desc": "House Executive Committee",
+      "yea": 8,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5151/id/1719690"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

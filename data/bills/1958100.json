@@ -1,0 +1,99 @@
+{
+  "id": 1958100,
+  "hash": "5ae25ace53da5dddc359623a945e80a9",
+  "state": "IL",
+  "number": "HB2913",
+  "title": "DATA BROKER REGISTER/DELETION",
+  "description": "Creates the Data Broker Registration and Accessible Deletion Mechanism Act. Provides that, annually, on or before January 31, a data broker operating in the State shall register with the Attorney General. Provides that, in registering with the Attorney General, a data broker shall pay a registration fee in an amount determined by the Attorney General and shall also provide specified information. Provides that the Attorney General shall create a page on its website where the registration information shall be made accessible to the public. Provides for civil penalties. Provides that all moneys received by the Attorney General under the provisions shall be deposited into the Data Broker Registry Fund. Provides that, no later than January 1, 2027, the Attorney General shall establish an accessible deletion mechanism that allows a consumer, through a single verifiable consumer request, to request that every data broker that maintains any personal information delete any personal information related to that consumer held by the data broker. Amends the State Finance Act and the Consumer Fraud and Deceptive Business Practices Act to make conforming changes.",
+  "url": "https://legiscan.com/IL/bill/HB2913/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2913&GAID=18&DocTypeID=HB&LegId=161116&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-05",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Cybersecurity, Data Analytics, & IT Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3103293,
+      "date": "2025-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB2913/id/3103293",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200904&DocName=10400HB2913&DocNum=2913&DocTypeID=HB&LegID=161116&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-13",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Cybersecurity, Data Analytics, & IT Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Cybersecurity, Data Analytics, & IT Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

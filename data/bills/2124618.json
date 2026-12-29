@@ -1,0 +1,133 @@
+{
+  "id": 2124618,
+  "hash": "e768d885071bbc3562f0037b7a704932",
+  "state": "MN",
+  "number": "SF3988",
+  "title": "Omnibus Transportation policy and supplemental appropriations",
+  "description": "Omnibus Transportation policy and supplemental appropriations",
+  "url": "https://legiscan.com/MN/bill/SF3988/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3988/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-26",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2026-02-26",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Author added Nelson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Comm report: To pass as amended and re-refer to Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Author stricken Nelson",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3376349,
+      "date": "2026-02-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF3988/id/3376349",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3988/versions/0/pdf/"
+    },
+    {
+      "docId": 3421781,
+      "date": "2026-04-20",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF3988/id/3421781",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3988/versions/1/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-13",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Transportation"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Transportation"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "15:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David Dibble",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ann Johnson Stewart",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 84,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

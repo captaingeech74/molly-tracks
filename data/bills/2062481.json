@@ -1,0 +1,114 @@
+{
+  "id": 2062481,
+  "hash": "de72cf103a842aadc60140221cdf0c1d",
+  "state": "HI",
+  "number": "SB1037",
+  "title": "Relating To Consumer Data Protection.",
+  "description": "Establishes a framework to regulate controllers and processors with access to personal consumer data. Establishes penalties. Establishes the Consumer Privacy Special Fund to be administered by the Department of the Attorney General. Appropriates funds.",
+  "url": "https://legiscan.com/HI/bill/SB1037/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1037&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce and Consumer Protection",
+  "history": [
+    {
+      "date": "2025-01-17",
+      "action": "Introduced.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-21",
+      "action": "Passed First Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-23",
+      "action": "Referred to CPN, WAM/JDC.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Re-Referred to CPN, JDC/WAM.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-12-08",
+      "action": "Carried over to 2026 Regular Session.",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3295696,
+      "date": "2025-01-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SB1037/id/3295696",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB1037_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Chris Lee",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Carol Fukunaga",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Troy Hashimoto",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Glenn Wakai",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

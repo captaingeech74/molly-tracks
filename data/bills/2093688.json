@@ -1,0 +1,138 @@
+{
+  "id": 2093688,
+  "hash": "4ecaa132f45b8cbce67702c89e850408",
+  "state": "HI",
+  "number": "HB2136",
+  "title": "Relating To Consumer Protection.",
+  "description": "Designates pricing practices based on surveillance data as unfair or deceptive acts or practices and unfair methods of competition in the conduct of any trade or commerce.",
+  "url": "https://legiscan.com/HI/bill/HB2136/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2136&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Consumer Protection & Commerce",
+  "history": [
+    {
+      "date": "2026-01-26",
+      "action": "Pending introduction.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Introduced and Pass First Reading.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Referred to CPC, JHA, referral sheet 5",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3332510,
+      "date": "2026-01-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/HB2136/id/3332510",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2136_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Lee",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Terez Amato",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Della au Belatti",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joe Gedeon",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tina Grandinetti",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ikaika Hussey",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Greggor Ilagan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kim Iwamoto",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matthias Kusch",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nicole Lowen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Marten",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lauren Matsumoto",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 21,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

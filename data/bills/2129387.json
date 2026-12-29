@@ -1,0 +1,123 @@
+{
+  "id": 2129387,
+  "hash": "7543a433cee7e970a792bb24204b9f1e",
+  "state": "MN",
+  "number": "SF4176",
+  "title": "Various immigration policy provisions and appropriation",
+  "description": "Various immigration policy provisions and appropriation",
+  "url": "https://legiscan.com/MN/bill/SF4176/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4176/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary and Public Safety",
+  "history": [
+    {
+      "date": "2026-03-05",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Referred to Judiciary and Public Safety",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Author added Pha",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Withdrawn and re-referred to State and Local Government",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Comm report: To pass as amended and re-refer to Judiciary and Public Safety",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3384786,
+      "date": "2026-03-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF4176/id/3384786",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4176/versions/0/pdf/"
+    },
+    {
+      "docId": 3398061,
+      "date": "2026-03-18",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF4176/id/3398061",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4176/versions/1/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-17",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate State and Local Government"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Omar Fateh",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Erin Maye Quade",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Hoffman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Liz Boldon",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Susan Pha",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

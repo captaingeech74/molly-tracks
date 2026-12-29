@@ -1,0 +1,66 @@
+{
+  "id": 1917761,
+  "hash": "62e9ba60c89d33c0dce3a2832de169de",
+  "state": "NY",
+  "number": "A01922",
+  "title": "Requires the commissioner of the office of parks, recreation and historic preservation to promulgate rules and regulations requiring the use of automatic license plate reader systems at all entrances and exits to state parks and to assist municipalities in establishing policies and procedures for similar use of such license plate readers.",
+  "description": "Requires the commissioner of the office of parks, recreation and historic preservation to promulgate rules and regulations requiring the use of automatic license plate reader systems at all entrances and exits to state parks and to assist municipalities in establishing policies and procedures for similar use of such license plate readers.",
+  "url": "https://legiscan.com/NY/bill/A01922/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A1922",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-14",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Tourism, Parks, Arts and Sports",
+  "history": [
+    {
+      "date": "2025-01-14",
+      "action": "referred to tourism, parks, arts and sports development",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to tourism, parks, arts and sports development",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3054818,
+      "date": "2025-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A01922/id/3054818",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A01922&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A01922"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brian Maher",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

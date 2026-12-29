@@ -1,0 +1,60 @@
+{
+  "id": 2076318,
+  "hash": "8aba4660e7600cf04edd838afc205b78",
+  "state": "NJ",
+  "number": "S174",
+  "title": "Prohibits public disclosure of names and addresses in certain unemployment, temporary disability, and family leave claim appeals documents.",
+  "description": "Prohibits public disclosure of names and addresses in certain unemployment, temporary disability, and family leave claim appeals documents.",
+  "url": "https://legiscan.com/NJ/bill/S174/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S174",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "State Government, Wagering, Tourism & Historic Preservation",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3313340,
+      "date": "2025-11-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S174/id/3313340",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S0500/174_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,246 @@
+{
+  "id": 2116920,
+  "hash": "f6631d65ba9954cdc7a81f38a95c21b6",
+  "state": "PA",
+  "number": "SB1182",
+  "title": "Further providing for title of act; in preliminary provisions, further providing for definitions; and, in vehicles, further providing for license to engage in business, for reimbursement for all parts and service required by the manufacturer or distributor and reimbursement audits, for unlawful acts by manufacturers or distributors and for manufacturer or distributor repurchase of inventory and equipment and providing for consumer data protection.",
+  "description": "An Act amending the act of December 22, 1983 (P.L.306, No.84), known as the Board of Vehicles Act, further providing for title of act; in preliminary provisions, further providing for definitions; and, in vehicles, further providing for license to engage in business, for reimbursement for all parts and service required by the manufacturer or distributor and reimbursement audits, for unlawful acts by manufacturers or distributors and for manufacturer or distributor repurchase of inventory and equipment and providing for consumer data protection.",
+  "url": "https://legiscan.com/PA/bill/SB1182/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/sb1182",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-06-30",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "Commerce",
+  "history": [
+    {
+      "date": "2026-02-13",
+      "action": "Referred to Consumer Protection & Professional Licensure",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-10",
+      "action": "Reported as committed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-10",
+      "action": "First consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-22",
+      "action": "Second consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Re-referred to Appropriations",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Re-reported as committed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Amended on third consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Third consideration and final passage (50-0)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "In the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Referred to Commerce",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3362771,
+      "date": "2026-02-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/SB1182/id/3362771",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1182/PN1432"
+    },
+    {
+      "docId": 3451384,
+      "date": "2026-06-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/SB1182/id/3451384",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1182/PN1866"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-06-10",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 461 Main Capitol",
+      "description": "Consumer Protection & Professional Licensure (s) Hearing"
+    },
+    {
+      "date": "2026-06-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Rules Committee Conference Room",
+      "description": "Appropriations (s) Hearing"
+    },
+    {
+      "date": "2026-10-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 523 Irvis Office",
+      "description": "Commerce (h) Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Gene Yaw",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lisa Boscola",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Wayne Langerholc",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Elder Vogel",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Kane",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steven Santarsiero",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Daniel Laughlin",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Dawn Keefer",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nicholas Miller",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nick Pisciottano",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tracy Pennycuick",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Scott Hutchinson",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 32,
+  "votes": [
+    {
+      "date": "2026-06-10",
+      "desc": "Senate Consumer Protection &amp; Professional Licensure: PN1432, Reported as Committed",
+      "yea": 14,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/SB1182/id/1707934"
+    },
+    {
+      "date": "2026-06-29",
+      "desc": "Senate Appropriations: PN1432, Re-Reported as Committed",
+      "yea": 22,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/SB1182/id/1712222"
+    },
+    {
+      "date": "2026-06-29",
+      "desc": "Senate Floor: PN1432 A04039, YAW Amendment No. A-4039",
+      "yea": 50,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/SB1182/id/1712268"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: PN1866, Final Passage",
+      "yea": 50,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/PA/rollcall/SB1182/id/1712616"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

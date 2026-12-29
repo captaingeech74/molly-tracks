@@ -1,0 +1,91 @@
+{
+  "id": 2120850,
+  "hash": "693f9f382360df1ab4fa0fefe417cfe8",
+  "state": "CA",
+  "number": "AB2376",
+  "title": "Vehicles: automated enforcement systems.",
+  "description": "An act to amend Sections 40245, 40246, 40247, and 40248 of, to amend the heading of Article 3.6 (commencing with Section 40245) of Chapter 1 of Division 17 of, and to add Article 5 (commencing with Section 40275) to Chapter 1 of Division 17 of, the Vehicle Code, relating to vehicles.",
+  "url": "https://legiscan.com/CA/bill/AB2376/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2376",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "From printer. May be heard in committee March 22.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Referred to Coms. on TRANS. and P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on TRANS. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Re-referred to Com. on TRANS.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3369274,
+      "date": "2026-02-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2376/id/3369274",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2376#99INT"
+    },
+    {
+      "docId": 3396001,
+      "date": "2026-03-16",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2376/id/3396001",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2376#98AMD"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tom Lackey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

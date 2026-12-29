@@ -1,0 +1,221 @@
+{
+  "id": 2117182,
+  "hash": "8321e03abac491bdf4e3755cb6c1ece2",
+  "state": "CA",
+  "number": "SB1095",
+  "title": "Fusion centers.",
+  "description": "An act to add Section 8586.6 to the Government Code, relating to information sharing.",
+  "url": "https://legiscan.com/CA/bill/SB1095/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1095",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Appropriations",
+  "history": [
+    {
+      "date": "2026-02-13",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "From printer. May be acted upon on or after March 16.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Referred to Com. on L. GOV.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on L. GOV.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Withdrawn from committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Re-referred to Coms. on P., D.T., & C.P. and PUB. S.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Set for hearing April 13.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Set for hearing April 21 in PUB. S. pending receipt.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "From committee: Do pass and re-refer to Com. on PUB. S. (Ayes 7. Noes 1. Page 3843.) (April 13). Re-referred to Com. on PUB. S.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "From committee: Do pass as amended and re-refer to Com. on APPR. (Ayes 5. Noes 1. Page 3983.) (April 21).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Set for hearing May 11.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "May 11 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Set for hearing May 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "May 14 hearing: Held in committee and under submission.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3362920,
+      "date": "2026-02-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB1095/id/3362920",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1095#99INT"
+    },
+    {
+      "docId": 3405120,
+      "date": "2026-03-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1095/id/3405120",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1095#98AMD"
+    },
+    {
+      "docId": 3425385,
+      "date": "2026-04-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1095/id/3425385",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1095#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-13",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Public Safety Hearing"
+    },
+    {
+      "date": "2026-05-11",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Sasha Renee Perez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-13",
+      "desc": "Do pass, but first be re-referred to the Committee on [Public Safety]",
+      "yea": 7,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1095/id/1682744"
+    },
+    {
+      "date": "2026-04-21",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 5,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1095/id/1688266"
+    },
+    {
+      "date": "2026-05-11",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1095/id/1696749"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

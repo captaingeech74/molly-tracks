@@ -1,0 +1,164 @@
+{
+  "id": 2135912,
+  "hash": "15791efe3bf77eaa0fa916de25737041",
+  "state": "GA",
+  "number": "HB1569",
+  "title": "McDonough, City of; Municipal Court; authorize assessment and collection of a technology fee",
+  "description": "A BILL to be entitled an Act to authorize the assessment and collection of a technology fee by the Municipal Court of the City of McDonough; to identify the authorized uses of such technology fee; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/HB1569/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/74186",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-11",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-18",
+      "action": "House Hopper",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "House First Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "House Second Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "House Committee Favorably Reported",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "House Third Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "House Passed/Adopted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Senate Read and Referred",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Senate Committee Favorably Reported",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Senate Passed/Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "House Sent to Governor",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "House Date Signed by Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Act 601",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Effective Date 2026-05-11",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3398752,
+      "date": "2026-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/HB1569/id/3398752",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/246326"
+    },
+    {
+      "docId": 3412997,
+      "date": "2026-04-07",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/GA/text/HB1569/id/3412997",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/248715"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Ann Santos",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Noelle Kahaian",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-03-27",
+      "desc": "Local Calendar : House Vote #772",
+      "yea": 153,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/GA/rollcall/HB1569/id/1672151"
+    },
+    {
+      "date": "2026-04-02",
+      "desc": "Local Consent Calendar: Senate Vote #927",
+      "yea": 49,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/GA/rollcall/HB1569/id/1676424"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,114 @@
+{
+  "id": 2104124,
+  "hash": "6323e075345511cb0a325052faddfc89",
+  "state": "IL",
+  "number": "SB3180",
+  "title": "AI DATA PRIVACY ACT",
+  "description": "Creates the Artificial Intelligence Data Privacy Act. Prohibits a deployer from training an artificial intelligence on a user's data and retaining the training data indefinitely unless specified conditions are satisfied. Sets forth provisions concerning a private right of action. Provides that a violation of the Act constitutes an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Amends the Consumer Fraud and Deceptive Business Practices Act to make a conforming change. Effective January 1, 2027.",
+  "url": "https://legiscan.com/IL/bill/SB3180/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3180&GAID=18&DocTypeID=SB&LegId=165832&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with Secretary by Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354266,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3180/id/3354266",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207178&DocName=10400SB3180&DocNum=3180&DocTypeID=SB&LegID=165832&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

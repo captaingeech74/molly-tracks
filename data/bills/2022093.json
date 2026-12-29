@@ -1,0 +1,221 @@
+{
+  "id": 2022093,
+  "hash": "58370584a84c845dea9fe90958b27805",
+  "state": "WI",
+  "number": "AB171",
+  "title": "Privacy protections for judicial officers.",
+  "description": "An Act to repeal 757.07 (4m) (a); to renumber 757.07 (6); to renumber and amend 59.43 (1r); to amend 757.07 (1) (g) 1., 757.07 (1) (i), 757.07 (1) (k), 757.07 (2) (a), 757.07 (4) (b) 1. a., 757.07 (4) (b) 2., 757.07 (4) (d), 757.07 (4) (e) 1., 757.07 (4m) (b) and 757.07 (5) (b); to create 59.43 (1r) (b) 3., 757.07 (1) (am), 757.07 (1) (em), 757.07 (1) (im), 757.07 (2) (c), 757.07 (4) (e) 2. d., 757.07 (4m) (c) and 757.07 (6) (b) of the statutes; Relating to: privacy protections for judicial officers.",
+  "url": "https://legiscan.com/WI/bill/AB171/2025",
+  "stateUrl": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab171",
+  "session": {
+    "id": 2197,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-23",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-04-09",
+      "action": "Introduced",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Read first time and referred to Committee on Criminal Justice and Public Safety",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Assembly Substitute Amendment 1 offered by Representative Tusler",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Public hearing held",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Assembly Amendment 1 to Assembly Substitute Amendment 1 offered by Representative Tusler",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-20",
+      "action": "LRB correction (Assembly Amendment 1 to Assembly Substitute Amendment 1)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Executive action taken",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Report Assembly Amendment 1 to Assembly Substitute Amendment 1 adoption recommended by Committee on Criminal Justice and Public Safety, Ayes 13, Noes 0",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Report Assembly Substitute Amendment 1 adoption recommended by Committee on Criminal Justice and Public Safety, Ayes 13, Noes 0",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Report passage as amended recommended by Committee on Criminal Justice and Public Safety, Ayes 13, Noes 0",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Referred to committee on Rules",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Senator Ratcliff added as a cosponsor",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-20",
+      "action": "Withdrawn from Committee on Rules and referred to calendar of 6-24-2025",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Representative Ortiz-Velez added as a coauthor",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Laid on the table",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Failed to pass pursuant to Senate Joint Resolution 1",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3206515,
+      "date": "2025-04-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WI/text/AB171/id/3206515",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB171.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-07",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "417 North (GAR Hall)",
+      "description": "Assembly Criminal Justice and Public Safety Public Hearing"
+    },
+    {
+      "date": "2025-05-21",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "417 North (GAR Hall)",
+      "description": "Assembly Criminal Justice and Public Safety Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ron Tusler",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jerry O'Connor",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rick Gundrum",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeffrey Mursau",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Penterman",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rob Kreibich",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "David Murphy",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Christine Sinicki",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Barbara Dittrich",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Van Wanggaard",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

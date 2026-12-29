@@ -1,0 +1,60 @@
+{
+  "id": 2165225,
+  "hash": "918a648232645a380b2752b16aa84609",
+  "state": "MO",
+  "number": "SB496",
+  "title": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
+  "description": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
+  "url": "https://legiscan.com/MO/bill/SB496/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=550",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3473669,
+      "date": "2026-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB496/id/3473669",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB496.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "David Gregory",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

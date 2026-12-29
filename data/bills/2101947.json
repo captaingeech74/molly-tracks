@@ -1,0 +1,421 @@
+{
+  "id": 2101947,
+  "hash": "afb60fcdd0b32179ecb804d92c047ad7",
+  "state": "AL",
+  "number": "HB351",
+  "title": "Data privacy; processing of data regulated, consumer actions related to data authorized",
+  "description": "Data privacy; processing of data regulated, consumer actions related to data authorized",
+  "url": "https://legiscan.com/AL/bill/HB351/2026",
+  "stateUrl": "https://alison.legislature.state.al.us/bill-search",
+  "session": {
+    "id": 2218,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-17",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Read for the first time and referred to the House Committee on Commerce and Small Business",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Pending House Commerce and Small Business",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Commerce and Small Business 1st Substitute XDP66ZZ-1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Reported Out of Committee House of Origin",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Read for the Second Time and placed on the Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Third Reading in House of Origin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Commerce and Small Business 1st Substitute Offered XDP66ZZ-1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Motion to Adopt - Adopted Roll Call 562 XDP66ZZ-1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Shaw 1st Amendment Offered PS2SVEE-1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Motion to Adopt - Adopted Roll Call 563 PS2SVEE-1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Motion to Read a Third Time and Pass as Amended - Adopted Roll Call 564",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Engrossed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Read for the first time and referred to the Senate Committee on County and Municipal Government",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Pending Senate County and Municipal Government",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "County and Municipal Government 1st Amendment CXUYDQW-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "County and Municipal Government 2nd Amendment NRPGF88-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "County and Municipal Government 3rd Amendment U9Y32XX-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Reported Out of Committee Second House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Read for the Second Time and placed on the Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Third Reading in Second House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "County and Municipal Government 1st Amendment Offered CXUYDQW-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "County and Municipal Government 3rd Amendment Offered U9Y32XX-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "County and Municipal Government 2nd Amendment Offered NRPGF88-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Elliott motion to Adopt - Adopted Roll Call 1195 CXUYDQW-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Elliott motion to Table - Adopted Voice Vote NRPGF88-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Elliott motion to Adopt - Adopted Roll Call 1196 U9Y32XX-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Elliott 1st Amendment Offered 6YT2X1Z-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Elliott motion to Adopt - Adopted Roll Call 1197 6YT2X1Z-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Motion to Read a Third Time and Pass as Amended - Adopted Roll Call 1198",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Shaw Motion to Concur In and Adopt Senate Amendment - Adopted Roll Call 1258",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Ready to Enroll",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Ready to Enroll",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Enrolled",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Delivered to Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Signature Requested",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Enacted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Enacted",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341221,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AL/text/HB351/id/3341221",
+      "stateUrl": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-int.pdf"
+    },
+    {
+      "docId": 3374699,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/AL/text/HB351/id/3374699",
+      "stateUrl": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-eng.pdf"
+    },
+    {
+      "docId": 3413399,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/AL/text/HB351/id/3413399",
+      "stateUrl": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-03",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "Room 429",
+      "description": "House Commerce and Small Business Hearing"
+    },
+    {
+      "date": "2026-02-10",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "Room 617",
+      "description": "House Commerce and Small Business Hearing"
+    },
+    {
+      "date": "2026-03-10",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Finance and Taxation",
+      "description": "Senate County and Municipal Government Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mike Shaw",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-24",
+      "desc": "HBIR: Passed by House of Origin",
+      "yea": 103,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1643763"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Third Reading in House of Origin",
+      "yea": 103,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1643764"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Motion to Adopt - Roll Call 562 XDP66ZZ-1",
+      "yea": 103,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1643765"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Motion to Adopt - Roll Call 563 PS2SVEE-1",
+      "yea": 99,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1643766"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Motion to Read a Third Time and Pass as Amended - Roll Call 564",
+      "yea": 103,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1643767"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "SBIR: Passed by Second House",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1677725"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "Third Reading in Second House",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1677726"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "Elliott motion to Adopt - Roll Call 1195 CXUYDQW-1",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1677727"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "Elliott motion to Adopt - Roll Call 1196 U9Y32XX-1",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1677728"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "Elliott motion to Adopt - Roll Call 1197 6YT2X1Z-1",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1677729"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "Motion to Read a Third Time and Pass as Amended - Roll Call 1198",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1677730"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "Shaw Motion to Concur In and Adopt Senate Amendment - Roll Call 1258",
+      "yea": 104,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/AL/rollcall/HB351/id/1678351"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

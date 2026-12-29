@@ -1,0 +1,172 @@
+{
+  "id": 2025981,
+  "hash": "af7cae4c66bde00da964d72493c34307",
+  "state": "MN",
+  "number": "HF3230",
+  "title": "Capitol complex security provisions modified, database of emergency contact information of elected officials created, security and protective services provided for members of the legislature, Security Services Task Force created, reports required, and money appropriated.",
+  "description": "Capitol complex security provisions modified, database of emergency contact information of elected officials created, security and protective services provided for members of the legislature, Security Services Task Force created, reports required, and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF3230/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3230/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-04-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-04-23",
+      "action": "Introduction and first reading, referred to Public Safety Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-24",
+      "action": "Authors added Curran and Virnig",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Author added Wolgamott",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Author added Norris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Author added Rehrauer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Author stricken Norris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Motion to recall and re-refer, motion prevailed Ways and Means",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Committee report, to adopt as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Second reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Referred to Chief Clerk for comparison with SF3432",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Bills not identical, SF substituted on General Register",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "HF indefinitely postponed",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3219083,
+      "date": "2025-04-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF3230/id/3219083",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3230/versions/0/pdf/"
+    },
+    {
+      "docId": 3427769,
+      "date": "2026-04-28",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF3230/id/3427769",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3230/versions/1/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-15",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Public Safety Finance and Policy"
+    },
+    {
+      "date": "2026-04-27",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Ways and Means"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kelly Moller",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brion Curran",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bianca Virnig",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Wolgamott",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kari Rehrauer",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

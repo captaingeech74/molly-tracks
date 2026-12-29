@@ -1,0 +1,102 @@
+{
+  "id": 2160453,
+  "hash": "50bd825044289cdd31e1007f3eedb6ee",
+  "state": "VA",
+  "number": "HB757",
+  "title": "App Store Accountability Act; civil penalties, civil action.",
+  "description": "App Store Accountability Act; civil penalties; civil action. Requires an app store provider, defined in the bill, to verify the age category of an account holder, obtain verifiable parental consent for a minor account holder, and share such age category and consent information with the developer of an app, defined in the bill. The bill requires a developer to verify the age category of an account holder with a developer's app and notify app store providers of any significant change to a developer's app. The bill also requires a developer to provide a parental consent disclosure for each of its apps to each app store provider that makes the developer's app available on its app store, and such provider shall provide such disclosure on its app store. The bill allows the Attorney General and any minor or parent of a minor who suffers harm by reason of a violation of this bill to initiate an action. The bill has a delayed effective date of July 1, 2027.",
+  "url": "https://legiscan.com/VA/bill/HB757/2027",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB757",
+  "session": {
+    "id": 2270,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Labor and Commerce",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26103955D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Labor and Commerce",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Assigned HCL sub: Subcommittee #2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB757)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Subcommittee recommends continuing to (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Continued to next session in Labor and Commerce (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-21",
+      "action": "Continued from last session",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Left in Committee Labor and Commerce",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462721,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB757/id/3462721",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB757/text/HB757"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Chris Runion",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

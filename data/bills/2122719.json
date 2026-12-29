@@ -1,0 +1,102 @@
+{
+  "id": 2122719,
+  "hash": "4c9c05edafe0039229f1b9b6905623a3",
+  "state": "US",
+  "number": "SB3893",
+  "title": "SAFE Act Security And Freedom Enhancement Act of 2026",
+  "description": "A bill to amend the Foreign Intelligence Surveillance Act of 1978 to reauthorize and reform certain authorities and to provide greater transparency and oversight.",
+  "url": "https://legiscan.com/US/bill/SB3893/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3893/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-23",
+      "action": "Read twice and referred to the Committee on the Judiciary.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3398813,
+      "date": "2026-03-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB3893/id/3398813",
+      "stateUrl": "https://www.congress.gov/119/bills/s3893/BILLS-119s3893is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Lee",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Richard Durbin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kevin Cramer",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mazie Hirono",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steve Daines",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cory Booker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tammy Baldwin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

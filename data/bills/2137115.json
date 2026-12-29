@@ -1,0 +1,156 @@
+{
+  "id": 2137115,
+  "hash": "6e678f071b2c9a475bb06e9a2bad1457",
+  "state": "NJ",
+  "number": "S4075",
+  "title": "Regulates use of artificial intelligence-based systems for electronic monitoring regarding employment and public services.",
+  "description": "Regulates use of artificial intelligence-based systems for electronic monitoring regarding employment and public services.",
+  "url": "https://legiscan.com/NJ/bill/S4075/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4075",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-05-04",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Budget and Appropriations",
+  "history": [
+    {
+      "date": "2026-05-04",
+      "action": "Introduced in the Senate, Referred to Senate Labor Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-10-01",
+      "action": "Reported from Senate Committee, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-10-01",
+      "action": "Referred to Senate Budget and Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3431652,
+      "date": "2026-05-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S4075/id/3431652",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S4500/4075_I1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-10-01",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 6, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Labor Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Andrew Zwicker",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Shirley Turner",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nicholas Scutari",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Troy Singleton",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Smith",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Paul Moriarty",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joseph Cryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gordon Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Mcknight",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nilsa Cruz-Perez",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 14,
+  "votes": [
+    {
+      "date": "2026-10-01",
+      "desc": "Senate Labor Committee: Reported Favorably",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S4075/id/1728148"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

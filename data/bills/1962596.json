@@ -1,0 +1,101 @@
+{
+  "id": 1962596,
+  "hash": "02d14b14467533e4695c9aa5c07da6a4",
+  "state": "IL",
+  "number": "HB3611",
+  "title": "FOIA-NUCLEAR SECURITY",
+  "description": "Amends the Freedom of Information Act. Provides that documents that have been determined to be security sensitive under certain requirements related to the U.S. Nuclear Regulation Commission and National Materials Program are exempt from inspection and copying under the Act.",
+  "url": "https://legiscan.com/IL/bill/HB3611/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3611&GAID=18&DocTypeID=HB&LegId=162320&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with the Clerk by Rep. William \"Will\" Davis",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3108853,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB3611/id/3108853",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202108&DocName=10400HB3611&DocNum=3611&DocTypeID=HB&LegID=162320&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

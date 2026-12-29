@@ -1,0 +1,301 @@
+{
+  "id": 1970444,
+  "hash": "de2ef8864d06fe5a6c73b1be0261149d",
+  "state": "CA",
+  "number": "AB656",
+  "title": "Account cancellation.",
+  "description": "An act to add Title 25 (commencing with Section 3273.90) to Part 4 of Division 3 of the Civil Code, relating to social media platforms.",
+  "url": "https://legiscan.com/CA/bill/AB656/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB656",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2025-10-08",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-13",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-14",
+      "action": "From printer. May be heard in committee March 16.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 14. Noes 0.) (May 6).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-12",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 71. Noes 0. Page 1596.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-12",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-23",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-02",
+      "action": "From committee: Do pass. (Ayes 13. Noes 0.) (July 1).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-03",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-04",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-08",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-09",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 2748.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-09",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 77. Noes 0. Page 3198.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Enrolled and presented to the Governor at 3 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-08",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-08",
+      "action": "Chaptered by Secretary of State - Chapter 464, Statutes of 2025.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3120332,
+      "date": "2025-02-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB656/id/3120332",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#99INT"
+    },
+    {
+      "docId": 3186776,
+      "date": "2025-03-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB656/id/3186776",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#98AMD"
+    },
+    {
+      "docId": 3233188,
+      "date": "2025-05-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB656/id/3233188",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#97AMD"
+    },
+    {
+      "docId": 3257978,
+      "date": "2025-06-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB656/id/3257978",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#96AMD"
+    },
+    {
+      "docId": 3267739,
+      "date": "2025-09-04",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB656/id/3267739",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#95AMD"
+    },
+    {
+      "docId": 3269059,
+      "date": "2025-09-12",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB656/id/3269059",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#94ENR"
+    },
+    {
+      "docId": 3272630,
+      "date": "2025-10-08",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/AB656/id/3272630",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB656#93CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-06",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-07-01",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Pilar Schiavo",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Josh Lowenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2025-05-06",
+      "desc": "Do pass as amended",
+      "yea": 14,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB656/id/1566704"
+    },
+    {
+      "date": "2025-05-19",
+      "desc": "AB 656 Schiavo Assembly Third Reading",
+      "yea": 71,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB656/id/1573480"
+    },
+    {
+      "date": "2025-07-01",
+      "desc": "Do pass",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB656/id/1597502"
+    },
+    {
+      "date": "2025-09-09",
+      "desc": "Assembly 3rd Reading AB656 Schiavo et al. By Ashby",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB656/id/1601502"
+    },
+    {
+      "date": "2025-09-10",
+      "desc": "AB 656 Schiavo Concurrence in Senate Amendments",
+      "yea": 77,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB656/id/1602456"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

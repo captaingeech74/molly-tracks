@@ -1,0 +1,60 @@
+{
+  "id": 1976993,
+  "hash": "546d2dc78972c77118c41c7b20ff2f4f",
+  "state": "IA",
+  "number": "HF503",
+  "title": "A bill for an act relating to consumer data protection, and including retroactive applicability provisions.",
+  "description": "A bill for an act relating to consumer data protection, and including retroactive applicability provisions.",
+  "url": "https://legiscan.com/IA/bill/HF503/2025",
+  "stateUrl": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=HF503",
+  "session": {
+    "id": 2177,
+    "name": "91st General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-20",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Health and Human Services",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Introduced, referred to Health and Human Services. H.J. 375.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3132627,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IA/text/HF503/id/3132627",
+      "stateUrl": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/HF503.html"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Eddie Andrews",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

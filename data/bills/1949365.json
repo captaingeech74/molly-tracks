@@ -1,0 +1,66 @@
+{
+  "id": 1949365,
+  "hash": "40674f021d49f4075842f608874f4964",
+  "state": "KS",
+  "number": "SB134",
+  "title": "Authorizing school districts to request and receive an applicant teacherâ€™s employment files from another school district if such teacher was previously employed by such other school district and establishing which school district is responsible for and the custodian of teacher employment files that are records under the Kansas open records act.",
+  "description": "Authorizing school districts to request and receive an applicant teacherâ€™s employment files from another school district if such teacher was previously employed by such other school district and establishing which school district is responsible for and the custodian of teacher employment files that are records under the Kansas open records act.",
+  "url": "https://legiscan.com/KS/bill/SB134/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/sb134/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Education",
+  "history": [
+    {
+      "date": "2025-01-30",
+      "action": "Senate Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-31",
+      "action": "Senate Referred to Committee on Education",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3092347,
+      "date": "2025-01-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/SB134/id/3092347",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb134_00_0000.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Education",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

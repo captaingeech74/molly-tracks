@@ -1,0 +1,66 @@
+{
+  "id": 2097058,
+  "hash": "80e69c9affb5a3029cb41f76e5455b77",
+  "state": "NJ",
+  "number": "A2594",
+  "title": "Imposes certain requirements on use of automated license plate readers by law enforcement agencies.",
+  "description": "Imposes certain requirements on use of automated license plate readers by law enforcement agencies.",
+  "url": "https://legiscan.com/NJ/bill/A2594/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2594",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3336118,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2594/id/3336118",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3000/2594_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Carmen Morales",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Verlina Reynolds-Jackson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

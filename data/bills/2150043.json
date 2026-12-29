@@ -1,0 +1,132 @@
+{
+  "id": 2150043,
+  "hash": "7e40d432f002ea7856db919d5027560d",
+  "state": "US",
+  "number": "HB8814",
+  "title": "HUD Data Privacy Act of 2026",
+  "description": "To prohibit the Secretary of Housing and Urban Development from authorizing the exchange of information pertaining to the immigration status of any individual.",
+  "url": "https://legiscan.com/US/bill/HB8814/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8814/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-05-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Financial Services",
+  "history": [
+    {
+      "date": "2026-05-14",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Referred to the House Committee on Financial Services.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3444344,
+      "date": "2026-06-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB8814/id/3444344",
+      "stateUrl": "https://www.congress.gov/119/bills/hr8814/BILLS-119hr8814ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Goldman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nydia Velazquez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Eleanor Norton",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Yvette Clarke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Salud Carbajal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andre Carson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pablo Jose Hernandez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rashida Tlaib",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bonnie Coleman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Larson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Danny Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Luis Correa",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 14,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

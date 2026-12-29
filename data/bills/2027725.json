@@ -1,0 +1,96 @@
+{
+  "id": 2027725,
+  "hash": "913e462298d10860c352ae4ec76f93f9",
+  "state": "MN",
+  "number": "HF3284",
+  "title": "REAL ID implementation law repealed.",
+  "description": "REAL ID implementation law repealed.",
+  "url": "https://legiscan.com/MN/bill/HF3284/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3284/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-05-01",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation Finance and Policy",
+  "history": [
+    {
+      "date": "2025-05-01",
+      "action": "Introduction and first reading, referred to Transportation Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3226497,
+      "date": "2025-04-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF3284/id/3226497",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3284/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Shane Mekeland",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "John Burkel",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bryan Lawrence",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tom Dippel",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jeff Dotseth",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Drew Roach",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pam Altendorf",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,114 @@
+{
+  "id": 2019601,
+  "hash": "b474c425997d192c5f108945ed755b28",
+  "state": "PA",
+  "number": "HB1125",
+  "title": "In operation of vehicles, providing for automated license plate reader systems.",
+  "description": "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in operation of vehicles, providing for automated license plate reader systems.",
+  "url": "https://legiscan.com/PA/bill/HB1125/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb1125",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-04-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-04-03",
+      "action": "Referred to Transportation",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3201471,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB1125/id/3201471",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1125/PN1253"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joshua Siegel",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Carol Hill-Evans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jose Giral",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Malcolm Kenyatta",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maureen Madden",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melissa Cerrato",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Schlossberg",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kathleen Tomlinson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Louis Schmitt",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,151 @@
+{
+  "id": 2035569,
+  "hash": "26233bc2da8d9624ccff25c575550203",
+  "state": "MI",
+  "number": "SB0359",
+  "title": "Consumer protection: privacy; personal data privacy act; create. Creates new act.",
+  "description": "Consumer protection: privacy; personal data privacy act; create. Creates new act.",
+  "url": "https://legiscan.com/MI/bill/SB0359/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0359",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-06-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-06-05",
+      "action": "Introduced By Senator Rosemary Bayer",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Referred To Committee On Finance, Insurance, And Consumer Protection",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-11",
+      "action": "Senate Co-sponsor(s) Removed: John Damoose",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Reported Favorably Without Amendment 6/11/2025",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Referred To Committee Of The Whole",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3252083,
+      "date": "2025-06-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/SB0359/id/3252083",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2025-SIB-0359.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-06-11",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "Room 1200, Binsfeld Office Building 201 Townsend St, Lansing, M",
+      "description": "Senate Finance, Insurance, and Consumer Protection"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Rosemary Bayer",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Erika Geiss",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sue Shink",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [
+    {
+      "date": "2025-06-12",
+      "desc": "Reported Favorably Without Amendment 6/11/2025",
+      "yea": 5,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MI/rollcall/SB0359/id/1590264"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

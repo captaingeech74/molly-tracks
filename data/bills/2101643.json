@@ -1,0 +1,152 @@
+{
+  "id": 2101643,
+  "hash": "5d35f06a6ef1247cac0928bd8b0f24e6",
+  "state": "MI",
+  "number": "HB5492",
+  "title": "Law enforcement: other; guidelines for use of registration plate reader systems; provide for. Creates new act. TIE BAR WITH: HB 5493'26",
+  "description": "Law enforcement: other; guidelines for use of registration plate reader systems; provide for. Creates new act. TIE BAR WITH: HB 5493'26",
+  "url": "https://legiscan.com/MI/bill/HB5492/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5492",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Introduced By Representative Rep. Douglas Wozniak",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Referred To Committee On Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Bill Electronically Reproduced 01/29/2026",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3340921,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB5492/id/3340921",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5492.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-22",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 521, House Office Building",
+      "description": "House Judiciary"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Douglas Wozniak",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tom Kunse",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gina Johnsen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julie Brixie",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James DeSana",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Rigas",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon MacDonell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Reggie Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 27,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

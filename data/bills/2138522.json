@@ -1,0 +1,60 @@
+{
+  "id": 2138522,
+  "hash": "5e35f601d373e478242a64b66d540b5f",
+  "state": "US",
+  "number": "SB4211",
+  "title": "Consumer Data Privacy and Security Act of 2026",
+  "description": "A bill to protect the privacy of consumers.",
+  "url": "https://legiscan.com/US/bill/SB4211/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4211/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-25",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-03-25",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3418853,
+      "date": "2026-04-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB4211/id/3418853",
+      "stateUrl": "https://www.congress.gov/119/bills/s4211/BILLS-119s4211is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jerry Moran",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

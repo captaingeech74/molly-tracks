@@ -1,0 +1,102 @@
+{
+  "id": 2066254,
+  "hash": "ba83756237e072314a153672056162a5",
+  "state": "KY",
+  "number": "HB33",
+  "title": "AN ACT relating to data privacy.",
+  "description": "Amend KRS 367.3611 to define \"automated-decision system,\" \"base price,\" \"individualized data,\" and \"surveillance pricing\"; amend KRS 367.3617 to prohibit any controller under the Kentucky Consumer Data Protection Act from engaging in surveillance pricing, or offering, setting, or displaying a price for a good or service to a consumer using an automated-decision system that is based, in whole or in part, on individualized data; provide that the Act may be cited as the Kentucky Price Fairness Act.",
+  "url": "https://legiscan.com/KY/bill/HB33/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb33.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Small Business & Information Technology",
+  "history": [
+    {
+      "date": "2026-01-06",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-06",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "to Small Business & Information Technology (H)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3300709,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB33/id/3300709",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb33/orig_bill.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Adam Moore",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Scott Sharp",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chad Aull",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kimberly Banta",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "George Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alan Gentry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

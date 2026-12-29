@@ -1,0 +1,92 @@
+{
+  "id": 2089128,
+  "hash": "e2029044a7fbc9f41e1b3759abc18ed6",
+  "state": "NY",
+  "number": "A09642",
+  "title": "Requires the registration of data brokers; imposes regulations upon data brokers; establishes a data deletion mechanism for consumers; imposes penalties upon data brokers for violations of the law.",
+  "description": "Requires the registration of data brokers; imposes regulations upon data brokers; establishes a data deletion mechanism for consumers; imposes penalties upon data brokers for violations of the law.",
+  "url": "https://legiscan.com/NY/bill/A09642/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A9642",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-21",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-01",
+      "action": "amend and recommit to consumer affairs and protection",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "print number 9642a",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3326979,
+      "date": "2026-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A09642/id/3326979",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09642&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09642"
+    },
+    {
+      "docId": 3443827,
+      "date": "2026-01-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A09642/id/3443827",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09642&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09642A"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Emerita Torres",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jo Simon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarah Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

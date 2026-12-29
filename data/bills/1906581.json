@@ -1,0 +1,132 @@
+{
+  "id": 1906581,
+  "hash": "cef6c7133fd2f7898acd64f289453e51",
+  "state": "IL",
+  "number": "HB0314",
+  "title": "COURTS-TECH",
+  "description": "Amends the Judicial Privacy Act. Makes a technical change in a Section concerning the short title.",
+  "url": "https://legiscan.com/IL/bill/HB0314/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=314&GAID=18&DocTypeID=HB&LegId=155991&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2024-12-16",
+      "action": "Prefiled with Clerk by Rep. Emanuel \"Chris\" Welch",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-09",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-09",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Do Pass / Short Debate Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Placed on Calendar 2nd Reading - Short Debate **",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Held on Calendar Order of Second Reading - Short Debate **",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Third Reading Deadline Extended-Rule May 31, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3045025,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB0314/id/3045025",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=195757&DocName=10400HB0314&DocNum=314&DocTypeID=HB&LegID=155991&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Emanuel Welch",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-03-12",
+      "desc": "House Executive Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB0314/id/1724163"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

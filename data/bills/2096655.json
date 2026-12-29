@@ -1,0 +1,72 @@
+{
+  "id": 2096655,
+  "hash": "5b2cdd874e8ea0c8950403fd83d835c8",
+  "state": "NJ",
+  "number": "A3518",
+  "title": "Amends \"Daniel's Law\" to provide exemptions for land surveyors for certain property record redaction requirements.",
+  "description": "Amends \"Daniel's Law\" to provide exemptions for land surveyors for certain property record redaction requirements.",
+  "url": "https://legiscan.com/NJ/bill/A3518/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A3518",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3335713,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A3518/id/3335713",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3518_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Yvonne Lopez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Carmen Morales",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

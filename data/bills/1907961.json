@@ -1,0 +1,92 @@
+{
+  "id": 1907961,
+  "hash": "6f052aa2a9632e2e11f3bf9b1b0b9df0",
+  "state": "WA",
+  "number": "SB5166",
+  "title": "Making 2023-2025 fiscal biennium second supplemental operating appropriations.",
+  "description": "Making 2023-2025 fiscal biennium second supplemental operating appropriations.",
+  "url": "https://legiscan.com/WA/bill/SB5166/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=5166&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Ways & Means",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "Prefiled for introduction.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-13",
+      "action": "First reading, referred to Ways & Means.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Public hearing in the Senate Committee on Ways & Means at 4:00 PM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "By resolution, reintroduced and retained in present status.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3043658,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/SB5166/id/3043658",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/5166.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-01-14",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Senate Committee on Ways & Means",
+      "description": "Senate Committee on Ways & Means Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "June Robinson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "T'wina Nobles",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 50,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

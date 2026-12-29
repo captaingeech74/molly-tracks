@@ -1,0 +1,164 @@
+{
+  "id": 1989298,
+  "hash": "5d14981e3bedcf52323e835fa5a1fa76",
+  "state": "GA",
+  "number": "HB686",
+  "title": "Georgia Sports Betting Act; enact",
+  "description": "A BILL to be entitled an Act to amend Title 50 of the O.C.G.A., relating to state government, so as to authorize and provide for the regulation and taxation of sports betting in this state; to amend Part 1 of Article 2 of Chapter 12 of Title 16 of the O.C.G.A., relating to gambling, so as to exclude from the definition of \"bet\" any consideration paid to a sports betting licensee; to provide for the exemption of persons lawfully engaged in online sports betting from regulations and restrictions regarding gambling information; to amend Title 48 of the O.C.G.A., relating to revenue and taxation, so as to exempt wagers placed as part of sports betting; to provide for related matters; to provide for a contingent effective date and automatic repeal; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/HB686/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/71019",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-28",
+      "action": "House Hopper",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-03",
+      "action": "House First Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "House Second Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "House Committee Favorably Reported By Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-04",
+      "action": "House Withdrawn, Recommitted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House Committee Favorably Reported By Substitute",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3149092,
+      "date": "2025-02-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/HB686/id/3149092",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/234591"
+    },
+    {
+      "docId": 3155586,
+      "date": "2025-03-06",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/GA/text/HB686/id/3155586",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/235335"
+    },
+    {
+      "docId": 3388091,
+      "date": "2026-03-06",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/GA/text/HB686/id/3388091",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/245224"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-04",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "606 CLOB",
+      "description": "House Higher Education"
+    },
+    {
+      "date": "2025-03-04",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "606 CLOB",
+      "description": "House Higher Education (upon Adjournment)"
+    },
+    {
+      "date": "2025-03-04",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "606 CLOB",
+      "description": "House Higher Education (upon Adjournment)"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "606 CLOB",
+      "description": "House Higher Education"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "341 CAP",
+      "description": "House Higher Education"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Marcus Wiedower",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Charles Martin",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matt Dubnik",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Noel Williams",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matt Reeves",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

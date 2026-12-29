@@ -1,0 +1,66 @@
+{
+  "id": 2156282,
+  "hash": "e07cf396dfb6e514a802d132285aefc2",
+  "state": "US",
+  "number": "HB9857",
+  "title": "Protecting Americans from Doxing and Political Violence Act",
+  "description": "To improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB9857/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9857/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-22",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Administration",
+  "history": [
+    {
+      "date": "2026-07-22",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-22",
+      "action": "Referred to the House Committee on House Administration.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3457002,
+      "date": "2026-08-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB9857/id/3457002",
+      "stateUrl": "https://www.congress.gov/119/bills/hr9857/BILLS-119hr9857ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ro Khanna",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

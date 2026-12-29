@@ -1,0 +1,338 @@
+{
+  "id": 2069903,
+  "hash": "7ad6e7232b5224b9243a5324c2552da3",
+  "state": "VA",
+  "number": "HB271",
+  "title": "Gaming Commission; established, penalties, report.",
+  "description": "Virginia Gaming Commission established; penalties. Establishes the Virginia Gaming Commission as an independent agency of the Commonwealth, exclusive of the legislative, executive, or judicial branches of government, to oversee and regulate all forms of legal gambling in the Commonwealth except for the state lottery. The bill sets eligibility requirements for the appointment of a Commissioner and Virginia Gaming Commission Board members, provides powers and duties of such Commissioner and Board members, and provides for the transfer of current employees of relevant state agencies to the Commission. The bill contains numerous technical amendments.",
+  "url": "https://legiscan.com/VA/bill/HB271/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB271",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-16",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-09",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100145D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Fiscal Impact statement From VCSC (1/9/2026 2:30 pm)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Referred to Committee on General Laws",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "Assigned HGL sub: ABC/Gaming",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB271)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Subcommittee recommends reporting with substitute and referring to Appropriations (9-Y 0-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Fiscal Impact statement From VCSC (2/11/2026 9:40 am)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Committee substitute printed 26105828D-H1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Reported from General Laws with substitute and referred to Appropriations (21-Y 0-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Assigned HAPP sub: Commerce Agriculture & Natural Resources",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Subcommittee recommends reporting (7-Y 0-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Reported from Appropriations (22-Y 0-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-15",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB271)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Moved from Uncontested Calendar to Regular Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "committee substitute agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by House - committee substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Read third time and passed House (90-Y 7-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Constitutional reading dispensed (on 1st reading)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Reported from General Laws and Technology and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Continued to next session in Finance and Appropriations (10-Y 4-N)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3304678,
+      "date": "2026-01-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB271/id/3304678",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB271/text/HB271"
+    },
+    {
+      "docId": 3356530,
+      "date": "2026-02-10",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB271/id/3356530",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB271/text/HB271HC1"
+    },
+    {
+      "docId": 3357502,
+      "date": "2026-02-10",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB271/id/3357502",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB271/text/HB271HC2"
+    },
+    {
+      "docId": 3360850,
+      "date": "2026-02-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB271/id/3360850",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB271/text/HB271H1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-10",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws: ABC/Gaming Hearing"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws Hearing"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Appropriations Committee Room - 1200",
+      "description": "House Appropriations: Commerce Agriculture & Natural Resources Hearing"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Appropriations Committee Room - 1200",
+      "description": "House Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    },
+    {
+      "date": "2026-03-09",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Finance & Appropriations Room, Room 1300, General Assembl",
+      "description": "Senate Finance and Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Paul Krizek",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Stacey Annie Carroll",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jackie Glass",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-02-10",
+      "desc": "Subcommittee recommends reporting with substitute and referring to Appropriations (9-Y 0-N)",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1629008"
+    },
+    {
+      "date": "2026-02-12",
+      "desc": "Reported from General Laws with substitute and referred to Appropriations (21-Y 0-N)",
+      "yea": 21,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1632245"
+    },
+    {
+      "date": "2026-02-13",
+      "desc": "Subcommittee recommends reporting (7-Y 0-N)",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1633441"
+    },
+    {
+      "date": "2026-02-13",
+      "desc": "Reported from Appropriations (22-Y 0-N)",
+      "yea": 22,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1633442"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Read third time and passed House (90-Y 7-N 0-A)",
+      "yea": 90,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1634973"
+    },
+    {
+      "date": "2026-02-25",
+      "desc": "Reported from General Laws and Technology and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1645660"
+    },
+    {
+      "date": "2026-03-09",
+      "desc": "Continued to next session in Finance and Appropriations (10-Y 4-N)",
+      "yea": 10,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB271/id/1657437"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

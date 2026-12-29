@@ -1,0 +1,116 @@
+{
+  "id": 1962987,
+  "hash": "10643f866569e5ba235dd645d5cfd623",
+  "state": "IL",
+  "number": "SB2436",
+  "title": "FOIA-NUCLEAR SECURITY",
+  "description": "Amends the Freedom of Information Act. Provides that documents that have been determined to be security sensitive under certain requirements related to the U.S. Nuclear Regulation Commission and National Materials Program are exempt from inspection and copying under the Act.",
+  "url": "https://legiscan.com/IL/bill/SB2436/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2436&GAID=18&DocTypeID=SB&LegId=162480&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Karina Villa",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "To Government Operations",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 2-10 Committee Deadline Established As April 11, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3109443,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2436/id/3109443",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202265&DocName=10400SB2436&DocNum=2436&DocTypeID=SB&LegID=162480&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Karina Villa",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

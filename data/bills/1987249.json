@@ -1,0 +1,85 @@
+{
+  "id": 1987249,
+  "hash": "ed614de1ba02f6a982840f08646bb67b",
+  "state": "VT",
+  "number": "S0093",
+  "title": "An act relating to consumer data privacy",
+  "description": "An act relating to consumer data privacy",
+  "url": "https://legiscan.com/VT/bill/S0093/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/S.93",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Economic Development, Housing and General Affairs",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Read 1st time & referred to Committee on Economic Development, Housing and General Affairs",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3146070,
+      "date": "2025-02-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/S0093/id/3146070",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0093/S-0093%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Thomas Chittenden",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Scott Beck",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ann Cummings",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Christopher Mattos",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kesha Ram Hinsdale",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

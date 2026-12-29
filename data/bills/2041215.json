@@ -1,0 +1,72 @@
+{
+  "id": 2041215,
+  "hash": "605aaab2222e45659198de96b0ae8fdd",
+  "state": "IL",
+  "number": "HB4093",
+  "title": "ELEC CD-RESIDENCY VERIFICATION",
+  "description": "Amends the Election Code. Provides that a candidate may apply for a Residency Verification Certificate from the appropriate election authority no earlier than 180 days before the last day for filing petitions. Provides that a candidate who has received a Residency Verification Certificate may, wherever required to list a residential address, state \"Residency Verified\" and include a copy of the certificate. Sets forth requirements for application and certification. Makes conforming changes. Amends the Freedom of Information Act to make a conforming change.",
+  "url": "https://legiscan.com/IL/bill/HB4093/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4093&GAID=18&DocTypeID=HB&LegId=164027&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-08-01",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-08-01",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-15",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3264622,
+      "date": "2025-08-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4093/id/3264622",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205314&DocName=10400HB4093&DocNum=4093&DocTypeID=HB&LegID=164027&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

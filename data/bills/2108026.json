@@ -1,0 +1,869 @@
+{
+  "id": 2108026,
+  "hash": "42dae158fa49d9bc1b45ef119ef412f6",
+  "state": "IL",
+  "number": "HB5090",
+  "title": "PROCUREMENT-CONSTRUCTION",
+  "description": "Creates the Transportation Network Driver Labor Relations Act. Defines \"transportation network driver\" as an individual who operates a motor vehicle that: (i) is owned, leased, or otherwise authorized for use by the individual; (ii) is not a taxicab or for-hire public passenger vehicle; (iii) is used to provide transportation network company services; and (iv) operates under the license of a transportation network company. Provides that transportation network drivers have the right of self-organization, to form, join, or assist transportation network driver organizations, and to bargain collectively. Requires the Illinois Labor Relations Board to certify a transportation network driver organization as the exclusive bargaining representative for the bargaining unit of transportation network drivers and notify all covered transportation network companies. Requires covered transportation network companies to bargain with the exclusive bargaining representative concerning mandatory subjects of bargaining. Provides that, beginning 90 days after the effective date of the Act, each covered transportation network company shall be required to pay a fee for each trip originating within the State to the Secretary of State to be deposited into the Rideshare Workers Support Fund. Provides that nothing in the Act shall be construed to affect the determination under State law, whether in statute or common law, of whether and under what circumstances a transportation network company may be considered a common carrier. Sets forth provisions concerning unfair work practices; the determination of active transportation network drivers and covered transportation network companies; the prevention of unfair work practices; the designation of bargaining representatives; administrative fees; bargaining, impasse resolution procedures, and final determinations by the Department of Labor; applicability of other labor standards; rulemaking; and public records. Amends the Freedom of Information Act and the Labor Dispute Act to make conforming changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB5090/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5090&GAID=18&DocTypeID=HB&LegId=166634&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-08-07",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Filed with the Clerk by Rep. Rick Ryan",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assigned to State Government Administration Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Do Pass / Short Debate State Government Administration Committee; 009-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "House Floor Amendment No. 1 Rules Refers to State Government Administration Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted State Government Administration Committee; 007-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Chief Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Third Reading - Short Debate - Passed 101-001-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Chief Senate Sponsor Sen. Patrick J. Joyce",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Alternate Chief Sponsor Changed to Sen. Don Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Placed on Calendar Order of 2nd Reading May 14, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Filed with Secretary by Sen. Don Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Recommend Do Adopt Executive; 009-004-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Senate Floor Amendment No. 1 Adopted; Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Placed on Calendar Order of 3rd Reading May 19, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Alternate Chief Sponsor Changed to Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 2 Be Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Michael W. Halpin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 2 Adopted; Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Third Reading - Passed; 042-012-001",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Christopher Belt",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Alternate Chief Co-Sponsor Changed to Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Alternate Chief Co-Sponsor Changed to Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Robert F. Martwick",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Sara Feigenholtz",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Laura Ellman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Laura Fine",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Placed on Calendar Order of Concurrence Senate Amendment(s) 1, 2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Michael W. Halpin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Doris Turner",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Chief Sponsor Changed to Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Chief Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Chief Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Chief Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 1 Motion Filed Concur Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 2 Motion Filed Concur Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 1 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Margaret A. DeLaRosa",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Amy Briel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Barbara Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Norma Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Sharon Chung",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Carol Ammons",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Anna Moeller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Rita Mayfield",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. La Shawn K. Ford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Dagmara Avelar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Kimberly Du Buclet",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Jehan Gordon-Booth",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Jawaharial Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. William \"Will\" Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Laura Faver Dias",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Justin Cochran",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 1 House Concurs 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Recommends Be Adopted Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Motion Filed to Suspend House Rule(s) for Immediate Consideration Rep. Maurice A. West, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "3/5 Vote Required",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Motion Prevailed 074-039-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 1 House Concurs 083-028-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 2 House Concurs 083-028-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "3/5 Vote Required",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "House Concurs",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Added Co-Sponsor Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Added Co-Sponsor Rep. Kam Buckner",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-26",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Effective Date August 7, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Public Act . . . . . . . . . 104-0788",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354928,
+      "date": "2026-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5090/id/3354928",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207980&DocName=10400HB5090&DocNum=5090&DocTypeID=HB&LegID=166634&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3422302,
+      "date": "2026-04-20",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB5090/id/3422302",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207980&DocName=10400HB5090eng&DocNum=5090&DocTypeID=HB&LegID=166634&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3446645,
+      "date": "2026-06-08",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB5090/id/3446645",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207980&DocName=10400HB5090enr&DocNum=5090&DocTypeID=HB&LegID=166634&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-19",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rick Ryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Margaret DeLaRosa",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amy Briel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Barbara Hernandez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Norma Hernandez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon Chung",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Ammons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 44,
+  "votes": [
+    {
+      "date": "2026-03-25",
+      "desc": "House State Government Administration Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719020"
+    },
+    {
+      "date": "2026-04-08",
+      "desc": "House State Government Administration Committee",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719021"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate Executive Committee",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719022"
+    },
+    {
+      "date": "2026-04-17",
+      "desc": "House Third Reading",
+      "yea": 101,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719023"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "House Concurrence",
+      "yea": 83,
+      "nay": 28,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719024"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "House Concurrence",
+      "yea": 83,
+      "nay": 28,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719025"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "Senate Third Reading",
+      "yea": 42,
+      "nay": 12,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB5090/id/1719026"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 64,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,415 @@
+{
+  "id": 2106592,
+  "hash": "faafc34095bec990f9a4367b56b1ab06",
+  "state": "WA",
+  "number": "SB6346",
+  "title": "Establishing a tax on millionaires.",
+  "description": "Establishing a tax on millionaires.",
+  "url": "https://legiscan.com/WA/bill/SB6346/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=6346&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "First reading, referred to Ways & Means.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Public hearing in the Senate Committee on Ways & Means at 1:30 PM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Executive action taken in the Senate Committee on Ways & Means at 10:30 AM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "WM - Majority; 1st substitute bill be substituted, do pass.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Minority; do not pass.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Minority; without recommendation.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Passed to Rules Committee for second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Placed on second reading by Rules Committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "1st substitute bill substituted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Floor amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Rules suspended. Placed on Third Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Third reading, passed; yeas, 27; nays, 22; absent, 0; excused, 0.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "First reading, referred to Finance.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Public hearing in the House Committee on Finance at 8:00 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Executive action taken in the House Committee on Finance at 8:00 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "FIN - Majority; do pass with amendment",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Minority; do not pass.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Minority; without recommendation.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Referred to Rules 2 Review.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Rules Committee relieved of further consideration. Placed on second reading.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Committee amendment not adopted.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Floor amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Rules suspended. Placed on Third Reading.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Third reading, passed; yeas, 51; nays, 46; absent, 0; excused, 1.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate concurred in House amendments.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Passed final passage; yeas, 27; nays, 21; absent, 0; excused, 1.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "President signed.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Speaker signed.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Delivered to Governor.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Governor signed.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Chapter 238, 2026 Laws.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Effective date 6/11/2026*.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3346994,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/SB6346/id/3346994",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6346.pdf"
+    },
+    {
+      "docId": 3353687,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/WA/text/SB6346/id/3353687",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6346-S.pdf"
+    },
+    {
+      "docId": 3364076,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/WA/text/SB6346/id/3364076",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6346-S.E.pdf"
+    },
+    {
+      "docId": 3392286,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/WA/text/SB6346/id/3392286",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Passed%20Legislature/6346-S.PL.pdf"
+    },
+    {
+      "docId": 3410042,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/WA/text/SB6346/id/3410042",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/6346-S.SL.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-06",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Senate Committee on Ways & Means",
+      "description": "Senate Committee on Ways & Means Public Hearing"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Senate Committee on Ways & Means",
+      "description": "Senate Committee on Ways & Means Executive Session"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee on Finance",
+      "description": "House Committee on Finance Public Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee on Finance",
+      "description": "House Committee on Finance Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jamie Pedersen",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Chapman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Noel Frame",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jessica Bateman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tina Orwall",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Vandana Slatter",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Emily Alvarado",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Victoria Hunt",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Lovelett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Marcus Riccelli",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sharon Shewmake",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Javier Valdez",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 26,
+  "votes": [
+    {
+      "date": "2026-02-09",
+      "desc": "Senate Committee on Ways & Means: 1st substitute bill be substituted, do pass",
+      "yea": 14,
+      "nay": 8,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6346/id/1627599"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senate 3rd Reading & Final Passage",
+      "yea": 27,
+      "nay": 22,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6346/id/1634799"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "House Committee on Finance: do pass with amendment(s)",
+      "yea": 9,
+      "nay": 5,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/SB6346/id/1649126"
+    },
+    {
+      "date": "2026-03-09",
+      "desc": "House Final Passage as Amended by the House",
+      "yea": 51,
+      "nay": 46,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/SB6346/id/1659315"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "Senate Final Passage As Amended by the House",
+      "yea": 27,
+      "nay": 21,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6346/id/1661470"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

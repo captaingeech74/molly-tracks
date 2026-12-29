@@ -1,0 +1,78 @@
+{
+  "id": 2168734,
+  "hash": "5c145e8c12e263a30305e70c522c3f39",
+  "state": "UT",
+  "number": "SB0076",
+  "title": "Unfair and Deceptive Pricing Amendments",
+  "description": "Unfair and Deceptive Pricing Amendments",
+  "url": "https://legiscan.com/UT/bill/SB0076/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/SB0076.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for SB0076 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "LFA/ bill sent to agencies for fiscal input for SB0076 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472288,
+      "date": "2026-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/SB0076/id/3472288",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/SB0076.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Stephanie Hollist",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

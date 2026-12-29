@@ -1,0 +1,99 @@
+{
+  "id": 1997622,
+  "hash": "c5d64e299201f9c2bd969ebd6f2f094c",
+  "state": "MA",
+  "number": "S301",
+  "title": "Advancing the economic development of the commonwealth through comprehensive data privacy",
+  "description": "For legislation to establish the Massachusetts Information Privacy and Security Act. Economic Development and Emerging Technologies.",
+  "url": "https://legiscan.com/MA/bill/S301/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S301",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on Economic Development and Emerging Technologies",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "House concurred",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-31",
+      "action": "Hearing scheduled for 11/13/2025 from 11:00 AM-01:00 PM in A-2",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-11-13",
+      "action": "Hearing rescheduled to 11/13/2025 from 11:00 AM-02:00 PM in A-2 and Virtual Hearing updated to New End Time",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-12-18",
+      "action": "Accompanied a study order (under JR10), see S2885",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3162850,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S301/id/3162850",
+      "stateUrl": "https://malegislature.gov/Bills/194/S301.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-11-13",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "A-2",
+      "description": "Joint Committee on Economic Development and Emerging Technologies Hearing"
+    },
+    {
+      "date": "2025-11-13",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "A-2 and Virtual Hearing updated to New End Time",
+      "description": "Joint Committee on Economic Development and Emerging Technologies Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Barry Finegold",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

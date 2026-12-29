@@ -1,0 +1,140 @@
+{
+  "id": 2114863,
+  "hash": "f07e16c76ddcaf2135c8d9123d7a5ff7",
+  "state": "MD",
+  "number": "HB1295",
+  "title": "Vehicle Laws - Fully Autonomous Vehicles",
+  "description": "Establishing certain standards and requirements for the operation of fully autonomous vehicles on highways in the State; and establishing that certain data collected by fully autonomous vehicles is subject to the Online Data Privacy Act.",
+  "url": "https://legiscan.com/MD/bill/HB1295/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB1295?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Environment and Transportation",
+  "history": [
+    {
+      "date": "2026-02-12",
+      "action": "First Reading Environment and Transportation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Hearing 3/05 at 1:00 p.m.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3361078,
+      "date": "2026-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/HB1295/id/3361078",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1295f.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-05",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Environment and Transportation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Natalie Ziegler",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nick Allen",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Arentz",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Regina Boyce",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jessica Feldmark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Diana Fennell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Catherine Forbes",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Terri Hill",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kevin Hornberger",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steve Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Aaron Kaufman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ric Metzgar",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 18,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

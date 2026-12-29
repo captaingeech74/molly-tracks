@@ -1,0 +1,140 @@
+{
+  "id": 1962858,
+  "hash": "4d56adaf0c1c24fbdf5fcce3f090b60a",
+  "state": "IL",
+  "number": "SB2327",
+  "title": "DCFS-CULTURAL OMBUDSMAN",
+  "description": "Amends the Children and Family Services Act. Provides that the purpose of the amendatory Act is to create within the Department of Children and Family Services the Office of Independent Cultural Ombudsman for the purpose of securing the rights of youth and families that are subject to investigation, collaboration, or other correspondence with the Department of Children and Family Services. Provides that the Governor shall appoint the Independent Cultural Ombudsman with the advice and consent of the Senate for a term of 4 years, with the first term expiring February 1, 2028. Permits the Ombudsman to employ deputies and other support staff as deemed necessary. Sets forth the academic and age requirements for the Ombudsman and deputies. Contains provisions concerning conflicts of interest; Ombudsman duties and powers; Department duties; Ombudsman reporting requirements; complaints made to the Ombudsman by or on behalf of youth and families that concern Department operations or staff; the confidentiality of records; and Ombudsman promotion efforts aimed at raising awareness of the Office of Independent Cultural Ombudsman. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB2327/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2327&GAID=18&DocTypeID=SB&LegId=162187&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Appropriations- Health and Human Services",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 2-10 Committee Deadline Established As April 11, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Committee Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Re-assigned to Appropriations- Health and Human Services",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3109313,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2327/id/3109313",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201975&DocName=10400SB2327&DocNum=2327&DocTypeID=SB&LegID=162187&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ram Villivalam",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,84 @@
+{
+  "id": 2104045,
+  "hash": "6ccd6cc1fe9b1c128237062c9564e661",
+  "state": "IL",
+  "number": "SB3171",
+  "title": "FIREARM OWNERS ID ACT-REPEAL",
+  "description": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB3171/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3171&GAID=18&DocTypeID=SB&LegId=165818&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with Secretary by Sen. Neil Anderson",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Added as Co-Sponsor Sen. Terri Bryant",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354222,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3171/id/3354222",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207164&DocName=10400SB3171&DocNum=3171&DocTypeID=SB&LegID=165818&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Neil Anderson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Terri Bryant",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 51,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

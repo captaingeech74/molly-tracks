@@ -1,0 +1,276 @@
+{
+  "id": 2065244,
+  "hash": "ff86ef21904a217d50ff9b3b280da731",
+  "state": "FL",
+  "number": "S1080",
+  "title": "Transportation",
+  "description": "Requiring the Department of Transportation and any impacted local government to increase the minimum perception-reaction time for steady yellow signals at certain intersections by a specified amount of time; authorizing enforcement of restrictive school zone speed limits through the use of speed detection systems under certain conditions; revising provisions relating to the placement and installation of certain speed detection systems and components thereof; revising a limitation on the use of videos and images recorded as part of a school bus infraction detection system; revising provisions relating to penalties for certain failures to comply, etc.",
+  "url": "https://legiscan.com/FL/bill/S1080/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1080",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-05",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Transportation; Commerce and Tourism; Rules",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "On Committee agenda-- Transportation, 01/20/26, 9:30 am, 37 Senate Building",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "CS by Transportation; YEAS 9 NAYS 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-21",
+      "action": "Pending reference review under Rule 4.7(2) - (Committee Substitute)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Now in Commerce and Tourism",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "CS by Transportation read 1st time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "On Committee agenda-- Commerce and Tourism, 01/28/26, 10:30 am, 110 Senate Building",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Favorable by Commerce and Tourism; YEAS 9 NAYS 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Now in Rules",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "On Committee agenda-- Rules, 02/10/26, 9:00 am, 412 Knott Building --Not Considered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "On Committee agenda-- Rules, 02/17/26, 12:00 pm, 412 Knott Building --Temporarily Postponed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "On Committee agenda-- Rules, 03/03/26, 9:00 am, 412 Knott Building",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "CS/CS by- Rules; YEAS 21 NAYS 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Pending reference review -under Rule 4.7(2) - (Committee Substitute)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Placed on Calendar, on 2nd reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Placed on Special Order Calendar, 03/06/26",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "CS/CS by Rules read 1st time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Read 2nd time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Substituted CS/CS/CS/HB 543",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Laid on Table, refer to CS/CS/CS/HB 543",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3299580,
+      "date": "2026-01-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/S1080/id/3299580",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1080/BillText/Filed/HTML"
+    },
+    {
+      "docId": 3327670,
+      "date": "2026-01-21",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/FL/text/S1080/id/3327670",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1080/BillText/c1/HTML"
+    },
+    {
+      "docId": 3385114,
+      "date": "2026-03-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/FL/text/S1080/id/3385114",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1080/BillText/c2/HTML"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-20",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "37 Senate Building",
+      "description": "Senate Transportation Hearing"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "110 Senate Building",
+      "description": "Senate Commerce and Tourism Hearing"
+    },
+    {
+      "date": "2026-02-10",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "412 Knott Building",
+      "description": "Senate Rules Hearing"
+    },
+    {
+      "date": "2026-02-17",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "412 Knott Building",
+      "description": "Senate Rules Hearing"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "412 Knott Building",
+      "description": "Senate Rules Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Rules",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Transportation",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Nick DiCeglie",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-01-20",
+      "desc": "Senate Transportation",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/FL/rollcall/S1080/id/1615128"
+    },
+    {
+      "date": "2026-01-28",
+      "desc": "Senate Commerce and Tourism",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/FL/rollcall/S1080/id/1618482"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "Senate Rules",
+      "yea": 21,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/FL/rollcall/S1080/id/1651879"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

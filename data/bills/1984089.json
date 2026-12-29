@@ -1,0 +1,188 @@
+{
+  "id": 1984089,
+  "hash": "79cb94299fc0827a5e1284988136a58b",
+  "state": "MN",
+  "number": "HF1567",
+  "title": "Personal information protections provided to public safety officers.",
+  "description": "Personal information protections provided to public safety officers.",
+  "url": "https://legiscan.com/MN/bill/HF1567/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1567/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-26",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-26",
+      "action": "Introduction and first reading, referred to Public Safety Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Author added Knudsen",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Committee report, to adopt as amended and re-refer to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Committee report, to adopt as amended and re-refer to Public Safety Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Committee report, to adopt as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Second reading",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3142115,
+      "date": "2025-02-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF1567/id/3142115",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1567/versions/0/pdf/"
+    },
+    {
+      "docId": 3178438,
+      "date": "2025-03-17",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF1567/id/3178438",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1567/versions/1/pdf/"
+    },
+    {
+      "docId": 3196761,
+      "date": "2025-04-01",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF1567/id/3196761",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1567/versions/2/pdf/"
+    },
+    {
+      "docId": 3372650,
+      "date": "2026-02-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF1567/id/3372650",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1567/versions/3/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-11",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-03-27",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-02",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2026-02-18",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Public Safety Finance and Policy"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Bidal Duran",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Paul Novotny",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Terry Stier",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elliott Engen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jim Joy",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Matt Bliss",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Walter Hudson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joshua Heintzeman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Krista Knudsen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

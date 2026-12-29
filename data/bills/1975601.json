@@ -1,0 +1,72 @@
+{
+  "id": 1975601,
+  "hash": "deb49712c522a3d137a52e9fedc45661",
+  "state": "VT",
+  "number": "S0074",
+  "title": "An act relating to the collection, sharing, and selling of consumer health data",
+  "description": "An act relating to the collection, sharing, and selling of consumer health data",
+  "url": "https://legiscan.com/VT/bill/S0074/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/S.74",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-19",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Health and Welfare",
+  "history": [
+    {
+      "date": "2025-02-19",
+      "action": "Read 1st time & referred to Committee on Health and Welfare",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3130716,
+      "date": "2025-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/S0074/id/3130716",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0074/S-0074%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Virginia Lyons",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Martine Gulick",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Wendy Harrison",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

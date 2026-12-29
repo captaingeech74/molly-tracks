@@ -1,0 +1,111 @@
+{
+  "id": 2012688,
+  "hash": "985f49c4e7b1c08ab4bf075c61d88ee6",
+  "state": "MN",
+  "number": "SF2940",
+  "title": "Minnesota Data Privacy Act modification to make consumer health data a form of sensitive data provision and sensitive data additional protections addition provision",
+  "description": "Minnesota Data Privacy Act modification to make consumer health data a form of sensitive data provision and sensitive data additional protections addition provision",
+  "url": "https://legiscan.com/MN/bill/SF2940/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2940/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-24",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce and Consumer Protection",
+  "history": [
+    {
+      "date": "2025-03-24",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Referred to Commerce and Consumer Protection",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Author added Oumou Verbeten",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Author added Latz",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3185138,
+      "date": "2025-03-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF2940/id/3185138",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2940/versions/0/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-24",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Commerce and Consumer Protection"
+    },
+    {
+      "date": "2026-04-28",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Commerce and Consumer Protection"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Bonnie Westlin",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Melissa Wiklund",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Clare Oumou Verbeten",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ronald Latz",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

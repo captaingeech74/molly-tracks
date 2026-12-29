@@ -1,0 +1,60 @@
+{
+  "id": 2161119,
+  "hash": "b1327bdae47b8df0ac5a05191e44ffd0",
+  "state": "NJ",
+  "number": "S4912",
+  "title": "Exempts law enforcement body worn camera recordings from disclosure under State's open public records law under certain circumstances.",
+  "description": "Exempts law enforcement body worn camera recordings from disclosure under State's open public records law under certain circumstances.",
+  "url": "https://legiscan.com/NJ/bill/S4912/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4912",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Law and Public Safety",
+  "history": [
+    {
+      "date": "2026-11-23",
+      "action": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3467440,
+      "date": "2026-11-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S4912/id/3467440",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S5000/4912_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Gordon Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

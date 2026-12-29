@@ -1,0 +1,68 @@
+{
+  "id": 2154521,
+  "hash": "c87d7d084f66447c2b1d78d21e9e539e",
+  "state": "NJ",
+  "number": "A5332",
+  "title": "Regulates data brokers and collection and dissemination of certain sensitive information.",
+  "description": "Regulates data brokers and collection and dissemination of certain sensitive information.",
+  "url": "https://legiscan.com/NJ/bill/A5332/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5332",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-28",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Financial Institutions and Insurance",
+  "history": [
+    {
+      "date": "2026-06-28",
+      "action": "Introduced, Referred to Assembly Financial Institutions and Insurance Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3450334,
+      "date": "2026-06-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A5332/id/3450334",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5332_R1.HTM"
+    },
+    {
+      "docId": 3451267,
+      "date": "2026-06-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5332/id/3451267",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5332_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "William Moen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

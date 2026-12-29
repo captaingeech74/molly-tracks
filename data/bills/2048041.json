@@ -1,0 +1,429 @@
+{
+  "id": 2048041,
+  "hash": "323036068229dc32778dd0dc6fe7cfb6",
+  "state": "OK",
+  "number": "HB2104",
+  "title": "Classification of felony offenses; designating classification for certain offenses; effective date.",
+  "description": "Classification of felony offenses; designating classification for certain offenses; effective date.",
+  "url": "https://legiscan.com/OK/bill/HB2104/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=hb2104&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-30",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Authored by Representative Osburn",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Second Reading referred to Rules",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-17",
+      "action": "CR; Do Pass, amended by committee substitute Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-17",
+      "action": "Authored by Senator Rader (principal Senate author)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "General Order",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Coauthored by Representative(s) West (Tammy)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Third Reading, Measure passed: Ayes: 78 Nays: 4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Referred for engrossment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Engrossed, signed, to Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-17",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Second Reading referred to Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Reported Do Pass Judiciary committee; CR filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Placed on General Order",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "General Order, Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Measure passed: Ayes: 37 Nays: 7",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Referred for engrossment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Engrossed to House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "SA's received",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "SA's rejected, conference requested, conferees to be named later",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "HC's named: Conference Committee on Rules",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Conference granted, SCs named Rader, Howard, Gollihare, Jech, Rosino, Boren",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "CCR submitted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "CCR adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Fourth Reading, Measure passed: Ayes: 74 Nays: 7",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "CCR read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Returned from Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Fourth Reading rescinded, adoption of CCR rescinded, CCR rejected, further conference requested, HC's named: Special Conference Committee on HB 2104",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Further conference granted, same conferees",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "2 CCR submitted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "2 CCR adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Fourth Reading, Measure passed: Ayes: 66 Nays: 13",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "2 CCR read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "2 CCR adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Measure passed, to House: Ayes: 43 Nays: 4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Referred for enrollment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Enrolled, signed, to Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Enrolled measure signed, returned to House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Sent to Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Approved by Governor 06/10/2025",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3275733,
+      "date": "2025-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275733",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/hB/HB2104%20INT.PDF"
+    },
+    {
+      "docId": 3275734,
+      "date": "2025-02-17",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275734",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/HCS/HB2104%20CS.PDF"
+    },
+    {
+      "docId": 3275735,
+      "date": "2025-02-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275735",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/HFLR/HB2104%20HFLR.PDF"
+    },
+    {
+      "docId": 3275736,
+      "date": "2025-04-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275736",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/HB2104%20SFLR.PDF"
+    },
+    {
+      "docId": 3275737,
+      "date": "2025-03-17",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275737",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB2104%20ENGR.PDF"
+    },
+    {
+      "docId": 3275738,
+      "date": "2025-05-07",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275738",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20AMENDMENTS/Amendment%20and%20Engr/HB2104%20SAHB%20AND%20ENGR.PDF"
+    },
+    {
+      "docId": 3275739,
+      "date": "2025-05-21",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275739",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/HCCS/HB2104%20CCS.PDF"
+    },
+    {
+      "docId": 3275740,
+      "date": "2025-05-22",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275740",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/HCCS/HB2104%20CCS2.PDF"
+    },
+    {
+      "docId": 3275741,
+      "date": "2025-05-28",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OK/text/HB2104/id/3275741",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB2104%20ENR.PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Osburn",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Dave Rader",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Tammy West",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2025-02-11",
+      "desc": "House: Rules Committee: DO PASS AS AMENDED BY CS",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/HB2104/id/1604726"
+    },
+    {
+      "date": "2025-03-13",
+      "desc": "House: THIRD READING",
+      "yea": 78,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/HB2104/id/1604727"
+    },
+    {
+      "date": "2025-04-08",
+      "desc": "Senate: Judiciary Committee: DO PASS",
+      "yea": 5,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/HB2104/id/1604728"
+    },
+    {
+      "date": "2025-05-06",
+      "desc": "Senate: THIRD READING",
+      "yea": 37,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/HB2104/id/1604729"
+    },
+    {
+      "date": "2025-05-22",
+      "desc": "House: FOURTH READING",
+      "yea": 66,
+      "nay": 13,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/HB2104/id/1604730"
+    },
+    {
+      "date": "2025-05-28",
+      "desc": "Senate: FOURTH READING",
+      "yea": 43,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/HB2104/id/1604731"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 76,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

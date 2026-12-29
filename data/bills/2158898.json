@@ -1,0 +1,60 @@
+{
+  "id": 2158898,
+  "hash": "2fd36a5584184e5b585ef1eabd2eb1e2",
+  "state": "US",
+  "number": "SB5459",
+  "title": "Agricultural Data Privacy Act of 2026",
+  "description": "A bill to protect the economic value of agricultural data and the autonomy of agricultural producers by protecting the sale of agricultural data and maintaining the security of agricultural data through reasonable safeguards.",
+  "url": "https://legiscan.com/US/bill/SB5459/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5459/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Agriculture, Nutrition, And Forestry",
+  "history": [
+    {
+      "date": "2026-09-23",
+      "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3460848,
+      "date": "2026-09-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB5459/id/3460848",
+      "stateUrl": "https://www.congress.gov/119/bills/s5459/BILLS-119s5459is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Pete Ricketts",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 81,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

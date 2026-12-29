@@ -1,0 +1,240 @@
+{
+  "id": 2063719,
+  "hash": "70feb192c6e2533e5478ba496d4356a0",
+  "state": "HI",
+  "number": "SB1163",
+  "title": "Relating To Privacy.",
+  "description": "Prohibits the sale of geolocation information and internet browser information without consent. Prohibits the sale of data collected through eavesdropping or through an application operating in the background of a device that uses the device's microphone. Establishes exemptions for lawful investigations conducted by law enforcement agencies, customer proprietary network information, and certain telecommunication carriers. Effective 1/1/2077. (SD2)",
+  "url": "https://legiscan.com/HI/bill/SB1163/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1163&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-03-10",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "Consumer Protection & Commerce",
+  "history": [
+    {
+      "date": "2025-01-17",
+      "action": "Introduced.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-21",
+      "action": "Passed First Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-27",
+      "action": "Referred to LBT, CPN.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-12-08",
+      "action": "Carried over to 2026 Regular Session.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "The committee(s) on LBT has scheduled a public hearing on 01-30-26 3:00PM; Conference Room 225 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "The committee(s) on LBT recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in LBT were as follows: 4 Aye(s): Senator(s) Elefante, Lamosao, Ihara, Moriwaki; Aye(s) with reservations: none ; 0 No(es): none; and 1 Excused: Senator(s) Fevella.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Reported from LBT (Stand. Com. Rep. No. 2112) with recommendation of passage on Second Reading, as amended (SD 1) and referral to CPN.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to CPN.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "The committee(s) on CPN will hold a public decision making on 02-25-26 9:45AM; Conference Room 229 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "The committee(s) on CPN recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in CPN were as follows: 4 Aye(s): Senator(s) Keohokalole, Fukunaga, McKelvey, Awa; Aye(s) with reservations: none ; 0 No(es): none; and 1 Excused: Senator(s) Lamosao.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Reported from CPN (Stand. Com. Rep. No. 2911) with recommendation of passage on Third Reading, as amended (SD 2).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "48 Hrs. Notice 03-10-26.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Report adopted; Passed Third Reading, as amended (SD 2). Ayes, 25; Aye(s) with reservations: none . Noes, 0 (none). Excused, 0 (none). Transmitted to House.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Received from Senate (Sen. Com. No. 143) in amended form (SD 2).",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Pass First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Referred to CPC, JHA, referral sheet 17",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3297622,
+      "date": "2025-01-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SB1163/id/3297622",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB1163_.HTM"
+    },
+    {
+      "docId": 3350684,
+      "date": "2026-02-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/SB1163/id/3350684",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB1163_SD1_.HTM"
+    },
+    {
+      "docId": 3386679,
+      "date": "2026-03-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/SB1163/id/3386679",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB1163_SD2_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-30",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Conference Room 225 & Videoconference",
+      "description": "Senate Labor and Technology Hearing"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "Conference Room 229 & Videoconference",
+      "description": "Senate Commerce and Consumer Protection Decision"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Lee",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Troy Hashimoto",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michelle Kidani",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Angus McKelvey",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Tim Richards",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Joy San Buenaventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2026-01-30",
+      "desc": "Senate Labor and Technology: Passed, With Amendments",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/SB1163/id/1620235"
+    },
+    {
+      "date": "2026-02-25",
+      "desc": "Senate Commerce and Consumer Protection: Passed, With Amendments",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/SB1163/id/1644962"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

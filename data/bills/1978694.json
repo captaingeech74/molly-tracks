@@ -1,0 +1,480 @@
+{
+  "id": 1978694,
+  "hash": "b16e98d29601e6393f88f3e7985aaad3",
+  "state": "CA",
+  "number": "AB1159",
+  "title": "Student personal information.",
+  "description": "An act to amend Sections 22584 and 22586 of, to add Section 22586.1 to, to add Chapter 22.2.6 (commencing with Section 22587) to Division 8 of, to repeal Section 22587 of, and to repeal and add Section 22585 of, the Business and Professions Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/AB1159/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1159",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-10",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-21",
+      "action": "From printer. May be heard in committee March 23.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Referred to Coms. on P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-05",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-05",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-06",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-08",
+      "action": "Assembly Rule 56 suspended. (Page 3717.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-08",
+      "action": "(Pending re-refer to Com. on JUD.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "From committee: Do pass and re-refer to Com. on JUD. (Ayes 11. Noes 2.) (January 13). Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 10. Noes 2.) (January 15).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-16",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Assembly Rule 63 suspended. (Page 3806.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "In committee: Set, first hearing. Referred to suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "From committee: Do pass. (Ayes 14. Noes 1.) (January 22).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 65. Noes 5. Page 3835.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Referred to Coms. on ED. and P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-10",
+      "action": "From committee: Do pass and re-refer to Com. on P., D.T., & C.P. (Ayes 4. Noes 0.) (June 10). Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-23",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 7. Noes 0.) (June 22). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-22",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-03",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-10",
+      "action": "In committee: Referred to APPR. suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "From committee: Do pass. (Ayes 5. Noes 0.) (August 13).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-24",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-30",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 33. Noes 0. Page 6161.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-30",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-31",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 70. Noes 4. Page 6976.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-09-09",
+      "action": "Enrolled and presented to the Governor at 1 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-10",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-10",
+      "action": "Chaptered by Secretary of State - Chapter 182, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3134858,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3134858",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#99INT"
+    },
+    {
+      "docId": 3186801,
+      "date": "2025-03-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3186801",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#98AMD"
+    },
+    {
+      "docId": 3300053,
+      "date": "2026-01-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3300053",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#97AMD"
+    },
+    {
+      "docId": 3322592,
+      "date": "2026-01-16",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3322592",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#96AMD"
+    },
+    {
+      "docId": 3454451,
+      "date": "2026-08-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3454451",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#95AMD"
+    },
+    {
+      "docId": 3456614,
+      "date": "2026-08-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3456614",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#94AMD"
+    },
+    {
+      "docId": 3458190,
+      "date": "2026-09-04",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3458190",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#93ENR"
+    },
+    {
+      "docId": 3458544,
+      "date": "2026-09-10",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/AB1159/id/3458544",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1159#92CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-22",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-01-13",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 447",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-01-15",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2026-01-22",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Education Hearing"
+    },
+    {
+      "date": "2026-06-22",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-10",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Dawn Addis",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-01-13",
+      "desc": "Do pass and be re-referred to the Committee on [Judiciary]",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1613715"
+    },
+    {
+      "date": "2026-01-15",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 10,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1614263"
+    },
+    {
+      "date": "2026-01-22",
+      "desc": "Do pass",
+      "yea": 14,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1616332"
+    },
+    {
+      "date": "2026-01-26",
+      "desc": "AB 1159 Addis Assembly Third Reading",
+      "yea": 65,
+      "nay": 5,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1617299"
+    },
+    {
+      "date": "2026-06-10",
+      "desc": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1708254"
+    },
+    {
+      "date": "2026-06-22",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1711313"
+    },
+    {
+      "date": "2026-08-10",
+      "desc": "Placed on suspense file",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1720083"
+    },
+    {
+      "date": "2026-08-13",
+      "desc": "Do pass",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1724963"
+    },
+    {
+      "date": "2026-08-31",
+      "desc": "AB 1159 Addis Concurrence in Senate Amendments",
+      "yea": 70,
+      "nay": 4,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1727008"
+    },
+    {
+      "date": "2026-08-30",
+      "desc": "Assembly 3rd Reading AB1159 Addis By Padilla",
+      "yea": 33,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1159/id/1727417"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

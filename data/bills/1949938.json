@@ -1,0 +1,115 @@
+{
+  "id": 1949938,
+  "hash": "abffb7a506ab22cae8d7bc0463a14ba2",
+  "state": "IL",
+  "number": "HB2370",
+  "title": "FOIA-FAIR TRIAL EXEMPTION",
+  "description": "Amends the Freedom of Information Act. Exempts from disclosure records in the possession of any public body created in the course of administrative enforcement proceedings, and any law enforcement or correctional agency for law enforcement purposes, but only to the extent that disclosure would do one of a number of things, including create a reasonable inference (rather than substantial likelihood) that a person will be deprived of a fair trial or an impartial hearing.",
+  "url": "https://legiscan.com/IL/bill/HB2370/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2370&GAID=18&DocTypeID=HB&LegId=160083&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-31",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-31",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3093104,
+      "date": "2025-01-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB2370/id/3093104",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199871&DocName=10400HB2370&DocNum=2370&DocTypeID=HB&LegID=160083&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

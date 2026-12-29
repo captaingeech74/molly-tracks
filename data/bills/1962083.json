@@ -1,0 +1,168 @@
+{
+  "id": 1962083,
+  "hash": "61884cb3970ad2937177084a03e5afbb",
+  "state": "IL",
+  "number": "SB2158",
+  "title": "ELEC CD-OPEN PRIMARY ELECTIONS",
+  "description": "Amends the Election Code. Provides that the 2 candidates in any primary election who receive the most votes in the primary election, regardless of the party affiliation of the candidates, shall be the only 2 candidates certified to participate in the general election. Makes conforming changes. Repeals an Article concerning the making of nominations in certain other cases.",
+  "url": "https://legiscan.com/IL/bill/SB2158/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2158&GAID=18&DocTypeID=SB&LegId=161844&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "To Elections",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 2-10 Committee Deadline Established As April 11, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-14",
+      "action": "Added as Co-Sponsor Sen. Graciela Guzmán",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Re-assigned to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "To Elections",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3108335,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2158/id/3108335",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201632&DocName=10400SB2158&DocNum=2158&DocTypeID=SB&LegID=161844&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Graciela Guzman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

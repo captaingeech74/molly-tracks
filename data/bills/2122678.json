@@ -1,0 +1,72 @@
+{
+  "id": 2122678,
+  "hash": "ea9ece6470f89a0a90f00b8c00e049ee",
+  "state": "KY",
+  "number": "HB700",
+  "title": "AN ACT relating to crimes and punishments.",
+  "description": "Amend KRS 507.060 to establish the crime of vehicular homicide when a person is traveling in excess of 25 miles per hour over the speed limit resulting in the death of another; establish the crime of vehicular homicide for a violation of KRS 189.580(1)(a) resulting in the death of another; provide that the Act may be cited as Daniels Law.",
+  "url": "https://legiscan.com/KY/bill/HB700/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb700.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-23",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "to Judiciary (H)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3372823,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB700/id/3372823",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb700/orig_bill.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rachel Roarx",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2058253,
+  "hash": "93433db8fcd4701e1d56ffa8a37f0ff5",
+  "state": "IL",
+  "number": "HB4228",
+  "title": "RESTORES PRE-P.A. 101-652",
+  "description": "Amends, repeals, and reenacts various Acts. Restores the statutes to the form in which they existed before their amendment by Public Acts 101-652, 102-28, and 102-1104. Makes other technical changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB4228/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4228&GAID=18&DocTypeID=HB&LegId=164682&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-12-11",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-12-11",
+      "action": "Filed with the Clerk by Rep. Tom Weber",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-14",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3289955,
+      "date": "2025-12-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4228/id/3289955",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206030&DocName=10400HB4228&DocNum=4228&DocTypeID=HB&LegID=164682&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tom Weber",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

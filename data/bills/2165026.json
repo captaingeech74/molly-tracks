@@ -1,0 +1,60 @@
+{
+  "id": 2165026,
+  "hash": "90ea26e257156e9194f1057d06341148",
+  "state": "MO",
+  "number": "SB387",
+  "title": "Enacts provisions relating to the use of automated traffic enforcement systems",
+  "description": "Enacts provisions relating to the use of automated traffic enforcement systems",
+  "url": "https://legiscan.com/MO/bill/SB387/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=490",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472567,
+      "date": "2026-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB387/id/3472567",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB387.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ben Brown",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

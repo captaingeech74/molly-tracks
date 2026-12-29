@@ -1,0 +1,301 @@
+{
+  "id": 1962986,
+  "hash": "27bd696c8a0bc5f04ac483035582ca11",
+  "state": "IL",
+  "number": "SB2394",
+  "title": "FIRST 2025 GENERAL REVISORY",
+  "description": "Creates the First 2025 General Revisory Act. Combines multiple versions of Sections amended by more than one Public Act. Renumbers Sections of various Acts to eliminate duplication. Corrects obsolete cross-references and technical errors. Makes stylistic changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB2394/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2394&GAID=18&DocTypeID=SB&LegId=162410&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-08-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to State Government",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass State Government; 009-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar Order of 2nd Reading March 20, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Placed on Calendar Order of 3rd Reading April 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Placed on Calendar Order of 3rd Reading **",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Third Reading - Passed; 056-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Chief House Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Do Pass / Short Debate Executive Committee; 011-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Third Reading/Final Action Deadline Extended-9(b) May 31, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Alternate Chief Sponsor Changed to Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Third Reading - Short Debate - Passed 117-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-27",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Effective Date August 15, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Public Act . . . . . . . . . 104-0417",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3109442,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2394/id/3109442",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202195&DocName=10400SB2394&DocNum=2394&DocTypeID=SB&LegID=162410&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3207057,
+      "date": "2025-04-09",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB2394/id/3207057",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202195&DocName=10400SB2394eng&DocNum=2394&DocTypeID=SB&LegID=162410&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3249234,
+      "date": "2025-05-31",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB2394/id/3249234",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202195&DocName=10400SB2394enr&DocNum=2394&DocTypeID=SB&LegID=162410&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 409",
+      "description": "State Government Committee Hearing"
+    },
+    {
+      "date": "2025-04-23",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ann Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2025-04-09",
+      "desc": "Motion in Senate",
+      "yea": 56,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2394/id/1541778"
+    },
+    {
+      "date": "2025-05-31",
+      "desc": "Third Reading in House",
+      "yea": 117,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2394/id/1582563"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "Senate State Government Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2394/id/1721703"
+    },
+    {
+      "date": "2025-04-30",
+      "desc": "House Executive Committee",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2394/id/1721704"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

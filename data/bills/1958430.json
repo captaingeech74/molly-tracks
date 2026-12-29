@@ -1,0 +1,289 @@
+{
+  "id": 1958430,
+  "hash": "ac9f7a6afdebc5e0e7d5faa633c552b6",
+  "state": "GA",
+  "number": "SB111",
+  "title": "\"Georgia Consumer Privacy Protection Act\"; enact",
+  "description": "A BILL to be entitled an Act to amend Title 10 of the Official Code of Georgia Annotated, relating to commerce and trade, so as to enact the \"Georgia Consumer Privacy Protection Act\"; to protect the privacy of consumer personal data in this state; to provide for definitions; to provide for applicability; to provide for exemptions; to provide for responsibilities of processors and controllers; to provide for notice and disclosure; to provide for security practices to protect consumer personal data; to allow a controller to offer different goods or services under certain conditions; to provide for limitations; to provide for statutory construction; to provide for preemption of local regulation; to provide for related matters; to provide an effective date; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/SB111/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/69990",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-11",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-05",
+      "action": "Senate Hopper",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Senate Read and Referred",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-19",
+      "action": "Senate Committee Favorably Reported",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Senate Read Second Time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-03",
+      "action": "Senate Third Read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-03",
+      "action": "Senate Passed/Adopted",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "House First Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "House Second Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "House Committee Favorably Reported",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-27",
+      "action": "House Withdrawn, Recommitted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "House Committee Favorably Reported By Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "House Third Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "House Passed/Adopted By Substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Senate Agreed House Amend or Sub",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Senate Sent to Governor",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Senate Date Signed by Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Act 462",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Effective Date 2026-07-01",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3103847,
+      "date": "2025-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/SB111/id/3103847",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/231441"
+    },
+    {
+      "docId": 3151069,
+      "date": "2025-03-04",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/GA/text/SB111/id/3151069",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/235009"
+    },
+    {
+      "docId": 3405124,
+      "date": "2026-03-26",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/GA/text/SB111/id/3405124",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/247425"
+    },
+    {
+      "docId": 3413377,
+      "date": "2026-04-07",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/GA/text/SB111/id/3413377",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/249143"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-19",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "450 CAP",
+      "description": "Senate Economic Development And Tourism Committee"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "406 CLOB",
+      "description": "House Technology And Infrastructure Innovation"
+    },
+    {
+      "date": "2025-03-26",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "406 CLOB",
+      "description": "House Technology And Infrastructure Innovation"
+    },
+    {
+      "date": "2025-03-28",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "132 CAP",
+      "description": "House Judiciary (upon Adjournment)"
+    },
+    {
+      "date": "2025-03-28",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "132 CAP",
+      "description": "House Judiciary (upon Adjournment)"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "John Albers",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Max Burns",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Sheikh Rahman",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Shawn Still",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ed Setzler",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Chuck Payne",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Randy Robertson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Angie O'Steen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2025-03-03",
+      "desc": "Passage: Senate Vote #129",
+      "yea": 53,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/GA/rollcall/SB111/id/1504131"
+    },
+    {
+      "date": "2026-03-31",
+      "desc": "Passage: House Vote #801",
+      "yea": 162,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/GA/rollcall/SB111/id/1674335"
+    },
+    {
+      "date": "2026-04-02",
+      "desc": "Agree To House Substitute: Senate Vote #967",
+      "yea": 48,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/GA/rollcall/SB111/id/1676493"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

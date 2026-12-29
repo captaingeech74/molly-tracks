@@ -1,0 +1,66 @@
+{
+  "id": 2167731,
+  "hash": "de969a8c309ad2addf2aed6b9072a2ba",
+  "state": "SC",
+  "number": "H3138",
+  "title": "Marlboro County Sheriff's Office appropriation",
+  "description": "Prohibit Funds Appropriated To The Marlboro County Sheriff’s Office In Act 261 Of 2026 To Be Expended To Purchase, Install, Or Otherwise Support A Flock Camera System.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3138/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3138&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471325,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3138/id/3471325",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3138_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jason Luck",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,127 @@
+{
+  "id": 1904065,
+  "hash": "1be4a436e070ae43972ee2dd708e5c40",
+  "state": "NY",
+  "number": "A00907",
+  "title": "Relates to automatic license plate readers (ALPRs) and mandatory postings of policies and annual reporting requirements.",
+  "description": "Relates to automatic license plate readers (ALPRs) and mandatory postings of policies and annual reporting requirements.",
+  "url": "https://legiscan.com/NY/bill/A00907/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A907",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-08",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "referred to governmental operations",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to governmental operations",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "amend and recommit to governmental operations",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "print number 907a",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "reported",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "advanced to third reading cal.348",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3040756,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A00907/id/3040756",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00907&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00907"
+    },
+    {
+      "docId": 3384064,
+      "date": "2025-01-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A00907/id/3384064",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00907&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00907A"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-21",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 623 LOB",
+      "description": "Assembly Governmental Operations Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Amy Paulin",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Clyde Vanel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John McDonald",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-04-21",
+      "desc": "Assembly Governmental Operations Committee: Favorable",
+      "yea": 10,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NY/rollcall/A00907/id/1686234"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

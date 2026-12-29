@@ -1,0 +1,113 @@
+{
+  "id": 1944431,
+  "hash": "30cfd24321809f386a4ab52cb775ab5b",
+  "state": "IL",
+  "number": "HB1840",
+  "title": "VEH CD-ALT REG FORMS&DOCS",
+  "description": "Amends the Illinois Vehicle Code. Requires the Secretary of State to accept forms and documents that are manually signed and scanned or signed with a digital signature as an alternative to physical hard copies when processing applications for vehicle registration.",
+  "url": "https://legiscan.com/IL/bill/HB1840/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1840&GAID=18&DocTypeID=HB&LegId=159330&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-28",
+      "action": "Filed with the Clerk by Rep. Curtis J. Tarver, II",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-29",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-29",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Assigned to Transportation: Vehicles & Safety",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3086098,
+      "date": "2025-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1840/id/3086098",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199119&DocName=10400HB1840&DocNum=1840&DocTypeID=HB&LegID=159330&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Transportation: Vehicles & Safety Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Transportation: Vehicles & Safety Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Transportation: Vehicles & Safety Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 115",
+      "description": "Transportation: Vehicles & Safety Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Curtis Tarver",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,251 @@
+{
+  "id": 1980252,
+  "hash": "cce5271fa353488c01bc5e9068e3b8a8",
+  "state": "CA",
+  "number": "AB1355",
+  "title": "Location privacy.",
+  "description": "An act to amend Sections 1798.100 and 1798.121 of, to add Section 1798.14.5 to, and to add Title 1.81.24 (commencing with Section 1798.90.75) to Part 4 of Division 3 of, the Civil Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/AB1355/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1355",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-21",
+      "action": "Introduced. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-22",
+      "action": "From printer. May be heard in committee March 24.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-24",
+      "action": "Read first time.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Referred to Coms. on P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-27",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Coauthors revised.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee: Do pass and re-refer to Com. on JUD. (Ayes 9. Noes 3.) (April 22). Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 7. Noes 3.) (April 29).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-02",
+      "action": "Measure version as amended on May 1 corrected.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "In committee: Held under submission.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-31",
+      "action": "Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3137040,
+      "date": "2025-02-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1355/id/3137040",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1355#99INT"
+    },
+    {
+      "docId": 3209289,
+      "date": "2025-04-10",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1355/id/3209289",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1355#98AMD"
+    },
+    {
+      "docId": 3227462,
+      "date": "2025-05-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1355/id/3227462",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1355#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-07",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Ward",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cecilia Aguiar-Curry",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mark Gonzalez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Ortega",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Scott Wiener",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass and be re-referred to the Committee on [Judiciary]",
+      "yea": 9,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1355/id/1555986"
+    },
+    {
+      "date": "2025-04-29",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 7,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1355/id/1561126"
+    }
+  ],
+  "searchTopics": [
+    "alpr",
+    "comprehensive"
+  ],
+  "topics": [
+    "alpr",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

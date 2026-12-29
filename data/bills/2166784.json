@@ -1,0 +1,66 @@
+{
+  "id": 2166784,
+  "hash": "754067b97fd9cad18cb16982c07c4af9",
+  "state": "CA",
+  "number": "SB36",
+  "title": "Fusion centers: civil rights: privacy.",
+  "description": "An act relating to fusion centers.",
+  "url": "https://legiscan.com/CA/bill/SB36/2027",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB36",
+  "session": {
+    "id": 2290,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-08",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "action": "Introduced. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-09",
+      "action": "From printer. May be acted upon on or after January 8.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3470300,
+      "date": "2026-12-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB36/id/3470300",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB36#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Sabrina Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

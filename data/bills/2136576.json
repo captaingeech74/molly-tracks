@@ -1,0 +1,66 @@
+{
+  "id": 2136576,
+  "hash": "c6cfa6a3962c179dd6c82d84bb458c6f",
+  "state": "MN",
+  "number": "SF4666",
+  "title": "Certain mandatory privacy notices to be titled as surveillance notices requirement provision",
+  "description": "Certain mandatory privacy notices to be titled as surveillance notices requirement provision",
+  "url": "https://legiscan.com/MN/bill/SF4666/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4666/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce and Consumer Protection",
+  "history": [
+    {
+      "date": "2026-03-23",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Referred to Commerce and Consumer Protection",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3400589,
+      "date": "2026-03-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF4666/id/3400589",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4666/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Susan Pha",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

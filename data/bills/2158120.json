@@ -1,0 +1,74 @@
+{
+  "id": 2158120,
+  "hash": "3dcc1197d59dc65642d79aec0dd40d19",
+  "state": "OH",
+  "number": "SB469",
+  "title": "Regulate use of automated license plate recognition systems",
+  "description": "To amend section 149.43 and to enact sections 5507.01, 5507.02, 5507.03, 5507.04, 5507.05, and 5507.99 of the Revised Code to regulate the use of automated license plate recognition systems, mass surveillance technology, and captured surveillance data.",
+  "url": "https://legiscan.com/OH/bill/SB469/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/sb469",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Armed Services, Veterans Affairs and Public Safety",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Referred to committee: Armed Services, Veterans Affairs and Public Safety",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458982,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/SB469/id/3458982",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb469/00_IN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-11-18",
+      "time": "11:30",
+      "type": "Hearing",
+      "location": "Senate Chamber",
+      "description": "Senate Rules and Reference 1st Hearing, Sponsor"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Alessandro Cutrona",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,410 @@
+{
+  "id": 2093034,
+  "hash": "ec9772b64dd80474843c389f1cedeb58",
+  "state": "HI",
+  "number": "HB2033",
+  "title": "Relating To Transportation.",
+  "description": "PART I: Requires motor vehicles to have front number plate mounting brackets or devices and for sellers, licensed dealers, or owners to securely affix number plates to the vehicles. PART II: Amends the Traffic Code relating to street racing. PART III: Expands the Automated Speed Enforcement Systems Program to high-risk locations of state or county highways as determined by the Department of Transportation, under certain conditions. Appropriates moneys. PART IV: Authorizes the installation of a school bus infraction detection system on the exterior of a school bus. Establishes strict liability and the process for issuing summons or citations for drivers shown by the system to be in violation of certain school bus laws. Clarifies the liability of drivers near a school bus that is actively monitored by a school bus infraction detection system. Appropriates moneys. PART V: Specifies that the Department of Transportation's Motor Vehicle Safety Office shall administer the Photo Red Light Imaging Detector Systems Program Special Fund and Automated Speed Enforcement Systems Program Special Fund. PART VI: Clarifies language relating to photo red light enforcement, automated speed enforcement, and penalty provisions. PART VII: Requires the Director of Transportation to adopt rules allowing for mobile vehicle safety inspections of passenger cars. Effective 7/1/3000; provided that part IV, except the rule-making directive and appropriation, effective 7/1/2028. (SD2)",
+  "url": "https://legiscan.com/HI/bill/HB2033/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2033&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-03-05",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2026-01-23",
+      "action": "Pending introduction.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Introduced and Pass First Reading.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Referred to TRN, JHA, FIN, referral sheet 3",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Bill scheduled to be heard by TRN on Tuesday, 02-10-26 9:30AM in House conference room 430 VIA VIDEOCONFERENCE.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "The committee on TRN recommend that the measure be PASSED, WITH AMENDMENTS. The votes were as follows: 9 Ayes: Representative(s) Kila, Miyake, Cochran, Evslin, Grandinetti, Kitagawa, La Chica, Muraoka, Pierick; Ayes with reservations: none; 0 Noes: none; and 0 Excused: none.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Reported from TRN (Stand. Com. Rep. No. 212-26) as amended in HD 1, recommending passage on Second Reading and referral to JHA.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Passed Second Reading as amended in HD 1 and referred to the committee(s) on JHA with none voting aye with reservations; none voting no (0) and none excused (0).",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Bill scheduled to be heard by JHA on Thursday, 02-19-26 2:00PM in House conference room 325 VIA VIDEOCONFERENCE.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "The committee on JHA recommend that the measure be PASSED, WITH AMENDMENTS. The votes were as follows: 10 Ayes: Representative(s) Tarnas, Poepoe, Belatti, Cochran, Hashem, Kahaloa, Sayama, Takayama, Garcia, Shimizu; Ayes with reservations: none; Noes: none; and Excused: none.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Reported from JHA (Stand. Com. Rep. No. 733-26) as amended in HD 2, recommending referral to FIN.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Report adopted; referred to the committee(s) on FIN as amended in HD 2 with none voting aye with reservations; none voting no (0) and Representative(s) Quinlan excused (1).",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Bill scheduled to be heard by FIN on Monday, 03-02-26 10:00AM in House conference room 308 VIA VIDEOCONFERENCE.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "The committee on FIN recommend that the measure be PASSED, UNAMENDED. The votes were as follows: 15 Ayes: Representative(s) Todd, Takenouchi, Hartsfield, Hussey, Keohokapu-Lee Loy, Kitagawa, Kusch, Lee, M., Miyake, Morikawa, Perruso, Templo, Yamashita, Gedeon, Reyes Oda; Ayes with reservations: none; Noes: none; and 1 Excused: Representative(s) Alcos.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Reported from FIN (Stand. Com. Rep. No. 836-26), recommending passage on Third Reading.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Passed Third Reading with none voting aye with reservations; Representative(s) Amato voting no (1) and Representative(s) Perruso excused (1). Transmitted to Senate.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Received from House (Hse. Com. No. 77).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Passed First Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Referred to TRS/EIG/EDU, WAM/JDC.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "The committee(s) on TRS/EIG/EDU has scheduled a public hearing on 03-24-26 3:00PM; CR 229 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "The committee(s) on EIG recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in EIG were as follows: 4 Aye(s): Senator(s) Wakai, Chang, DeCoite, Fevella; Aye(s) with reservations: none ; 0 No(es): none; and 1 Excused: Senator(s) Richards.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "The committee(s) on TRS recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in TRS were as follows: 4 Aye(s): Senator(s) Inouye, Elefante, Kanuha, Lee, C.; Aye(s) with reservations: none ; 0 No(es): none; and 1 Excused: Senator(s) DeCorte.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "The committee(s) on EDU recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in EDU were as follows: 3 Aye(s): Senator(s) Kim, Kidani, Hashimoto; Aye(s) with reservations: none ; 0 No(es): none; and 2 Excused: Senator(s) Fukunaga, DeCorte.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Reported from TRS/EIG/EDU (Stand. Com. Rep. No. 3344) with recommendation of passage on Second Reading, as amended (SD 1) and referral to WAM/JDC.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to WAM/JDC.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "The committee(s) on WAM/JDC will hold a public decision making on 04-09-26 10:30AM; Conference Room 211 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "The committee(s) on JDC recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in JDC were as follows: 4 Aye(s): Senator(s) Rhoads, Gabbard, Chang, San Buenaventura; Aye(s) with reservations: none ; 1 No(es): Senator(s) Awa; and 0 Excused: none.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "The committee(s) on WAM recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in WAM were as follows: 13 Aye(s): Senator(s) Dela Cruz, Moriwaki, DeCoite, Elefante, Hashimoto, Inouye, Kanuha, Kidani, Kim, Lee, C., Richards, Wakai, Fevella; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Reported from WAM/JDC (Stand. Com. Rep. No. 3786) with recommendation of passage on Third Reading, as amended (SD 2).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-10",
+      "action": "48 Hrs. Notice 04-14-26.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Recommitted to WAM/JDC.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3331675,
+      "date": "2026-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/HB2033/id/3331675",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2033_.HTM"
+    },
+    {
+      "docId": 3359298,
+      "date": "2026-02-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/HB2033/id/3359298",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2033_HD1_.HTM"
+    },
+    {
+      "docId": 3369662,
+      "date": "2026-02-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/HB2033/id/3369662",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2033_HD2_.HTM"
+    },
+    {
+      "docId": 3407096,
+      "date": "2026-03-27",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/HB2033/id/3407096",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2033_SD1_.HTM"
+    },
+    {
+      "docId": 3416367,
+      "date": "2026-04-10",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/HB2033/id/3416367",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2033_SD2_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-10",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Conference Room 430 VIA VIDEOCONFERENCE",
+      "description": "House Transportation Hearing"
+    },
+    {
+      "date": "2026-02-19",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Conference Room 325 VIA VIDEOCONFERENCE",
+      "description": "House Judiciary & Hawaiian Affairs Hearing"
+    },
+    {
+      "date": "2026-03-02",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Conference Room 308 VIA VIDEOCONFERENCE",
+      "description": "House Finance Hearing"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "CR 229 & Videoconference",
+      "description": "Senate Transportation Hearing"
+    },
+    {
+      "date": "2026-04-09",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Conference Room 211 & Videoconference",
+      "description": "Senate Ways and Means Decision"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Darius Kila",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cory Chun",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Luke Evslin",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Andrew Garrett",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Greggor Ilagan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kirstin Kahaloa",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Kitagawa",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matthias Kusch",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Marten",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tyson Miyake",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ikaika Olds",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gregg Takayama",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [
+    {
+      "date": "2026-03-24",
+      "desc": "Senate Transportation: Passed, With Amendments",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/HB2033/id/1669366"
+    },
+    {
+      "date": "2026-03-24",
+      "desc": "Senate Energy and Intergovernmental Affairs: Passed, With Amendments",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/HB2033/id/1669367"
+    },
+    {
+      "date": "2026-03-24",
+      "desc": "Senate Education: Passed, With Amendments",
+      "yea": 3,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/HB2033/id/1670230"
+    },
+    {
+      "date": "2026-04-09",
+      "desc": "Senate Ways and Means: Passed, With Amendments",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/HB2033/id/1680135"
+    },
+    {
+      "date": "2026-04-09",
+      "desc": "Senate Judiciary: Passed, With Amendments",
+      "yea": 4,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/HB2033/id/1680136"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

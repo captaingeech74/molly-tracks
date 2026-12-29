@@ -1,0 +1,364 @@
+{
+  "id": 2044504,
+  "hash": "d6cfba9aa7bd297eb98d93410a955bfc",
+  "state": "MA",
+  "number": "S2608",
+  "title": "Establishing the Massachusetts data privacy act",
+  "description": "Establishing the Massachusetts data privacy act",
+  "url": "https://legiscan.com/MA/bill/S2608/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S2608",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-09-18",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-09-18",
+      "action": "Reported from the committee on Senate Ways and Means",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Recommended new draft for S2516",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Order relative to subject matter adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Placed in the Orders of the Day for Thursday, September 25, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #2 (Finegold) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #3 (Eldridge) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #6 (Fernandes) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #17 (Keenan) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #21 (Rush) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #26 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #27 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #31 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #18 (Payano) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #44 (Montigny) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #46 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #47 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #48 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #51 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #57 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #58 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #42 (Rausch) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #52 (Rausch) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #4 (Creem) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #14 (Lewis) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #24 (Friedman) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Reported from the committee on Senate Ways and Means",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Recommended new draft for S2516",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Order relative to subject matter adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-18",
+      "action": "Placed in the Orders of the Day for Thursday, September 25, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #2 (Finegold) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #3 (Eldridge) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #6 (Fernandes) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #17 (Keenan) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #21 (Rush) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #26 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #27 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #31 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #18 (Payano) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #44 (Montigny) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #46 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #47 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #48 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #51 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #57 (Cronin) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #58 (Driscoll) rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #42 (Rausch) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #52 (Rausch) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #4 (Creem) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #14 (Lewis) adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Amendment #24 (Friedman) adopted",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3270084,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S2608/id/3270084",
+      "stateUrl": "https://malegislature.gov/Bills/194/S2608.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Senate Committee on Ways and Means",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-09-25",
+      "desc": "Senate Passed to be engrossed Roll Call #71",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MA/rollcall/S2608/id/1603114"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

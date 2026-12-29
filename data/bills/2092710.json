@@ -1,0 +1,138 @@
+{
+  "id": 2092710,
+  "hash": "2cdc28cc362917516cfd79f163a49e1d",
+  "state": "HI",
+  "number": "HB2013",
+  "title": "Relating To Public Housing.",
+  "description": "Requires the Hawaii Public Housing Authority to develop and implement a comprehensive safety plan that includes the use of safety technologies for all public housing statewide. Requires the Authority to adopt policies that protect civil liberties and safeguard data and engage with public housing residents regarding the use of safety technologies. Appropriates funds.",
+  "url": "https://legiscan.com/HI/bill/HB2013/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2013&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-26",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Housing",
+  "history": [
+    {
+      "date": "2026-01-23",
+      "action": "Pending introduction.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Introduced and Pass First Reading.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Referred to HSG, JHA, FIN, referral sheet 3",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3332001,
+      "date": "2026-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/HB2013/id/3332001",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2013_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Shirley Ann Templo",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Terez Amato",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Linda Ichiyama",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Greggor Ilagan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matthias Kusch",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mike Lee",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Marten",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Scot Matayoshi",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Daynette Morikawa",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ikaika Olds",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Julie Reyes Oda",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kanani Souza",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 14,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

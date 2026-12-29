@@ -1,0 +1,139 @@
+{
+  "id": 2132517,
+  "hash": "f3c1b4bd2411e01e472acae401e6de7d",
+  "state": "CT",
+  "number": "HB05552",
+  "title": "An Act Concerning Requirements For State Contracts Concerning Automated License Plate Reader Information.",
+  "description": "To impose requirements for contracts entered into by a public agency with an entity that concern automated license plate reader information to govern how the entity may store or use such information, require such information be kept confidential and concerning jurisdiction and choice of law in the event of a dispute.",
+  "url": "https://legiscan.com/CT/bill/HB05552/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05552&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-12",
+      "action": "Referred to Joint Committee on Government Administration and Elections",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Public Hearing 03/18",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Joint Favorable Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Referred to Office of Legislative Research and Office of Fiscal Analysis 04/08/26 5:00 PM",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Favorable Report, Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "House Calendar Number 375",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "File Number 555",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3391759,
+      "date": "2026-03-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/HB05552/id/3391759",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05552-R00-HB.PDF"
+    },
+    {
+      "docId": 3414627,
+      "date": "2026-04-09",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/HB05552/id/3414627",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05552-R01-HB.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-18",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Government Administration and Elections Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Government Administration and Elections Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    },
+    {
+      "name": "Matt Blumenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-03-23",
+      "desc": "GAE Vote Tally Sheet (Joint Favorable Substitute)",
+      "yea": 19,
+      "nay": 0,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/HB05552/id/1668013"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

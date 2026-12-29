@@ -1,0 +1,132 @@
+{
+  "id": 1954929,
+  "hash": "2cbc60919a79042b9eb1e766086ed3ed",
+  "state": "NY",
+  "number": "A04617",
+  "title": "Creates statewide emergency and crisis response council to work in conjunction with the commissioners of mental health and addiction services to jointly approve emergency and crisis services plans submitted by local governments, and provide supports regarding the operation and financing of high-quality emergency and crisis services provided to persons experiencing a mental health, alcohol use, or substance use crisis.",
+  "description": "Creates statewide emergency and crisis response council to work in conjunction with the commissioners of mental health and addiction services to jointly approve emergency and crisis services plans submitted by local governments, and provide supports regarding the operation and financing of high-quality emergency and crisis services provided to persons experiencing a mental health, alcohol use, or substance use crisis.",
+  "url": "https://legiscan.com/NY/bill/A04617/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A4617",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-04",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Mental Health",
+  "history": [
+    {
+      "date": "2025-02-04",
+      "action": "referred to mental health",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to mental health",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3099217,
+      "date": "2025-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A04617/id/3099217",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A04617&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A04617"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Harry Bronson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Monique Chandler-Waterman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Charles Fall",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarah Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emily Gallagher",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Linda Rosenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jo Simon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Demond Meeks",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony Simone",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amanda Septimo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rodneyse Bichotte Hermelyn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chantel Jackson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 44,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

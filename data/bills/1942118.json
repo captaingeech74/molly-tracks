@@ -1,0 +1,73 @@
+{
+  "id": 1942118,
+  "hash": "2321858a77eeac92e0f09059982e4965",
+  "state": "IL",
+  "number": "HB1768",
+  "title": "PUBLIC SAFETY&JUSTICE PRIVACY",
+  "description": "Creates the Public Safety and Justice Privacy Act. Defines terms. Provides that government agencies, persons, businesses, and associations shall not publicly post or display publicly available content that includes a law enforcement officer's, prosecutor's, public defender's, or probation officer's (\"officials\") personal information, provided that the government agency, person, business, or association has received a written request from the person that it refrain from disclosing the person's personal information. Provides injunctive or declaratory relief if the Act is violated. Includes procedures for a written request. Provides that it is a Class 3 felony for any person to knowingly publicly post on the Internet the personal information of an official or an official's immediate family under specified circumstances. Excludes criminal penalties for employees of government agencies who publish information in good faith during the ordinary course of carrying out public functions. Provides that the Act and any rules adopted to implement the Act shall be construed broadly to favor the protection of the personal information of officials. Amends various Acts and Codes allowing an official to list a business address rather than a home address and makes conforming changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB1768/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1768&GAID=18&DocTypeID=HB&LegId=159153&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-27",
+      "action": "Filed with the Clerk by Rep. Christopher \"C.D.\" Davidsmeyer",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3083146,
+      "date": "2025-01-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1768/id/3083146",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=198943&DocName=10400HB1768&DocNum=1768&DocTypeID=HB&LegID=159153&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Christopher Davidsmeyer",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

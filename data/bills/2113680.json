@@ -1,0 +1,335 @@
+{
+  "id": 2113680,
+  "hash": "7bcc6cf1066a12533925f0da0ab0e06f",
+  "state": "CA",
+  "number": "AB1787",
+  "title": "Electrical corporations: rates: smart meter infrastructure: dynamic rate option.",
+  "description": "An act to add Section 729.3 to the Public Utilities Code, relating to electricity.",
+  "url": "https://legiscan.com/CA/bill/AB1787/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1787",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-05-26",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "From printer. May be heard in committee March 13.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Referred to Com. on U. & E.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on U. & E. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Re-referred to Com. on U. & E.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 13. Noes 0.) (March 18).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-15",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "From committee: Do pass. (Ayes 11. Noes 0.) (May 14).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Read third time and amended. Ordered to third reading. (Page 5152.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 57. Noes 6. Page 5298.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Referred to Com. on E., U & C.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-16",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on E., U & C.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-22",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 12. Noes 4.) (June 30).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-03",
+      "action": "In committee: Referred to APPR. suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "In committee: Held under submission.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3357668,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1787/id/3357668",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1787#99INT"
+    },
+    {
+      "docId": 3381922,
+      "date": "2026-03-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1787/id/3381922",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1787#98AMD"
+    },
+    {
+      "docId": 3399827,
+      "date": "2026-03-19",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1787/id/3399827",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1787#97AMD"
+    },
+    {
+      "docId": 3438938,
+      "date": "2026-05-19",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1787/id/3438938",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1787#96AMD"
+    },
+    {
+      "docId": 3448799,
+      "date": "2026-06-16",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1787/id/3448799",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1787#95AMD"
+    },
+    {
+      "docId": 3452231,
+      "date": "2026-07-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1787/id/3452231",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1787#94AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-18",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Utilities And Energy Hearing"
+    },
+    {
+      "date": "2026-04-15",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-24",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Energy, Utilities and Communications Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Energy, Utilities and Communications Hearing"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Nick Schultz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jacqui Irwin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cottie Petrie-Norris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chris Rogers",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Henry Stern",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2026-03-18",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1787/id/1665865"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "Do pass",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1787/id/1698722"
+    },
+    {
+      "date": "2026-05-26",
+      "desc": "AB 1787 Schultz Assembly Third Reading",
+      "yea": 57,
+      "nay": 6,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1787/id/1702200"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 12,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1787/id/1712962"
+    },
+    {
+      "date": "2026-08-03",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1787/id/1716121"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

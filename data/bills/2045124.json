@@ -1,0 +1,189 @@
+{
+  "id": 2045124,
+  "hash": "c9de2fc08619dda17f86e72c003b1866",
+  "state": "MA",
+  "number": "S2619",
+  "title": "Establishing the Massachusetts data privacy act",
+  "description": "Establishing the Massachusetts data privacy act",
+  "url": "https://legiscan.com/MA/bill/S2619/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S2619",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-09-25",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-09-25",
+      "action": "S2608, reprinted as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Passed to be engrossed -see Roll Call #71 (Yeas 40 to Nays 0)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-29",
+      "action": "Read; and referred to the committee on House Ways and Means",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Committee recommended ought to pass with an amendment, striking out all after the enacting clause and inserting the text of H5472, and referred to the committee on House Steering, Policy and Scheduling",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Committee reported that the matter be placed in the Orders of the Day for the next sitting with the amendment pending",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Rules suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Read second, amended (as recommended by the committee on House Ways and Means)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Ordered to a third reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Rules suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Read third",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Consolidated amendment A adopted - 146 YEAS to 0 NAYS (See YEA and NAY No. 207 )",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Text of H5472 amended, published as H5479",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Passed to be engrossed - 146 YEAS to 0 NAYS (See YEA and NAY No. 208 )",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Senate NON-concurred in the House amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Committee of conference appointed (Creem-Finegold-O'Connor)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-17",
+      "action": "Rules suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-17",
+      "action": "House insisted on its amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-17",
+      "action": "Committee of conference appointed - (M. Moran-Farley-Bouvier-Vieira), in concurrence",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3270888,
+      "date": "2025-09-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S2619/id/3270888",
+      "stateUrl": "https://malegislature.gov/Bills/194/S2619.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [],
+  "sponsorCount": 0,
+  "votes": [
+    {
+      "date": "2025-09-25",
+      "desc": "Senate Passed to be engrossed Roll Call #71",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MA/rollcall/S2619/id/1603116"
+    },
+    {
+      "date": "2026-06-04",
+      "desc": "House Consolidated amendment A adopted - 146 YEAS to 0 NAYS",
+      "yea": 146,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MA/rollcall/S2619/id/1705612"
+    },
+    {
+      "date": "2026-06-04",
+      "desc": "House Passed to be engrossed - 146 YEAS to 0 NAYS",
+      "yea": 146,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MA/rollcall/S2619/id/1705920"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

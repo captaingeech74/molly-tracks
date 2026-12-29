@@ -1,0 +1,66 @@
+{
+  "id": 2100097,
+  "hash": "f8de0f7f538baf6002e7ff21f485eea9",
+  "state": "NJ",
+  "number": "A1984",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal information concerning court administrators and deputy court administrators.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal information concerning court administrators and deputy court administrators.",
+  "url": "https://legiscan.com/NJ/bill/A1984/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A1984",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3339188,
+      "date": "2026-01-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A1984/id/3339188",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A2000/1984_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

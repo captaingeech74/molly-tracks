@@ -1,0 +1,96 @@
+{
+  "id": 1969128,
+  "hash": "43875c1583849d81cb6b6ecc2c6d1df0",
+  "state": "SC",
+  "number": "H4013",
+  "title": "Automated License Plate Readers",
+  "description": "Amend The South Carolina Code Of Laws By Adding Section 23-1-235 So As To Define Certain Terms, To Provide Only Certain Entities May Use An Automatic License Plate Reader System, And To Provide How Information Obtained Through The System May Be Used By Law Enforcement; And By Adding Section 57-3-786 So As To Authorize The Department Of Transportation To Permit Certain Cameras Used By Governmental Entities On Noninterstate Highway Rights Of Way.",
+  "url": "https://legiscan.com/SC/bill/H4013/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4013&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Education and Public Works",
+  "history": [
+    {
+      "date": "2025-02-13",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-13",
+      "action": "Referred to Committee on Education and Public Works",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Member(s) request name added as sponsor: Alexander",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3118490,
+      "date": "2025-02-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H4013/id/3118490",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4013_20250213.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jeffrey Johnson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Doug Gilliam",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Bailey",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Val Guest",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Terry Alexander",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

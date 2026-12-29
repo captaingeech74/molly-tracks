@@ -1,0 +1,153 @@
+{
+  "id": 1904269,
+  "hash": "b8899666484f4e4913f58674681492cc",
+  "state": "NY",
+  "number": "A00974",
+  "title": "Enacts the New York privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+  "description": "Enacts the New York privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+  "url": "https://legiscan.com/NY/bill/A00974/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A974",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-08",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Codes",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-27",
+      "action": "reported referred to codes",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to codes",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-29",
+      "action": "amend and recommit to codes",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "print number 974a",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3040920,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A00974/id/3040920",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00974&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00974"
+    },
+    {
+      "docId": 3443267,
+      "date": "2025-01-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A00974/id/3443267",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00974&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00974A"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Assembly Consumer Affairs and Protection Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Nily Rozic",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Andrew Hevesi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rodneyse Bichotte Hermelyn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anil Beephan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carrie Woerner",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Grace Lee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emerita Torres",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony Simone",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2025-05-27",
+      "desc": "Assembly Consumer Affairs And Protection Committee: Favorable refer to committee Codes",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NY/rollcall/A00974/id/1578921"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

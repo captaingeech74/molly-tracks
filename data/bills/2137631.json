@@ -1,0 +1,74 @@
+{
+  "id": 2137631,
+  "hash": "158946db32f28a53a67750ffb45242ae",
+  "state": "IL",
+  "number": "HB5733",
+  "title": "FOIA-POLICE",
+  "description": "Amends the Freedom of Information Act. Provides that records containing law enforcement in-car camera and officer-worn body camera video and audio recordings that a public body received from another public body are exempt from inspection or copying under the Act. Provides that records concerning the work of the threat assessment team of a law enforcement agency are exempt from inspection or copying under the Act. Provides that criminal history records are exempt from inspection or copying under the Act. Provides that personal and private information submitted to and maintained by the Illinois State Police under the Criminal Identification Act is exempt from inspection or copying under the Act. Provides that, if a public body received more than 1,000 requests under the Act in the preceding year, then (i) the public body shall either comply with or deny a request for a record that includes video records within 30 business days (rather than 5 business days) after its receipt of the request and (ii) the time for response to any request the public body receives may be extended by not more than 10 business days (rather than 5 business days) from the original due date for specified reasons. Provides that, if a request is made for an audio or video file that is maintained in an electronic format, then the public body may not charge for the first 60 minutes of staff time to prepare the response, including conducting necessary research regarding the request, as well as locating, collecting, reviewing, and redacting any responsive audio or video files. Provides that, after the first 60 minutes of staff time, the public body may charge the preparation costs of the public body's lowest paid staff member employed in a position that performs the work to prepare the response (rather than charging specified dollar amounts for specified megabytes of data). Makes technical and other changes. Effective January 1, 2027.",
+  "url": "https://legiscan.com/IL/bill/HB5733/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5733&GAID=18&DocTypeID=HB&LegId=168160&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-03-24",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3403178,
+      "date": "2026-03-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5733/id/3403178",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=210022&DocName=10400HB5733&DocNum=5733&DocTypeID=HB&LegID=168160&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

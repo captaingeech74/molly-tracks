@@ -1,0 +1,90 @@
+{
+  "id": 2117325,
+  "hash": "ece4b2a8f7e83540dc3e5dc2e4285545",
+  "state": "WV",
+  "number": "HB5541",
+  "title": "Relating to the protection of personal information for elected officials",
+  "description": "The purpose of this bill is to provide that protection of personal information applies to elected officials.",
+  "url": "https://legiscan.com/WV/bill/HB5541/2026",
+  "stateUrl": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5541&year=2026&sessiontype=RS&btype=bill",
+  "session": {
+    "id": 2254,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-16",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-16",
+      "action": "Filed for introduction",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "To Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "To House Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3363362,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WV/text/HB5541/id/3363362",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb5541%20intr.htm&yr=2026&sesstype=RS&i=5541"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Josh Holstein",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kayla Young",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Roger Hanshaw",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

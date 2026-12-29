@@ -1,0 +1,96 @@
+{
+  "id": 2039382,
+  "hash": "3228d998ab9e53e068bdc39ac3edb6ab",
+  "state": "PA",
+  "number": "SB933",
+  "title": "In operation of vehicles, providing for automated license plate reader systems.",
+  "description": "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in operation of vehicles, providing for automated license plate reader systems.",
+  "url": "https://legiscan.com/PA/bill/SB933/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/sb933",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-07-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-07-14",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3261655,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/SB933/id/3261655",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0933/PN1052"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joseph Picozzi",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "David Argall",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Wayne Langerholc",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tracy Pennycuick",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Patrick Stefano",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Elder Vogel",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Frank Farry",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2074138,
+  "hash": "6b05bcca9ec024fd7747dd6c2c07d569",
+  "state": "NJ",
+  "number": "S3035",
+  "title": "Imposes certain requirements on use of automated license plate readers by law enforcement agencies.",
+  "description": "Imposes certain requirements on use of automated license plate readers by law enforcement agencies.",
+  "url": "https://legiscan.com/NJ/bill/S3035/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S3035",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Law and Public Safety",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3311172,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S3035/id/3311172",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3500/3035_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Benjie Wimberly",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Shirley Turner",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

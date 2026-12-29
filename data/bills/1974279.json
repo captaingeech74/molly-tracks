@@ -1,0 +1,1057 @@
+{
+  "id": 1974279,
+  "hash": "52056a57cbf7d9900cdce6d68630ecce",
+  "state": "WI",
+  "number": "SB45",
+  "title": "State finances and appropriations, constituting the executive budget act of the 2025 legislature. (FE)",
+  "description": "An Act; Relating to: state finances and appropriations, constituting the executive budget act of the 2025 legislature. (FE)",
+  "url": "https://legiscan.com/WI/bill/SB45/2025",
+  "stateUrl": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb45",
+  "session": {
+    "id": 2197,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-05-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-18",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Read first time and referred to Joint Committee on Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Agency briefing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Public hearing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Public hearing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Public hearing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Public hearing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Senate Substitute Amendment 1 offered by Joint Committee on Finance",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-10",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-27",
+      "action": "Report of Joint Survey Committee on Tax Exemptions requested",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-27",
+      "action": "Report of Joint Survey Committee on Retirement Systems requested",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-27",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Report of Joint Survey Committee on Tax Exemptions received",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Report of Joint Survey Committee on Retirement Systems received",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Senate Substitute Amendment 2 offered by Joint Committee on Finance",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Report adoption of Senate Substitute Amendment 2 recommended by Joint Committee on Finance, Ayes 12, Noes 4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Report passage as amended recommended by Joint Committee on Finance, Ayes 12, Noes 4",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Available for scheduling",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 1 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 2 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 3 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 4 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 5 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 6 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 7 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 8 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 9 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 10 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, Roys, L. Johnson, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 11 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 12 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 13 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 14 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff and Ratcliff",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 15 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 16 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 17 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Roys, Habush Sinykin, Keyeski, Dassler-Alfheim, Wall, Ratcliff, Smith, Spreitzer, Pfaff, Drake, L. Johnson and Larson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 18 to Senate Substitute Amendment 2 offered by Senators Roys, Habush Sinykin, Keyeski, Dassler-Alfheim, Wall, Ratcliff, Smith, Hesselbein, Spreitzer, Pfaff, Drake, L. Johnson and Larson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 19 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 20 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 21 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, Roys, L. Johnson, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 22 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 23 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 24 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 25 to Senate Substitute Amendment 2 offered by Senators Hesselbein, Smith, Spreitzer, Drake, L. Johnson, Roys, Carpenter, Dassler-Alfheim, Habush Sinykin, Keyeski, Larson, Pfaff, Ratcliff and Wall",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Read a second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 1 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 2 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 3 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 4 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 5 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 6 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 7 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 8 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 9 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 10 to Senate Substitute Amendment 2 rejected, Ayes 17, Noes 16",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 11 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 12 to Senate Substitute Amendment 2 rejected, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 26 to Senate Substitute Amendment 2 offered by Senator LeMahieu",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 13 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 14 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 15 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 16 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 17 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 18 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 19 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 20 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 21 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 22 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 23 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 24 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 25 to Senate Substitute Amendment 2 laid on table, Ayes 18, Noes 15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Amendment 26 to Senate Substitute Amendment 2 adopted, Ayes 20, Noes 13",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Senate Substitute Amendment 2 adopted, Ayes 19, Noes 14",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Ordered to a third reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Rules suspended to give bill its third reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Read a third time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Move to call the question, Ayes 22, Noes 11",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Passed, Ayes 19, Noes 14",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Ordered immediately messaged",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Received from Senate",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Read",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Rules suspended to withdraw from Senate message and take up",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Read a second time",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Ordered to a third reading",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Rules suspended",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Read a third time and concurred in, Ayes 59, Noes 39",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Ordered immediately messaged",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-07-03",
+      "action": "Received from Assembly concurred in",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-03",
+      "action": "LRB correction (Senate Amendment 26 to Senate Substitute Amendment 2)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-03",
+      "action": "LRB correction (Senate Substitute Amendment 2)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-03",
+      "action": "Report correctly enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-03",
+      "action": "Presented to the Governor on 7-3-2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-03",
+      "action": "Report approved by the Governor with partial veto on 7-3-2025. 2025 Wisconsin Act 15",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-03",
+      "action": "Published 7-3-2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-17",
+      "action": "LRB correction (Senate Amendment 2 to Senate Substitute Amendment 2)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Placed on calendar 5-12-2026 pursuant to Joint Rule 82 (2)(a)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Failed to pass partial veto notwithstanding the objections of the Governor pursuant to Joint Rule 82",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3129169,
+      "date": "2025-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WI/text/SB45/id/3129169",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/SB45.pdf"
+    },
+    {
+      "docId": 3260466,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/WI/text/SB45/id/3260466",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/acts/2025/15.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Briefing"
+    },
+    {
+      "date": "2025-04-02",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Kaukauna High School Auxiliary Gymnasium 1701 County Road CE Ka",
+      "description": "Joint Finance Public Hearing"
+    },
+    {
+      "date": "2025-04-04",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Wisconsin State Fair Park Exposition Center 640 South 84th Stree",
+      "description": "Joint Finance Public Hearing"
+    },
+    {
+      "date": "2025-04-28",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Hayward High School Auditorium 10320 Greenwood Lane Hayward, WI",
+      "description": "Joint Finance Public Hearing"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Northcentral Technical College Center for Health Sciences 1000 W",
+      "description": "Joint Finance Public Hearing"
+    },
+    {
+      "date": "2025-05-08",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-05-29",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-05",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-12",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-17",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-19",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "CANCELLED Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-27",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    },
+    {
+      "date": "2025-06-30",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "115 West",
+      "description": "Joint Tax Exemptions Executive Session"
+    },
+    {
+      "date": "2025-06-30",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "115 W",
+      "description": "Joint Retirement Systems Executive Session"
+    },
+    {
+      "date": "2025-07-01",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "412 East",
+      "description": "Joint Finance Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Finance",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 1 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597302"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 2 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597328"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 3 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597329"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 4 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597330"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 5 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597331"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 6 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597332"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 7 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597333"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 8 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597334"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 9 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597335"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 10 to Senate Substitute Amendment 2 rejected",
+      "yea": 17,
+      "nay": 16,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597336"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 11 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597337"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 12 to Senate Substitute Amendment 2 rejected",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597338"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 13 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597364"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 14 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597365"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 15 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597366"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 16 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597367"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 17 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597368"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 18 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597369"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 19 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597370"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 20 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597371"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 21 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597372"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 22 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597373"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 23 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597374"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 24 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597375"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 25 to Senate Substitute Amendment 2 laid on table",
+      "yea": 18,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597376"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Amendment 26 to Senate Substitute Amendment 2 adopted",
+      "yea": 20,
+      "nay": 13,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597377"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Senate Substitute Amendment 2 adopted",
+      "yea": 19,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597378"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Move to call the question",
+      "yea": 22,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597379"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Senate: Read a third time and passed",
+      "yea": 19,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597380"
+    },
+    {
+      "date": "2025-07-02",
+      "desc": "Assembly: Read a third time and concurred in",
+      "yea": 59,
+      "nay": 39,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/WI/rollcall/SB45/id/1597552"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 58,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

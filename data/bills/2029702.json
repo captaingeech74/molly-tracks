@@ -1,0 +1,126 @@
+{
+  "id": 2029702,
+  "hash": "cecef228d8348abde361e020f8c4a8ff",
+  "state": "DC",
+  "number": "B26-0246",
+  "title": "Automated Curbside Management System Amendment Act of 2025",
+  "description": "As introduced, Bill 26-246 would require that the District Department of Transportation establish an Automated Curbside Management System and issue regulations for a Smart Loading Zone Program.",
+  "url": "https://legiscan.com/DC/bill/B26-0246/2025",
+  "stateUrl": "https://lims.dccouncil.gov/Legislation/B26-0246",
+  "session": {
+    "id": 2198,
+    "name": "26th Council",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-05-13",
+  "body": "C",
+  "currentBody": "C",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-05-13",
+      "action": "Introduced in Office of the Secretary",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Referred to Committee on Transportation and the Environment",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Notice of Intent to Act on B26-0246 Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-09-08",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-09-11",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-09-12",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-09-19",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-10-02",
+      "action": "Public Hearing Held",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-10-16",
+      "action": "Public Hearing Held",
+      "chamber": "C",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3232501,
+      "date": "2025-05-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/DC/text/B26-0246/id/3232501",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/57704/Introduction/B26-0246-Introduction.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Charles Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Brianne Nadeau",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Christina Henderson",
+      "party": "I",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Janeese Lewis George",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,96 @@
+{
+  "id": 1896571,
+  "hash": "33600e86024ef4c253a4bf7f673584ba",
+  "state": "SC",
+  "number": "H3567",
+  "title": "Safety software",
+  "description": "Amend The South Carolina Code Of Laws By Adding Chapter 31 To Title 37 So As To Provide Definitions; Provide That Large Social Media Platform Providers Shall Create, Maintain, And Make Available To Any Third-party Safety Software Provider A Set Of Third-party Accessible Real Time Application Programming Interfaces; Provide For Registration; Provide For Guidance For Third-party Safety Software Providers; Provide For Guidance For Large Social Media Platforms; Provide For Certain Exemptions From Liability; Provide For The Disclosure Of Data; And Provide For Enforcement.",
+  "url": "https://legiscan.com/SC/bill/H3567/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3567&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Labor, Commerce and Industry",
+  "history": [
+    {
+      "date": "2024-12-12",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2024-12-12",
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3032997,
+      "date": "2024-12-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3567/id/3032997",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3567_20241212.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Thomas Pope",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tiffany Spann-Wilder",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Weston Newton",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,755 @@
+{
+  "id": 2090543,
+  "hash": "715ce3c98c982d44ccd943eab47be20e",
+  "state": "VA",
+  "number": "SB783",
+  "title": "Law-enforcement agencies; agreements with federal authority for immigration enforcement.",
+  "description": "Law-enforcement agencies; agreements with federal authority for immigration enforcement; requirements. Prohibits any state or local law-enforcement agency, defined in the bill, from maintaining, renewing, or entering into any federal immigration agreement unless such agreement contains certain provisions. The bill also prohibits any person acting in his capacity as a law-enforcement officer to assist, cooperate with, or use any law-enforcement resources to facilitate any operation that seeks to identify, arrest, or otherwise impose a penalty upon an individual for any violation of federal civil immigration law. The bill provides that such prohibition shall not apply (i) if the authority to enforce such laws is otherwise permitted or required by law; (ii) if the person acting in his capacity as a law-enforcement officer is presented with a valid judicial warrant or judicial subpoena that authorizes such enforcement; or (iii) to the transfer of custody of an adult from a state, local, or regional correctional facility upon such correctional facility's receipt of a federal immigration detainer. This bill is identical to HB 1441.",
+  "url": "https://legiscan.com/VA/bill/SB783/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-22",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-22",
+      "action": "Presented and ordered printed 26104506D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Referred to Committee for Courts of Justice",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Reported from Courts of Justice with substitute and rereferred to Finance and Appropriations (9-Y 6-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Committee substitute printed 26106430D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Reported from Finance and Appropriations with substitute (10-Y 5-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Committee substitute printed 26107511D-S2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Passed by for the day Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Courts of Justice Substitute rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Finance and Appropriations Substitute agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Floor offered Senator Bagby Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Reading of amendment waived (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Senator Bagby Amendments agreed to (20-Y 19-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Floor offered Senator Locke Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Reading of amendment waived (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Senator Aird Amendments agreed to (20-Y 19-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Reading of amendment waived (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Senator Salim Amendments agreed to (33-Y 6-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Reading of amendment waived (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Senator Locke Amendments agreed to (36-Y 3-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Reading of amendment waived (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Amendments by Senator Perry agreed to (27-Y 12-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by senate - committee substitute as amended (Voice Vote)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Printed as engrossed 26107511D-ES2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Read third time and passed Senate (21-Y 19-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB783)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Referred to Committee on Public Safety",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Reported from Public Safety with substitute (15-Y 7-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Committee substitute printed 26108866D-H1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Read third time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "committee substitute agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Engrossed by House - committee substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Passed House with substitute (63-Y 34-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "House substitute rejected by Senate (0-Y 40-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "House insisted on substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "House requested conference committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate acceded to request Block Vote (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Conferees appointed by Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Conferees: Salim, Perry, Sturtevant",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Conferees appointed by House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "House Conferees: Lopez, Simon, O'Quinn",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Conference Report released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Conference report agreed to by House (62-Y 35-N 0-A)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Conference report agreed to by Senate (21-Y 18-N 0-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB783)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Bill text as passed Senate and House (SB783ER)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Enrolled Bill communicated to Governor on March 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB783)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-11",
+      "action": "Governor's recommendation received by Senate",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Senate concurred in Governor's recommendation (21-Y 18-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "House concurred in Governor's recommendation (63-Y 34-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Governor's recommendation adopted",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Reenrolled",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Reenrolled bill text (SB783ER2)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Approved by Governor-Chapter 1028 (effective 7/1/2026)",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Acts of Assembly Chapter text (CHAP1028)",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3328685,
+      "date": "2026-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB783/id/3328685",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783"
+    },
+    {
+      "docId": 3339333,
+      "date": "2026-01-28",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB783/id/3339333",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783SC1"
+    },
+    {
+      "docId": 3342461,
+      "date": "2026-01-30",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB783/id/3342461",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783S1"
+    },
+    {
+      "docId": 3358256,
+      "date": "2026-02-11",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB783/id/3358256",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783S2"
+    },
+    {
+      "docId": 3363975,
+      "date": "2026-02-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/VA/text/SB783/id/3363975",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783ES2"
+    },
+    {
+      "docId": 3380595,
+      "date": "2026-02-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB783/id/3380595",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783H1"
+    },
+    {
+      "docId": 3394947,
+      "date": "2026-03-14",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB783/id/3394947",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783S3"
+    },
+    {
+      "docId": 3407904,
+      "date": "2026-03-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/SB783/id/3407904",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783ER"
+    },
+    {
+      "docId": 3424664,
+      "date": "2026-04-22",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/SB783/id/3424664",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/SB783ER2"
+    },
+    {
+      "docId": 3427366,
+      "date": "2026-04-22",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VA/text/SB783/id/3427366",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB783/text/CHAP1028"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Courts of Justice Hearing"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Finance & Appropriations Room, Room 1300, General Assembl",
+      "description": "Senate Finance and Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee Room A - 008",
+      "description": "House Public Safety Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Saddam Salim",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Boysko",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adam Ebbin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Barbara Favola",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Stella Pekarsky",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kannan Srinivasan",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Angelia Williams Graves",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Reported from Courts of Justice with substitute and rereferred to Finance and Appropriations (9-Y 6-N)",
+      "yea": 9,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1618607"
+    },
+    {
+      "date": "2026-02-10",
+      "desc": "Reported from Finance and Appropriations with substitute (10-Y 5-N)",
+      "yea": 10,
+      "nay": 5,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1628137"
+    },
+    {
+      "date": "2026-02-11",
+      "desc": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1630698"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senator Bagby Amendments agreed to (20-Y 19-N 0-A)",
+      "yea": 20,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1634637"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senator Aird Amendments agreed to (20-Y 19-N 0-A)",
+      "yea": 20,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1634638"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senator Salim Amendments agreed to (33-Y 6-N 0-A)",
+      "yea": 33,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1634639"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senator Locke Amendments agreed to (36-Y 3-N 0-A)",
+      "yea": 36,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1634640"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Amendments by Senator Perry agreed to (27-Y 12-N 0-A)",
+      "yea": 27,
+      "nay": 12,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1634641"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Read third time and passed Senate (21-Y 19-N 0-A)",
+      "yea": 21,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1635419"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "Reported from Public Safety with substitute (15-Y 7-N)",
+      "yea": 15,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1648257"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Passed House with substitute (63-Y 34-N 0-A)",
+      "yea": 63,
+      "nay": 34,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1653416"
+    },
+    {
+      "date": "2026-03-06",
+      "desc": "House substitute rejected by Senate (0-Y 40-N 0-A)",
+      "yea": 0,
+      "nay": 40,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1659179"
+    },
+    {
+      "date": "2026-03-10",
+      "desc": "Senate acceded to request Block Vote (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1659180"
+    },
+    {
+      "date": "2026-03-14",
+      "desc": "Conference report agreed to by House (62-Y 35-N 0-A)",
+      "yea": 62,
+      "nay": 35,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1663157"
+    },
+    {
+      "date": "2026-03-14",
+      "desc": "Conference report agreed to by Senate (21-Y 18-N 0-A)",
+      "yea": 21,
+      "nay": 18,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1663158"
+    },
+    {
+      "date": "2026-04-22",
+      "desc": "House concurred in Governor's recommendation (63-Y 34-N 0-A)",
+      "yea": 63,
+      "nay": 34,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1687779"
+    },
+    {
+      "date": "2026-04-22",
+      "desc": "Senate concurred in Governor's recommendation (21-Y 18-N 0-A)",
+      "yea": 21,
+      "nay": 18,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB783/id/1688630"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

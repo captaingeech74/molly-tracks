@@ -1,0 +1,86 @@
+{
+  "id": 2068376,
+  "hash": "22c4dbae0f12785a1223cee4d2338147",
+  "state": "KS",
+  "number": "HB2419",
+  "title": "Providing an exception to KORA that authorizes certain retired KPERS members to have identifying information restricted from public access on public websites that identify home addresses or home ownership.",
+  "description": "Providing an exception to KORA that authorizes certain retired KPERS members to have identifying information restricted from public access on public websites that identify home addresses or home ownership.",
+  "url": "https://legiscan.com/KS/bill/HB2419/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/hb2419/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-12",
+      "action": "House Prefiled for Introduction on Wednesday, January 7, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "House Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "House Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "House Hearing: Wednesday, January 21, 2026, 3:30 PM Room 582-N",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3303001,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/HB2419/id/3303001",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2419_00_0000.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-21",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "Room 582-N",
+      "description": "House Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kyle McNorton",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

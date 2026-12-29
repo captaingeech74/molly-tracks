@@ -1,0 +1,60 @@
+{
+  "id": 2115757,
+  "hash": "f48ecda654aaa39c7ec9c3f0fc34b9fe",
+  "state": "NJ",
+  "number": "A4239",
+  "title": "Concerns motor vehicle stops by law enforcement officers.",
+  "description": "Concerns motor vehicle stops by law enforcement officers.",
+  "url": "https://legiscan.com/NJ/bill/A4239/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4239",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3370506,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4239/id/3370506",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4239_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Shanique Speight",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

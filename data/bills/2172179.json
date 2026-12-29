@@ -1,0 +1,60 @@
+{
+  "id": 2172179,
+  "hash": "d6e5f0f99fcf8f7b37c228aa868136a9",
+  "state": "MO",
+  "number": "HB703",
+  "title": "Modifies the offense of tampering with a judicial officer",
+  "description": "Modifies the offense of tampering with a judicial officer",
+  "url": "https://legiscan.com/MO/bill/HB703/2027",
+  "stateUrl": "https://house.mo.gov/Bill.aspx?bill=HB703&year=2027&code=R",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "action": "Prefiled (H)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3476603,
+      "date": "2026-12-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/HB703/id/3476603",
+      "stateUrl": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/2178H.01I.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Scott Cupps",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

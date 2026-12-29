@@ -1,0 +1,389 @@
+{
+  "id": 2095508,
+  "hash": "1d915dddd723b37f9ab6f0cdad8a1189",
+  "state": "CO",
+  "number": "HB1071",
+  "title": "Local Government Vehicle Identification System on Interstate Highways",
+  "description": "Concerning allowing a local government to locate an automated vehicle identification system on an interstate highway.",
+  "url": "https://legiscan.com/CO/bill/HB1071/2026",
+  "stateUrl": "https://leg.colorado.gov/bills/HB26-1071",
+  "session": {
+    "id": 2243,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-26",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-27",
+      "action": "Introduced In House - Assigned to Transportation, Housing & Local Government",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "House Committee on Transportation, Housing & Local Government Refer Amended to House Committee of the Whole",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "House Second Reading Special Order - Passed with Amendments - Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "House Third Reading Laid Over Daily - No Amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "House Third Reading Passed - No Amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Introduced In Senate - Assigned to Local Government & Housing",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Senate Committee on Local Government & Housing Refer Unamended to Senate Committee of the Whole",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Senate Second Reading Laid Over to 03/25/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Senate Second Reading Laid Over to 03/26/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Senate Second Reading Laid Over to 03/27/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Senate Second Reading Laid Over to 03/30/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Senate Second Reading Laid Over to 03/31/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Senate Second Reading Laid Over to 04/01/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Senate Second Reading Laid Over to 04/02/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Senate Second Reading Laid Over to 04/06/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Senate Second Reading Laid Over to 04/07/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Senate Second Reading Laid Over to 04/13/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Senate Second Reading Laid Over to 04/17/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Senate Second Reading Laid Over to 04/20/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Senate Second Reading Passed with Amendments - Floor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Senate Third Reading Laid Over to 05/14/2026 - No Amendments",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3334415,
+      "date": "1969-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CO/text/HB1071/id/3334415",
+      "stateUrl": "https://leg.colorado.gov/bill_files/110994/download"
+    },
+    {
+      "docId": 3368060,
+      "date": "1969-12-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/CO/text/HB1071/id/3368060",
+      "stateUrl": "https://leg.colorado.gov/bill_files/112233/download"
+    },
+    {
+      "docId": 3372193,
+      "date": "1969-12-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/CO/text/HB1071/id/3372193",
+      "stateUrl": "https://leg.colorado.gov/bill_files/112496/download"
+    },
+    {
+      "docId": 3421995,
+      "date": "1969-12-31",
+      "type": "Amended",
+      "url": "https://legiscan.com/CO/text/HB1071/id/3421995",
+      "stateUrl": "https://leg.colorado.gov/bill_files/114911/download"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-17",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room LSB-A",
+      "description": "House Transportation, Housing &amp; Local Government Hearing"
+    },
+    {
+      "date": "2026-02-20",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Third Reading Calendar"
+    },
+    {
+      "date": "2026-02-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Third Reading Calendar"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "SCR 357",
+      "description": "Senate Local Government &amp; Housing Committee Hearing"
+    },
+    {
+      "date": "2026-03-24",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-27",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-30",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-01",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-02",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-06",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-13",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-17",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-20",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Third Reading Calendar"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Monica Duran",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tisha Mauro",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Cutter",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Meg Froelich",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Woodrow",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2026-02-17",
+      "desc": "House Transportation, Housing &amp; Local Government: Refer House Bill 26-1071, as amended, to the Committee of the Whole.",
+      "yea": 8,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1071/id/1635488"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "House Transportation, Housing &amp; Local Government: Adopt amendment L.001 (Attachment A)",
+      "yea": 8,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1071/id/1637370"
+    },
+    {
+      "date": "2026-02-23",
+      "desc": "House: Third Reading Bill",
+      "yea": 37,
+      "nay": 22,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1071/id/1640686"
+    },
+    {
+      "date": "2026-03-19",
+      "desc": "Senate Local Government &amp; Housing: Refer House Bill 26-1071 to the Committee of the Whole.",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/HB1071/id/1666603"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

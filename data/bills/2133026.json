@@ -1,0 +1,68 @@
+{
+  "id": 2133026,
+  "hash": "16e32aab84b7256683d525f4694f02a4",
+  "state": "MN",
+  "number": "HF4205",
+  "title": "Automated license plate reader data restrictions enhanced, data centralized in Bureau of Criminal Apprehension, and use of automated license plate readers by private entities regulated.",
+  "description": "Automated license plate reader data restrictions enhanced, data centralized in Bureau of Criminal Apprehension, and use of automated license plate readers by private entities regulated.",
+  "url": "https://legiscan.com/MN/bill/HF4205/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4205/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary Finance and Civil Law",
+  "history": [
+    {
+      "date": "2026-03-12",
+      "action": "Introduction and first reading, referred to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3392930,
+      "date": "2026-03-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4205/id/3392930",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4205/versions/0/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-17",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Finance and Civil Law"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Brad Tabke",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

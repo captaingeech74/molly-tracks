@@ -1,0 +1,66 @@
+{
+  "id": 2145786,
+  "hash": "5ed8a22fbb7f16c02c054f0dec4186d0",
+  "state": "MN",
+  "number": "SF5221",
+  "title": "Geolocation data provisions establishment",
+  "description": "Geolocation data provisions establishment",
+  "url": "https://legiscan.com/MN/bill/SF5221/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5221/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-04-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce and Consumer Protection",
+  "history": [
+    {
+      "date": "2026-04-27",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Referred to Commerce and Consumer Protection",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3425850,
+      "date": "2026-04-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF5221/id/3425850",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5221/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Eric Lucero",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

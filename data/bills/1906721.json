@@ -1,0 +1,84 @@
+{
+  "id": 1906721,
+  "hash": "16e02c4b84c34e9df2de1688043d5b06",
+  "state": "IL",
+  "number": "HB1127",
+  "title": "JUDICIAL ELECTION/RETENTION",
+  "description": "Amends the Election Code. Provides that a Judge that could seek retention of the Judge's office may not resign and seek election to the same office unless the former Judge has not served as elected or appointed Judge for that office for at least 2 years. Makes other changes.",
+  "url": "https://legiscan.com/IL/bill/HB1127/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1127&GAID=18&DocTypeID=HB&LegId=156863&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-03",
+      "action": "Prefiled with Clerk by Rep. Charles Meier",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-09",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-09",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-15",
+      "action": "Added Co-Sponsor Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3044208,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1127/id/3044208",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=196629&DocName=10400HB1127&DocNum=1127&DocTypeID=HB&LegID=156863&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Charles Meier",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tony McCombie",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

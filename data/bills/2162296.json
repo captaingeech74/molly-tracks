@@ -1,0 +1,84 @@
+{
+  "id": 2162296,
+  "hash": "256cc86270f85c2dd2c154e53ec35730",
+  "state": "TX",
+  "number": "SB232",
+  "title": "Relating to restrictions on the use of fees imposed on motor vehicle insurers by the motor vehicle crime prevention authority.",
+  "description": "Relating to restrictions on the use of fees imposed on motor vehicle insurers by the motor vehicle crime prevention authority.",
+  "url": "https://legiscan.com/TX/bill/SB232/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB232",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "action": "Received by the Secretary of the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-09",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3464883,
+      "date": "2026-11-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/SB232/id/3464883",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00232I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Carol Alvarado",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Roland Gutierrez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jose Menendez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Taylor Rehmet",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

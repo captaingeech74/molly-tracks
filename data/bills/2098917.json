@@ -1,0 +1,197 @@
+{
+  "id": 2098917,
+  "hash": "181c5d7e418f3f3aa728ca1ef9af94de",
+  "state": "RI",
+  "number": "H7357",
+  "title": "Creates the sensitive healthcare information privacy act.",
+  "description": "HEALTH AND SAFETY -- SENSITIVE HEALTHCARE INFORMATION PRIVACY ACT - Creates the sensitive healthcare information privacy act.",
+  "url": "https://legiscan.com/RI/bill/H7357/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-06-11",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-28",
+      "action": "Introduced, referred to House Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Scheduled for hearing and/or consideration (03/10/2026)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-08",
+      "action": "Scheduled for consideration (06/10/2026)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-09",
+      "action": "Proposed Substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-10",
+      "action": "Committee recommends passage of Sub A",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-10",
+      "action": "Placed on House Calendar (06/11/2026)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-11",
+      "action": "House passed Sub A",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3337998,
+      "date": "2026-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/H7357/id/3337998",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7357.pdf"
+    },
+    {
+      "docId": 3447627,
+      "date": "2026-06-10",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/RI/text/H7357/id/3447627",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7357A.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-10",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Consideration"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jason Knight",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Boylan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Hagan McEntee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "June Speakman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Susan Donovan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lauren Carson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Grace Diaz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Terri-Denise Cortvriend",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tina Spears",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Katherine Kazarian",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [
+    {
+      "date": "2026-06-11",
+      "desc": "Passage",
+      "yea": 62,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/RI/rollcall/H7357/id/1709157"
+    },
+    {
+      "date": "2026-06-10",
+      "desc": "House Committee on Judiciary: Passage of Sub A",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/RI/rollcall/H7357/id/1714077"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

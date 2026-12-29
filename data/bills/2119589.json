@@ -1,0 +1,212 @@
+{
+  "id": 2119589,
+  "hash": "596293f0992559951e54530f91fe218f",
+  "state": "CA",
+  "number": "AB2062",
+  "title": "Security surveillance companies: access and use of content.",
+  "description": "An act to add Chapter 43 (commencing with Section 22949.100) to Division 8 of the Business and Professions Code, relating to business.",
+  "url": "https://legiscan.com/CA/bill/AB2062/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2062",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-05-04",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "Privacy, Digital Technologies, and Consumer Protection",
+  "history": [
+    {
+      "date": "2026-02-18",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "From printer. May be heard in committee March 21.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "From committee: Amend, and do pass as amended. To Consent Calendar. (Ayes 15. Noes 0.) (April 21).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Read second time. Ordered to Consent Calendar.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 73. Noes 0. Page 4918.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Referred to Coms. on P., D.T., & C.P., B. P. & E.D. and APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-05",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-10",
+      "action": "In committee: Set, second hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-15",
+      "action": "In committee: Set, final hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3367265,
+      "date": "2026-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2062/id/3367265",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2062#99INT"
+    },
+    {
+      "docId": 3399950,
+      "date": "2026-03-19",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2062/id/3399950",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2062#98AMD"
+    },
+    {
+      "docId": 3425414,
+      "date": "2026-04-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2062/id/3425414",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2062#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-16",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-08",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-15",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Joe Patterson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-21",
+      "desc": "Do pass as amended. To Consent Calendar",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2062/id/1688111"
+    },
+    {
+      "date": "2026-05-04",
+      "desc": "AB 2062 Patterson Consent Calendar Second Day Regular Session",
+      "yea": 73,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2062/id/1693263"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,330 @@
+{
+  "id": 1956238,
+  "hash": "265fa6892ddcbac6acd5a0097d47620b",
+  "state": "TN",
+  "number": "HB0972",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 39; Title 47; Title 48; Title 55; Title 56; Title 62; Title 66 and Title 67, relative to motor vehicles.",
+  "description": "As enacted, revises various provisions of the Modernization of Towing, Immobilization, and Oversight Normalization Act. - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 39; Title 47; Title 48; Title 55; Title 56; Title 62; Title 66 and Title 67.",
+  "url": "https://legiscan.com/TN/bill/HB0972/2025",
+  "stateUrl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB0972&ga=114",
+  "session": {
+    "id": 2161,
+    "name": "114th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-05",
+      "action": "Filed for introduction",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Intro., P1C.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-10",
+      "action": "P2C, ref. to Commerce Committee - Government Operations for Review",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-11",
+      "action": "Assigned to s/c Business & Utilities Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Placed on s/c cal Business & Utilities Subcommittee for 3/5/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Action Def. in s/c Business and Utilities Subcommittee to 3/12/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Placed on s/c cal Business & Utilities Subcommittee for 3/12/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Sponsor(s) Added.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Rec for pass if am by s/c ref. to Commerce Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Placed on cal. Commerce Committee for 3/19/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Rec. for pass. if am., ref. to Government Operations Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on cal. Government Operations Committee for 3/24/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Rec. for pass; ref to Finance, Ways, and Means Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Assigned to s/c Finance, Ways, and Means Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Placed on s/c cal Finance, Ways, and Means Subcommittee for 4/2/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Placed behind the budget",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on s/c cal Finance, Ways, and Means Subcommittee for 4/14/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Placed on s/c cal Finance, Ways, and Means Subcommittee for 4/21/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Rec for pass if am by s/c ref. to Finance, Ways, and Means Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Placed on cal. Finance, Ways, and Means Committee for 4/21/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Rec. for pass. if am., ref. to Calendar & Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Placed on cal. Calendar & Rules Committee for 4/21/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "H. Placed on Regular Calendar 2 for 4/21/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Comp. SB subst.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Sponsor(s) Added.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Comp. became Pub. Ch. 457",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3101011,
+      "date": "2025-02-05",
+      "type": "Draft",
+      "url": "https://legiscan.com/TN/text/HB0972/id/3101011",
+      "stateUrl": "https://www.capitol.tn.gov/Bills/114/Bill/HB0972.pdf"
+    },
+    {
+      "docId": 3103556,
+      "date": "2025-02-05",
+      "type": "Draft",
+      "url": "https://legiscan.com/TN/text/HB0972/id/3103556",
+      "stateUrl": "https://www.capitol.tn.gov/Bills/114/Bill/HB0972.pdf"
+    },
+    {
+      "docId": 3238132,
+      "date": "2025-05-14",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/TN/text/HB0972/id/3238132",
+      "stateUrl": "https://publications.tnsosfiles.com/acts/114/pub/pc0457.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-05",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "House Hearing Room I",
+      "description": "House Business & Utilities Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "House Hearing Room I",
+      "description": "House Business & Utilities Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "House Hearing Room I",
+      "description": "House Commerce Committee Hearing"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "House Hearing Room I",
+      "description": "House Government Operations Committee Hearing"
+    },
+    {
+      "date": "2025-04-02",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Hearing Room III",
+      "description": "House Finance, Ways, and Means Subcommittee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jake McCalmon",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ron Gant",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pat Marsh",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ron Travis",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lowell Russell",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2025-03-12",
+      "desc": "HOUSE BUSINESS AND UTILITIES SUBCOMMITTEE: Rec for pass if am by s/c ref. to Commerce Committee",
+      "yea": 6,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/TN/rollcall/HB0972/id/1516430"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "HOUSE COMMERCE COMMITTEE: Rec. for pass. if am., ref. to Government Operations Committee",
+      "yea": 19,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/TN/rollcall/HB0972/id/1521089"
+    },
+    {
+      "date": "2025-03-24",
+      "desc": "HOUSE GOVERNMENT OPERATIONS COMMITTEE: Rec. for pass; ref to Finance, Ways, and Means Committee",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/TN/rollcall/HB0972/id/1524720"
+    },
+    {
+      "date": "2025-04-21",
+      "desc": "HOUSE FINANCE, WAYS, AND MEANS COMMITTEE: Rec. for pass. if am., ref. to Calendar & Rules Committee",
+      "yea": 27,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/TN/rollcall/HB0972/id/1553621"
+    },
+    {
+      "date": "2025-04-21",
+      "desc": "HOUSE FINANCE, WAYS, AND MEANS SUBCOMMITTEE: Rec for pass if am by s/c ref. to Finance, Ways, and Means Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/TN/rollcall/HB0972/id/1553622"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

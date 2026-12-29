@@ -1,0 +1,141 @@
+{
+  "id": 2147895,
+  "hash": "b56f1309a2713954c7dea18a024a2045",
+  "state": "NJ",
+  "number": "A4981",
+  "title": "Regulates use of artificial intelligence-based systems for electronic monitoring regarding employment and public services.",
+  "description": "Regulates use of artificial intelligence-based systems for electronic monitoring regarding employment and public services.",
+  "url": "https://legiscan.com/NJ/bill/A4981/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4981",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-05-07",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Science, Innovation and Technology",
+  "history": [
+    {
+      "date": "2026-05-07",
+      "action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3434127,
+      "date": "2026-05-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4981/id/3434127",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5000/4981_I1.HTM"
+    },
+    {
+      "docId": 3448536,
+      "date": "2026-06-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4981/id/3448536",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5000/4981_I2.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-11-16",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Committee Room 15, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Science, Innovation and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Heather Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cody Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Carol Murphy",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Anthony Verrelli",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Verlina Reynolds-Jackson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kevin Egan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joe Danielsen",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Wayne DeAngelo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony Angelozzi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maureen Rowan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marisa Sweeney",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 22,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

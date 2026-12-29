@@ -1,0 +1,186 @@
+{
+  "id": 2070536,
+  "hash": "6e555686bf3e3cad15223f240c395441",
+  "state": "MD",
+  "number": "HB264",
+  "title": "Maryland Data Privacy and Protection Act of 2026",
+  "description": "Limiting the personal information that may be collected, maintained, processed, and retained by units of State government under certain circumstances; requiring certain personal information to be deleted or de-identified under certain circumstances; requiring each unit to post a certain privacy notice on its Internet website and establishing certain requirements for privacy notices and privacy policies; requiring each unit of State government to designate a Privacy Officer; etc.",
+  "url": "https://legiscan.com/MD/bill/HB264/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0264?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-05-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-10-01",
+      "action": "Pre-filed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "First Reading Government, Labor, and Elections",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Hearing 2/10 at 1:00 p.m.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Favorable Report by Government, Labor, and Elections",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Favorable Adopted Second Reading Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-21",
+      "action": "Third Reading Passed (128-0)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Referred Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Hearing 4/01 at 1:00 p.m.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Favorable Report by Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Favorable Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Second Reading Passed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Third Reading Passed (43-0)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Returned Passed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Approved by the Governor - Chapter 435",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3305779,
+      "date": "2026-01-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/HB264/id/3305779",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0264f.pdf"
+    },
+    {
+      "docId": 3400909,
+      "date": "2026-03-20",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MD/text/HB264/id/3400909",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0264t.pdf"
+    },
+    {
+      "docId": 3438582,
+      "date": "2026-05-18",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/MD/text/HB264/id/3438582",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_435_hb0264t.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Government, Labor, and Elections Hearing"
+    },
+    {
+      "date": "2026-04-01",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Government, Labor, and Elections",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-21",
+      "desc": "Third Reading Passed",
+      "yea": 128,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MD/rollcall/HB264/id/1671932"
+    },
+    {
+      "date": "2026-04-13",
+      "desc": "Third Reading Passed",
+      "yea": 43,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MD/rollcall/HB264/id/1683055"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

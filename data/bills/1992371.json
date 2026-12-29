@@ -1,0 +1,84 @@
+{
+  "id": 1992371,
+  "hash": "a87847acc0d2f306d790b8d39b09d565",
+  "state": "NY",
+  "number": "A06536",
+  "title": "Renames boards of cooperative educational services to NY polytechnical institutes.",
+  "description": "Renames boards of cooperative educational services to NY polytechnical institutes.",
+  "url": "https://legiscan.com/NY/bill/A06536/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A6536",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-05",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Education",
+  "history": [
+    {
+      "date": "2025-03-05",
+      "action": "referred to education",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to education",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3154535,
+      "date": "2025-03-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A06536/id/3154535",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06536&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A06536"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Keith Brown",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeff Gallahan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joseph Angelino",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David McDonough",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 70,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

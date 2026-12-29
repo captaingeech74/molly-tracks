@@ -1,0 +1,66 @@
+{
+  "id": 2090584,
+  "hash": "1abb88d35133a6ecdc12aa70e0901361",
+  "state": "MS",
+  "number": "HB1753",
+  "title": "MS Medical Cannabis Act; bring forward provisions relating to.",
+  "description": "An Act To Bring Forward Sections 41-137-3, 41-137-5, 41-137-7, 41-137-9, 41-137-11, 41-137-13, 41-137-15, 41-137-17, 41-137-19, 41-137-21, 41-137-23, 41-137-25, 41-137-27, 41-137-29, 41-137-31, 41-137-33, 41-137-35, 41-137-37, 41-137-39, 41-137-41, 41-137-43, 41-137-45, 41-137-47, 41-137-49, 41-137-51, 41-137-53, 41-137-55, 41-137-57, 41-137-59, 41-137-61, 41-137-63, 41-137-65 And 41-137-67, Mississippi Code Of 1972, Which Relate To The Mississippi Medical Cannabis Act, For Purposes Of Possible Amendment; And For Related Purposes.",
+  "url": "https://legiscan.com/MS/bill/HB1753/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1753.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-02-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-19",
+      "action": "Referred To Drug Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Died In Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3328726,
+      "date": "2026-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/HB1753/id/3328726",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1753IN.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Beth Waldo",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

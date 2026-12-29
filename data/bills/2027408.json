@@ -1,0 +1,66 @@
+{
+  "id": 2027408,
+  "hash": "ae22c390e6d8e1ce69778efdf0bb0698",
+  "state": "US",
+  "number": "SB1512",
+  "title": "Protecting Military Servicemembers Data from Foreign Adversaries Act of 2025",
+  "description": "A bill to prohibit data brokers from selling, reselling, trading, licensing, or otherwise providing for consideration lists of military servicemembers to any covered nation or person controlled by a covered nation.",
+  "url": "https://legiscan.com/US/bill/SB1512/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1512/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-04-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2025-04-29",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3233152,
+      "date": "2025-05-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB1512/id/3233152",
+      "stateUrl": "https://www.congress.gov/119/bills/s1512/BILLS-119s1512is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bill Cassidy",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

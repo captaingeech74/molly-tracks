@@ -1,0 +1,399 @@
+{
+  "id": 2140043,
+  "hash": "c74f5edfdb4930cdfeb2ca54db8c822c",
+  "state": "CO",
+  "number": "SB152",
+  "title": "Changes Automated Vehicle Identification System Usage",
+  "description": "Concerning changes to the usage of automated vehicle identification systems.",
+  "url": "https://legiscan.com/CO/bill/SB152/2026",
+  "stateUrl": "https://leg.colorado.gov/bills/SB26-152",
+  "session": {
+    "id": 2243,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-06-02",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-31",
+      "action": "Introduced In Senate - Assigned to Transportation & Energy",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Senate Committee on Transportation & Energy Refer Amended to Senate Committee of the Whole",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Senate Second Reading Passed with Amendments - Committee, Floor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Third Reading Passed with Amendments - Floor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Introduced In House - Assigned to Transportation, Housing & Local Government",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-08",
+      "action": "House Committee on Transportation, Housing & Local Government Refer Amended to House Committee of the Whole",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "House Second Reading Special Order - Passed with Amendments - Committee, Floor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "House Third Reading Passed - No Amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Considered House Amendments - Result was to Concur - Repass",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Signed by the President of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Signed by the Speaker of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Sent to the Governor",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Governor Signed",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3409109,
+      "date": "1969-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CO/text/SB152/id/3409109",
+      "stateUrl": "https://leg.colorado.gov/bill_files/113906/download"
+    },
+    {
+      "docId": 3430977,
+      "date": "1969-12-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/CO/text/SB152/id/3430977",
+      "stateUrl": "https://leg.colorado.gov/bill_files/115720/download"
+    },
+    {
+      "docId": 3431425,
+      "date": "1969-12-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/CO/text/SB152/id/3431425",
+      "stateUrl": "https://leg.colorado.gov/bill_files/115776/download"
+    },
+    {
+      "docId": 3434762,
+      "date": "1969-12-31",
+      "type": "Amended",
+      "url": "https://legiscan.com/CO/text/SB152/id/3434762",
+      "stateUrl": "https://leg.colorado.gov/bill_files/116349/download"
+    },
+    {
+      "docId": 3435300,
+      "date": "1969-12-31",
+      "type": "Amended",
+      "url": "https://legiscan.com/CO/text/SB152/id/3435300",
+      "stateUrl": "https://leg.colorado.gov/bill_files/116421/download"
+    },
+    {
+      "docId": 3440239,
+      "date": "1969-12-31",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CO/text/SB152/id/3440239",
+      "stateUrl": "https://leg.colorado.gov/bill_files/116620/download"
+    },
+    {
+      "docId": 3445352,
+      "date": "1969-12-31",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CO/text/SB152/id/3445352",
+      "stateUrl": "https://leg.colorado.gov/bill_files/116954/download"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-29",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "SCR 352",
+      "description": "Senate Transportation &amp; Energy Committee Hearing"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Second Reading Calendar"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Third Reading Calendar"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room LSB-A",
+      "description": "House Transportation, Housing &amp; Local Government Hearing"
+    },
+    {
+      "date": "2026-05-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Second Reading Calendar"
+    },
+    {
+      "date": "2026-05-12",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Third Reading Calendar"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Senate Floor",
+      "description": "Senate Third Reading Calendar"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Matt Ball",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Byron Pelton",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Carlos Barron",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jenny Willford",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeff Bridges",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James Coleman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lisa Cutter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nick Hinrichsen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Monica Duran",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [
+    {
+      "date": "2026-04-29",
+      "desc": "Senate Transportation &amp; Energy: Adopt amendment L.001",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1692451"
+    },
+    {
+      "date": "2026-04-29",
+      "desc": "Senate Transportation &amp; Energy: Adopt amendment L.002",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1692452"
+    },
+    {
+      "date": "2026-04-29",
+      "desc": "Senate Transportation &amp; Energy: Adopt amendment L.003",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1692453"
+    },
+    {
+      "date": "2026-04-29",
+      "desc": "Senate Transportation &amp; Energy: Adopt amendment L.005",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1692454"
+    },
+    {
+      "date": "2026-04-29",
+      "desc": "Senate Transportation &amp; Energy: Refer Senate Bill 26-152, as amended, to the Committee of the Whole.",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1692455"
+    },
+    {
+      "date": "2026-05-05",
+      "desc": "Senate: Third Reading Amend (l.012)",
+      "yea": 35,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1693648"
+    },
+    {
+      "date": "2026-05-05",
+      "desc": "Senate: Third Reading Bill",
+      "yea": 32,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1693649"
+    },
+    {
+      "date": "2026-05-08",
+      "desc": "House Transportation, Housing &amp; Local Government: Refer Senate Bill 26-152, as amended, to the Committee of the Whole.",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1695883"
+    },
+    {
+      "date": "2026-05-12",
+      "desc": "House: Third Reading Bill",
+      "yea": 51,
+      "nay": 14,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1697030"
+    },
+    {
+      "date": "2026-05-08",
+      "desc": "House Transportation, Housing &amp; Local Government: Adopt amendment L.016 (Attachment A)",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1697332"
+    },
+    {
+      "date": "2026-05-08",
+      "desc": "House Transportation, Housing &amp; Local Government: Adopt amendment L.017 (Attachment B)",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1697333"
+    },
+    {
+      "date": "2026-05-08",
+      "desc": "House Transportation, Housing &amp; Local Government: Adopt amendment L.018 (Attachment C)",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1697334"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate: House Amendments Concur",
+      "yea": 35,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1697609"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate: House Amendments Repass",
+      "yea": 32,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CO/rollcall/SB152/id/1697610"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

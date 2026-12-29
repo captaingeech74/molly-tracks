@@ -1,0 +1,60 @@
+{
+  "id": 2099969,
+  "hash": "a87f00e0ce485eab57f43db8ea2b29a2",
+  "state": "NJ",
+  "number": "A3490",
+  "title": "Exempts personal information from redaction and nondisclosure requirements in certain public filings and records.",
+  "description": "Exempts personal information from redaction and nondisclosure requirements in certain public filings and records.",
+  "url": "https://legiscan.com/NJ/bill/A3490/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A3490",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3339059,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A3490/id/3339059",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3500/3490_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Yvonne Lopez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2168024,
+  "hash": "53745031b5a1bef5513550d5d97a9a50",
+  "state": "SC",
+  "number": "H3570",
+  "title": "Safety software",
+  "description": "Amend The South Carolina Code Of Laws By Adding Chapter 31 To Title 37 So As To Provide Definitions; Provide That Large Social Media Platform Providers Shall Create, Maintain, And Make Available To Any Third‑party Safety Software Provider A Set Of Third‑party Accessible Real‑time Application Programming Interfaces; Provide For Registration; Provide For Guidance For Third‑party Safety Software Providers; Provide For Guidance For Large Social Media Platforms; Provide For Certain Exemptions From Liability; Provide For The Disclosure Of Data; And Provide For Enforcement.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3570/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3570&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Labor, Commerce and Industry",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471618,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3570/id/3471618",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3570_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

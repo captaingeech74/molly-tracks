@@ -1,0 +1,296 @@
+{
+  "id": 1963174,
+  "hash": "45935de9d5babb374ff08dcdb4238920",
+  "state": "IL",
+  "number": "SB2413",
+  "title": "FAMILY & MEDICAL LEAVE PROGRAM",
+  "description": "Creates the Paid Family and Medical Leave Insurance Program Act. Creates the Division of Paid Family and Medical Leave within the Department of Labor. Requires the Division to establish and administer a paid family and medical leave insurance program that provides benefits to employees. Provides that the program shall be administered by the Deputy Director of the Division. Sets forth eligibility requirements for benefits under the Act. Provides that a self-employed individual may elect to be covered under the Act. Contains provisions concerning disqualification from benefits; compensation for leave; the amount and duration of benefits; payments for benefits under the Paid Family and Medical Leave Insurance Program Fund; employer equivalent plans; annual reports by the Department; hearings; penalties; notice; the coordination of leave provided under the Act with leave allowed under the federal Family and Medical Leave Act of 1993, a collective bargaining agreement, or any local county or municipal ordinance; rulemaking; and other matters. Amends the State Finance Act. Creates the Paid Family and Medical Leave Insurance Program Fund. Amends the Freedom of Information Act. Exempts certain documents collected by the Division of Paid Family and Medical Leave from the Act's disclosure requirements. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB2413/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2413&GAID=18&DocTypeID=SB&LegId=162438&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-19",
+      "action": "Added as Co-Sponsor Sen. Mike Simmons",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-19",
+      "action": "Added as Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Added as Co-Sponsor Sen. Graciela Guzmán",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-21",
+      "action": "Added as Chief Co-Sponsor Sen. Cristina Castro",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-24",
+      "action": "Added as Co-Sponsor Sen. Laura Fine",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Added as Chief Co-Sponsor Sen. Omar Aquino",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Added as Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added as Chief Co-Sponsor Sen. Robert F. Martwick",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Added as Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "To Paid Leave",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 2-10 Committee Deadline Established As April 11, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added as Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Added as Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Re-assigned to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "To Paid Leave",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3109631,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2413/id/3109631",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202223&DocName=10400SB2413&DocNum=2413&DocTypeID=SB&LegID=162438&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ram Villivalam",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cristina Castro",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Omar Aquino",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Martwick",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Simmons",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Graciela Guzman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Laura Fine",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Javier Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Karina Villa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 78,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

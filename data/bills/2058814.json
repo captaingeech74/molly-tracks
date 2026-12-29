@@ -1,0 +1,96 @@
+{
+  "id": 2058814,
+  "hash": "758f89e915f8af0c63fd22c0d347cf00",
+  "state": "US",
+  "number": "HB6687",
+  "title": "DRIVER Act Data Rights for Information and Vehicle Electronics in Real-time Act",
+  "description": "To require manufacturers of motor vehicles to provide motor vehicle owners with access to and use of motor vehicle data of motor vehicles, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB6687/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6687/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-12-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Energy And Commerce",
+  "history": [
+    {
+      "date": "2025-12-12",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-12",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3300587,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB6687/id/3300587",
+      "stateUrl": "https://www.congress.gov/119/bills/hr6687/BILLS-119hr6687ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Diana Harshbarger",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Randy Weber",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Scott Perry",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ann Wagner",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mark Alford",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Wesley Bell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

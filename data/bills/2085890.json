@@ -1,0 +1,109 @@
+{
+  "id": 2085890,
+  "hash": "e2b32b07a157179cf3f962f2f2582337",
+  "state": "VA",
+  "number": "SB558",
+  "title": "Virginia Gaming Commission established; penalties.",
+  "description": "Virginia Gaming Commission established. Establishes the Virginia Gaming Commission as an independent agency of the Commonwealth, exclusive of the legislative, executive, or judicial branches of government, to oversee and regulate all forms of legal gambling in the Commonwealth except for the state lottery. The bill sets eligibility requirements for the appointment of a Commissioner and Virginia Gaming Commission Board members, provides powers and duties of such Commissioner and Board members, and provides for the transfer of current employees of relevant state agencies to the Commission. The bill contains numerous technical amendments.",
+  "url": "https://legiscan.com/VA/bill/SB558/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB558",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100643D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Fiscal Impact statement From VCSC (1/20/2026 4:29 pm)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Assigned GL&T sub: Gaming",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Incorporated by General Laws and Technology (SB195-Aird) (15-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3323251,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB558/id/3323251",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB558/text/SB558"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-23",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology-Gaming Hearing"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Bryce Reeves",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Incorporated by General Laws and Technology (SB195-Aird) (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB558/id/1620391"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

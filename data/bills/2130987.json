@@ -1,0 +1,182 @@
+{
+  "id": 2130987,
+  "hash": "aa0497f84a28442a33d208a63a49fa68",
+  "state": "NJ",
+  "number": "A4532",
+  "title": "Prohibits sharing automated license plate recognition information with out-of-State law enforcement agency for purposes of criminal investigation involving certain reproductive health care services.",
+  "description": "Prohibits sharing automated license plate recognition information with out-of-State law enforcement agency for purposes of criminal investigation involving certain reproductive health care services.",
+  "url": "https://legiscan.com/NJ/bill/A4532/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4532",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-12-17",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-09",
+      "action": "Introduced, Referred to Assembly Community Development and Women's Affairs Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Reported and Referred to Assembly Appropriations Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Reported from Assembly Comm. as a Substitute, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Passed by the Assembly (53-21-0)",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3390114,
+      "date": "2026-03-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4532/id/3390114",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5000/4532_I1.HTM"
+    },
+    {
+      "docId": 3472431,
+      "date": "2026-12-15",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/A4532/id/3472431",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5000/4532_U1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-09-17",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mitchelle Drulis",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rosy Bagolie",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ellen Park",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shama Haider",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ravi Bhalla",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Roy Freiman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marisa Sweeney",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony Verrelli",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [
+    {
+      "date": "2026-03-09",
+      "desc": "Assembly Community Development and Womens Affairs Committee Committee: Reported Favorably",
+      "yea": 7,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4532/id/1656961"
+    },
+    {
+      "date": "2026-12-14",
+      "desc": "Assembly Appropriations Committee: Reported with Substitution",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4532/id/1730189"
+    },
+    {
+      "date": "2026-12-17",
+      "desc": "Assembly Floor: Third Reading - Final Passage",
+      "yea": 53,
+      "nay": 21,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4532/id/1730521"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

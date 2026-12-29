@@ -1,0 +1,103 @@
+{
+  "id": 2170282,
+  "hash": "3e2eb03bb5b8a230a0b8886f3b6f6316",
+  "state": "WA",
+  "number": "HB1108",
+  "title": "Creating a data broker registry.",
+  "description": "Creating a data broker registry.",
+  "url": "https://legiscan.com/WA/bill/HB1108/2027",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=1108&Year=2027&Initiative=false",
+  "session": {
+    "id": 2316,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "Prefiled for introduction.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3473563,
+      "date": "2026-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB1108/id/3473563",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/House%20Bills/1108.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gerry Pollet",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Fosse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Monica Stonier",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brianna Thomas",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edwin Obras",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Ramel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

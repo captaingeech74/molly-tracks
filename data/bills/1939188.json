@@ -1,0 +1,252 @@
+{
+  "id": 1939188,
+  "hash": "fd9fbbc4d866e52b383ad4ef6529e9d3",
+  "state": "CA",
+  "number": "AB311",
+  "title": "Consumer Driving Data Protection Act of 2026.",
+  "description": "An act to add Article 10.5 (commencing with Section 1861.5) to Chapter 9 of Part 2 of Division 1 of the Insurance Code, relating to insurance.",
+  "url": "https://legiscan.com/CA/bill/AB311/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB311",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-04-01",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-23",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "From printer. May be heard in committee February 23.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "From committee: Do pass. (Ayes 12. Noes 0.) (March 4).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 77. Noes 0. Page 949.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-02",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-10",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Withdrawn from committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Re-referred to Coms. on INS. and P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-25",
+      "action": "From committee: Do pass and re-refer to Com. on P., D.T., & C.P. (Ayes 5. Noes 0.) (June 24). Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-09",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 8. Noes 0.) (June 29).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-09",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-03",
+      "action": "In committee: Referred to APPR. suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "In committee: Held under submission.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3076820,
+      "date": "2025-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB311/id/3076820",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB311#99INT"
+    },
+    {
+      "docId": 3447737,
+      "date": "2026-06-10",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB311/id/3447737",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB311#98AMD"
+    },
+    {
+      "docId": 3452851,
+      "date": "2026-07-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB311/id/3452851",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB311#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-04",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-24",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Insurance Hearing"
+    },
+    {
+      "date": "2026-06-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Tina McKinnor",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-03-04",
+      "desc": "Do pass",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB311/id/1505319"
+    },
+    {
+      "date": "2025-04-01",
+      "desc": "AB 311 McKinnor Third Reading Urgency",
+      "yea": 77,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB311/id/1533482"
+    },
+    {
+      "date": "2026-06-24",
+      "desc": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB311/id/1712081"
+    },
+    {
+      "date": "2026-06-29",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB311/id/1712348"
+    },
+    {
+      "date": "2026-08-03",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB311/id/1716334"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

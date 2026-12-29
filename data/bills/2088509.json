@@ -1,0 +1,119 @@
+{
+  "id": 2088509,
+  "hash": "b501f96a7e871dbe4c1ef3f1230743d2",
+  "state": "MS",
+  "number": "HB1468",
+  "title": "Public records; exempt personally identifiable information from disclosure requirements for.",
+  "description": "An Act To Amend Section 25-61-3, Mississippi Code Of 1972, To Define Personally Identifiable Information And Protected Personally Identifiable Information As Used In The Mississippi Public Records Act Of 1983; To Amend Section 25-61-12, Mississippi Code Of 1972, To Exempt Personally Identifiable Information And Protected Personally Identifiable Information From The Requirements Of The Mississippi Public Records Act Of 1983; And For Related Purposes.",
+  "url": "https://legiscan.com/MS/bill/HB1468/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1468.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-03",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-19",
+      "action": "Referred To Accountability, Efficiency, Transparency",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Title Suff Do Pass",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Read the Third Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Passed As Amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Transmitted To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Referred To Accountability, Efficiency, Transparency",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Died In Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3326249,
+      "date": "2026-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/HB1468/id/3326249",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1400-1499/HB1468IN.htm"
+    },
+    {
+      "docId": 3363739,
+      "date": "2026-02-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MS/text/HB1468/id/3363739",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1400-1499/HB1468PS.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brent Anderson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-12",
+      "desc": "House Passed As Amended",
+      "yea": 117,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MS/rollcall/HB1468/id/1632518"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

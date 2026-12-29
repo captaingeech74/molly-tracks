@@ -1,0 +1,257 @@
+{
+  "id": 2085465,
+  "hash": "f4fc52d829554878f7cb9fbf2a0f6e2b",
+  "state": "VA",
+  "number": "SB375",
+  "title": "Virginia College Opportunity Fund; established, reports.",
+  "description": "Commonwealth Savers Plan; Virginia College Opportunity Endowment and Fund established; report. Establishes (i) the Endowment Scholarship Program for the purpose of providing scholarships to students at eligible institutions, as defined in the bill; (ii) the Virginia College Opportunity Endowment as an agency of the Commonwealth for the purpose of establishing and administering the Endowment Scholarship Program; and (iii) as subfunds of the Commonwealth Savers Plan fund, (a) the DB529 Fund for the purpose of holding in trust the assets of prepaid tuition contracts to meet contractual obligations and (b) the Virginia College Opportunity Fund (the Opportunity Fund), into which certain funds from the DB529 Fund shall be deposited for the purpose of funding, by income generated from investments of such deposits, the Endowment Scholarship Program and other applicable programs, as set forth in the bill. The bill requires the Commonwealth Savers Plan (the Plan) to (a) after the fiscal year beginning on July 1, 2026, deposit $500 million into the Opportunity Fund from the DB529 Fund; (b) each fiscal year thereafter, in accordance with the timeline set forth in the bill, submit to the General Assembly a report on the funded status, as defined by applicable law, of the DB529 Fund and the recommendations of the Plan on the prudence of directing deposits, and the amounts of any such deposits, of additional actuarial surpluses of the Plan from the DB529 Fund into the Opportunity Fund; and (c) each subsequent year, deposit additional actuarial surpluses into the Opportunity Fund in accordance with the provisions of the bill. The bill also requires the Joint Legislative Audit and Review Commission to, no less than biennially, complete an independent evaluation and risk assessment of the Plan's risk assessment model, assumptions, and other measures employed by the Plan relating to the DB529 Fund and Opportunity Fund. Finally, the bill contains provisions (1) relating to voluntary contributions to the Opportunity Fund for the purpose of receiving tax fund contributions and income tax deductions, and (2) exempting from mandatory disclosure requirements certain information contained in a public record relating to the Commonwealth Savers Plan or the Virginia College Opportunity Endowment and Fund.",
+  "url": "https://legiscan.com/VA/bill/SB375/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB375",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-16",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26105337D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Education and Health",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Assigned Education sub: Higher Education",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Senate subcommittee amendments offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Reported from Education and Health with amendments and rereferred to Finance and Appropriations (12-Y 0-N 2-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Reported from Finance and Appropriations with substitute (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Constitutional reading dispensed (on 1st reading) (35-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Committee substitute printed 26108035D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Education and Health Amendment rejected",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Finance and Appropriations Substitute agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by Senate - committee substitute (Voice Vote)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Read third time and passed Senate (38-Y 2-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Referred to Committee on Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Tabled in Appropriations (21-Y 1-N)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3322815,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB375/id/3322815",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB375/text/SB375"
+    },
+    {
+      "docId": 3363455,
+      "date": "2026-02-16",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB375/id/3363455",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB375/text/SB375S1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-02",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Senate Room C, Room 311, General Assembly Building",
+      "description": "Senate Education and Health-Higher Education Hearing"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Education and Health Hearing"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Finance and Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Finance & Appropriations Room, Room 1300, General Assembl",
+      "description": "Senate Finance and Appropriations Hearing"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Appropriations Committee Room - 1200",
+      "description": "House Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Scott Surovell",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-05",
+      "desc": "Reported from Education and Health with amendments and rereferred to Finance and Appropriations (12-Y 0-N 2-A)",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB375/id/1624444"
+    },
+    {
+      "date": "2026-02-12",
+      "desc": "Reported from Finance and Appropriations with substitute (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB375/id/1632842"
+    },
+    {
+      "date": "2026-02-13",
+      "desc": "Constitutional reading dispensed (on 1st reading) (35-Y 0-N 0-A)",
+      "yea": 35,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB375/id/1633653"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Read third time and passed Senate (38-Y 2-N 0-A)",
+      "yea": 38,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB375/id/1636158"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Tabled in Appropriations (21-Y 1-N)",
+      "yea": 21,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB375/id/1653604"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2127805,
+  "hash": "c0cb080ee3036290e14e5cbd98826f4e",
+  "state": "CT",
+  "number": "HB05439",
+  "title": "An Act Concerning Civil Immigration Detainers For Persons Who Are Charged With The Commission Of A Class A, B Or C Felony Or A Family Violence Crime.",
+  "description": "To permit law enforcement to detain for a limited period a person charged, after a finding of probable cause, with a class A, B or C felony or a family violence crime for purposes of a civil immigration detainer.",
+  "url": "https://legiscan.com/CT/bill/HB05439/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05439&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-03-03",
+      "action": "Referred to Joint Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Public Hearing 03/09",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3381623,
+      "date": "2026-03-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/HB05439/id/3381623",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05439-R00-HB.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-09",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Judiciary Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Judiciary Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

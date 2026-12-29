@@ -1,0 +1,72 @@
+{
+  "id": 2136845,
+  "hash": "91131721df37de9e03948207293400e5",
+  "state": "US",
+  "number": "SB4159",
+  "title": "Sammy’s Law",
+  "description": "A bill to require large social media platform providers to create, maintain, and make available to third-party safety software providers a set of real-time application programming interfaces, through which a child or a parent may delegate permission to a third-party safety software provider to manage the online interactions, content, and account settings of such child on the large scale social media platform in the same manner as is available to the child, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB4159/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4159/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-20",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-03-20",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3406379,
+      "date": "2026-03-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB4159/id/3406379",
+      "stateUrl": "https://www.congress.gov/119/bills/s4159/BILLS-119s4159is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jon Husted",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Katie Boyd Britt",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mark Warner",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 2161415,
+  "hash": "b15d1b572222b900450bd77ff233cc15",
+  "state": "NJ",
+  "number": "A5758",
+  "title": "Requires Division of Consumer Affairs in DLPS establish web portal for consumers to opt out of certain data processing.",
+  "description": "Requires Division of Consumer Affairs in DLPS establish web portal for consumers to opt out of certain data processing.",
+  "url": "https://legiscan.com/NJ/bill/A5758/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5758",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-16",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs",
+  "history": [
+    {
+      "date": "2026-11-16",
+      "action": "Introduced, Referred to Assembly Consumer Affairs Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3466309,
+      "date": "2026-11-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5758/id/3466309",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5758_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,179 @@
+{
+  "id": 2069969,
+  "hash": "e1987d05a2a37324a6dcfe7b7066b2dd",
+  "state": "AZ",
+  "number": "SB1111",
+  "title": "License plate readers; privacy; violations",
+  "description": "License plate readers; privacy; violations",
+  "url": "https://legiscan.com/AZ/bill/SB1111/2026",
+  "stateUrl": "https://apps.azleg.gov/BillStatus/BillOverview/83862",
+  "session": {
+    "id": 2235,
+    "name": "Fifty-seventh Legislature - Second Regular Session (2026)",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-09",
+      "action": "Prefile",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Introduced in Senate and read first time",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Assigned to Senate ATT Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Assigned to Senate RULES Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Senate read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Senate ATT Committee action: do pass amended/strike-everything, voting: (7-2-1-0)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Senate RULES Committee action: Proper For Consideration, voting: (0-0-0-0)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate majority caucus: Do pass",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Senate minority caucus: Do pass",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate Committee of the Whole action: Do Pass Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate motion to amend",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3304818,
+      "date": "2026-01-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/SB1111/id/3304818",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1111p.htm"
+    },
+    {
+      "docId": 3386446,
+      "date": "2026-03-04",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/AZ/text/SB1111/id/3386446",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1111s.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-10",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "SHR 109",
+      "description": "Senate Appropriations, Transportation and Technology"
+    },
+    {
+      "date": "2026-02-16",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Caucus Room 1",
+      "description": "Senate Rules"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kevin Payne",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-10",
+      "desc": "Senate Appropriations, Transportation and Technology Committee Action (DPA/SE)",
+      "yea": 7,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AZ/rollcall/SB1111/id/1629765"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senate Rules Committee Action (PFC)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AZ/rollcall/SB1111/id/1634241"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Senate - Committee of the Whole (DPA)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AZ/rollcall/SB1111/id/1653538"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Senate - Motion to Amend",
+      "yea": 14,
+      "nay": 16,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/AZ/rollcall/SB1111/id/1653539"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

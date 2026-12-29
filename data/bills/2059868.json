@@ -1,0 +1,96 @@
+{
+  "id": 2059868,
+  "hash": "d5324003f911dc3f1c45e18b16cdbd97",
+  "state": "SC",
+  "number": "H4675",
+  "title": "Video Surveillance",
+  "description": "Amend The South Carolina Code Of Laws By Enacting The \"south Carolina Community Data Protection And Responsible Surveillance Act\" So As To Provide No State Or Local Entity May Participate In Any Surveillance System That Stores Surveillance Data On Third Party Servers Or Use Artificial Intelligence Or Automated Systems To Track Vehicles Under Certain Circumstances, To Provide For Surveillance Data Retention And Storage, And Judicial Oversight, To Provide For The Publishing Of Certain Annual Reports, And To Provide Penalties.",
+  "url": "https://legiscan.com/SC/bill/H4675/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4675&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2025-12-16",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-16",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3291926,
+      "date": "2025-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H4675/id/3291926",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4675_20251217.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jay Kilmartin",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Chumley",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarita Edgerton",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Josiah Magnuson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

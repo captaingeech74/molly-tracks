@@ -1,0 +1,78 @@
+{
+  "id": 2136894,
+  "hash": "296f2b6aecca8f554f9e28020e525500",
+  "state": "MN",
+  "number": "HF4511",
+  "title": "Minnesota Age-Appropriate Design Code Act created, obligations placed on certain businesses regarding children's consumer information, and attorney general enforcement provided.",
+  "description": "Minnesota Age-Appropriate Design Code Act created, obligations placed on certain businesses regarding children's consumer information, and attorney general enforcement provided.",
+  "url": "https://legiscan.com/MN/bill/HF4511/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4511/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce Finance & Policy",
+  "history": [
+    {
+      "date": "2026-03-23",
+      "action": "Introduction and first reading, referred to Commerce Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Author added Kotyza-Witthuhn",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3401743,
+      "date": "2026-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4511/id/3401743",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4511/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kristin Bahner",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Peggy Scott",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carlie Kotyza-Witthuhn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

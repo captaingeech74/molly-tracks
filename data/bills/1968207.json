@@ -1,0 +1,336 @@
+{
+  "id": 1968207,
+  "hash": "5da12d875c45f20799f3c1f14c87724d",
+  "state": "CA",
+  "number": "AB566",
+  "title": "California Consumer Privacy Act of 2018: opt-out preference signal.",
+  "description": "An act to add Section 1798.136 to the Civil Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/AB566/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB566",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2025-10-08",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-12",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-13",
+      "action": "From printer. May be heard in committee March 15.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-24",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-14",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 9. Noes 0.) (April 1).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee: Do pass. (Ayes 11. Noes 0.) (April 23).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-24",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Read third time and amended. Ordered to third reading. (Page 1951.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 53. Noes 1. Page 2114.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-09",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-02",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 11. Noes 0.) (July 1). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-14",
+      "action": "From committee: Be ordered to second reading pursuant to Senate Rule 28.8.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-15",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-05",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-08",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 7. Page 2812.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-09-11",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 57. Noes 3. Page 3294.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-09-23",
+      "action": "Enrolled and presented to the Governor at 4 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-08",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-08",
+      "action": "Chaptered by Secretary of State - Chapter 465, Statutes of 2025.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3117187,
+      "date": "2025-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB566/id/3117187",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB566#99INT"
+    },
+    {
+      "docId": 3206073,
+      "date": "2025-04-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB566/id/3206073",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB566#98AMD"
+    },
+    {
+      "docId": 3250253,
+      "date": "2025-06-02",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB566/id/3250253",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB566#97AMD"
+    },
+    {
+      "docId": 3267949,
+      "date": "2025-09-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB566/id/3267949",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB566#96AMD"
+    },
+    {
+      "docId": 3269416,
+      "date": "2025-09-15",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB566/id/3269416",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB566#95ENR"
+    },
+    {
+      "docId": 3272627,
+      "date": "2025-10-08",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/AB566/id/3272627",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB566#94CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-18",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-23",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-07-01",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-07-14",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Josh Lowenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Henry Stern",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Aisha Wahab",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2025-04-01",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB566/id/1535134"
+    },
+    {
+      "date": "2025-04-23",
+      "desc": "Do pass",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB566/id/1555903"
+    },
+    {
+      "date": "2025-06-05",
+      "desc": "AB 566 Lowenthal Assembly Third Reading",
+      "yea": 53,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB566/id/1585794"
+    },
+    {
+      "date": "2025-07-01",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB566/id/1597363"
+    },
+    {
+      "date": "2025-09-10",
+      "desc": "Assembly 3rd Reading AB566 Lowenthal et al. By Stern",
+      "yea": 31,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB566/id/1601763"
+    },
+    {
+      "date": "2025-09-11",
+      "desc": "AB 566 Lowenthal Concurrence in Senate Amendments",
+      "yea": 57,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB566/id/1602552"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

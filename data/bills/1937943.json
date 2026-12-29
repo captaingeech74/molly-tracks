@@ -1,0 +1,184 @@
+{
+  "id": 1937943,
+  "hash": "8920568073227fe577778a549f44993c",
+  "state": "KS",
+  "number": "SB70",
+  "title": "Prohibiting fees for electronic copies of records under the open records act, exempting from disclosure formally closed investigations with no found violations, requiring county or district attorneys to file reports of violations with the attorney general in October instead of January, determining the membership calculation of subordinate groups under the open meetings act, requiring public bodies or agencies that live stream meetings to ensure that the public is able to observe and providing for a five minute deviation to resume an open meeting at the conclusion of executive sessions.",
+  "description": "Prohibiting fees for electronic copies of records under the open records act, exempting from disclosure formally closed investigations with no found violations, requiring county or district attorneys to file reports of violations with the attorney general in October instead of January, determining the membership calculation of subordinate groups under the open meetings act, requiring public bodies or agencies that live stream meetings to ensure that the public is able to observe and providing for a five minute deviation to resume an open meeting at the conclusion of executive sessions.",
+  "url": "https://legiscan.com/KS/bill/SB70/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/sb70/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2025-02-25",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-23",
+      "action": "Senate Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "Senate Referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Senate Hearing: Monday, February 3, 2025, 10:30 AM Room 346-S",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Senate Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Senate Committee of the Whole - Committee Report be adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Senate Committee of the Whole - Motion to Amend - Offered by Senator Warren Committee on Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Senate Committee of the Whole - Amendment by Senator Warren was adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Senate Committee of the Whole - Be passed as further amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-19",
+      "action": "Senate Final Action - Passed as amended; Yea: 26 Nay: 14",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "House Received and Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "House Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "House Hearing: Wednesday, March 12, 2025, 3:30 PM Room 582-N",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "House Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "House Stricken from Calendar by Rule 1507",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3077044,
+      "date": "2025-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/SB70/id/3077044",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb70_00_0000.pdf"
+    },
+    {
+      "docId": 3121163,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/SB70/id/3121163",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb70_01_0000.pdf"
+    },
+    {
+      "docId": 3128592,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/SB70/id/3128592",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb70_02_0000.pdf"
+    },
+    {
+      "docId": 3181219,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/SB70/id/3181219",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb70_03_0000.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-03",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 346-S",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "Room 582-N",
+      "description": "House Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Judiciary",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-02-19",
+      "desc": "Senate Final Action - Passed as amended - Yea: 26 Nay: 14",
+      "yea": 26,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KS/rollcall/SB70/id/1493177"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,430 @@
+{
+  "id": 2113720,
+  "hash": "704a83d9584f7be2f8643ecf4af3e5ad",
+  "state": "CA",
+  "number": "SB1013",
+  "title": "Automated license plate recognition systems.",
+  "description": "An act to amend Sections 1798.90.5, 1798.90.51, 1798.90.52, 1798.90.53, 1798.90.54, and 1798.90.55 of, and to add Section 1798.90.57 to, the Civil Code, relating to personal information.",
+  "url": "https://legiscan.com/CA/bill/SB1013/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1013",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-05-20",
+  "body": "S",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "From printer. May be acted upon on or after March 13.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Re-referred to Coms. on TRANS. and P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Set for hearing April 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Set for hearing April 20 in P., D.T., & C.P. pending receipt.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "From committee: Do pass and re-refer to Com. on P., D.T., & C.P. (Ayes 9. Noes 3. Page 3873.) (April 14). Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 7. Noes 2. Page 3957.) (April 20). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Set for hearing May 4.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "May 4 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-08",
+      "action": "Set for hearing May 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "From committee: Do pass as amended. (Ayes 5. Noes 2. Page 4261.) (May 14).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Read second time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Read third time. Passed. (Ayes 28. Noes 9. Page 4379.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-20",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Referred to Coms. on TRANS. and P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on TRANS.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-23",
+      "action": "From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 11. Noes 4.) (June 22). Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Coauthors revised.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 9. Noes 2.) (July 1). Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-05",
+      "action": "August 5 set for first hearing. Placed on suspense file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-17",
+      "action": "Assembly Rule 63 suspended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-17",
+      "action": "From committee: Do pass as amended. (Ayes 11. Noes 3.) (August 13).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-17",
+      "action": "Read second time and amended. Ordered to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Assembly Rule 69(b)(1) suspended. (Ayes 55. Noes 17. Page 6296.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Read third time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Joint Rule 61(b)(16) suspended. (Ayes 58. Noes 1. Page 6727.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Read third time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3357708,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3357708",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#99INT"
+    },
+    {
+      "docId": 3405028,
+      "date": "2026-03-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3405028",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#98AMD"
+    },
+    {
+      "docId": 3437482,
+      "date": "2026-05-14",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3437482",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#97AMD"
+    },
+    {
+      "docId": 3449696,
+      "date": "2026-06-15",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3449696",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#96AMD"
+    },
+    {
+      "docId": 3455939,
+      "date": "2026-08-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3455939",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#95AMD"
+    },
+    {
+      "docId": 3456438,
+      "date": "2026-08-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3456438",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#94AMD"
+    },
+    {
+      "docId": 3457180,
+      "date": "2026-08-27",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1013/id/3457180",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1013#93AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-14",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Transportation Hearing"
+    },
+    {
+      "date": "2026-04-20",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-22",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Transportation Hearing"
+    },
+    {
+      "date": "2026-07-01",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 444",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Sabrina Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Josh Lowenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-04-14",
+      "desc": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+      "yea": 9,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1682667"
+    },
+    {
+      "date": "2026-04-20",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 7,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1687101"
+    },
+    {
+      "date": "2026-05-04",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1693282"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "Do pass as amended",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1698471"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "Senate 3rd Reading SB1013 Cervantes",
+      "yea": 28,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1700859"
+    },
+    {
+      "date": "2026-06-22",
+      "desc": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+      "yea": 11,
+      "nay": 4,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1710745"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "Do pass and be re-referred to the Committee on [Appropriations]",
+      "yea": 9,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1713846"
+    },
+    {
+      "date": "2026-08-13",
+      "desc": "Do pass as amended",
+      "yea": 11,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB1013/id/1724612"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

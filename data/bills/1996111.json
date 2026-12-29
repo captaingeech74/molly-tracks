@@ -1,0 +1,2002 @@
+{
+  "id": 1996111,
+  "hash": "83740db680156a1dbadf2701ff8168eb",
+  "state": "NC",
+  "number": "S257",
+  "title": "2026 Appropriations Act",
+  "description": "2026 Appropriations Act",
+  "url": "https://legiscan.com/NC/bill/S257/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S257",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-07-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-10",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Re-ref Com On Appropriations/Base Budget",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Re-ref to Appropriations/Base Budget. If fav, re-ref to Finance. If fav, re-ref to Pensions and Retirement and Aging",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Reptd Fav Com Sub with Unengrossed Amend",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Com Amend Adopted A1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Com Amend Adopted A2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Re-ref Com On Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Reptd Fav",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Re-ref Com On Pensions and Retirement and Aging",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A3",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A6",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A5",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A8",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A7",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amendment Withdrawn A9",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A10",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A12",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A11",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A14",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A13",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A16",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A15",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A18",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A17",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A20",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A19",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amendment Ruled Out-of-Order A21",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A23",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A22",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A25",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A24",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A26",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A27",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A28",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A29",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amendment Withdrawn A30",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A32",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A31",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A33",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A34",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A35",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amendment Withdrawn A36",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A38",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A37",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A40",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A39",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A41",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amendment Withdrawn A42",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A43",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amendment Withdrawn A44",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A45",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A46",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Tabled A47",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A49",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A48",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Adopted A51",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Amend Failed A50",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Passed 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Passed 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Engrossed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Regular Message Sent To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-28",
+      "action": "Regular Message Received From Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Ref to the Com on Appropriations, if favorable, Finance, if favorable, Pensions and Retirement",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Serial Referral To Pensions and Retirement Stricken",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Re-ref to the Com on Finance, if favorable, Appropriations, if favorable, Pensions and Retirement",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Serial Referral To Appropriations Stricken",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Serial Referral To Pensions and Retirement Stricken",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Re-ref to the Com on Rules, Calendar, and Operations of the House, if favorable, Finance, if favorable, Appropriations, if favorable, Pensions and Retirement",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Ruled Material",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Re-ref Com On Finance",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "Re-ref Com On Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "Reptd Fav Com Sub 2",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "Re-ref Com On Pensions and Retirement",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Added to Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A3",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A5",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A6",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A7",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A8",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A9",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Adopted A10",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A12",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A13",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A14",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A15",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A17",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A11",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A16",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A18",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A19",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A20",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A21",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amendment Withdrawn A22",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A24",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A25",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A26",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A27",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A28",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A29",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A30",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A31",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A32",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A33",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A34",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A35",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A36",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A37",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Adopted A38",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A39",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A40",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Tabled A41",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Tabled A42",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Adopted A43",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Failed A44",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Tabled A45",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Amend Adopted A23",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Amend Adopted A46",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Ordered Engrossed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Regular Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Regular Message Received For Concurrence in H Com Sub",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Placed On Cal For 06/03/2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-03",
+      "action": "Failed Concur In H Com Sub",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-03",
+      "action": "Conf Com Appointed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Conf Com Appointed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Conf Com Dismissed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Conferees Reappointed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Conferees Changed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Conf Com Dismissed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Conferees Reappointed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Conf Com Reported",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Held As Material",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Placed On Cal For 07/01/2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Conf Com Reported",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Ruled Material",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Placed On Cal For 07/01/2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Conf Report Passed 2nd",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Conf Report Adopted 2nd",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Conf Report Adopted 3rd",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Conf Report Adopted 3rd",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Ordered Enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Ratified",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Pres. To Gov. 7/2/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Signed by Gov. 7/7/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Ch. SL 2026-41",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3160921,
+      "date": "2025-03-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S257/id/3160921",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v0.pdf"
+    },
+    {
+      "docId": 3165633,
+      "date": "2025-03-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S257/id/3165633",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v1.pdf"
+    },
+    {
+      "docId": 3212575,
+      "date": "2025-04-15",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S257/id/3212575",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v2.pdf"
+    },
+    {
+      "docId": 3214910,
+      "date": "2025-04-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S257/id/3214910",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v3.pdf"
+    },
+    {
+      "docId": 3240135,
+      "date": "2025-05-19",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S257/id/3240135",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v4.pdf"
+    },
+    {
+      "docId": 3241431,
+      "date": "2025-05-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S257/id/3241431",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v5.pdf"
+    },
+    {
+      "docId": 3242815,
+      "date": "2025-05-22",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S257/id/3242815",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v6.pdf"
+    },
+    {
+      "docId": 3452049,
+      "date": "2026-07-02",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NC/text/S257/id/3452049",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v7.pdf"
+    },
+    {
+      "docId": 3452682,
+      "date": "2026-07-07",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NC/text/S257/id/3452682",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v8.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-15",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Appropriations/Base Budget Hearing"
+    },
+    {
+      "date": "2025-04-15",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "Press Room LB",
+      "description": "PRESS CONFERENCE: Representative Mike Clampitt Hearing"
+    },
+    {
+      "date": "2025-04-15",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2025-04-15",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Appropriations/Base Budget Hearing"
+    },
+    {
+      "date": "2025-04-15",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2025-04-15",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "Press Room LB",
+      "description": "PRESS CONFERENCE: Representative Mike Clampitt Hearing"
+    },
+    {
+      "date": "2025-05-19",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-05-19",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-05-20",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2025-05-20",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-20",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2025-05-20",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-21",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Pensions and Retirement Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Jackson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ralph Hise",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michael Lee",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Norman Sanderson",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 10 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550286"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 12",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550287"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 14",
+      "yea": 44,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550288"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 16",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550289"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 18",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550290"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 2",
+      "yea": 44,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550291"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 20",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550292"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 23",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550293"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 25",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550294"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 26 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550295"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 27 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550296"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 28 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550297"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 29 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550298"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 3",
+      "yea": 47,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550299"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 32",
+      "yea": 45,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550300"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 33 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550301"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 34 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550302"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 35 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550303"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 38",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550304"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 4 Motion 1 To Table",
+      "yea": 25,
+      "nay": 22,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550305"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 40",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550306"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 41 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550307"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 43 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550308"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 45 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550309"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 46 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550310"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 47 Motion 1 To Table",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550311"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 49",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550312"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 51",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550313"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 6",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550314"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Amendment 8",
+      "yea": 28,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550315"
+    },
+    {
+      "date": "2025-04-16",
+      "desc": "Second Reading",
+      "yea": 31,
+      "nay": 16,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550316"
+    },
+    {
+      "date": "2025-04-17",
+      "desc": "Third Reading",
+      "yea": 30,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1550976"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A1 Belk Second Reading",
+      "yea": 46,
+      "nay": 66,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575195"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A10 Crawford Second Reading",
+      "yea": 113,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575196"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A11 Ball Second Reading",
+      "yea": 46,
+      "nay": 65,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575197"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A12 Ball Second Reading",
+      "yea": 42,
+      "nay": 60,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575198"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A13 Belk Second Reading",
+      "yea": 43,
+      "nay": 60,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575199"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A14 Dahle Second Reading",
+      "yea": 46,
+      "nay": 58,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575200"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A15 Greenfield Second Reading",
+      "yea": 46,
+      "nay": 59,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575201"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A16 Greenfield Second Reading",
+      "yea": 47,
+      "nay": 65,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575202"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A17 Harrison Second Reading",
+      "yea": 46,
+      "nay": 65,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575203"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A18 Cervania Second Reading",
+      "yea": 44,
+      "nay": 67,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575204"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A19 Cervania Second Reading",
+      "yea": 44,
+      "nay": 67,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575205"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A2 Belk Second Reading",
+      "yea": 46,
+      "nay": 66,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575206"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A20 Hawkins Second Reading",
+      "yea": 47,
+      "nay": 62,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575207"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A21 Hawkins Second Reading",
+      "yea": 49,
+      "nay": 57,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575208"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A23 Lambeth Second Reading",
+      "yea": 77,
+      "nay": 36,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575209"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A24 Logan Second Reading",
+      "yea": 47,
+      "nay": 60,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575210"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A25 Logan Second Reading",
+      "yea": 45,
+      "nay": 62,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575211"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A26 Logan Second Reading",
+      "yea": 46,
+      "nay": 61,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575212"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A27 Longest Second Reading",
+      "yea": 46,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575213"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A28 Lopez Second Reading",
+      "yea": 46,
+      "nay": 65,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575214"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A29 Lopez Second Reading",
+      "yea": 44,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575215"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A3 Brown, G. Second Reading",
+      "yea": 47,
+      "nay": 68,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575216"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A30 Lopez Second Reading",
+      "yea": 45,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575217"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A31 Lopez Second Reading",
+      "yea": 44,
+      "nay": 64,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575218"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A32 Morey Second Reading",
+      "yea": 49,
+      "nay": 60,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575219"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A33 Morey Second Reading",
+      "yea": 47,
+      "nay": 62,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575220"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A34 Prather Second Reading",
+      "yea": 44,
+      "nay": 64,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575221"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A34 Prather Second Reading M4 Previous Question",
+      "yea": 65,
+      "nay": 42,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575222"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A35 Prather Second Reading",
+      "yea": 42,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575223"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A36 Prather Second Reading",
+      "yea": 43,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575224"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A37 Prather Second Reading",
+      "yea": 41,
+      "nay": 66,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575225"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A38 Price Second Reading",
+      "yea": 98,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575226"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A39 Rubin Second Reading",
+      "yea": 44,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575227"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A4 Brown, T. Second Reading",
+      "yea": 48,
+      "nay": 65,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575228"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A40 Rubin Second Reading",
+      "yea": 46,
+      "nay": 63,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575229"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A41 Rubin Second Reading M3 To Lay On The Table",
+      "yea": 67,
+      "nay": 43,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575230"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A42 Rubin Second Reading M3 To Lay On The Table",
+      "yea": 68,
+      "nay": 42,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575231"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A43 Schietzelt Second Reading",
+      "yea": 71,
+      "nay": 37,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575232"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A44 von Haefen Second Reading",
+      "yea": 46,
+      "nay": 66,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575233"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A45 von Haefen Second Reading M3 To Lay On The Table",
+      "yea": 70,
+      "nay": 42,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575234"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A5 Buansi Second Reading",
+      "yea": 49,
+      "nay": 66,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575235"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A6 Butler Second Reading",
+      "yea": 48,
+      "nay": 67,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575236"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A7 Cervania Second Reading",
+      "yea": 41,
+      "nay": 72,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575237"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A8 Cervania Second Reading",
+      "yea": 43,
+      "nay": 69,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575238"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "A9 Clark Second Reading",
+      "yea": 46,
+      "nay": 68,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575239"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "Second Reading",
+      "yea": 93,
+      "nay": 20,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575240"
+    },
+    {
+      "date": "2025-05-22",
+      "desc": "A46 Arp Third Reading",
+      "yea": 106,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575964"
+    },
+    {
+      "date": "2025-05-22",
+      "desc": "Third Reading",
+      "yea": 86,
+      "nay": 20,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1575965"
+    },
+    {
+      "date": "2025-06-03",
+      "desc": "Second Reading Motion 9 To Concur",
+      "yea": 9,
+      "nay": 37,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1583903"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "Conference Rpt Second Reading",
+      "yea": 36,
+      "nay": 13,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1713386"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "R2 Ruled Mat&#x27;l C RPT Adoption",
+      "yea": 90,
+      "nay": 23,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1713387"
+    },
+    {
+      "date": "2026-07-02",
+      "desc": "Conference Rpt Third Reading",
+      "yea": 35,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1713672"
+    },
+    {
+      "date": "2026-07-02",
+      "desc": "R3 Ruled Mat&#x27;l C RPT Adoption",
+      "yea": 86,
+      "nay": 21,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S257/id/1713673"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

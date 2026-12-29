@@ -1,0 +1,628 @@
+{
+  "id": 1935120,
+  "hash": "2abb7f7e1724880deffac48490dd16d1",
+  "state": "IL",
+  "number": "SB0243",
+  "title": "OMA-SERVICE MEMBER ATTENDANCE",
+  "description": "Amends the Open Meetings Act. Provides that an elected or appointed member of a public body of a township may satisfy specified training requirements of the Act by participating in a course of training sponsored or conducted by an organization that represents townships created under the Township Code. Provides that a public body may not hold or schedule a regular or special meeting on the day of an election. Amends the Freedom of Information Act. Provides that electronic requests for public records must appear in their entirety within the body of the electronic submission and that no public body shall be required to open electronically attached files or hyperlinks to view or access the details of such a request. Allows, within 5 business days after its receipt of the request, a public body that has a reasonable belief that a request was not submitted by a person to require the requester to verify orally or in writing that the requester is a person. Provides that documents that have been determined to be security sensitive under certain requirements related to the U.S. Nuclear Regulatory Commission and National Materials Program are exempt from inspection and copying under the Act. Amends the Local Records Act to make a conforming change. Makes other changes. Effective January 1, 2026.",
+  "url": "https://legiscan.com/IL/bill/SB0243/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=243&GAID=18&DocTypeID=SB&LegId=157590&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-11-21",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-22",
+      "action": "Filed with Secretary by Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-22",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-22",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass Executive; 011-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar Order of 2nd Reading March 20, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Placed on Calendar Order of 3rd Reading April 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Added as Chief Co-Sponsor Sen. Li Arellano, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Added as Co-Sponsor Sen. Kimberly A. Lightford",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Placed on Calendar Order of 3rd Reading **",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Third Reading - Passed; 056-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Chief House Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Added as Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Committee/Final Action Deadline Extended-9(b) May 31, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Alternate Chief Sponsor Changed to Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Motion Filed to Suspend Rule 21 Executive Committee; Rep. Bob Morgan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Motion to Suspend Rule 21 - Prevailed 074-037-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Do Pass / Short Debate Executive Committee; 008-004-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Suzanne M. Ness",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "House Floor Amendment No. 1 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Added Alternate Co-Sponsor Rep. Terra Costa Howard",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Added Alternate Co-Sponsor Rep. Martha Deuter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Added Alternate Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Added Alternate Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Third Reading - Short Debate - Passed 114-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Added Alternate Co-Sponsor Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Secretary's Desk - Concurrence House Amendment(s) 1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Placed on Calendar Order of Concurrence House Amendment(s) 1 - May 31, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-01",
+      "action": "Added as Co-Sponsor Sen. Suzy Glowiak Hilton",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-02",
+      "action": "Pursuant to Senate Rule 3-9(b) / Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-04",
+      "action": "Added as Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-08",
+      "action": "Added as Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-07",
+      "action": "Added as Co-Sponsor Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-08",
+      "action": "Added as Co-Sponsor Sen. Christopher Belt",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "House Floor Amendment No. 1 Motion to Concur Filed with Secretary Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "House Floor Amendment No. 1 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "House Floor Amendment No. 1 Motion to Concur Assignments Referred to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "House Floor Amendment No. 1 Motion To Concur Recommended Do Adopt Executive; 011-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "3/5 Vote Required",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "House Floor Amendment No. 1 Senate Concurs 053-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Senate Concurs",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-11-13",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-11-21",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-11-21",
+      "action": "Effective Date January 1, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-11-21",
+      "action": "Public Act . . . . . . . . . 104-0438",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3072380,
+      "date": "2025-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB0243/id/3072380",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197380&DocName=10400SB0243&DocNum=243&DocTypeID=SB&LegID=157590&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3207016,
+      "date": "2025-04-09",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB0243/id/3207016",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197380&DocName=10400SB0243eng&DocNum=243&DocTypeID=SB&LegID=157590&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3273583,
+      "date": "2025-10-15",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB0243/id/3273583",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197380&DocName=10400SB0243enr&DocNum=243&DocTypeID=SB&LegID=157590&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-04-23",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-05-07",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-05-07",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-05-30",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-05-30",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Li Arellano",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kimberly Lightford",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mary Edly-Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Suzanne Glowiak Hilton",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mark Walker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Celina Villanueva",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Christopher Belt",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Stephanie Kifowit",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Suzanne Ness",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 17,
+  "votes": [
+    {
+      "date": "2025-04-09",
+      "desc": "Motion in Senate",
+      "yea": 56,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1541669"
+    },
+    {
+      "date": "2025-05-31",
+      "desc": "Third Reading in House",
+      "yea": 114,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1582733"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "Senate Executive Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1718811"
+    },
+    {
+      "date": "2025-05-30",
+      "desc": "House Executive Committee",
+      "yea": 8,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1718812"
+    },
+    {
+      "date": "2025-05-31",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1718813"
+    },
+    {
+      "date": "2025-10-15",
+      "desc": "Senate Executive Committee",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1718814"
+    },
+    {
+      "date": "2025-10-15",
+      "desc": "Senate Concurrence",
+      "yea": 53,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0243/id/1718815"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 70,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

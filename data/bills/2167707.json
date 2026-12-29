@@ -1,0 +1,66 @@
+{
+  "id": 2167707,
+  "hash": "be2b0b0a8aa95330436b8f547839214b",
+  "state": "SC",
+  "number": "H3490",
+  "title": "Automatic license plate readers",
+  "description": "Amend The South Carolina Code Of Laws By Adding Section 23‑1‑235 So As To Define Certain Terms, To Provide Only Certain Entities May Use An Automatic License Plate Reader System, To Provide The Locations Where The System May Be Installed, To Provide How Information Obtained Through The System May Be Used, And To Provide A Penalty For Violations Of This Provision.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3490/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3490&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471301,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3490/id/3471301",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3490_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Todd Rutherford",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,78 @@
+{
+  "id": 1900607,
+  "hash": "7a9f6cfb2108962447cc30dad12cbd64",
+  "state": "NY",
+  "number": "A00257",
+  "title": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+  "description": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+  "url": "https://legiscan.com/NY/bill/A00257/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A257",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-08",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3037146,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A00257/id/3037146",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00257&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00257"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nily Rozic",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeffrey Dinowitz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Weprin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

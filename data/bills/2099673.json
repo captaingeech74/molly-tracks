@@ -1,0 +1,60 @@
+{
+  "id": 2099673,
+  "hash": "5b2861b614eaa74fa4fd8a0b8aa0d973",
+  "state": "NJ",
+  "number": "A2701",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal information of members of NJ Legislature.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal information of members of NJ Legislature.",
+  "url": "https://legiscan.com/NJ/bill/A2701/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2701",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3338759,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2701/id/3338759",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3000/2701_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Christopher DePhillips",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

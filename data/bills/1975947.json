@@ -1,0 +1,66 @@
+{
+  "id": 1975947,
+  "hash": "a5defdc729ac9ca7d0c56db83a40ba82",
+  "state": "MN",
+  "number": "SF1639",
+  "title": "Placement of automated license plate readers provision in trunk highway right-of-way",
+  "description": "Placement of automated license plate readers provision in trunk highway right-of-way",
+  "url": "https://legiscan.com/MN/bill/SF1639/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1639/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-20",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3131218,
+      "date": "2025-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF1639/id/3131218",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1639/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Grant Hauschild",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

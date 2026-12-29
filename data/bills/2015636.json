@@ -1,0 +1,60 @@
+{
+  "id": 2015636,
+  "hash": "833b51453ec128c0b5fd421099f64895",
+  "state": "NY",
+  "number": "S06922",
+  "title": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+  "description": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+  "url": "https://legiscan.com/NY/bill/S06922/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S6922",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-03-27",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3191481,
+      "date": "2025-03-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S06922/id/3191481",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S06922&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S06922"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brad Hoylman-Sigal",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

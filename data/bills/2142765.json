@@ -1,0 +1,132 @@
+{
+  "id": 2142765,
+  "hash": "9415fc399b63794f1bd0f4d35c82f553",
+  "state": "US",
+  "number": "SB4280",
+  "title": "SAFE Act Security And Freedom Enhancement Act of 2026",
+  "description": "A bill to amend the Foreign Intelligence Surveillance Act of 1978 to reauthorize and reform certain authorities and to provide greater transparency and oversight.",
+  "url": "https://legiscan.com/US/bill/SB4280/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4280/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-04-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-04-13",
+      "action": "Introduced in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 371.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3419762,
+      "date": "2026-04-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB4280/id/3419762",
+      "stateUrl": "https://www.congress.gov/119/bills/s4280/BILLS-119s4280pcs.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Lee",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Richard Durbin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mazie Hirono",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kevin Cramer",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Bernard Sanders",
+      "party": "I",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rick Scott",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cory Booker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ted Cruz",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Edward Markey",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steve Daines",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

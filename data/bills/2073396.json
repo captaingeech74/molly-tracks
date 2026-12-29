@@ -1,0 +1,221 @@
+{
+  "id": 2073396,
+  "hash": "ee640e836b2be37f573185de22faf189",
+  "state": "WA",
+  "number": "HB2483",
+  "title": "Creating a data broker registry.",
+  "description": "Creating a data broker registry.",
+  "url": "https://legiscan.com/WA/bill/HB2483/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=2483&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Appropriations",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "First reading, referred to Consumer Protection & Business.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Public hearing in the House Committee on Consumer Protection & Business at 1:30 PM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Executive session scheduled, but no action was taken in the House Committee on Consumer Protection & Business at 1:30 PM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Executive action taken in the House Committee on Consumer Protection & Business at 1:30 PM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "CPB - Majority; 1st substitute bill be substituted, do pass.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Minority; do not pass.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Minority; without recommendation.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Referred to Appropriations.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Public hearing in the House Committee on Appropriations at 10:30 AM.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3310183,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB2483/id/3310183",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2483.pdf"
+    },
+    {
+      "docId": 3350446,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/WA/text/HB2483/id/3350446",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2483-S.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-20",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Public Hearing"
+    },
+    {
+      "date": "2026-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Executive Session"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Executive Session"
+    },
+    {
+      "date": "2026-02-06",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Committee on Appropriations",
+      "description": "House Committee on Appropriations Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brandy Donaghy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Fosse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cindy Ryu",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Janice Zahn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Darya Farivar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Ramel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mia Gregerson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Bronoske",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julio Cortes",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edwin Obras",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 17,
+  "votes": [
+    {
+      "date": "2026-02-04",
+      "desc": "House Committee on Consumer Protection & Business: 1st substitute bill be substituted, do pass",
+      "yea": 8,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/HB2483/id/1624105"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

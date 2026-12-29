@@ -1,0 +1,92 @@
+{
+  "id": 2088087,
+  "hash": "f91d2ef36f055063415aa7fde16b890f",
+  "state": "NE",
+  "number": "LB1176",
+  "title": "Change provisions relating to the Nebraska Rules of the Road and the Automatic License Plate Reader Privacy Act",
+  "description": "Change provisions relating to the Nebraska Rules of the Road and the Automatic License Plate Reader Privacy Act",
+  "url": "https://legiscan.com/NE/bill/LB1176/2025",
+  "stateUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63893",
+  "session": {
+    "id": 2185,
+    "name": "109th Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-04-17",
+  "body": "L",
+  "currentBody": "L",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "Date of introduction",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Kauth FA836 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Referred to Transportation and Telecommunications Committee",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Notice of hearing for February 03, 2026",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Indefinitely postponed",
+      "chamber": "L",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3325726,
+      "date": "2026-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NE/text/LB1176/id/3325726",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB1176.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1510",
+      "description": "Transportation and Telecommunications Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Wendy DeBoer",
+      "party": "N",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

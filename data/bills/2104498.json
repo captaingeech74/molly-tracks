@@ -1,0 +1,122 @@
+{
+  "id": 2104498,
+  "hash": "b21f91a437be7213138e53a06cc819fd",
+  "state": "MD",
+  "number": "SB504",
+  "title": "Data Privacy - Consumer Data, Public Records, and Message Switching System (Data Privacy Act)",
+  "description": "Prohibiting a certain controller from knowingly selling the personal data of a consumer to a certain governmental unit that has engaged in or supported civil immigration enforcement under certain circumstances; requiring a custodian of a public record to take reasonable steps to determine whether a public record is being accessed for purposes of enforcing immigration law; requiring an entity that operates a certain message switching system to take certain actions regarding system access; etc.",
+  "url": "https://legiscan.com/MD/bill/SB504/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0504?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-04-13",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "Rules and Executive Nominations",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "First Reading Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Hearing 2/26 at 1:00 p.m.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Favorable with Amendments Report by Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Favorable with Amendments {933725/1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading Passed with Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Third Reading Passed (35-10)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Referred Rules and Executive Nominations",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3345018,
+      "date": "2026-02-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/SB504/id/3345018",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0504f.pdf"
+    },
+    {
+      "docId": 3416539,
+      "date": "2026-04-11",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MD/text/SB504/id/3416539",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0504t.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-26",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Clarence Lam",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-13",
+      "desc": "Third Reading Passed",
+      "yea": 35,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MD/rollcall/SB504/id/1683111"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

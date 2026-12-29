@@ -1,0 +1,114 @@
+{
+  "id": 2167054,
+  "hash": "0bb760dfcec4a103965c718e9507ad10",
+  "state": "MT",
+  "number": "SB79",
+  "title": "Establish limited program for speed enforcement cameras in work zones",
+  "description": "Establish limited program for speed enforcement cameras in work zones",
+  "url": "https://legiscan.com/MT/bill/SB79/2027",
+  "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0536",
+  "session": {
+    "id": 2285,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-10",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Highways and Transportation",
+  "history": [
+    {
+      "date": "2026-09-28",
+      "action": "(LC) Drafter Assigned",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-24",
+      "action": "(LC) Draft in Legal Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-24",
+      "action": "(LC) Draft in Edit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-27",
+      "action": "(LC) Draft in Input/Proofing",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "(LC) Draft in Final Drafter Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "(LC) Draft in Assembly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "(LC) Draft Ready for Delivery",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-03",
+      "action": "(LC) Draft Delivered to Requester",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "(S) Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-18",
+      "action": "(S) Referred to Committee (S) Highways and Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3470411,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MT/text/SB79/id/3470411",
+      "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0536?open_tab=docs#16924588"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michael Yakawich",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

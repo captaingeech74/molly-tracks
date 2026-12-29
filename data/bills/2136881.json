@@ -1,0 +1,126 @@
+{
+  "id": 2136881,
+  "hash": "896aa451c6bf76ead2329894ef4dc483",
+  "state": "WI",
+  "number": "SB1140",
+  "title": "Algorithmic pricing of essential consumer goods, granting rule-making authority, and providing a penalty.",
+  "description": "An Act to create 100.309 of the statutes; Relating to: algorithmic pricing of essential consumer goods, granting rule-making authority, and providing a penalty.",
+  "url": "https://legiscan.com/WI/bill/SB1140/2025",
+  "stateUrl": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb1140",
+  "session": {
+    "id": 2197,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-19",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Read first time and referred to Committee on Licensing, Regulatory Reform, State and Federal Affairs",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Failed to pass pursuant to Senate Joint Resolution 1",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Senator Keyeski added as a coauthor",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3401733,
+      "date": "2026-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WI/text/SB1140/id/3401733",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/SB1140.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jeff Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Timothy Carpenter",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kristin Dassler-Alfheim",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Melissa Ratcliff",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lori Palmeri",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ryan Clancy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Joers",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Darrin Madison",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Renuka Mayadev",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

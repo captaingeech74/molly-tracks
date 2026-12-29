@@ -1,0 +1,343 @@
+{
+  "id": 2011892,
+  "hash": "caa4f413b19e8c24fd29b978e500b841",
+  "state": "NC",
+  "number": "S378",
+  "title": "Align Medicaid Eligibility with Federal Law",
+  "description": "Align Medicaid Eligibility with Federal Law",
+  "url": "https://legiscan.com/NC/bill/S378/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S378",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-05-07",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-20",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-14",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-14",
+      "action": "Re-ref to Judiciary. If fav, re-ref to Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Reptd Fav",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Re-ref Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Reptd Fav",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Passed 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Passed 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Special Message Sent To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Special Message Received From Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Ref To Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-22",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-22",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-22",
+      "action": "Added to Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-22",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-22",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-23",
+      "action": "Regular Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-23",
+      "action": "Not received; ineligible pursuant to Res. 2025-11",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-23",
+      "action": "Message Refused by Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-23",
+      "action": "Held by House Clerk",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3183114,
+      "date": "2025-03-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S378/id/3183114",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S378v0.pdf"
+    },
+    {
+      "docId": 3186681,
+      "date": "2025-03-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S378/id/3186681",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S378v1.pdf"
+    },
+    {
+      "docId": 3274367,
+      "date": "2025-10-22",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S378/id/3274367",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S378v2.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-30",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "1027/1128 LB",
+      "description": "Convened at 9:30 a.m. Session Reconvenes Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "544 LOB",
+      "description": "Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "1027/1128 LB",
+      "description": "Convened at 9:30 a.m. Session Reconvenes Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Benton Sawrey",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Todd Johnson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Vickie Sawyer",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Gale Adcock",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Val Applewhite",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Woodson Bradley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Bob Brinson",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Danny Britt",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Amy Galey",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steve Jarvis",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Lazzara",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Paul Lowe",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 20,
+  "votes": [
+    {
+      "date": "2025-05-07",
+      "desc": "Second Reading",
+      "yea": 47,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S378/id/1567522"
+    },
+    {
+      "date": "2025-10-22",
+      "desc": "Second Reading",
+      "yea": 61,
+      "nay": 47,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S378/id/1604137"
+    },
+    {
+      "date": "2025-10-22",
+      "desc": "Second Reading Motion 12/Appeal Ruling of Chair",
+      "yea": 47,
+      "nay": 62,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S378/id/1604138"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

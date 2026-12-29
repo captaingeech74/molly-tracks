@@ -1,0 +1,739 @@
+{
+  "id": 2073211,
+  "hash": "dcec851ef4d32baabeac92a86c588d99",
+  "state": "VA",
+  "number": "HB642",
+  "title": "Cannabis control; establishes framework for creation of retail marijuana market, penalties, report.",
+  "description": "Cannabis control; retail market; penalties. Establishes a framework for the creation of a retail marijuana market in the Commonwealth, to be administered by the Virginia Cannabis Control Authority. The bill provides that no retail sales may occur prior to January 1, 2027. Effective January 1, 2027, the bill also moves oversight of the retail sale of certain regulated hemp products from the Virginia Department of Agriculture and Consumer Services to the Virginia Cannabis Control Authority. This bill is identical to SB 542.",
+  "url": "https://legiscan.com/VA/bill/HB642/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 5,
+  "statusDate": "2026-05-19",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26104070D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Fiscal Impact statement From VCSC (1/13/2026 3:31 pm)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on General Laws",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Assigned HGL sub: Subcommittee #5",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Subcommittee recommends reporting with substitute and referring to Appropriations (7-Y 0-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Reported from General Laws with substitute and referred to Appropriations (19-Y 2-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Committee substitute printed 26106076D-H1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Assigned HAPP sub: Transportation & Public Safety",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Fiscal Impact statement From VCSC (1/28/2026 9:18 am)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Fiscal Impact statement From VCSC (1/28/2026 9:32 am)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB642)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Subcommittee recommends reporting with substitute (5-Y 2-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Reported from Appropriations with substitute (16-Y 6-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Committee substitute printed 26107600D-H2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Fiscal Impact statement From VCSC (2/13/2026 8:34 am)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "committee substitute rejected",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "committee substitute agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by House - committee substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Read third time and passed House (65-Y 32-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Constitutional reading dispensed (on 1st reading)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Committee on Rehabilitation and Social Services",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Reported from Rehabilitation and Social Services with substitute and rereferred to Courts of Justice (8-Y 7-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Committee substitute printed 26108812D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Rereferred from Courts of Justice to Finance and Appropriations (10-Y 5-N)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Fiscal Impact statement From VCSC (2/27/2026 3:35 pm)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Reported from Finance and Appropriations (10-Y 5-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Constitutional reading dispensed (on 2nd reading) (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Passed by for the day (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Read third time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Rehabilitation and Social Services Substitute agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Engrossed by Senate - committee substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Passed Senate with substitute (21-Y 19-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate substitute rejected by House (0-Y 95-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate insisted on substitute (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate requested conference committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "House acceded to request",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Conferees appointed by House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "House Conferees: Krizek, Herring, Morefield",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Conferees appointed by Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate Conferees: Aird, VanValkenburg, Rouse, Head, Lucas",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Conferees appointed by Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Conference Report released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Fiscal Impact statement From VCSC (3/13/2026 7:28 pm)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Conference report agreed to by Senate (21-Y 18-N 0-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Conference report agreed to by House (64-Y 32-N 0-A)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Enrolled",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Bill text as passed House and Senate (HB642ER)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Enrolled Bill communicated to Governor on March 31, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-03",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB642)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB642)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Governor's recommendation received by House",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Fiscal Impact statement From VCSC (4/14/2026 9:03 am)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Substitute bill reprinted 26110214D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Passed by for the day",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Passed by for the day",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Communicated to Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Governor's Action Deadline 11:59 p.m., May 23, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Governor's Veto Received by House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Vetoed by Governor",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3308524,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB642/id/3308524",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642"
+    },
+    {
+      "docId": 3331393,
+      "date": "2026-01-23",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3331393",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642HC1"
+    },
+    {
+      "docId": 3331394,
+      "date": "2026-01-23",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3331394",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642HC2"
+    },
+    {
+      "docId": 3333959,
+      "date": "2026-01-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3333959",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642H1"
+    },
+    {
+      "docId": 3359430,
+      "date": "2026-02-11",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3359430",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642HC3"
+    },
+    {
+      "docId": 3359431,
+      "date": "2026-02-11",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3359431",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642HC4"
+    },
+    {
+      "docId": 3359432,
+      "date": "2026-02-11",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3359432",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642H2"
+    },
+    {
+      "docId": 3379026,
+      "date": "2026-02-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3379026",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642SC1"
+    },
+    {
+      "docId": 3380333,
+      "date": "2026-02-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3380333",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642S1"
+    },
+    {
+      "docId": 3394429,
+      "date": "2026-03-13",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3394429",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642H3"
+    },
+    {
+      "docId": 3407450,
+      "date": "2026-03-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/HB642/id/3407450",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642ER"
+    },
+    {
+      "docId": 3417968,
+      "date": "2026-04-14",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/HB642/id/3417968",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB642/text/HB642H4"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-23",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House General Laws: Subcommittee #5 Hearing"
+    },
+    {
+      "date": "2026-01-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws Hearing"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Appropriations Committee Room - 1200",
+      "description": "House Appropriations: Transportation & Public Safety Hearing"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Appropriations Committee Room - 1200",
+      "description": "House Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-27",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Rehabilitation and Social Services Hearing"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Finance and Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Paul Krizek",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Dan Helmer",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rae Cousins",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jackie Glass",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marcia Price",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kathy Tran",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [
+    {
+      "date": "2026-01-23",
+      "desc": "Subcommittee recommends reporting with substitute and referring to Appropriations (7-Y 0-N)",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1620452"
+    },
+    {
+      "date": "2026-01-27",
+      "desc": "Reported from General Laws with substitute and referred to Appropriations (19-Y 2-N)",
+      "yea": 19,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1620453"
+    },
+    {
+      "date": "2026-02-11",
+      "desc": "Subcommittee recommends reporting with substitute (5-Y 2-N)",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1630145"
+    },
+    {
+      "date": "2026-02-11",
+      "desc": "Reported from Appropriations with substitute (16-Y 6-N)",
+      "yea": 16,
+      "nay": 6,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1630146"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "Read third time and passed House (65-Y 32-N 0-A)",
+      "yea": 65,
+      "nay": 32,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1635158"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "Reported from Rehabilitation and Social Services with substitute and rereferred to Courts of Justice (8-Y 7-N)",
+      "yea": 8,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1647580"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "Rereferred from Courts of Justice to Finance and Appropriations (10-Y 5-N)",
+      "yea": 10,
+      "nay": 5,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1648043"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "Reported from Finance and Appropriations (10-Y 5-N)",
+      "yea": 10,
+      "nay": 5,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1650630"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "Constitutional reading dispensed (on 2nd reading) (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1650631"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Passed Senate with substitute (21-Y 19-N 0-A)",
+      "yea": 21,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1653005"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Senate substitute rejected by House (0-Y 95-N 0-A)",
+      "yea": 0,
+      "nay": 95,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1653006"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Senate insisted on substitute (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1653007"
+    },
+    {
+      "date": "2026-03-14",
+      "desc": "Conference report agreed to by House (64-Y 32-N 0-A)",
+      "yea": 64,
+      "nay": 32,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1663050"
+    },
+    {
+      "date": "2026-03-13",
+      "desc": "Conference report agreed to by Senate (21-Y 18-N 0-A)",
+      "yea": 21,
+      "nay": 18,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB642/id/1673906"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

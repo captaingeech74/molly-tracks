@@ -1,0 +1,108 @@
+{
+  "id": 2158907,
+  "hash": "79555ff53dad73dd35b45b0c5f640cdf",
+  "state": "MI",
+  "number": "HB6412",
+  "title": "Law enforcement: other; regulations for license plate reader systems; provide for. Amends 1949 PA 300 (MCL 257.1 - 257.923) by adding sec. 256b. TIE BAR WITH: HB 6411'26",
+  "description": "Law enforcement: other; regulations for license plate reader systems; provide for. Amends 1949 PA 300 (MCL 257.1 - 257.923) by adding sec. 256b. TIE BAR WITH: HB 6411'26",
+  "url": "https://legiscan.com/MI/bill/HB6412/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6412",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-09-24",
+      "action": "Introduced By Representative Rep. Ron Robinson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-24",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-24",
+      "action": "Referred To Committee On Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-09-29",
+      "action": "Bill Electronically Reproduced 09/24/2026",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3459872,
+      "date": "2026-09-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB6412/id/3459872",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6412.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ron Robinson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Alicia St. Germaine",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Mueller",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Harris",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joseph Aragona",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kathy Schmaltz",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 84,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

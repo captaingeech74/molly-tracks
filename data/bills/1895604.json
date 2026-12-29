@@ -1,0 +1,84 @@
+{
+  "id": 1895604,
+  "hash": "73c721319f13be49a4de15bbb5229024",
+  "state": "SC",
+  "number": "H3401",
+  "title": "Technology Transparency",
+  "description": "Amend The South Carolina Code Of Laws By Adding Chapter 31 To Title 37 So As To Provide Definitions, To Provide That A Governmental Entity May Not Communicate With A Social Media Platform In Certain Instances, To Provide Applicability, To Provide Exemptions, To Provide For Certain Consumer Rights, To Provide For The Exercising Of Certain Rights, To Establish An Appeals Process, To Provide That Certain Contracts And Agreements That Waive Rights Are Void, To Provide That A Controller Shall Establish Methods To Submit Requests, To Provide For Duties For Controllers, To Provide For A Privacy Notice, To Provide For Duties Of A Processor, To Provide For A Data Protection Assessment, To Provide For Duties Of A Controller In Possession Of Deidentified Data, To Provide That A Controller May Not Engage In The Sale Of Certain Personal Data, To Provide For Actions That Are Not Restricted, To Provide For Third-party Data Disclosure, To Provide That Certain Personal Data May Not Be Processed, And To Provide That A Violation Is An Unfair And Deceptive Trade Practice.",
+  "url": "https://legiscan.com/SC/bill/H3401/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3401&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2024-12-05",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2024-12-05",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3031701,
+      "date": "2024-12-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3401/id/3031701",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3401_20241205.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Thomas Pope",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

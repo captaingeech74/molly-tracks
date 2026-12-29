@@ -1,0 +1,100 @@
+{
+  "id": 2072686,
+  "hash": "4afa561522fc8e945e86e8c816371711",
+  "state": "IL",
+  "number": "HB4408",
+  "title": "FOIA-VICTIM INFORMATION",
+  "description": "Amends the Freedom of Information Act. Provides that records in the possession of any public body created in the course of administrative enforcement proceedings, and any law enforcement or correctional agency for law enforcement purposes, that contain the name, address, or other identifying information or contact information of a person who is under the age of 18 years old and who is a victim of sexual abuse, sexual assault, or sexual violence are exempt from inspection and copying under certain provisions regarding a public body redacting the exempt information.",
+  "url": "https://legiscan.com/IL/bill/HB4408/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4408&GAID=18&DocTypeID=HB&LegId=165053&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Filed with the Clerk by Rep. Jackie Haas",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-14",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "To FOIA & OMA Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3307967,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4408/id/3307967",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206401&DocName=10400HB4408&DocNum=4408&DocTypeID=HB&LegID=165053&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jackie Haas",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

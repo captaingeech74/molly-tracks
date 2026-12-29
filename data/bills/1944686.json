@@ -1,0 +1,115 @@
+{
+  "id": 1944686,
+  "hash": "da40fbcaeeb66cfb4ce5f0bffc5ea4a4",
+  "state": "IL",
+  "number": "HB1856",
+  "title": "FOIA-JUDICIAL RECORDS",
+  "description": "Amends the Freedom of Information Act. Provides that, for purposes of the Act, \"public body\" includes judicial bodies of the State. Exempts preliminary drafts, notes, recommendations, memoranda and other records in which opinions are expressed, or policies or actions are formulated, that pertain to the preparation of judicial opinions and orders. Exempts judicial records already subject to fees imposed under the Clerks of Courts Act.",
+  "url": "https://legiscan.com/IL/bill/HB1856/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1856&GAID=18&DocTypeID=HB&LegId=159364&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-28",
+      "action": "Filed with the Clerk by Rep. Curtis J. Tarver, II",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-29",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-29",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3086511,
+      "date": "2025-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1856/id/3086511",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199153&DocName=10400HB1856&DocNum=1856&DocTypeID=HB&LegID=159364&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Curtis Tarver",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

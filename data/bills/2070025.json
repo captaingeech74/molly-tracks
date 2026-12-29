@@ -1,0 +1,78 @@
+{
+  "id": 2070025,
+  "hash": "9361de5731de7791cb730aec8bedbafa",
+  "state": "FL",
+  "number": "S1746",
+  "title": "Pricing Based on Collection of Consumer Information",
+  "description": "Citing this act as the \"Florida Consumer Privacy Act\"; declaring unlawful any act or practice of surveillance pricing; requiring certain individuals who advertise, promote, label, or publish a statement, display, image, offer, or announcement of surveillance pricing to include a specified clear and conspicuous disclosure with such statement, display, image, offer, or announcement; providing penalties, etc.",
+  "url": "https://legiscan.com/FL/bill/S1746/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1746",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-09",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-16",
+      "action": "Referred to Commerce and Tourism; Judiciary; Rules",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Died in Commerce and Tourism",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3304876,
+      "date": "2026-01-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/S1746/id/3304876",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1746/BillText/Filed/HTML"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tracie Davis",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

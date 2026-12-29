@@ -1,0 +1,201 @@
+{
+  "id": 2096535,
+  "hash": "6f4112dc8951694aec47da04b10b061b",
+  "state": "NJ",
+  "number": "A3887",
+  "title": "Authorizes use of school bus monitoring systems; establishes certain enforcement procedures for violations captured by school bus monitoring systems.",
+  "description": "Authorizes use of school bus monitoring systems; establishes certain enforcement procedures for violations captured by school bus monitoring systems.",
+  "url": "https://legiscan.com/NJ/bill/A3887/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A3887",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-12-17",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Education Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Reported and Referred to Assembly Appropriations Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Reported from Assembly Comm. as a Substitute, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Passed by the Assembly (75-0-0)",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3335588,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A3887/id/3335588",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3887_I1.HTM"
+    },
+    {
+      "docId": 3472439,
+      "date": "2026-12-15",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/A3887/id/3472439",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3887_U1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 16, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Education Hearing"
+    },
+    {
+      "date": "2026-09-17",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Robert Karabinchak",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sterley Stanley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Shama Haider",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Andrea Katz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Aura Dunn",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher DePhillips",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Clifton",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Inganamort",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Victoria Flynn",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Sauickie",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melinda Kane",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mitchelle Drulis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 46,
+  "votes": [
+    {
+      "date": "2026-02-19",
+      "desc": "Assembly Education Committee: Reported Favorably",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A3887/id/1638479"
+    },
+    {
+      "date": "2026-12-14",
+      "desc": "Assembly Appropriations Committee: Reported with Substitution",
+      "yea": 14,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A3887/id/1730197"
+    },
+    {
+      "date": "2026-12-17",
+      "desc": "Assembly Floor: Third Reading - Final Passage",
+      "yea": 75,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A3887/id/1730565"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

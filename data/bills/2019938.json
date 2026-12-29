@@ -1,0 +1,325 @@
+{
+  "id": 2019938,
+  "hash": "027b626cacdf246177599073cf02608c",
+  "state": "WI",
+  "number": "SB169",
+  "title": "Privacy protections for judicial officers.",
+  "description": "An Act to repeal 757.07 (4m) (a); to renumber 757.07 (6); to renumber and amend 59.43 (1r); to amend 757.07 (1) (g) 1., 757.07 (1) (i), 757.07 (1) (k), 757.07 (2) (a), 757.07 (4) (b) 1. a., 757.07 (4) (b) 2., 757.07 (4) (d), 757.07 (4) (e) 1., 757.07 (4m) (b) and 757.07 (5) (b); to create 59.43 (1r) (b) 3., 757.07 (1) (am), 757.07 (1) (em), 757.07 (1) (im), 757.07 (2) (c), 757.07 (4) (e) 2. d., 757.07 (4m) (c) and 757.07 (6) (b) of the statutes; Relating to: privacy protections for judicial officers.",
+  "url": "https://legiscan.com/WI/bill/SB169/2025",
+  "stateUrl": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb169",
+  "session": {
+    "id": 2197,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-08-11",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-04-03",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Read first time and referred to Committee on Judiciary and Public Safety",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Senate Substitute Amendment 1 offered by Senator Wanggaard",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Public hearing held",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-04",
+      "action": "Executive action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Report adoption of Senate Substitute Amendment 1 recommended by Committee on Judiciary and Public Safety, Ayes 8, Noes 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Report passage as amended recommended by Committee on Judiciary and Public Safety, Ayes 8, Noes 0",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Available for scheduling",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Placed on calendar 6-18-2025 pursuant to Senate Rule 18(1)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Senator Ratcliff added as a coauthor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Read a second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Senate Substitute Amendment 1 adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Ordered to a third reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Rules suspended to give bill its third reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Read a third time and passed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Ordered immediately messaged",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-19",
+      "action": "Received from Senate",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-20",
+      "action": "Read first time and referred to calendar of 6-24-2025",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Representatives Stubbs and Ortiz-Velez added as cosponsors",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Rules suspended to withdraw from calendar and take up",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Read a second time",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Ordered to a third reading",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Rules suspended",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Read a third time and concurred in",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Ordered immediately messaged",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Received from Assembly concurred in",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "LRB correction (Senate Substitute Amendment 1)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Report correctly enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-07",
+      "action": "Presented to the Governor on 8-7-2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-08-11",
+      "action": "Report approved by the Governor on 8-8-2025. 2025 Wisconsin Act 25",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-11",
+      "action": "Published 8-9-2025",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3200716,
+      "date": "2025-04-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WI/text/SB169/id/3200716",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/SB169.pdf"
+    },
+    {
+      "docId": 3258713,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/WI/text/SB169/id/3258713",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/enrolledbills/2025/REG/SB169.pdf"
+    },
+    {
+      "docId": 3264418,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/WI/text/SB169/id/3264418",
+      "stateUrl": "https://docs.legis.wisconsin.gov/document/acts/2025/25.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-27",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "411 South",
+      "description": "Senate Judiciary and Public Safety Public Hearing"
+    },
+    {
+      "date": "2025-06-04",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "411 South",
+      "description": "Senate Judiciary and Public Safety Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Van Wanggaard",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ron Tusler",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Barbara Dittrich",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rick Gundrum",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rob Kreibich",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Murphy",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jerry O'Connor",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Penterman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christine Sinicki",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Subeck",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

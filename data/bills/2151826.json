@@ -1,0 +1,113 @@
+{
+  "id": 2151826,
+  "hash": "27a777bfa234a01eaec297083ac5663c",
+  "state": "DC",
+  "number": "B26-0693",
+  "title": "Modification Nos. M0006 and M0008 to Contract No. GAGA-2022-C-0385-A with Aramark Educational Services, LLC, Approval and Payment Authorization Emergency Act of 2026",
+  "description": "Modification Nos. M0006 and M0008 to Contract No. GAGA-2022-C-0385-A with Aramark Educational Services, LLC, Approval and Payment Authorization Emergency Act of 2026",
+  "url": "https://legiscan.com/DC/bill/B26-0693/2025",
+  "stateUrl": "https://lims.dccouncil.gov/Legislation/B26-0693",
+  "session": {
+    "id": 2198,
+    "name": "26th Council",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-07-20",
+  "body": "C",
+  "currentBody": "C",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-05-26",
+      "action": "Introduced in Office of the Secretary",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Retained by the Council",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Final Reading, CC",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Transmitted to Mayor, Response Due on July 21, 2026",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-07-20",
+      "action": "Signed by the Mayor and Enacted with Act Number A26-0369, Expires on Oct 18, 2026",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-07-21",
+      "action": "Returned from Mayor",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Act A26-0369 Published in DC Register Vol 73 and Page 011061, Expires on Oct 18, 2026",
+      "chamber": "C",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3441646,
+      "date": "2026-05-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/DC/text/B26-0693/id/3441646",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/61952/Introduction/B26-0693-Introduction.pdf"
+    },
+    {
+      "docId": 3452541,
+      "date": "2026-06-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/DC/text/B26-0693/id/3452541",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/61952/Meeting1/Enrollment/B26-0693-Enrollment1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Phil Mendelson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-06-30",
+      "desc": "Final Reading, CC",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0693/id/1713251"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

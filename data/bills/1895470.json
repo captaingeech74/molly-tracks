@@ -1,0 +1,96 @@
+{
+  "id": 1895470,
+  "hash": "53fc72c73bafca084075766e0d1ca41e",
+  "state": "SC",
+  "number": "H3400",
+  "title": "Child Data Privacy and Protection Act",
+  "description": "Amend The South Carolina Code Of Laws By Enacting The \"child Data Privacy And Protection Act\" By Adding Article 9 To Chapter 5, Title 39 So As To Provide Definitions, To Provide For Certain Data Protection Impact Assessments, To Provide That Certain Entities May Not Collect, Retain, Process, Or Sell Certain Personal Data, To Provide That Certain Entities Shall Utilize Privacy By Default, To Provide That Users Must Have Access To Their Accounts, To Provide That Certain Civil And Criminal Subpoenas And Warrants Must Be Expedited, To Provide That Privacy Policies Must Be Prominently Displayed, To Provide For Methods For Notifications, To Provide For A Public Awareness Campaign, To Require A Report, And To Provide For A Cause Of Action.",
+  "url": "https://legiscan.com/SC/bill/H3400/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3400&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2024-12-05",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2024-12-05",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3031567,
+      "date": "2024-12-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3400/id/3031567",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3400_20241205.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Thomas Pope",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tiffany Spann-Wilder",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John McCravy",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

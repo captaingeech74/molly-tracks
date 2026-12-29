@@ -1,0 +1,322 @@
+{
+  "id": 1980234,
+  "hash": "42327cbb6441f0a14d723d8af970a88b",
+  "state": "CA",
+  "number": "AB1337",
+  "title": "Information Practices Act of 1977.",
+  "description": "An act to amend, repeal, and add Sections 1798.3, 1798.16, 1798.17, 1798.19, 1798.20, 1798.24, 1798.24b, 1798.25, 1798.26, 1798.27, 1798.29, 1798.44, 1798.55, 1798.57, and 1798.68 of the Civil Code, relating to information privacy.",
+  "url": "https://legiscan.com/CA/bill/AB1337/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1337",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-06-02",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "Privacy, Digital Technologies, and Consumer Protection",
+  "history": [
+    {
+      "date": "2025-02-21",
+      "action": "Introduced. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-22",
+      "action": "From printer. May be heard in committee March 24.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-24",
+      "action": "Read first time.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-07",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 12. Noes 0.) (April 1).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "In committee: Set, first hearing. Referred to suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Assembly Rule 63 suspended. (Ayes 51. Noes 16. Page 1644.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 11. Noes 1.) (May 23).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 64. Noes 0. Page 1921.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-03",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-11",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-15",
+      "action": "In committee: Set, first hearing. Failed passage. Reconsideration granted.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Withdrawn from committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-01",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-12",
+      "action": "In committee: Set, second hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-19",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "In committee: Set, final hearing. Hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3137022,
+      "date": "2025-02-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1337/id/3137022",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1337#99INT"
+    },
+    {
+      "docId": 3206059,
+      "date": "2025-04-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1337/id/3206059",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1337#98AMD"
+    },
+    {
+      "docId": 3245426,
+      "date": "2025-05-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1337/id/3245426",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1337#97AMD"
+    },
+    {
+      "docId": 3444173,
+      "date": "2026-06-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1337/id/3444173",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1337#96AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2026-06-08",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-15",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-22",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Ward",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-04-01",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1337/id/1534997"
+    },
+    {
+      "date": "2025-05-23",
+      "desc": "Do pass as amended",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1337/id/1577471"
+    },
+    {
+      "date": "2025-06-02",
+      "desc": "AB 1337 Ward Assembly Third Reading",
+      "yea": 64,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1337/id/1583382"
+    },
+    {
+      "date": "2025-07-15",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 6,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1337/id/1598738"
+    },
+    {
+      "date": "2025-07-15",
+      "desc": "[First] hearing set for [07-16-2025]: Failed passage in Committee. Reconsideration granted",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1337/id/1598739"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

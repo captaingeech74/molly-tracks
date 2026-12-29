@@ -1,0 +1,376 @@
+{
+  "id": 1955014,
+  "hash": "d0c0c2aa75a255ea96dcb76987491a9d",
+  "state": "IL",
+  "number": "SB1551",
+  "title": "AGING-FINANCIAL EXPLOITATION",
+  "description": "Amends the Adult Protective Services Act. Expands the list of mandated reporters under the Act to include a broker-dealer and any qualified individual who serves in a supervisory, compliance, or legal capacity for a broker-dealer or investment advisor. Permits a broker-dealer or investment advisor to delay a disbursement or transaction from an account of an eligible adult or an account on which an eligible adult is a beneficiary in cases of suspected financial exploitation. Sets forth certain actions a broker-dealer or investment advisor must take, including notifying the Department on Aging and the Illinois Securities Department within the Office of the Secretary of State, of the requested disbursement or transaction. Contains provisions setting forth conditions upon which a delay of a disbursement or transaction shall expire; immunity for delaying disbursements or transactions; and financial records access. Makes conforming changes throughout the Act. Expands the definition of \"financial exploitation\" to include (1) the wrongful or unauthorized taking, withholding, appropriation, or use of money, assets, or property of an eligible adult; or (2) any act or omission taken by a person, including through the use of a power of attorney, guardianship, or conservatorship of an eligible adult, to: (A) obtain control over the eligible adult's money, assets, or property; or (B) convert money, assets, or property of the eligible adult through deception, intimidation, or undue influence in order to deprive such eligible adult of the ownership, use, benefit, or possession of his or her money, assets, or property.",
+  "url": "https://legiscan.com/IL/bill/SB1551/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1551&GAID=18&DocTypeID=SB&LegId=160250&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2025-04-10",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-04",
+      "action": "Filed with Secretary by Sen. Steve Stadelman",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-11",
+      "action": "Assigned to Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Postponed - Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Steve Stadelman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Postponed - Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Senate Committee Amendment No. 1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass as Amended Judiciary; 009-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar Order of 2nd Reading March 20, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Steve Stadelman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Senate Floor Amendment No. 2 Assignments Refers to Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Placed on Calendar Order of 3rd Reading April 9, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Senate Floor Amendment No. 2 Recommend Do Adopt Judiciary; 005-003-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Added as Chief Co-Sponsor Sen. Mike Simmons",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Senate Floor Amendment No. 2 Adopted; Stadelman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Third Reading - Passed; 038-017-001",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Added as Chief Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Chief House Sponsor Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Assigned to Judiciary - Civil Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3099295,
+      "date": "2025-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB1551/id/3099295",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200037&DocName=10400SB1551&DocNum=1551&DocTypeID=SB&LegID=160250&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3208734,
+      "date": "2025-04-10",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB1551/id/3208734",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200037&DocName=10400SB1551eng&DocNum=1551&DocTypeID=SB&LegID=160250&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-19",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Judiciary Committee Hearing"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Judiciary Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Judiciary Committee Hearing"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "16:30",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Judiciary Committee Hearing"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Judiciary Committee Hearing"
+    },
+    {
+      "date": "2025-04-23",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-05-07",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-05-07",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-05-08",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-05-08",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "Judiciary - Civil Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Steve Stadelman",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Simmons",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lakesia Collins",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Dave Vella",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2025-04-10",
+      "desc": "Third Reading in Senate",
+      "yea": 38,
+      "nay": 17,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB1551/id/1544115"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "Senate Judiciary Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB1551/id/1717878"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "Senate Judiciary Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB1551/id/1717879"
+    },
+    {
+      "date": "2025-04-09",
+      "desc": "Senate Judiciary Committee",
+      "yea": 5,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB1551/id/1717880"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 71,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

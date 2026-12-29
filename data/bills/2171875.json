@@ -1,0 +1,66 @@
+{
+  "id": 2171875,
+  "hash": "91a793248d0b44280491c3f6e080dca7",
+  "state": "US",
+  "number": "HB11618",
+  "title": "PLATE Act Preventing License Plate And Tracking Exploitation Act",
+  "description": "To amend title 18, United States Code, to prohibit the unauthorized access of surveillance cameras, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB11618/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11618/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-24",
+      "action": "Referred to the House Committee on the Judiciary.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3476326,
+      "date": "2026-12-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB11618/id/3476326",
+      "stateUrl": "https://www.congress.gov/119/bills/hr11618/BILLS-119hr11618ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Laura Friedman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

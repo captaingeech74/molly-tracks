@@ -1,0 +1,60 @@
+{
+  "id": 2165786,
+  "hash": "e479b6b78858df20372a8a498044423b",
+  "state": "TX",
+  "number": "HB1339",
+  "title": "Relating to automatic license plate readers and automatic license plate reader data used or accessed by or in association with law enforcement agencies.",
+  "description": "Relating to automatic license plate readers and automatic license plate reader data used or accessed by or in association with law enforcement agencies.",
+  "url": "https://legiscan.com/TX/bill/HB1339/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1339",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-02",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468410,
+      "date": "2026-12-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/HB1339/id/3468410",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01339I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "David Spiller",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

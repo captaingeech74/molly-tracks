@@ -1,0 +1,391 @@
+{
+  "id": 2087715,
+  "hash": "fed1338503d077f00589153706c18a4d",
+  "state": "WV",
+  "number": "SB558",
+  "title": "Relating to school bus safety violations by vehicle operators",
+  "description": "The purpose of this bill is to create the Protect Our Children at the Bus Stop Act.",
+  "url": "https://legiscan.com/WV/bill/SB558/2026",
+  "stateUrl": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=558&year=2026&sessiontype=RS&btype=bill",
+  "session": {
+    "id": 2254,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 5,
+  "statusDate": "2026-04-01",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "Filed for introduction",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-21",
+      "action": "To Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-21",
+      "action": "Introduced in Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "To Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Committee substitute reported",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "On 1st reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Read 1st time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-21",
+      "action": "On 2nd reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-21",
+      "action": "Read 2nd time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "On 3rd reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Read 3rd time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Passed Senate (Roll No. 197)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Ordered to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "House received Senate message",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "To Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "To House Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Markup Discussion",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "With amendment, do pass",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "On 1st reading, Special Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Read 1st time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "On 2nd reading, Special Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Read 2nd time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Amendment reported by the Clerk",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Committee amendment adopted (Voice vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "On 3rd reading, Special Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Read 3rd time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Passed House (Roll No. 536)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Title amendment adopted (Voice vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Communicated to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "House Message received",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Senate amended House amendment and passed bill (Roll No. 625)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Senate requests House to concur",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "House received Senate message",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "House concurred in Senate amendment and passed bill (Roll No. 657)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Communicated to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Completed legislative action",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-14",
+      "action": "House Message received",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "To Governor 3/19/2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "To Governor 3/19/2026 - Senate Journal",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Vetoed by Governor 4/1/2026",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Vetoed by Governor 4/1/2026 - Senate Journal",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Vetoed by Governor 4/1/2026 - House Journal",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3325368,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WV/text/SB558/id/3325368",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb558%20intr.htm&yr=2026&sesstype=RS&i=558"
+    },
+    {
+      "docId": 3368144,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/WV/text/SB558/id/3368144",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb558%20sub1.htm&yr=2026&sesstype=RS&i=558"
+    },
+    {
+      "docId": 3397667,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/WV/text/SB558/id/3397667",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb558%20sub1%20enr.htm&yr=2026&sesstype=RS&i=558"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-18",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Senate Judiciary Committee Room, 208 West",
+      "description": "Senate Judiciary Committee Meeting"
+    },
+    {
+      "date": "2026-03-06",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "House Judiciary Committee Room 410",
+      "description": "Standing Committee on the Judiciary Meeting"
+    },
+    {
+      "date": "2026-03-08",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "House Judiciary Committee Room 410",
+      "description": "Standing Committee on the Judiciary Meeting"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jay Taylor",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Vince Deeds",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-02-23",
+      "desc": "Passed Senate (Roll No. 197)",
+      "yea": 33,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WV/rollcall/SB558/id/1640833"
+    },
+    {
+      "date": "2026-03-13",
+      "desc": "Passed House (Roll No. 536)",
+      "yea": 96,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WV/rollcall/SB558/id/1662441"
+    },
+    {
+      "date": "2026-03-14",
+      "desc": "Senate amended House amendment and passed bill (Roll No. 625)",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WV/rollcall/SB558/id/1662953"
+    },
+    {
+      "date": "2026-03-14",
+      "desc": "House concurred in Senate amendment and passed bill (Roll No. 657)",
+      "yea": 97,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WV/rollcall/SB558/id/1662954"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

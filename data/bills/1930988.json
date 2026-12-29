@@ -1,0 +1,248 @@
+{
+  "id": 1930988,
+  "hash": "a475260385c37dfc26054a7866a2bf21",
+  "state": "IL",
+  "number": "HB1468",
+  "title": "PRIVACY-PUBLIC SAFETY/JUSTICE",
+  "description": "Creates the Public Safety and Justice Privacy Act. Defines terms. Provides that governmental agencies, persons, businesses, and associations shall not publicly post or display publicly available content that includes a first responder's, member or former member of the Illinois General Assembly's, prosecutor's, public defender's, or probation officer's (\"officials\") personal information, provided that the governmental agency, person, business, or association has received a written request from the person that it refrain from disclosing the person's personal information. Provides injunctive or declaratory relief if the Act is violated. Includes procedures for a written request. Provides that it is a Class 3 felony for any person to knowingly and publicly post on the Internet the personal information of an official or an official's immediate family under specified circumstances. Excludes criminal penalties for employees of governmental agencies who publish information in good faith during the ordinary course of carrying out public functions. Provides that the Act and any rules adopted to implement the Act shall be construed broadly to favor the protection of the personal information of officials. Amends various Acts and Codes allowing an official to list a business address rather than a home address. Makes conforming changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB1468/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1468&GAID=18&DocTypeID=HB&LegId=157523&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-21",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-21",
+      "action": "Filed with the Clerk by Rep. Nicole La Ha",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Amy Elik",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Amy L. Grant",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Jackie Haas",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Jennifer Sanalitro",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Regan Deering",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Norine K. Hammond",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Jeff Keicher",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Christopher \"C.D.\" Davidsmeyer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Daniel J. Ugaste",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Brad Stephens",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Added Co-Sponsor Rep. Kevin Schmidt",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Added Co-Sponsor Rep. Patrick Sheehan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Added Co-Sponsor Rep. Brandun Schweizer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Added Co-Sponsor Rep. Bradley Fritts",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Added Co-Sponsor Rep. Michael J. Coffey, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Added Co-Sponsor Rep. Travis Weaver",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3068525,
+      "date": "2025-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1468/id/3068525",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197313&DocName=10400HB1468&DocNum=1468&DocTypeID=HB&LegID=157523&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nicole La Ha",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tony McCombie",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amy Elik",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amy Grant",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jackie Haas",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jennifer Sanalitro",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Regan Deering",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Norine Hammond",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jeff Keicher",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Davidsmeyer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Ugaste",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 19,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

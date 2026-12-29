@@ -1,0 +1,60 @@
+{
+  "id": 2074921,
+  "hash": "174dc472de4abfd90c813ce552b6ec31",
+  "state": "NJ",
+  "number": "S581",
+  "title": "Prohibits open public records requests for commercial purposes.",
+  "description": "Prohibits open public records requests for commercial purposes.",
+  "url": "https://legiscan.com/NJ/bill/S581/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S581",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "State Government, Wagering, Tourism & Historic Preservation",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3311953,
+      "date": "2025-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S581/id/3311953",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1000/581_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "James Beach",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

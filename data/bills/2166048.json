@@ -1,0 +1,96 @@
+{
+  "id": 2166048,
+  "hash": "1014e1c7852a2f5034993e00c13173e7",
+  "state": "UT",
+  "number": "HB0016",
+  "title": "Wastewater Treatment Security Amendments",
+  "description": "Wastewater Treatment Security Amendments",
+  "url": "https://legiscan.com/UT/bill/HB0016/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/HB0016.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-09-22",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0016 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-22",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0016 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-10-20",
+      "action": "LFA/ fiscal note sent to sponsor for HB0016 in Version Sponsor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-03",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-03",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-03",
+      "action": "LFA/ fiscal note publicly available for HB0016 in Released",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-07",
+      "action": "LFA/ fiscal note publicly available for HB0016 in Released",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468708,
+      "date": "2026-12-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0016/id/3468708",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/HB0016.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Colin Jack",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

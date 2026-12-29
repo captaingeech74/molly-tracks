@@ -1,0 +1,97 @@
+{
+  "id": 2070222,
+  "hash": "bf377fc6f3d445bcdca1cd7d11cb0f11",
+  "state": "VA",
+  "number": "SB201",
+  "title": "Consumer Data Protection Act; protections for children, definitions.",
+  "description": "Consumer Data Protection Act; protections for children; definitions. Requires a controller or processor, as such terms are defined in relevant law, to obtain verifiable parental consent, defined in the bill, prior to registering any child younger than 18 years of age with the controller's or processor's product or service or before collecting, using, or disclosing such child's personal data.",
+  "url": "https://legiscan.com/VA/bill/SB201/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB201",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-09",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100496D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Failed to report (defeated) in General Laws and Technology (7-Y 7-N 1-A)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3305569,
+      "date": "2026-01-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB201/id/3305569",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB201/text/SB201"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David Suetterlein",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-04",
+      "desc": "Failed to report (defeated) in General Laws and Technology (7-Y 7-N 1-A)",
+      "yea": 7,
+      "nay": 7,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB201/id/1627247"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,78 @@
+{
+  "id": 2152050,
+  "hash": "20cb333fb8faa2bbd2333bdb85fe440d",
+  "state": "NJ",
+  "number": "A5175",
+  "title": "Repeals law prohibiting collection and sharing of certain personal information.",
+  "description": "Repeals law prohibiting collection and sharing of certain personal information.",
+  "url": "https://legiscan.com/NJ/bill/A5175/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5175",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-01",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-06-01",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3444327,
+      "date": "2026-06-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5175/id/3444327",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5175_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Gregory Myhre",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brian Rumpf",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Paul Kanitra",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dawn Fantasia",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

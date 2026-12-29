@@ -1,0 +1,109 @@
+{
+  "id": 2097013,
+  "hash": "c751cf5960571820578e59b73987974e",
+  "state": "NJ",
+  "number": "A1543",
+  "title": "Requires redaction of certain personal identifying information on vehicle accident reports.",
+  "description": "Requires redaction of certain personal identifying information on vehicle accident reports.",
+  "url": "https://legiscan.com/NJ/bill/A1543/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A1543",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Appropriations",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-09-14",
+      "action": "Transferred to Assembly Transportation and Independent Authorities Committee",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-09-14",
+      "action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3336074,
+      "date": "2025-12-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A1543/id/3336074",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A2000/1543_I1.HTM"
+    },
+    {
+      "docId": 3458662,
+      "date": "2026-09-15",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A1543/id/3458662",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A2000/1543_R1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-09-14",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Transportation and Independent Authorities Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Clinton Calabrese",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Robert Karabinchak",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-09-14",
+      "desc": "Assembly Transportation and Independent Authorities Committee: Reported with Amendments",
+      "yea": 13,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A1543/id/1727579"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

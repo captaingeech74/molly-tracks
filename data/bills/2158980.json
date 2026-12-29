@@ -1,0 +1,102 @@
+{
+  "id": 2158980,
+  "hash": "ea9094d409ff9cb203a383752ad33294",
+  "state": "MI",
+  "number": "HB6413",
+  "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for violations involving automatic license plate reader systems; provide for. Amends sec. 12c, ch. XVII of 1927 PA 175 (MCL 777.12c). TIE BAR WITH: HB 6411'26, HB 6412'26",
+  "description": "Criminal procedure: sentencing guidelines; sentencing guidelines for violations involving automatic license plate reader systems; provide for. Amends sec. 12c, ch. XVII of 1927 PA 175 (MCL 777.12c). TIE BAR WITH: HB 6411'26, HB 6412'26",
+  "url": "https://legiscan.com/MI/bill/HB6413/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6413",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-09-24",
+      "action": "Introduced By Representative Rep. Mike Mueller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-24",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-24",
+      "action": "Referred To Committee On Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-09-29",
+      "action": "Bill Electronically Reproduced 09/24/2026",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3459934,
+      "date": "2026-09-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB6413/id/3459934",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6413.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Mueller",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Alicia St. Germaine",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Harris",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joseph Aragona",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kathy Schmaltz",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

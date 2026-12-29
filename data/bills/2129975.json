@@ -1,0 +1,126 @@
+{
+  "id": 2129975,
+  "hash": "b511581720a98c742365a2343caadae6",
+  "state": "MN",
+  "number": "HF3924",
+  "title": "State and local government participation in federal civil immigration enforcement efforts limited, places where arrests can be made restricted, cause of action for violations of constitutional rights created, denial of education based on immigration status prohibited, other immigration related provisions modified, and money appropriated.",
+  "description": "State and local government participation in federal civil immigration enforcement efforts limited, places where arrests can be made restricted, cause of action for violations of constitutional rights created, denial of education based on immigration status prohibited, other immigration related provisions modified, and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF3924/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3924/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary Finance and Civil Law",
+  "history": [
+    {
+      "date": "2026-03-05",
+      "action": "Introduction and first reading, referred to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3386101,
+      "date": "2026-03-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF3924/id/3386101",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3924/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Sandra Feist",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Liz Lee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maria Perez-Vega",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mohamud Noor",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Falconer",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jay Xiong",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Luke Frederick",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kim Hicks",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Howard",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Samantha Sencer-Mura",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brion Curran",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Fue Lee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 24,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

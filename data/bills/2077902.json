@@ -1,0 +1,454 @@
+{
+  "id": 2077902,
+  "hash": "cd881b940524533947ed36acd9172805",
+  "state": "VA",
+  "number": "SB245",
+  "title": "School boards; use of social media by schools, etc.",
+  "description": "School boards; use of social media platforms as sole means of certain communications prohibited. Provides that each school board shall prohibit public elementary and secondary schools, school board employees, and school volunteers from using a social media platform as the sole means of communication with students for the facilitation of school-related extracurricular activities. The bill provides an exception to such prohibition when such use is required to meet an objective that cannot be reasonably achieved without such use, provided that the division superintendent or his designee (i) provides clear, written instructions on such use and (ii) may revoke such exception at any time.",
+  "url": "https://legiscan.com/VA/bill/SB245/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB245",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-12",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100795D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Committee on Education and Health",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB245)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Reported from Education and Health with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Committee substitute printed 26107894D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Reported from Finance and Appropriations (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Constitutional reading dispensed (on 1st reading) (35-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB245)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Committee substitute agreed to (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Engrossed by Senate - committee substitute Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Constitutional reading dispensed Block Vote (on 3rd reading) (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read third time and passed Senate (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Blank Action",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Referred to Committee on Education",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "House subcommittee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Subcommittee recommends reporting with amendment(s) (9-Y 1-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Reported from Education with amendment(s) (22-Y 0-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Read third time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "committee amendments agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Engrossed by House as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Passed House with amendments (98-Y 0-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Reconsideration of passage agreed to by House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Passed House with amendments Block Vote (99-Y 0-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "House Amendments agreed to by Senate (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Bill text as passed Senate and House (SB245ER)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB245)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Enrolled Bill communicated to Governor on March 14, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Approved by Governor-Chapter 338 (effective 7/1/2026)",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Acts of Assembly Chapter text (CHAP0338)",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3314904,
+      "date": "2026-01-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB245/id/3314904",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB245/text/SB245"
+    },
+    {
+      "docId": 3361048,
+      "date": "2026-02-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB245/id/3361048",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB245/text/SB245SC1"
+    },
+    {
+      "docId": 3361049,
+      "date": "2026-02-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB245/id/3361049",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB245/text/SB245S1"
+    },
+    {
+      "docId": 3389757,
+      "date": "2026-03-10",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/SB245/id/3389757",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB245/text/SB245ER"
+    },
+    {
+      "docId": 3416204,
+      "date": "2026-04-06",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VA/text/SB245/id/3416204",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB245/text/CHAP0338"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-12",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Education and Health Hearing"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Finance & Appropriations Room, Room 1300, General Assembl",
+      "description": "Senate Finance and Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "07:30",
+      "type": "Hearing",
+      "location": "House Committee Room A - 008",
+      "description": "House Education: K-12 Subcommittee Hearing"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee Room A - 008",
+      "description": "House Education Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Head",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "David Suetterlein",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-02-12",
+      "desc": "Reported from Education and Health with amendment and rereferred to Finance and Appropriations (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1631504"
+    },
+    {
+      "date": "2026-02-12",
+      "desc": "Reported from Finance and Appropriations (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1632538"
+    },
+    {
+      "date": "2026-02-13",
+      "desc": "Constitutional reading dispensed (on 1st reading) (35-Y 0-N 0-A)",
+      "yea": 35,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1633521"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Constitutional reading dispensed (on 3rd reading) (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1634486"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Read third time and passed Senate (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1634487"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Subcommittee recommends reporting with amendment(s) (9-Y 1-N)",
+      "yea": 9,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1642011"
+    },
+    {
+      "date": "2026-02-25",
+      "desc": "Reported from Education with amendment(s) (22-Y 0-N)",
+      "yea": 22,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1643955"
+    },
+    {
+      "date": "2026-03-02",
+      "desc": "Passed House with amendments (98-Y 0-N 0-A)",
+      "yea": 98,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1648703"
+    },
+    {
+      "date": "2026-03-02",
+      "desc": "Passed House with amendments (99-Y 0-N 0-A)",
+      "yea": 99,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1648704"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "House Amendments agreed to by Senate (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB245/id/1653381"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

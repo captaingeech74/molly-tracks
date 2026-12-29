@@ -1,0 +1,66 @@
+{
+  "id": 2166174,
+  "hash": "740716544ddd23afe7dfff9d1013d1c7",
+  "state": "US",
+  "number": "HB11202",
+  "title": "End Flock Abuse Act",
+  "description": "To require a warrant to access automated license plate reader data, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB11202/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11202/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-03",
+      "action": "Referred to the House Committee on the Judiciary.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469000,
+      "date": "2026-12-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB11202/id/3469000",
+      "stateUrl": "https://www.congress.gov/119/bills/hr11202/BILLS-119hr11202ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Everton Blair Jr.",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

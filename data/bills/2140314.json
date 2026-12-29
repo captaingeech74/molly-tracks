@@ -1,0 +1,60 @@
+{
+  "id": 2140314,
+  "hash": "dca109bc2d4a810d81b50a541c0b5ba9",
+  "state": "NY",
+  "number": "S09672",
+  "title": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+  "description": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+  "url": "https://legiscan.com/NY/bill/S09672/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S9672",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-04-01",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2026-04-01",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3409735,
+      "date": "2026-04-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S09672/id/3409735",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09672&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09672"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rachel May",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

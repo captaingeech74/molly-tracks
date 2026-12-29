@@ -1,0 +1,234 @@
+{
+  "id": 2113547,
+  "hash": "57f48c72644d92c91633c7ca5a6b7e8e",
+  "state": "NJ",
+  "number": "A4070",
+  "title": "Establishes \"Privacy Protection Act\"; concerns collection and sharing of certain personal information.",
+  "description": "Establishes \"Privacy Protection Act\"; concerns collection and sharing of certain personal information.",
+  "url": "https://legiscan.com/NJ/bill/A4070/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4070",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-03-25",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Reported out of Assembly Committee, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assembly Floor Amendment Passed (Quijano)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Passed by the Assembly (52-21-0)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Received in the Senate without Reference, 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Substituted for S3522 (2R)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Passed Senate (Passed Both Houses) (23-14)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Approved P.L.2026, c.4.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3357263,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4070/id/3357263",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4070_I1.HTM"
+    },
+    {
+      "docId": 3375238,
+      "date": "2026-02-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A4070/id/3375238",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4070_R1.HTM"
+    },
+    {
+      "docId": 3455471,
+      "date": "2026-08-13",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NJ/text/A4070/id/3455471",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/AL26/4_.HTM"
+    },
+    {
+      "docId": 3458926,
+      "date": "2026-09-17",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NJ/text/A4070/id/3458926",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/PL26/4_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-12",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Public Safety and Preparedness Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ellen Park",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Louis Greenwald",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Teresa Ruiz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Andrew Zwicker",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "John McKeon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Verlina Reynolds-Jackson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Balvir Singh",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rosy Bagolie",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony Verrelli",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Karabinchak",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ed Rodriguez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 26,
+  "votes": [
+    {
+      "date": "2026-02-12",
+      "desc": "Assembly Public Safety and Preparedness Committee Committee: Reported Favorably",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4070/id/1632562"
+    },
+    {
+      "date": "2026-03-23",
+      "desc": "Senate Floor: Substitute for S3522 (Voice Vote)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A4070/id/1667345"
+    },
+    {
+      "date": "2026-03-23",
+      "desc": "Assembly Floor: Third Reading - Final Passage",
+      "yea": 52,
+      "nay": 21,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4070/id/1668054"
+    },
+    {
+      "date": "2026-03-23",
+      "desc": "Senate Floor: Third Reading - Final Passage",
+      "yea": 23,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A4070/id/1668055"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

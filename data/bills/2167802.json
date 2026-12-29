@@ -1,0 +1,67 @@
+{
+  "id": 2167802,
+  "hash": "5c09037b3667de277cf2d67e14c37909",
+  "state": "SC",
+  "number": "H3525",
+  "title": "Automated License Plate Reader Accountability and Privacy Protection Act",
+  "description": "Amend The South Carolina Code Of Laws So As To Enact The “south Carolina Automated License Plate Reader Accountability And Privacy Protection Act” By Adding Section 23‑1‑235 So As To Require Law Enforcement Agencies To Audit Their Automated License Plate Reader Systems; To Establish Requirements For The Placement Of Surveillance Cameras; To Prohibit Unauthorized Tracking And Surveillance; To Establish Data Retention And Access Requirements; To Provide For Independent Oversight Of The Systems; And To Provide Penalties.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3525/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3525&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471396,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3525/id/3471396",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3525_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Shannon DeLoach",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr",
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

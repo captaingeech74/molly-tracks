@@ -1,0 +1,157 @@
+{
+  "id": 2062448,
+  "hash": "5a799424585019581a18ff540d8d87aa",
+  "state": "HI",
+  "number": "SB561",
+  "title": "Relating To Conservation Enforcement.",
+  "description": "Appropriates funds for equipment for the Oahu Branch of the Division of Conservation and Resources Enforcement of the Department of Land and Natural Resources. Effective 1/1/2050. (SD1)",
+  "url": "https://legiscan.com/HI/bill/SB561/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=561&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2025-01-17",
+      "action": "Introduced.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-17",
+      "action": "Passed First Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-21",
+      "action": "Referred to WTL, WAM.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-05",
+      "action": "The committee(s) on WTL has scheduled a public hearing on 02-10-25 1:00PM; Conference Room 229 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-10",
+      "action": "The committee(s) on WTL recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in WTL were as follows: 5 Aye(s): Senator(s) Inouye, Elefante, Chang, McKelvey, DeCorte; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Reported from WTL (Stand. Com. Rep. No. 586) with recommendation of passage on Second Reading, as amended (SD 1) and referral to WAM.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to WAM.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-12-08",
+      "action": "Carried over to 2026 Regular Session.",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3295648,
+      "date": "2025-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SB561/id/3295648",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB561_.HTM"
+    },
+    {
+      "docId": 3295649,
+      "date": "2025-02-13",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/SB561/id/3295649",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB561_SD1_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Conference Room 229 & Videoconference",
+      "description": "Senate Water and Land Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jarrett Keohokalole",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kurt Fevella",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Gabbard",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lorraine Inouye",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [
+    {
+      "date": "2025-02-10",
+      "desc": "Senate Water and Land: Passed, With Amendments",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/SB561/id/1611727"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

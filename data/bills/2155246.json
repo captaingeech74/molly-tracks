@@ -1,0 +1,66 @@
+{
+  "id": 2155246,
+  "hash": "88bc2638ce49aaf1c66bfa1348e98e92",
+  "state": "NJ",
+  "number": "S4586",
+  "title": "Redefines covered person under Daniel's Law protection to include persons employed in other states.",
+  "description": "Redefines covered person under Daniel's Law protection to include persons employed in other states.",
+  "url": "https://legiscan.com/NJ/bill/S4586/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4586",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-28",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-09-28",
+      "action": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3460695,
+      "date": "2026-09-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S4586/id/3460695",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S5000/4586_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Parker Space",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brian Stack",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

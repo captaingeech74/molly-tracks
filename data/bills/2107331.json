@@ -1,0 +1,72 @@
+{
+  "id": 2107331,
+  "hash": "998112da413717baec827c5bbcf96879",
+  "state": "MO",
+  "number": "HB3192",
+  "title": "Establishes the \"Missouri Automatic License Plate Reader Regulation Act\"",
+  "description": "Establishes the \"Missouri Automatic License Plate Reader Regulation Act\"",
+  "url": "https://legiscan.com/MO/bill/HB3192/2026",
+  "stateUrl": "https://house.mo.gov/Bill.aspx?bill=HB3192&year=2026&code=R",
+  "session": {
+    "id": 2239,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Emerging Issues",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Introduced and Read First Time (H)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Read Second Time (H)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Referred: Emerging Issues(H)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3348694,
+      "date": "2026-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/HB3192/id/3348694",
+      "stateUrl": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/6625H.01I.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lakeysha Bosley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

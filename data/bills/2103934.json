@@ -1,0 +1,98 @@
+{
+  "id": 2103934,
+  "hash": "1e7351c7180ab35bd113b4d38a84d699",
+  "state": "AZ",
+  "number": "SB1790",
+  "title": "Personal data collection; business; requirements",
+  "description": "Personal data collection; business; requirements",
+  "url": "https://legiscan.com/AZ/bill/SB1790/2026",
+  "stateUrl": "https://apps.azleg.gov/BillStatus/BillOverview/85459",
+  "session": {
+    "id": 2235,
+    "name": "Fifty-seventh Legislature - Second Regular Session (2026)",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Regulatory Affairs and Government Efficiency",
+  "history": [
+    {
+      "date": "2026-02-09",
+      "action": "Introduced in Senate and read first time",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Assigned to Senate RAGE Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Assigned to Senate RULES Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Senate read second time",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3343845,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/SB1790/id/3343845",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1790p.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lauren Kuby",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Theresa Hatathlie",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Brian Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Aaron Marquez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

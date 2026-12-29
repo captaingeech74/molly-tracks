@@ -1,0 +1,223 @@
+{
+  "id": 1902519,
+  "hash": "31ba7049cd3508cf162b0411be890de2",
+  "state": "NY",
+  "number": "A00563",
+  "title": "Requires the consumer protection division to promulgate a policy governing the use of automatic license plate reader systems by non-law enforcement agencies and non-government entities; requires such non-law enforcement agencies and non-government entities to conspicuously post such policy on their website or in their place of business.",
+  "description": "Requires the consumer protection division to promulgate a policy governing the use of automatic license plate reader systems by non-law enforcement agencies and non-government entities; requires such non-law enforcement agencies and non-government entities to conspicuously post such policy on their website or in their place of business.",
+  "url": "https://legiscan.com/NY/bill/A00563/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A563",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 5,
+  "statusDate": "2026-12-14",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-15",
+      "action": "amend and recommit to consumer affairs and protection",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-15",
+      "action": "print number 563a",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-28",
+      "action": "reported",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "advanced to third reading cal.107",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "passed assembly",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-05",
+      "action": "delivered to senate",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "DIED IN SENATE",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "RETURNED TO ASSEMBLY",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "ordered to third reading cal.16",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "passed assembly",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "delivered to senate",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-04",
+      "action": "SUBSTITUTED FOR S10227",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "3RD READING CAL.1432",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "PASSED SENATE",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-04",
+      "action": "RETURNED TO ASSEMBLY",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-04",
+      "action": "delivered to governor",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-14",
+      "action": "vetoed memo.30",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-14",
+      "action": "tabled",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3039328,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A00563/id/3039328",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00563&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00563"
+    },
+    {
+      "docId": 3212592,
+      "date": "2025-01-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A00563/id/3212592",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00563&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00563A"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-28",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Assembly Consumer Affairs and Protection Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Amy Paulin",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-04-28",
+      "desc": "Assembly Consumer Affairs And Protection Committee: Favorable",
+      "yea": 13,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NY/rollcall/A00563/id/1559293"
+    },
+    {
+      "date": "2025-05-05",
+      "desc": "Assembly Floor Vote - Final Passage",
+      "yea": 147,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NY/rollcall/A00563/id/1565609"
+    },
+    {
+      "date": "2026-06-04",
+      "desc": "Senate Floor Vote - Final Passage",
+      "yea": 60,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NY/rollcall/A00563/id/1706096"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

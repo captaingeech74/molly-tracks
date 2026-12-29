@@ -1,0 +1,78 @@
+{
+  "id": 1895372,
+  "hash": "a7676dd46f41166e09a9c98bb542251d",
+  "state": "SC",
+  "number": "H3155",
+  "title": "Automatic license plate readers",
+  "description": "Amend The South Carolina Code Of Laws By Adding Section 23-1-235 So As To Define Certain Terms, To Provide Only Certain Entities May Use An Automatic License Plate Reader System, To Provide The Locations Where The System May Be Installed, To Provide How Information Obtained Through The System May Be Used, And To Provide A Penalty For Violations Of This Provision.",
+  "url": "https://legiscan.com/SC/bill/H3155/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3155&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2024-12-05",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2024-12-05",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Introduced and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-14",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3031467,
+      "date": "2024-12-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3155/id/3031467",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3155_20241205.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Todd Rutherford",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

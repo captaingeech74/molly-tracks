@@ -1,0 +1,66 @@
+{
+  "id": 1955705,
+  "hash": "88737af733728b8ce75609527d1dd953",
+  "state": "GA",
+  "number": "SB97",
+  "title": "Eavesdropping; limitations regarding the use of electronic monitoring devices; provide",
+  "description": "A BILL to be entitled an Act to amend Code Section 16-11-62 of the Official Code of Georgia Annotated, relating to eavesdropping, surveillance, or intercepting communication which invades privacy of another, and divulging private message, so as to provide for limitations regarding the use of electronic monitoring devices; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/SB97/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/69918",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-04",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2025-02-04",
+      "action": "Senate Hopper",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-05",
+      "action": "Senate Read and Referred",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3100425,
+      "date": "2025-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/SB97/id/3100425",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/231265"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ed Setzler",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

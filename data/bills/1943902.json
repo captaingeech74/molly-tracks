@@ -1,0 +1,332 @@
+{
+  "id": 1943902,
+  "hash": "ac218a5bdb4c5d9d968f622d7f925d21",
+  "state": "IL",
+  "number": "HB1829",
+  "title": "PROP TX-INCOME PROPERTY",
+  "description": "Amends the Property Tax Code. Provides that, in counties in which the county board so provides, by ordinance or resolution, owners of income-producing properties in the county shall file physical descriptions of their properties with the chief county assessment officer upon request of the chief county assessment officer. Sets forth the period of time during which those provisions apply. Provides that the request for information shall include an individualized statement specifying all physical description information that the assessor's office has on record or recorded against the property and shall contain a statement that the owner may confirm the information if no changes are required. Imposes certain penalties if the property owner fails to respond to a request for information. Amends the Freedom of Information Act to provide that financial records and data related to real estate income, expenses, and occupancy submitted by or on behalf of a property owner to a chief county assessment officer, except if submitted as part of an assessment appeal, are exempt from disclosure. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB1829/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1829&GAID=18&DocTypeID=HB&LegId=159315&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-28",
+      "action": "Filed with the Clerk by Rep. William \"Will\" Davis",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Chief Sponsor Changed to Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-29",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-29",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Chief Co-Sponsor Rep. Edgar González, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Co-Sponsor Rep. Abdelnasser Rashid",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Co-Sponsor Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Co-Sponsor Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Co-Sponsor Rep. Michelle Mussman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Added Co-Sponsor Rep. Jawaharial Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Added Chief Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Assigned to Revenue & Finance Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-03",
+      "action": "To Tax Policy: Other Taxes Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Added Co-Sponsor Rep. Barbara Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Added Co-Sponsor Rep. Hoan Huynh",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-07",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-07",
+      "action": "Added Co-Sponsor Rep. Kelly M. Cassidy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-07",
+      "action": "Added Co-Sponsor Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Added Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Added Co-Sponsor Rep. Thaddeus Jones",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3085570,
+      "date": "2025-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1829/id/3085570",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199104&DocName=10400HB1829&DocNum=1829&DocTypeID=HB&LegID=159315&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-06",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "16:08",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "Tax Policy: Other Taxes Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "16:08",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "Tax Policy: Other Taxes Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-13",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2025-03-13",
+      "time": "08:08",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Tax Policy: Other Taxes Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "14:08",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Tax Policy: Other Taxes Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "08:08",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Tax Policy: Other Taxes Subcommittee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Revenue & Finance Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Justin Slaughter",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Edgar Gonzalez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Kifowit",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Abdelnasser Rashid",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Canty",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Mussman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jawaharial Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Barbara Hernandez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Hoan Huynh",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 16,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 83,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2161721,
+  "hash": "48d21b486555d1d751415bc55021b52c",
+  "state": "TX",
+  "number": "HB847",
+  "title": "Relating to the use of automatic license plate readers by a law enforcement agency.",
+  "description": "Relating to the use of automatic license plate readers by a law enforcement agency.",
+  "url": "https://legiscan.com/TX/bill/HB847/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB847",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3465530,
+      "date": "2026-11-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/HB847/id/3465530",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00847I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brian Harrison",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

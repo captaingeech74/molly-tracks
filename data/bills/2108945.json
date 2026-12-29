@@ -1,0 +1,90 @@
+{
+  "id": 2108945,
+  "hash": "4ac204efd8c979f80265114a0847afd3",
+  "state": "IL",
+  "number": "SB3491",
+  "title": "JUDICIAL PRIVACY ACT",
+  "description": "Amends the Judicial Privacy Act to expand coverage to federal judicial officials and State judicial officials that includes judges and clerks of the State and federal judicial system. Amends \"personal information\" that may be protected to include financial, date of birth, race and ethnicity, and biometric information. Provides the method of making a written request to protect personal information by a federal and State judicial official. Creates form for the written request. Allows a court file or document to be sealed. Makes other changes.",
+  "url": "https://legiscan.com/IL/bill/SB3491/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3491&GAID=18&DocTypeID=SB&LegId=166492&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with Secretary by Sen. Sally J. Turner",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355052,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3491/id/3355052",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207838&DocName=10400SB3491&DocNum=3491&DocTypeID=SB&LegID=166492&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Sally Turner",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

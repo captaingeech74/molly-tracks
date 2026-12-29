@@ -1,0 +1,150 @@
+{
+  "id": 2020363,
+  "hash": "0a6eff829cd2a2672151f9e0816c7c5e",
+  "state": "US",
+  "number": "HB2657",
+  "title": "Sammy’s Law",
+  "description": "To require large social media platform providers to create, maintain, and make available to third-party safety software providers a set of real-time application programming interfaces, through which a child or a parent or legal guardian of a child may delegate permission to a third-party safety software provider to manage the online interactions, content, and account settings of such child on the large social media platform on the same terms as such child, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB2657/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2657/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-04-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-04-03",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-12-11",
+      "action": "Subcommittee Consideration and Mark-up Session Held",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-11",
+      "action": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3210560,
+      "date": "2025-04-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB2657/id/3210560",
+      "stateUrl": "https://www.congress.gov/119/bills/hr2657/BILLS-119hr2657ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Debbie Wasserman Schultz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Earl Carter",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kim Schrier",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mariannette Miller-Meeks",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Thomas Suozzi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brian Fitzpatrick",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Josh Gottheimer",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Wittman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jared Moskowitz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Erin Houchin",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Raul Ruiz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Rouzer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 23,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

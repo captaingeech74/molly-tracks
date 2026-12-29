@@ -1,0 +1,92 @@
+{
+  "id": 2148482,
+  "hash": "abd7e367546f5423472d2d3fd54f9cf8",
+  "state": "NY",
+  "number": "S10227",
+  "title": "Requires the consumer protection division to promulgate a policy governing the use of automatic license plate reader systems by non-law enforcement agencies and non-government entities; requires such non-law enforcement agencies and non-government entities to conspicuously post such policy on their website or in their place of business.",
+  "description": "Requires the consumer protection division to promulgate a policy governing the use of automatic license plate reader systems by non-law enforcement agencies and non-government entities; requires such non-law enforcement agencies and non-government entities to conspicuously post such policy on their website or in their place of business.",
+  "url": "https://legiscan.com/NY/bill/S10227/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S10227",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-05-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-05-07",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-28",
+      "action": "COMMITTEE DISCHARGED AND COMMITTED TO RULES",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "ORDERED TO THIRD READING CAL.1432",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "SUBSTITUTED BY A563A",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3433081,
+      "date": "2026-05-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S10227/id/3433081",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S10227&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S10227"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-28",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "332 CAP",
+      "description": "Senate Rules Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jeremy Cooney",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Siela Bynoe",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

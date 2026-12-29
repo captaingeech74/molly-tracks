@@ -1,0 +1,66 @@
+{
+  "id": 2166704,
+  "hash": "a21a782d437b2b15c59ceccb44ed125d",
+  "state": "CA",
+  "number": "AB39",
+  "title": "The Public Safety Data Integrity and Accountability Act.",
+  "description": "An act to add Article 8 (commencing with Section 11490) to Chapter 3 of Title 1 of Part 4 of the Penal Code, relating to crimes.",
+  "url": "https://legiscan.com/CA/bill/AB39/2027",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB39",
+  "session": {
+    "id": 2290,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-07",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-08",
+      "action": "From printer. May be heard in committee January 7.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3470038,
+      "date": "2026-12-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB39/id/3470038",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB39#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Matt Haney",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

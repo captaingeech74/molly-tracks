@@ -1,0 +1,126 @@
+{
+  "id": 2169346,
+  "hash": "0802799ea0bda1a5d020c72c2eccc4f9",
+  "state": "WA",
+  "number": "HB1090",
+  "title": "Concerning worker data.",
+  "description": "Concerning worker data.",
+  "url": "https://legiscan.com/WA/bill/HB1090/2027",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=1090&Year=2027&Initiative=false",
+  "session": {
+    "id": 2316,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "Prefiled for introduction.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472819,
+      "date": "2026-12-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB1090/id/3472819",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/House%20Bills/1090.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Fosse",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Berry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edwin Obras",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Darya Farivar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Natasha Hill",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julio Cortes",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brianna Thomas",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joe Fitzgibbon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tarra Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chris Stearns",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 24,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

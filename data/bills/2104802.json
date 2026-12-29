@@ -1,0 +1,144 @@
+{
+  "id": 2104802,
+  "hash": "122425316a13f21ab6db141d14022f46",
+  "state": "IL",
+  "number": "SB3264",
+  "title": "ONLINE SAFETY ACT",
+  "description": "Creates the Online Safety Act. Provides that, no later than January 1, 2027, an owner of a social media platform shall: (1) incorporate an online safety center into the social media platform that provides consumers with specified educational resources; and (2) establish a cyberbullying policy for the social media platform. Provides for restrictions on personal data processors that offers any online service, product, or feature to minors. Provides that a violation of the Act constitutes an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Amends the Consumer Fraud and Deceptive Business Practices Act to make a conforming change. Effective January 1, 2027.",
+  "url": "https://legiscan.com/IL/bill/SB3264/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3264&GAID=18&DocTypeID=SB&LegId=166035&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-03",
+      "action": "Filed with Secretary by Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate Committee Amendment No. 1 To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Senate Committee Amendment No. 1 Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354425,
+      "date": "2026-02-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3264/id/3354425",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207381&DocName=10400SB3264&DocNum=3264&DocTypeID=SB&LegID=166035&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

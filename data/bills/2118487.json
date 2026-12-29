@@ -1,0 +1,307 @@
+{
+  "id": 2118487,
+  "hash": "6c97c83fc221ceddbddbcc8bf55ee181",
+  "state": "CT",
+  "number": "HB05222",
+  "title": "An Act Concerning Consumer Protection, Cannabis, Data Privacy, Fire Inspections, Criminal Mischief And Artificial Intelligence.",
+  "description": "To implement the Department of Consumer Protection's recommendations regarding (1) the Board of Accountancy, (2) professional engineers and land surveyors, (3) real estate brokers and real estate salespersons, (4) plumbing and piping work, (5) businesses engaged in providing certain skilled trade work or services, (6) interior designers, (7) adulterated or misbranded foods, beverages and ingredients, (8) donation bins, (9) funeral service contracts, (10) apartment listing services, and (11) various minor, technical and conforming changes to statutes concerning consumer protection.",
+  "url": "https://legiscan.com/CT/bill/HB05222/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05222&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-06-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Joint Committee on General Law",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Public Hearing 02/23",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Joint Favorable Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Referred to Office of Legislative Research and Office of Fiscal Analysis 03/25/26 5:00 PM",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Favorable Report, Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "House Calendar Number 149",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "File Number 183",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Referred by House to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Joint Favorable",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "No New File by Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "House Adopted House Amendment Schedule A 6124",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "House Passed as Amended by House Amendment Schedule A",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Transmitted Pursuant To Joint Rule 17",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Favorable Report, Tabled for the Calendar, Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Calendar Number 551",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Adopted House Amendment Schedule A",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Passed as Amended by House Amendment Schedule A",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "In Concurrence",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Public Act 26-100",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Transmitted to the Secretary of State",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Transmitted by Secretary of the State to Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Signed by the Governor",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3365209,
+      "date": "2026-02-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/HB05222/id/3365209",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05222-R00-HB.PDF"
+    },
+    {
+      "docId": 3405558,
+      "date": "2026-03-26",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/HB05222/id/3405558",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05222-R01-HB.PDF"
+    },
+    {
+      "docId": 3421738,
+      "date": "2026-04-20",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/HB05222/id/3421738",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05222-R02-HB.PDF"
+    },
+    {
+      "docId": 3438841,
+      "date": "2026-05-19",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CT/text/HB05222/id/3438841",
+      "stateUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "General Law Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "General Law Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    },
+    {
+      "name": "Tammy Nuccio",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tom O'Dea",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christie Carpino",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Kissel",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2026-03-11",
+      "desc": "GL Vote Tally Sheet (Joint Favorable Substitute)",
+      "yea": 20,
+      "nay": 0,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/HB05222/id/1660951"
+    },
+    {
+      "date": "2026-04-17",
+      "desc": "JUD Vote Tally Sheet (Joint Favorable)",
+      "yea": 27,
+      "nay": 12,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/HB05222/id/1685234"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Roll Call Vote 299",
+      "yea": 35,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/HB05222/id/1694308"
+    },
+    {
+      "date": "2026-05-05",
+      "desc": "House Roll Call Vote 253 AS AMENDED",
+      "yea": 145,
+      "nay": 5,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/HB05222/id/1694309"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,271 @@
+{
+  "id": 2021202,
+  "hash": "be9d4621cb35b1b906cc6bbf67aa7e70",
+  "state": "NC",
+  "number": "H819",
+  "title": "DIT Agency Bill",
+  "description": "DIT Agency Bill",
+  "url": "https://legiscan.com/NC/bill/H819/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/H819",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-06-25",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Rules and Operations of the Senate",
+  "history": [
+    {
+      "date": "2025-04-07",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Ref to the Com on Appropriations, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-23",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-23",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Placed On Cal For 06/25/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Amend Adopted A1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Ordered Engrossed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-26",
+      "action": "Special Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-26",
+      "action": "Special Message Received From House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-26",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-26",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3203868,
+      "date": "2025-04-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/H819/id/3203868",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H819v0.pdf"
+    },
+    {
+      "docId": 3207720,
+      "date": "2025-04-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H819/id/3207720",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H819v1.pdf"
+    },
+    {
+      "docId": 3258194,
+      "date": "2025-06-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H819/id/3258194",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H819v2.pdf"
+    },
+    {
+      "docId": 3258792,
+      "date": "2025-06-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H819/id/3258792",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H819v3.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-06-24",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-06-24",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jake Johnson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Hugh Blackwell",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Zack Forde-Hawkins",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matthew Winslow",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Terry Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carla Cunningham",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chris Humphrey",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jordan Lopez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nasif Majeed",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jeffrey McNeely",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ray Pickett",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Paul Scott",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 15,
+  "votes": [
+    {
+      "date": "2025-06-25",
+      "desc": "A1 Johnson Second Reading",
+      "yea": 114,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H819/id/1594967"
+    },
+    {
+      "date": "2025-06-25",
+      "desc": "Second Reading",
+      "yea": 115,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H819/id/1594968"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

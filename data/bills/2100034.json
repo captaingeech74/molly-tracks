@@ -1,0 +1,60 @@
+{
+  "id": 2100034,
+  "hash": "d3c6119023aa7af9ceef2ddc6d253745",
+  "state": "NJ",
+  "number": "A851",
+  "title": "Permits special service charge for commercial purpose public records requests; increases time to respond to commercial requests; provides penalty for failure to certify commercial purpose request.",
+  "description": "Permits special service charge for commercial purpose public records requests; increases time to respond to commercial requests; provides penalty for failure to certify commercial purpose request.",
+  "url": "https://legiscan.com/NJ/bill/A851/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A851",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3339123,
+      "date": "2025-12-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A851/id/3339123",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A1000/851_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Gerard Scharfenberger",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

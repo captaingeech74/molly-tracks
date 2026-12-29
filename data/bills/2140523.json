@@ -1,0 +1,145 @@
+{
+  "id": 2140523,
+  "hash": "1448e0629bfcf60a4720bda6907440c4",
+  "state": "NY",
+  "number": "A10808",
+  "title": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+  "description": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+  "url": "https://legiscan.com/NY/bill/A10808/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A10808",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-04-01",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2026-04-01",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-10-23",
+      "action": "amend and recommit to consumer affairs and protection",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-10-23",
+      "action": "print number 10808a",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3410167,
+      "date": "2026-04-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A10808/id/3410167",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10808&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10808"
+    },
+    {
+      "docId": 3463789,
+      "date": "2026-04-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A10808/id/3463789",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10808&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10808A"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Pamela Hunter",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Emily Gallagher",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Burdick",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Diana Moreno",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emerita Torres",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gabriella Romero",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anna Kelles",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Raga",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Linda Rosenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Scott Bendett",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Hevesi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jonathan Jacobson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 14,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

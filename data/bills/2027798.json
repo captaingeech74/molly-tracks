@@ -1,0 +1,227 @@
+{
+  "id": 2027798,
+  "hash": "6356c1b00f70336d41420ea1cb42c8ef",
+  "state": "NY",
+  "number": "S07713",
+  "title": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+  "description": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+  "url": "https://legiscan.com/NY/bill/S07713/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S7713",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2025-06-11",
+  "body": "S",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-05-01",
+      "action": "REFERRED TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-29",
+      "action": "1ST REPORT CAL.1511",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-04",
+      "action": "2ND REPORT CAL.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "ADVANCED TO THIRD READING",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-11",
+      "action": "PASSED SENATE",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-11",
+      "action": "DELIVERED TO ASSEMBLY",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-11",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "died in assembly",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "returned to senate",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "AMEND AND RECOMMIT TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "PRINT NUMBER 7713A",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "1ST REPORT CAL.682",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "2ND REPORT CAL.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "ADVANCED TO THIRD READING",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "PASSED SENATE",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "DELIVERED TO ASSEMBLY",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3226544,
+      "date": "2025-05-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S07713/id/3226544",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S07713&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S07713"
+    },
+    {
+      "docId": 3378979,
+      "date": "2025-05-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/S07713/id/3378979",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S07713&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S07713A"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-27",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 816 LOB",
+      "description": "Senate Internet and Technology Committee Hearing"
+    },
+    {
+      "date": "2026-04-01",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 124 CAP",
+      "description": "Senate Internet and Technology Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Liz Krueger",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Robert Jackson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2025-05-27",
+      "desc": "Senate Internet And Technology Committee Vote",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NY/rollcall/S07713/id/1588955"
+    },
+    {
+      "date": "2025-06-11",
+      "desc": "Senate Floor Vote - Final Passage",
+      "yea": 40,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NY/rollcall/S07713/id/1589371"
+    },
+    {
+      "date": "2026-04-01",
+      "desc": "Senate Internet And Technology Committee Vote",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NY/rollcall/S07713/id/1675354"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "Senate Floor Vote - Final Passage",
+      "yea": 38,
+      "nay": 20,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NY/rollcall/S07713/id/1698289"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

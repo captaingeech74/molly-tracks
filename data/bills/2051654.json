@@ -1,0 +1,102 @@
+{
+  "id": 2051654,
+  "hash": "12d692c3cc7701721aba8d8bf51b78d6",
+  "state": "FL",
+  "number": "H0357",
+  "title": "Motor Vehicle Operator Privacy",
+  "description": "Prohibits certain personal information & e-mail addresses from being sold to or shared with third-party company, foreign country of concern, or foreign principal; provides for retroactive application; provides penalties for third-party company that uses or releases certain information for specified purpose.",
+  "url": "https://legiscan.com/FL/bill/H0357/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/357",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-11-05",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-11-12",
+      "action": "Referred to Government Operations Subcommittee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-11-12",
+      "action": "Referred to State Affairs Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-11-12",
+      "action": "Now in Government Operations Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "1st Reading (Original Filed Version)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Died in Government Operations Subcommittee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3283186,
+      "date": "2025-11-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/H0357/id/3283186",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/357/BillText/Filed/PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Peggy Gossett-Seidman",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Karen Gonzalez Pittman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Monique Miller",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

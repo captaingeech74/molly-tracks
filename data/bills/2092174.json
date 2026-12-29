@@ -1,0 +1,109 @@
+{
+  "id": 2092174,
+  "hash": "8ee4bfd55967a5923fcd5d832c42721f",
+  "state": "VA",
+  "number": "SB826",
+  "title": "Marijuana; creates framework for retail sales.",
+  "description": "Taxation, revenues, and cannabis. Creates a regulatory framework for retail marijuana sales in the Commonwealth, upon which a 12.875 percent marijuana tax, a 1.125 percent sales tax, and a three percent mandatory local tax are imposed under the renamed Virginia Alcoholic Beverage and Cannabis Control Authority. This bill was incorporated into SB 542.",
+  "url": "https://legiscan.com/VA/bill/SB826/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB826",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-23",
+      "action": "Presented and ordered printed 26101012D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Referred to Committee on Finance and Appropriations",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Fiscal Impact statement From VCSC (1/26/2026 11:16 am)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB826)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Incorporated by Finance and Appropriations (SB542-Aird) (15-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3330748,
+      "date": "2026-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB826/id/3330748",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB826/text/SB826"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-11",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Finance and Appropriations Hearing"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Finance & Appropriations Room, Room 1300, General Assembl",
+      "description": "Senate Finance and Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Louise Lucas",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-12",
+      "desc": "Incorporated by Finance and Appropriations (SB542-Aird) (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB826/id/1632837"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

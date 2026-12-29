@@ -1,0 +1,99 @@
+{
+  "id": 1917326,
+  "hash": "d66cb388e04c64b38c3facb73b1e0605",
+  "state": "NE",
+  "number": "LB204",
+  "title": "Adopt the Biometric Autonomy Liberty Law",
+  "description": "Adopt the Biometric Autonomy Liberty Law",
+  "url": "https://legiscan.com/NE/bill/LB204/2025",
+  "stateUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=58083",
+  "session": {
+    "id": 2185,
+    "name": "109th Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-04-17",
+  "body": "L",
+  "currentBody": "L",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-14",
+      "action": "Date of introduction",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2025-01-16",
+      "action": "Referred to Banking, Commerce and Insurance Committee",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2025-01-29",
+      "action": "Notice of hearing for March 17, 2025",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "Title printed. Carryover bill",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Indefinitely postponed",
+      "chamber": "L",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3054363,
+      "date": "2025-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NE/text/LB204/id/3054363",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB204.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-17",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-03-17",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Banking, Commerce and Insurance Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kathleen Kauth",
+      "party": "N",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

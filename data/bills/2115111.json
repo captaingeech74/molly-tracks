@@ -1,0 +1,60 @@
+{
+  "id": 2115111,
+  "hash": "3f3c923fe9bea7d8a880a5292d22433e",
+  "state": "NJ",
+  "number": "A4109",
+  "title": "Exempts handwritten signature from public disclosure; requires redaction when posted on Internet.",
+  "description": "Exempts handwritten signature from public disclosure; requires redaction when posted on Internet.",
+  "url": "https://legiscan.com/NJ/bill/A4109/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4109",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3371808,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4109/id/3371808",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4109_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Carol Murphy",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

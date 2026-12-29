@@ -1,0 +1,78 @@
+{
+  "id": 1934921,
+  "hash": "227fe67e9b218b7be1800183ae1e93be",
+  "state": "MN",
+  "number": "HF188",
+  "title": "Placement of automated license plate readers in rights-of-way provided.",
+  "description": "Placement of automated license plate readers in rights-of-way provided.",
+  "url": "https://legiscan.com/MN/bill/HF188/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/188/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation Finance and Policy",
+  "history": [
+    {
+      "date": "2025-02-10",
+      "action": "Introduction and first reading, referred to Transportation Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3072209,
+      "date": "2025-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF188/id/3072209",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/188/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Natalie Zeleznikar",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Roger Skraba",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Terry Stier",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bidal Duran",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

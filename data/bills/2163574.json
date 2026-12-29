@@ -1,0 +1,110 @@
+{
+  "id": 2163574,
+  "hash": "b46a92d3fba6309d73ff212212cf930b",
+  "state": "NJ",
+  "number": "A5827",
+  "title": "Permits counties and municipalities to establish automated license plate reader audit committees.",
+  "description": "Permits counties and municipalities to establish automated license plate reader audit committees.",
+  "url": "https://legiscan.com/NJ/bill/A5827/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5827",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-03",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-03",
+      "action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469132,
+      "date": "2026-12-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5827/id/3469132",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5827_I1.HTM"
+    },
+    {
+      "docId": 3469133,
+      "date": "2026-12-04",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A5827/id/3469133",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5827_R1a.HTM"
+    },
+    {
+      "docId": 3469712,
+      "date": "2026-12-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A5827/id/3469712",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5827_R1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Committee Room 16, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Public Safety and Preparedness Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Joe Danielsen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Anthony Verrelli",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-12-03",
+      "desc": "Assembly Public Safety and Preparedness Committee Committee: Reported with Amendments",
+      "yea": 6,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5827/id/1729864"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

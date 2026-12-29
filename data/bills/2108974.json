@@ -1,0 +1,72 @@
+{
+  "id": 2108974,
+  "hash": "299e3533b5d8a12dcdffccb1f3d1545d",
+  "state": "IL",
+  "number": "SB3680",
+  "title": "TRANSPORT NETWORK LABOR",
+  "description": "Creates the Transportation Network Drivers Labor Relations Act. Defines \"transportation network driver\" as an individual who operates a motor vehicle that: (i) is owned, leased, or otherwise authorized for use by the individual; (ii) is not a taxicab or for-hire public passenger vehicle; and (iii) is used to provide transportation network company services. Provides that transportation network drivers have the right of self-organization, to form, join, or assist transportation network driver organizations, and to bargain collectively. Sets forth provisions concerning unfair labor practices; the designation of bargaining representatives; administrative fees; bargaining, impasse resolution procedures, and final determinations by the Department of Labor; applicability of other labor standards; and rulemaking. Amends the Freedom of Information Act to make a conforming change.",
+  "url": "https://legiscan.com/IL/bill/SB3680/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3680&GAID=18&DocTypeID=SB&LegId=166877&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with Secretary by Sen. Mike Simmons",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355067,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3680/id/3355067",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208223&DocName=10400SB3680&DocNum=3680&DocTypeID=SB&LegID=166877&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Simmons",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 76,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 2077078,
+  "hash": "bef72dc1ea64a7845e3ec50d2d557eef",
+  "state": "NJ",
+  "number": "S1354",
+  "title": "Requires controller or processor to de-identify personal data and prohibits re-identification of de-identified data.",
+  "description": "Requires controller or processor to de-identify personal data and prohibits re-identification of de-identified data.",
+  "url": "https://legiscan.com/NJ/bill/S1354/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S1354",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3314083,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S1354/id/3314083",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1500/1354_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joseph Pennacchio",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

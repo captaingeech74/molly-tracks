@@ -1,0 +1,100 @@
+{
+  "id": 2066630,
+  "hash": "e7507b097d899c6dafc2aa3269824017",
+  "state": "NE",
+  "number": "LB729",
+  "title": "Adopt the Biometric Autonomy Liberty Law",
+  "description": "Adopt the Biometric Autonomy Liberty Law",
+  "url": "https://legiscan.com/NE/bill/LB729/2025",
+  "stateUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=62639",
+  "session": {
+    "id": 2185,
+    "name": "109th Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-01-09",
+  "body": "L",
+  "currentBody": "L",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-07",
+      "action": "Date of introduction",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-01-08",
+      "action": "Kauth FA358 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-08",
+      "action": "Kauth MO348 Withdraw LB729 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Kauth MO348 prevailed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Bill withdrawn",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-01-09",
+      "action": "Kauth FA358 not considered",
+      "chamber": "L",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3301177,
+      "date": "2026-01-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NE/text/LB729/id/3301177",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB729.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kathleen Kauth",
+      "party": "N",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-01-09",
+      "desc": "Kauth MO348 prevailed",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "L",
+      "url": "https://legiscan.com/NE/rollcall/LB729/id/1612833"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

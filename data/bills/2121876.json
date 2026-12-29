@@ -1,0 +1,259 @@
+{
+  "id": 2121876,
+  "hash": "e2403eb7063e22a39d31b9fcf55a7cdc",
+  "state": "CA",
+  "number": "SB1292",
+  "title": "Enhanced curb management system.",
+  "description": "An act to add and repeal Article 5 (commencing with Section 40275) of Chapter 1 of Division 17 of the Vehicle Code, relating to vehicles.",
+  "url": "https://legiscan.com/CA/bill/SB1292/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1292",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-05-26",
+  "body": "S",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-20",
+      "action": "Introduced. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "From printer. May be acted upon on or after March 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Read first time.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Referred to Coms. on TRANS. and P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Set for hearing April 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Set for hearing April 20 in P., D.T., & C.P. pending receipt.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "From committee: Do pass and re-refer to Com. on P., D.T., & C.P. (Ayes 11. Noes 1. Page 3873.) (April 14). Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "From committee: Do pass as amended. (Ayes 7. Noes 2. Page 3958.) (April 20).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Read second time and amended. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Re-referred to Com. on APPR. pursuant to Joint Rule 10.5.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Set for hearing May 4.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "From committee: Be ordered to second reading pursuant to Senate Rule 28.8.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Read third time. Passed. (Ayes 28. Noes 7. Page 4443.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-26",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Referred to Coms. on TRANS. and P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-11",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on TRANS.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-22",
+      "action": "June 22 set for first hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "Assembly Rule 56 suspended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "June 29 set for second hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3371412,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB1292/id/3371412",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1292#99INT"
+    },
+    {
+      "docId": 3424500,
+      "date": "2026-04-22",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1292/id/3424500",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1292#98AMD"
+    },
+    {
+      "docId": 3447996,
+      "date": "2026-06-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB1292/id/3447996",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1292#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-14",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Transportation Hearing"
+    },
+    {
+      "date": "2026-04-20",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-22",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Transportation Hearing"
+    },
+    {
+      "date": "2026-06-29",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Transportation Hearing"
+    },
+    {
+      "date": "2026-07-01",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 444",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Laura Richardson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-14",
+      "desc": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1292/id/1682702"
+    },
+    {
+      "date": "2026-04-20",
+      "desc": "Do pass as amended",
+      "yea": 7,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1292/id/1687119"
+    },
+    {
+      "date": "2026-05-26",
+      "desc": "Senate 3rd Reading SB1292 Richardson",
+      "yea": 28,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB1292/id/1702006"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

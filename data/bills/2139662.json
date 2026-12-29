@@ -1,0 +1,144 @@
+{
+  "id": 2139662,
+  "hash": "5f9c136c80f6f40caf224063e3462dd2",
+  "state": "MS",
+  "number": "SC546",
+  "title": "Recognize City of Greenville as a National Model for innovative coordinated public safety strategies.",
+  "description": "A Concurrent Resolution Commending The City Of Greenville, Mississippi, And Mayor Errick D. Simmons For Significant, Data-driven Reductions In Violent Crime; Recognizing The City As A National Model For Innovative, Coordinated Public Safety Strategies; And Acknowledging National Recognition For Its Results.",
+  "url": "https://legiscan.com/MS/bill/SC546/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/SC/SC0546.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-06",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-31",
+      "action": "Referred To Rules",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Title Suff Do Be Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Adopted",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Immediate Release",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Transmitted To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Referred To Rules",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Title Suff Do Be Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Returned For Enrolling",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Enrolled Bill Signed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Enrolled Bill Signed",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3408515,
+      "date": "2026-03-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/SC546/id/3408515",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/SC/SC0546IN.htm"
+    },
+    {
+      "docId": 3409170,
+      "date": "2026-03-31",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MS/text/SC546/id/3409170",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/SC/SC0546PS.htm"
+    },
+    {
+      "docId": 3412319,
+      "date": "2026-04-06",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/MS/text/SC546/id/3412319",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/SC/SC0546SG.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Derrick Simmons",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-31",
+      "desc": "Senate Adopted",
+      "yea": 52,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MS/rollcall/SC546/id/1673912"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

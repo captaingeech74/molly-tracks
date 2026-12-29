@@ -1,0 +1,66 @@
+{
+  "id": 2168851,
+  "hash": "827fc9f0ef02632201d5443991004199",
+  "state": "VA",
+  "number": "SB880",
+  "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
+  "description": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board). The bill requires a casino gaming operator that intends to conduct internet gaming to submit a separate notice of intent to the Director of the Virginia Lottery for each internet gaming platform that it intends to offer accompanied by a $5 million fee that is to be deposited into the Internet Gaming Fee Holding Fund for the purpose of funding start-up costs and other costs associated with the implementation and creation of a gaming commission. The bill permits the Board to issue an internet gaming operator license to a casino gaming operator that submits an application on forms approved by the Board, meets certain qualifications, and pays an initial licensing fee of $1 million. The tax rate is set at 15 percent of an internet gaming operator's adjusted gross internet gaming revenue, with two and one half percent of the tax revenue allocated to the Problem Gambling Treatment and Support Fund and two percent to the Gaming Proceeds Fund for the administration and regulation of internet gaming and, until July 1, 2038, two and one-half percent allocated to the Internet Lottery Hold Harmless Fund, and with the remaining 93 percent before July 1, 2038, and 95.5 percent after July 1, 2038, allocated to the general fund. With the exception of the provisions regarding the submission of a notice of intent and fee, the bill has a delayed effective date of October 1, 2028, unless a combined gaming agency in the Commonwealth becomes operational before such date.",
+  "url": "https://legiscan.com/VA/bill/SB880/2027",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20271/SB880",
+  "session": {
+    "id": 2270,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-11",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "General Laws and Technology",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "action": "Prefiled and ordered printed; Offered 01-13-2027 27100078D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-11",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472405,
+      "date": "2026-12-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB880/id/3472405",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/SB880/text/SB880"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mamie Locke",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 79,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

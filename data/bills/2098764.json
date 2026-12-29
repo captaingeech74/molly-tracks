@@ -1,0 +1,72 @@
+{
+  "id": 2098764,
+  "hash": "b02c6cce30b9fc5d44f17772af8c1ab7",
+  "state": "NJ",
+  "number": "A1999",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal information concerning certain court administrators.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal information concerning certain court administrators.",
+  "url": "https://legiscan.com/NJ/bill/A1999/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A1999",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3337843,
+      "date": "2026-01-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A1999/id/3337843",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A2000/1999_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rosy Bagolie",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Sampson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

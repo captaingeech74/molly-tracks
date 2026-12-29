@@ -1,0 +1,434 @@
+{
+  "id": 2106638,
+  "hash": "5ecef48001f7aaaab9d9108a3ab0c58e",
+  "state": "CT",
+  "number": "SB00005",
+  "title": "An Act Concerning Online Safety.",
+  "description": "To (1) establish (A) various requirements concerning artificial intelligence, artificial intelligence systems, artificial intelligence technologies, artificial intelligence companions and automated employment-related decision processes, (B) an Artificial Intelligence Policy Office to be overseen by an Artificial Intelligence Policy Director, (C) an Artificial Intelligence Learning Laboratory Program, (D) a Connecticut AI Academy and require various state agencies to disseminate information concerning said academy, (E) an artificial intelligence working group, and (F) a Connecticut Technology Advisory Board; (2) require (A) subscription-based artificial intelligence providers to make consumer disclosures, (B) frontier developers to implement various internal processes concerning frontier models, (C) synthetic digital content to be detectable as synthetic digital content, (D) the Department of Economic and Community Development to develop and implement a program to bolster artificial intelligence cooperation, (E) the Labor Commissioner to establish an Artificial Intelligence Workforce Research Hub, (F) the Office of Workforce Strategy to develop, implement and promote programs to improve the skills of the state's workforce in relation to artificial intelligence and a plan to create technologist apprenticeships, (G) the Office of Health Strategy to create a program to use artificial intelligence systems to enhance health outcomes for state residents, and (H) the Attorney General, Insurance Commissioner and Commissioner of Consumer Protection to accept applications for safe harbor programs; (3) provide (A) that certain uses of an automated employment-related decision process constitute an unlawful discriminatory practice, (B) that no artificial intelligence technology shall be used to modify or impair a collective bargaining agreement or the role of a designated employee organization, (C) for the designation of artificial intelligence fellows, and (D) for the inclusion of instruction in topics such as the responsible use of emerging technologies in teacher certification preparation programs; and (4) modify (A) the \"computer science education and workforce development account\", (B) the Technology Talent and Innovation Fund Advisory Committee, and (C) the economic development strategic plan.",
+  "url": "https://legiscan.com/CT/bill/SB00005/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00005&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Referred to Joint Committee on General Law",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Vote to Draft",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Drafted by Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Referred to Joint Committee on General Law",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Public Hearing 03/04",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Joint Favorable Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Referred to Office of Legislative Research and Office of Fiscal Analysis 04/01/26 5:00 PM",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Favorable Report, Tabled for the Calendar, Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Senate Calendar Number 224",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "File Number 338",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Immediate Transmittal to Committee on Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Joint Favorable",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "No New File by Committee on Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Favorable Report, Tabled for the Calendar, Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Referred by Senate to Committee on Appropriations",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Immediate Transmittal",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Joint Favorable",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "No New File by Committee on Appropriations",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Favorable Report, Tabled for the Calendar, Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Senate Adopted Senate Amendment Schedule A 4418",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Senate Passed as Amended by Senate Amendment Schedule A",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Favorable Report, Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "House Calendar Number 480",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "House Adopted Senate Amendment Schedule A",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "House Passed as Amended by Senate Amendment Schedule A",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "In Concurrence",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Public Act 26-15",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Transmitted to the Secretary of State",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Transmitted by Secretary of the State to Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Signed by the Governor",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3347161,
+      "date": "2026-02-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/SB00005/id/3347161",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00005-R00-SB.PDF"
+    },
+    {
+      "docId": 3375876,
+      "date": "2026-02-25",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/SB00005/id/3375876",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00005-R01-SB.PDF"
+    },
+    {
+      "docId": 3410857,
+      "date": "2026-04-02",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/SB00005/id/3410857",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00005-R02-SB.PDF"
+    },
+    {
+      "docId": 3417040,
+      "date": "2026-04-13",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/SB00005/id/3417040",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00005-R03-SB.PDF"
+    },
+    {
+      "docId": 3421703,
+      "date": "2026-04-20",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/SB00005/id/3421703",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00005-R04-SB.PDF"
+    },
+    {
+      "docId": 3434382,
+      "date": "2026-05-11",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CT/text/SB00005/id/3434382",
+      "stateUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-04",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "General Law Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "General Law Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    },
+    {
+      "name": "Martin Looney",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Duff",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Saud Anwar",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jorge Cabrera",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Christine Cohen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mae Flexer",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sujata Gadkar-Wilcox",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Herron Gaston",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joan Hartley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jan Hochadel",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Paul Honig",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 69,
+  "votes": [
+    {
+      "date": "2026-02-11",
+      "desc": "GL Vote Tally Sheet (Vote to Draft)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/SB00005/id/1630269"
+    },
+    {
+      "date": "2026-03-16",
+      "desc": "GL Vote Tally Sheet (Joint Favorable Substitute)",
+      "yea": 21,
+      "nay": 0,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/SB00005/id/1663647"
+    },
+    {
+      "date": "2026-04-10",
+      "desc": "JUD Vote Tally Sheet (Joint Favorable)",
+      "yea": 33,
+      "nay": 7,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/SB00005/id/1680345"
+    },
+    {
+      "date": "2026-04-17",
+      "desc": "APP Vote Tally Sheet (Joint Favorable)",
+      "yea": 41,
+      "nay": 12,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/SB00005/id/1685274"
+    },
+    {
+      "date": "2026-04-21",
+      "desc": "Senate Roll Call Vote 128",
+      "yea": 32,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00005/id/1686746"
+    },
+    {
+      "date": "2026-05-01",
+      "desc": "House Roll Call Vote 176 AS AMENDED",
+      "yea": 131,
+      "nay": 17,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00005/id/1692567"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

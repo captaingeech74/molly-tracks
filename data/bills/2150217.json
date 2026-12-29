@@ -1,0 +1,60 @@
+{
+  "id": 2150217,
+  "hash": "fd2d7794ebf1d4d4831e1d9794415d75",
+  "state": "NY",
+  "number": "S10419",
+  "title": "Relates to automatic license plate readers (ALPRs) and mandatory postings of policies and annual reporting requirements.",
+  "description": "Relates to automatic license plate readers (ALPRs) and mandatory postings of policies and annual reporting requirements.",
+  "url": "https://legiscan.com/NY/bill/S10419/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S10419",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-05-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2026-05-15",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3437167,
+      "date": "2026-05-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S10419/id/3437167",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S10419&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S10419"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kristen Gonzalez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

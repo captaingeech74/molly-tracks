@@ -1,0 +1,102 @@
+{
+  "id": 2004789,
+  "hash": "836e91aa046028bd5bb40fc268565029",
+  "state": "MN",
+  "number": "HF2154",
+  "title": "Camera usage prohibited for traffic safety enforcement, and previous appropriation cancelled.",
+  "description": "Camera usage prohibited for traffic safety enforcement, and previous appropriation cancelled.",
+  "url": "https://legiscan.com/MN/bill/HF2154/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2154/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation Finance and Policy",
+  "history": [
+    {
+      "date": "2025-03-12",
+      "action": "Introduction and first reading, referred to Transportation Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Author added Hudson",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3171203,
+      "date": "2025-03-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF2154/id/3171203",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2154/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Drew Roach",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tom Dippel",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Peggy Scott",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jimmy Gordon",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Jacob",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Max Rymer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Walter Hudson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

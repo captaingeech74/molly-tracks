@@ -1,0 +1,97 @@
+{
+  "id": 2014161,
+  "hash": "3ce1c61f4e3fbbf57f45ab0b6dfe8b4f",
+  "state": "NC",
+  "number": "S700",
+  "title": "Create the Office of Engineering and Codes",
+  "description": "Create the Office of Engineering and Codes",
+  "url": "https://legiscan.com/NC/bill/S700/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S700",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-03-25",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules and Operations of the Senate",
+  "history": [
+    {
+      "date": "2025-03-25",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3187816,
+      "date": "2025-03-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S700/id/3187816",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S700v0.pdf"
+    },
+    {
+      "docId": 3189732,
+      "date": "2025-03-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S700/id/3189732",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S700v1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Steve Jarvis",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michael Lazzara",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Benton Sawrey",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Timothy Moffitt",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 81,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

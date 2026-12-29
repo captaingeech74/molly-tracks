@@ -1,0 +1,282 @@
+{
+  "id": 2068145,
+  "hash": "f18f3e74f2fc84d7699f435a59b746e3",
+  "state": "FL",
+  "number": "H1233",
+  "title": "Transportation",
+  "description": "Revises membership of Florida Transportation Research Institute; requires Florida Greenways & Trails Council to meet within specified timeframe to update specified recommendations; requires seaports to include critical infrastructure resource strategies in specified plan; revises provisions relating to personal delivery devices & mobile carriers; increases certain speed limits; modifies terms for elections to attend basic driver improvement course; authorizes certain rental trucks to elect permanent registration period; requires motor vehicle registration renewal to be recorded electronically; removes provisions relating to validation stickers; revises provisions relating to drone delivery services & drone ports; revises powers & duties of DOT with respect to state airport systems; provides requirements for commercial service airports relating to critical infrastructure resources; revises provisions relating to certain communications facilities; revises construction materials that may be used for certain multiuse trails or shared-use paths; provides that certain provisions relating to paratransit services apply only to persons with disabilities; revises provisions authorizing certain sign owners to increase sign height under certain circumstances; provides penalties for shooting into or throwing deadly missiles into occupied or unoccupied autonomous vehicle; provides penalties for defacing, injuring, or damaging autonomous vehicle.",
+  "url": "https://legiscan.com/FL/bill/H1233/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1233",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-08",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-08",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "1st Reading (Original Filed Version)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Referred to Economic Infrastructure Subcommittee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Referred to State Affairs Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Referred to Budget Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Referred to Commerce Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Now in Economic Infrastructure Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "PCS added to Economic Infrastructure Subcommittee agenda",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Favorable with CS by Economic Infrastructure Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Reported out of Economic Infrastructure Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Laid on Table under Rule 7.18(a)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "CS Filed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "1st Reading (Committee Substitute 1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Commerce Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Now in Commerce Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Added to Commerce Committee agenda",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Favorable with CS by Commerce Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Reported out of Commerce Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Laid on Table under Rule 7.18(a)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "CS Filed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Bill referred to House Calendar",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "1st Reading (Committee Substitute 2)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Added to Second Reading Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Laid on Table, refer to CS/CS/CS/SB 1220",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3302752,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/H1233/id/3302752",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1233/BillText/Filed/PDF"
+    },
+    {
+      "docId": 3350563,
+      "date": "2026-02-05",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/FL/text/H1233/id/3350563",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1233/BillText/c1/PDF"
+    },
+    {
+      "docId": 3380546,
+      "date": "2026-02-27",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/FL/text/H1233/id/3380546",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1233/BillText/c2/PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-04",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Economic Infrastructure Subcommittee Hearing"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Commerce Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Commerce Committee",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Economic Infrastructure Subcommittee",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Philip Griffitts",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Conerly",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2026-02-04",
+      "desc": "House Economic Infrastructure Subcommittee",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/FL/rollcall/H1233/id/1623400"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "House Commerce Committee",
+      "yea": 23,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/FL/rollcall/H1233/id/1644004"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "House Economic Infrastructure Subcommittee",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/FL/rollcall/H1233/id/1661113"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "House Commerce Committee",
+      "yea": 23,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/FL/rollcall/H1233/id/1661114"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

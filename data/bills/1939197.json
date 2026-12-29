@@ -1,0 +1,232 @@
+{
+  "id": 1939197,
+  "hash": "1a768f4c1404f6f333b168ed9a0a5fe7",
+  "state": "CA",
+  "number": "SB101",
+  "title": "Budget Act of 2025.",
+  "description": "An act making appropriations for the support of the government of the State of California and for several public purposes in accordance with the provisions of Section 12 of Article IV of the Constitution of the State of California, relating to the state budget, to take effect immediately, budget bill.",
+  "url": "https://legiscan.com/CA/bill/SB101/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB101",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2025-06-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-23",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "From printer. May be acted upon on or after February 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-05",
+      "action": "Referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Withdrawn from committee. (Ayes 27. Noes 10. Page 384.)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Read third time. Passed. (Ayes 28. Noes 10. Page 430.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Referred to Com. on BUDGET.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-09",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on BUDGET.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Withdrawn from committee pursuant to Assembly Rule 96.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-12",
+      "action": "(Ayes 56. Noes 18. Page 2154.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-13",
+      "action": "Amendments by Assembly Member Sanchez tabled on motion by Assembly Member Aguiar-Curry. (Ayes 52. Noes 19. Page 2164.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-13",
+      "action": "Read third time. Passed. (Ayes 57. Noes 19. Page 2165.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-13",
+      "action": "In Senate. Concurrence in Assembly amendments pending.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-13",
+      "action": "Assembly amendments concurred in. (Ayes 26. Noes 8. Page 1601.) Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-15",
+      "action": "Enrolled and presented to the Governor at 11 a.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-06-27",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-06-27",
+      "action": "Chaptered by Secretary of State. Chapter 4, Statutes of 2025.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3076830,
+      "date": "2025-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB101/id/3076830",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB101#99INT"
+    },
+    {
+      "docId": 3255932,
+      "date": "2025-06-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB101/id/3255932",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB101#98AMD"
+    },
+    {
+      "docId": 3256643,
+      "date": "2025-06-13",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB101/id/3256643",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB101#97ENR"
+    },
+    {
+      "docId": 3259892,
+      "date": "2025-06-27",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB101/id/3259892",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB101#96CHP"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Scott Wiener",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-03-20",
+      "desc": "Senate 3rd Reading SB101 B. & F.R. (Wiener)",
+      "yea": 28,
+      "nay": 10,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB101/id/1523459"
+    },
+    {
+      "date": "2025-06-13",
+      "desc": "Unfinished Business SB101 Wiener Concurrence",
+      "yea": 26,
+      "nay": 8,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB101/id/1590715"
+    },
+    {
+      "date": "2025-06-13",
+      "desc": "SB 101 Wiener Senate Third Reading By GABRIEL Amend By SANCHEZ Set #1 Motion to Lay on the Table By AGUIAR-CURRY",
+      "yea": 52,
+      "nay": 19,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB101/id/1590716"
+    },
+    {
+      "date": "2025-06-13",
+      "desc": "SB 101 Wiener Senate Third Reading By GABRIEL",
+      "yea": 57,
+      "nay": 19,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB101/id/1590717"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 72,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

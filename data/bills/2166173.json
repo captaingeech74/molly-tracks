@@ -1,0 +1,72 @@
+{
+  "id": 2166173,
+  "hash": "8b53120dfd3d7ec017d3019c71a9cd4e",
+  "state": "US",
+  "number": "HB11225",
+  "title": "_______ Act of 2026",
+  "description": "To amend title 18, United States Code, to prohibit unlawful access to information collected by automated license plate readers.",
+  "url": "https://legiscan.com/US/bill/HB11225/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11225/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-03",
+      "action": "Referred to the House Committee on the Judiciary.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3474384,
+      "date": "2026-12-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB11225/id/3474384",
+      "stateUrl": "https://www.congress.gov/119/bills/hr11225/BILLS-119hr11225ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Scott Peters",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lauren Boebert",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

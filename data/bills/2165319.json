@@ -1,0 +1,60 @@
+{
+  "id": 2165319,
+  "hash": "b5b8f2622e800f5f1725e2178c7dd8f1",
+  "state": "MO",
+  "number": "SB225",
+  "title": "Creates new provisions relating to digital forms of identification",
+  "description": "Creates new provisions relating to digital forms of identification",
+  "url": "https://legiscan.com/MO/bill/SB225/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=138",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468814,
+      "date": "2026-12-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB225/id/3468814",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB225.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joe Nicola",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

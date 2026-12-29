@@ -1,0 +1,66 @@
+{
+  "id": 2075729,
+  "hash": "bee522bf65fbb21369e0e06ca34eec16",
+  "state": "NJ",
+  "number": "S2956",
+  "title": "Exempts certain personal information and entities from certain requirments concerning notification and disclosure of personal data.",
+  "description": "Exempts certain personal information and entities from certain requirments concerning notification and disclosure of personal data.",
+  "url": "https://legiscan.com/NJ/bill/S2956/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S2956",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Withdrawn Because Approved P.L.2025, c.367.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312754,
+      "date": "2026-01-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S2956/id/3312754",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2956_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

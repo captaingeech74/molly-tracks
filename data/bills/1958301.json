@@ -1,0 +1,380 @@
+{
+  "id": 1958301,
+  "hash": "c4b7b91824b00563ba598a4b60c1ddb9",
+  "state": "TN",
+  "number": "SB1068",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 39; Title 47; Title 48; Title 55; Title 56; Title 62; Title 66 and Title 67, relative to motor vehicles.",
+  "description": "As enacted, revises various provisions of the Modernization of Towing, Immobilization, and Oversight Normalization Act. - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 39; Title 47; Title 48; Title 55; Title 56; Title 62; Title 66 and Title 67.",
+  "url": "https://legiscan.com/TN/bill/SB1068/2025",
+  "stateUrl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1068&ga=114",
+  "session": {
+    "id": 2161,
+    "name": "114th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-05",
+      "action": "Filed for introduction",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-10",
+      "action": "Introduced, Passed on First Consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-12",
+      "action": "Passed on Second Consideration, refer to Senate Energy, Ag., and Nat. Resources Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Recalled from Senate Energy, Ag., & Natural Resources Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Refer to Senate Commerce & Labor Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Placed on Senate Commerce and Labor Committee calendar for 2/25/2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 8, Nays 0 PNV 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Recalled from Senate Calendar Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Refer to Senate Finance, Ways & Means Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Placed on Senate Finance, Ways, and Means Committee calendar for 3/11/2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 11, Nays 0 PNV 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Placed on Senate Regular Calendar for 3/24/2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Senate adopted Amendment (Amendment 1 - SA0030)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Senate adopted Amendment (Amendment 2 - SA0082)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Passed Senate as amended, Ayes 31, Nays 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Engrossed; ready for transmission to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Sponsor(s) Added.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Rcvd. from S., held on H. desk.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Subst. for comp. HB.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Am. withdrawn. (Amendment 1 - HA0132)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Am. withdrawn. (Amendment 2 - HA0133)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "H. adopted am. (Amendment 3 - HA0530)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "H. adopted am. (Amendment 4 - HA0531)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "H. adopted am. (Amendment 5 - HA0532)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Passed H., as am., Ayes 88, Nays 7, PNV 2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Placed on Senate Message Calendar 3 for 4/22/2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Concurred, Ayes 29, Nays 1 (Amendment 3 - HA0530)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Concurred, Ayes 30, Nays 1 (Amendment 4 - HA0531)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Concurred, Ayes 31, Nays 1 (Amendment 5 - HA0532)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Sponsor(s) Added.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Enrolled and ready for signatures",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Signed by Senate Speaker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Signed by H. Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Transmitted to Governor for action.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-09",
+      "action": "Signed by Governor.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Pub. Ch. 457",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Effective date(s) 05/09/2025",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3103494,
+      "date": "2025-02-05",
+      "type": "Draft",
+      "url": "https://legiscan.com/TN/text/SB1068/id/3103494",
+      "stateUrl": "https://www.capitol.tn.gov/Bills/114/Bill/SB1068.pdf"
+    },
+    {
+      "docId": 3238060,
+      "date": "2025-05-14",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/TN/text/SB1068/id/3238060",
+      "stateUrl": "https://publications.tnsosfiles.com/acts/114/pub/pc0457.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-25",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Cordell Hull Building",
+      "description": "Senate Commerce And Labor Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Cordell Hull Building",
+      "description": "Senate Finance, Ways And Means Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jack Johnson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bill Powers",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Shane Reeves",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Edward Jackson",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2025-02-25",
+      "desc": "SENATE COMMERCE AND LABOR COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 8, Nays 0 PNV 0",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1498882"
+    },
+    {
+      "date": "2025-03-11",
+      "desc": "SENATE FINANCE, WAYS AND MEANS COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 11, Nays 0 PNV 0",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1512658"
+    },
+    {
+      "date": "2025-03-24",
+      "desc": "FLOOR VOTE: as Amended Third Consideration",
+      "yea": 31,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1525786"
+    },
+    {
+      "date": "2025-04-22",
+      "desc": "FLOOR VOTE: REGULAR CALENDAR 2 AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "yea": 88,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1554122"
+    },
+    {
+      "date": "2025-04-22",
+      "desc": "FLOOR VOTE: Motion to Concur House Amendment # 3",
+      "yea": 29,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1556549"
+    },
+    {
+      "date": "2025-04-22",
+      "desc": "FLOOR VOTE: Motion to Concur House Amendment # 4",
+      "yea": 30,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1556550"
+    },
+    {
+      "date": "2025-04-22",
+      "desc": "FLOOR VOTE: Motion to Concur House Amendment # 5",
+      "yea": 31,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/TN/rollcall/SB1068/id/1556551"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "id": 2109035,
+  "hash": "bc3f6e2cb66c78b64ff018cc57d20ebb",
+  "state": "NY",
+  "number": "S09131",
+  "title": "Relates to data broker regulation; prohibits the acquisition of personally identifiable information through fraudulent means; requires a data broker to develop, implement, and maintain a comprehensive information security program; requires data brokers operating in the state of New York to register with the attorney general.",
+  "description": "Relates to data broker regulation; prohibits the acquisition of personally identifiable information through fraudulent means; requires a data broker to develop, implement, and maintain a comprehensive information security program; requires data brokers operating in the state of New York to register with the attorney general.",
+  "url": "https://legiscan.com/NY/bill/S09131/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S9131",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Internet and Technology",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "REFERRED TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3349985,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S09131/id/3349985",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09131&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09131"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2024-06-03",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "332 CAP",
+      "description": "Senate Rules Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kristen Gonzalez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

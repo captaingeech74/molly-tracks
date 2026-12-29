@@ -1,0 +1,120 @@
+{
+  "id": 2152340,
+  "hash": "668486c95972cdd751f1de80b537fec2",
+  "state": "US",
+  "number": "HB9076",
+  "title": "Postal Data Privacy Act of 2026",
+  "description": "To require a court order for use of a mail cover.",
+  "url": "https://legiscan.com/US/bill/HB9076/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9076/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-05-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-05-29",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Referred to the House Committee on the Judiciary.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3443361,
+      "date": "2026-05-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB9076/id/3443361",
+      "stateUrl": "https://www.congress.gov/119/bills/hr9076/BILLS-119hr9076ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Gay Scanlon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Henry Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James McGovern",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Eleanor Norton",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sara Jacobs",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marc Veasey",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Craig",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melanie Stansbury",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rashida Tlaib",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

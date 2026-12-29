@@ -1,0 +1,69 @@
+{
+  "id": 2135651,
+  "hash": "c978f4b0098ffaadfedd37245f5e9d5c",
+  "state": "MN",
+  "number": "HF4456",
+  "title": "Data brokers required to register with the attorney general, account established, enforcement and civil penalties provided, and money appropriated.",
+  "description": "Data brokers required to register with the attorney general, account established, enforcement and civil penalties provided, and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF4456/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4456/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-18",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce Finance & Policy",
+  "history": [
+    {
+      "date": "2026-03-18",
+      "action": "Introduction and first reading, referred to Commerce Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3398178,
+      "date": "2026-03-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4456/id/3398178",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4456/versions/0/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-07",
+      "time": "08:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Commerce Finance and Policy"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Steve Elkins",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

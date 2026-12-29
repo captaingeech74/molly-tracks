@@ -1,0 +1,102 @@
+{
+  "id": 2114183,
+  "hash": "5554224b3c2a3ee0dd0422a56194516e",
+  "state": "WY",
+  "number": "HB0181",
+  "title": "Biometric data and license plate readers-regulation.",
+  "description": "AN ACT relating to the administration of the government; prohibiting governmental entities from using biometric data to identify a person or verify a person's identity; prohibiting governmental entities from using geolocation data to identify the location of a person or motor vehicle; prohibiting governmental entities from using automatic license plate reader systems to identify motor vehicles or collect fees on highways; prohibiting governmental entities from contracting with third party vendors to use biometric data, geolocation data and automatic license plate reader systems; requiring governmental entities to adopt policies as specified; providing exceptions; providing a civil cause of action; amending the Wyoming Governmental Claims Act; providing definitions; making conforming amendments; specifying applicability; and providing for an effective date.",
+  "url": "https://legiscan.com/WY/bill/HB0181/2026",
+  "stateUrl": "https://www.wyoleg.gov/Legislation/2026/HB0181",
+  "session": {
+    "id": 2213,
+    "name": "2026 Budget Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-02-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-11",
+      "action": "Bill Number Assigned",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Received for Introduction",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Did not Consider for Introduction",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3358409,
+      "date": "2026-02-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WY/text/HB0181/id/3358409",
+      "stateUrl": "https://www.wyoleg.gov/2026/Introduced/HB0181.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Singh",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ocean Andrew",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Karlee Provenza",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Ide",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Laura Pearson",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Chris Rothfuss",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

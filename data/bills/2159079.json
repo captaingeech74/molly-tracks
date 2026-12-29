@@ -1,0 +1,78 @@
+{
+  "id": 2159079,
+  "hash": "c1ddf83da1166a619faaa8c83bd16e34",
+  "state": "US",
+  "number": "HB10609",
+  "title": "Don’t Spy On Me Act of 2026",
+  "description": "To prohibit the establishment, maintenance, and sharing of vehicle fingerprinting databases by the heads of Government agencies, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB10609/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10609/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Oversight And Government Reform",
+  "history": [
+    {
+      "date": "2026-09-24",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-24",
+      "action": "Referred to the House Committee on Oversight and Government Reform.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3460842,
+      "date": "2026-09-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10609/id/3460842",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10609/BILLS-119hr10609ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Marlin Stutzman",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Andy Harris",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pat Harrigan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

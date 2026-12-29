@@ -1,0 +1,157 @@
+{
+  "id": 2078098,
+  "hash": "d81d7ef54ab159a7c9becb1db8deb10a",
+  "state": "VA",
+  "number": "SB232",
+  "title": "Consumer Data Protection Act; prohibitions and duties relating to minors.",
+  "description": "Consumer Data Protection Act; prohibitions and duties relating to minors. Prohibits a controller of an online service, product, or feature from entering into certain agreements with a known minor, unless such controller obtains verified consent from the minor's parent as specified in the bill. The bill imposes certain duties on a controller of an online service, product, or feature related to advertising, algorithm use, and reasonable care toward known minors. The bill expands the consumer rights of a parent to minors and adds a provision allowing a parent to obtain a copy of the minor's data. Current law offers certain consumer rights to the parents of children younger than age 13. The bill has a delayed effective date of January 1, 2027.",
+  "url": "https://legiscan.com/VA/bill/SB232/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB232",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-12",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-12",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100794D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Reported from General Laws and Technology (8-Y 6-N 1-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Constitutional reading dispensed Block Vote (on 1st reading) (38-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Passed by for the day Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Motion to recommit to General Laws and Technology agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Recommitted to General Laws and Technology",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3315095,
+      "date": "2026-01-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB232/id/3315095",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB232/text/SB232"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Head",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Reported from General Laws and Technology (8-Y 6-N 1-A)",
+      "yea": 8,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB232/id/1619575"
+    },
+    {
+      "date": "2026-01-30",
+      "desc": "Constitutional reading dispensed Block Vote (on 1st reading) (38-Y 0-N 0-A)",
+      "yea": 38,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB232/id/1620042"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB232/id/1627291"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

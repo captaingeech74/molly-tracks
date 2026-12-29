@@ -1,0 +1,97 @@
+{
+  "id": 2142498,
+  "hash": "b3b7737c8262b60ff87a1b5273c99c57",
+  "state": "NY",
+  "number": "S09890",
+  "title": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+  "description": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+  "url": "https://legiscan.com/NY/bill/S09890/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S9890",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-04-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2026-04-13",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-10-21",
+      "action": "AMEND AND RECOMMIT TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-10-21",
+      "action": "PRINT NUMBER 9890A",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3416936,
+      "date": "2026-04-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S09890/id/3416936",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09890&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09890"
+    },
+    {
+      "docId": 3463725,
+      "date": "2026-04-13",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/S09890/id/3463725",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09890&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09890A"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michelle Hinchey",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Shelley Mayer",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "James Sanders",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lea Webb",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

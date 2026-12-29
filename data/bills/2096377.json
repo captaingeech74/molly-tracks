@@ -1,0 +1,72 @@
+{
+  "id": 2096377,
+  "hash": "5b777460c58070c87f33b54c86d062af",
+  "state": "NJ",
+  "number": "A3574",
+  "title": "Requires redaction and nondisclosure of home address of elected officials and candidates for elected office.",
+  "description": "Requires redaction and nondisclosure of home address of elected officials and candidates for elected office.",
+  "url": "https://legiscan.com/NJ/bill/A3574/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A3574",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3335426,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A3574/id/3335426",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3574_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Louis Greenwald",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Carol Murphy",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joe Danielsen",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

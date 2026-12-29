@@ -1,0 +1,259 @@
+{
+  "id": 1908094,
+  "hash": "b655f06c2110415427148e4d6c3fb973",
+  "state": "CA",
+  "number": "AB109",
+  "title": "Budget Act of 2026.",
+  "description": "An act making appropriations for the support of the government of the State of California and for several public purposes in accordance with the provisions of Section 12 of Article IV of the Constitution of the State of California, relating to the state budget, to take effect immediately, budget bill.",
+  "url": "https://legiscan.com/CA/bill/AB109/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB109",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-06-29",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-01-09",
+      "action": "From printer. May be heard in committee February 8.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Referred to Com. on BUDGET.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Withdrawn from committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Ordered to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "(Ayes 53. Noes 17. Page 643.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 53. Noes 17. Page 717.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Measure version as amended on June 3 corrected.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-11",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "From committee: Do pass. (Ayes 12. Noes 4.) (June 15).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 28. Noes 9. Page 4758.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-15",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Assembly Rule 63 suspended. (Ayes 15. Noes 50. Page 5697.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 60. Noes 19. Page 5698.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "Enrolled and presented to the Governor at 11 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Chaptered by Secretary of State - Chapter 19, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3043990,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB109/id/3043990",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB109#99INT"
+    },
+    {
+      "docId": 3446582,
+      "date": "2026-06-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB109/id/3446582",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB109#98AMD"
+    },
+    {
+      "docId": 3448346,
+      "date": "2026-06-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB109/id/3448346",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB109#97AMD"
+    },
+    {
+      "docId": 3449689,
+      "date": "2026-06-15",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB109/id/3449689",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB109#96ENR"
+    },
+    {
+      "docId": 3451684,
+      "date": "2026-06-29",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/AB109/id/3451684",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB109#95CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-06-15",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Budget and Fiscal Review Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jesse Gabriel",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-03-20",
+      "desc": "AB 109 Gabriel Assembly Third Reading",
+      "yea": 53,
+      "nay": 17,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB109/id/1523672"
+    },
+    {
+      "date": "2026-06-15",
+      "desc": "Do pass",
+      "yea": 12,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB109/id/1709549"
+    },
+    {
+      "date": "2026-06-15",
+      "desc": "Assembly 3rd Reading AB109 Gabriel By Laird",
+      "yea": 28,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB109/id/1709550"
+    },
+    {
+      "date": "2026-06-15",
+      "desc": "AB 109 GABRIEL Concurrence in Senate Amendments",
+      "yea": 60,
+      "nay": 19,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB109/id/1710554"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 72,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,126 @@
+{
+  "id": 2153160,
+  "hash": "037f3605fc757dd9486d306b4eec1168",
+  "state": "PA",
+  "number": "SB1350",
+  "title": "Further providing for definitions and for unlawful acts or practices and exclusions; and providing for conduct relating to reproductive health data and sexual health data.",
+  "description": "An Act amending the act of December 17, 1968 (P.L.1224, No.387), known as the Unfair Trade Practices and Consumer Protection Law, further providing for definitions and for unlawful acts or practices and exclusions; and providing for conduct relating to reproductive health data and sexual health data.",
+  "url": "https://legiscan.com/PA/bill/SB1350/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/sb1350",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Protection & Professional Licensure",
+  "history": [
+    {
+      "date": "2026-06-05",
+      "action": "Referred to Consumer Protection & Professional Licensure",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3446256,
+      "date": "2026-06-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/SB1350/id/3446256",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1350/PN1777"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Maria Collett",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "John Kane",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Carolyn Comitta",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Wayne Fontana",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steven Santarsiero",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jay Costa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nikil Saval",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Amanda Cappelletti",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Arthur Haywood",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Christine Tartaglione",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Judy Schwank",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Timothy Kearney",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

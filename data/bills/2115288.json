@@ -1,0 +1,60 @@
+{
+  "id": 2115288,
+  "hash": "e8ecac07062d8b1e05cd4dc413af2150",
+  "state": "NJ",
+  "number": "A4083",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal information concerning court administrators and deputy court administrators.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal information concerning court administrators and deputy court administrators.",
+  "url": "https://legiscan.com/NJ/bill/A4083/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4083",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3370006,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4083/id/3370006",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4083_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

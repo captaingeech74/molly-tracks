@@ -1,0 +1,746 @@
+{
+  "id": 2102245,
+  "hash": "ec0b5107eefcf3beb24471a129995c4b",
+  "state": "IL",
+  "number": "SB3048",
+  "title": "DOMESTIC VIOLENCE-LETHALITY",
+  "description": "Amends the Freedom of Information Act. Exempts from disclosure under the Act information, records, or recordings collected by law enforcement in a behavioral threat assessment or domestic violence lethality assessment. Amends the Illinois Domestic Violence Act of 1986. Provides that beginning January 1, 2029, for law enforcement agencies using lethality assessments, the continuing education should include training on policies and procedures for administering a lethality assessment. Provides that by January 1, 2028, the Department of Human Services, in cooperation with the Illinois State Police, shall create a domestic violence lethality tool kit for use by law enforcement agencies. Authorizes the Illinois State Police and the Department of Human Services to engage with interested groups to review and provide feedback on a template. Requires this feedback to be gathered and analyzed by August 1, 2027. Provides that based on this feedback, model policies and protocols shall be developed that law enforcement agencies may use or reference in developing their domestic violence lethality assessment template, policies, protocols, training, and referrals to domestic violence services. Provides that nothing in the Act imposes any additional liability on a law enforcement officer or agency acting in good faith administering these assessments.",
+  "url": "https://legiscan.com/IL/bill/SB3048/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3048&GAID=18&DocTypeID=SB&LegId=165594&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-08-18",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Filed with Secretary by Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Assigned to Criminal Law",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Added as Co-Sponsor Sen. Laura M. Murphy",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Criminal Law",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Committee Amendment No. 1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Do Pass as Amended Criminal Law; 009-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Placed on Calendar Order of 2nd Reading March 12, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Floor Amendment No. 2 Assignments Refers to Criminal Law",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Placed on Calendar Order of 3rd Reading April 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Floor Amendment No. 2 Recommend Do Adopt Criminal Law; 008-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Senate Floor Amendment No. 2 Adopted; Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Third Reading - Passed; 056-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Added as Co-Sponsor Sen. Li Arellano, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Chief House Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added as Co-Sponsor Sen. Darby A. Hills",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added as Co-Sponsor Sen. Kimberly A. Lightford",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Assigned to Police & Fire Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Committee Deadline Extended-Rule 9(b) May 15, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "House Committee Amendment No. 1 Filed with Clerk by Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "House Committee Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "House Committee Amendment No. 2 Filed with Clerk by Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "House Committee Amendment No. 2 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "House Committee Amendment No. 1 Rules Refers to Police & Fire Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "House Committee Amendment No. 2 Rules Refers to Police & Fire Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "House Committee Amendment No. 1 Adopted in Police & Fire Committee; by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "House Committee Amendment No. 2 Adopted in Police & Fire Committee; by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Do Pass as Amended / Short Debate Police & Fire Committee; 011-002-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Jehan Gordon-Booth",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Chief Co-Sponsor Rep. John M. Cabello",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Chief Co-Sponsor Rep. La Shawn K. Ford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Joyce Mason",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Lindsey LaPointe",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Margaret A. DeLaRosa",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Elizabeth \"Lisa\" Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Third Reading - Short Debate - Passed 109-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Nicole La Ha",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Debbie Meyers-Martin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Martha Deuter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Secretary's Desk - Concurrence House Amendment(s) 1, 2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Placed on Calendar Order of Concurrence House Amendment(s) 1, 2 - May 25, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added as Co-Sponsor Sen. Sally J. Turner",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 1 Motion to Concur Filed with Secretary Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 1 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 2 Motion to Concur Filed with Secretary Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 2 Motion to Concur Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 1 Motion to Concur Assignments Referred to Criminal Law",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 2 Motion to Concur Assignments Referred to Criminal Law",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 1 Motion To Concur Recommended Do Adopt Criminal Law; 008-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "House Committee Amendment No. 2 Motion To Concur Recommended Do Adopt Criminal Law; 008-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Committee Amendment No. 1 Senate Concurs 057-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "House Committee Amendment No. 2 Senate Concurs 057-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Senate Concurs",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-18",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-18",
+      "action": "Effective Date January 1, 2027",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-18",
+      "action": "Public Act . . . . . . . . . 104-0836",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341677,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3048/id/3341677",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206941&DocName=10400SB3048&DocNum=3048&DocTypeID=SB&LegID=165594&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3419415,
+      "date": "2026-04-15",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB3048/id/3419415",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206941&DocName=10400SB3048eng&DocNum=3048&DocTypeID=SB&LegID=165594&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3443616,
+      "date": "2026-05-31",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB3048/id/3443616",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206941&DocName=10400SB3048enr&DocNum=3048&DocTypeID=SB&LegID=165594&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-10",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 409",
+      "description": "Senate Criminal Law Committee Hearing"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Police & Fire Committee Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House Police & Fire Committee Hearing"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "Room 409",
+      "description": "Senate Criminal Law Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Julie Morrison",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Laura Murphy",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mattie Hunter",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Li Arellano",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Darby Hills",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kimberly Lightford",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sally Turner",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ann Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jehan Gordon-Booth",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Cabello",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "LaShawn Ford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joyce Mason",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 26,
+  "votes": [
+    {
+      "date": "2026-03-10",
+      "desc": "Senate Criminal Law Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719429"
+    },
+    {
+      "date": "2026-03-10",
+      "desc": "Senate Criminal Law Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719430"
+    },
+    {
+      "date": "2026-04-14",
+      "desc": "Senate Criminal Law Committee",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719431"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "House Police &amp; Fire Committee Committee",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719432"
+    },
+    {
+      "date": "2026-05-28",
+      "desc": "Senate Criminal Law Committee",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719433"
+    },
+    {
+      "date": "2026-05-28",
+      "desc": "Senate Criminal Law Committee",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719434"
+    },
+    {
+      "date": "2026-04-15",
+      "desc": "Senate Third Reading",
+      "yea": 56,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719435"
+    },
+    {
+      "date": "2026-05-21",
+      "desc": "House Third Reading",
+      "yea": 109,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719436"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "Senate Concurrence",
+      "yea": 57,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719437"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "Senate Concurrence",
+      "yea": 57,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3048/id/1719438"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 76,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

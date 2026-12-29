@@ -1,0 +1,159 @@
+{
+  "id": 2007612,
+  "hash": "1c76b363a1872cadc76ddd5394cab077",
+  "state": "MN",
+  "number": "SF2669",
+  "title": "Omnibus Health and Human Services policy and appropriations",
+  "description": "Omnibus Health and Human Services policy and appropriations",
+  "url": "https://legiscan.com/MN/bill/SF2669/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2669/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-17",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Referred to Health and Human Services",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Comm report: To pass as amended and re-refer to Taxes",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Comm report: To pass as amended and re-refer to Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Comm report: To pass as amended",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Second reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Rule 45-amend, subst. General Orders HF2435, SF indefinitely postponed",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3175329,
+      "date": "2025-03-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF2669/id/3175329",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2669/versions/0/pdf/"
+    },
+    {
+      "docId": 3217727,
+      "date": "2025-04-22",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF2669/id/3217727",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2669/versions/1/pdf/"
+    },
+    {
+      "docId": 3220307,
+      "date": "2025-04-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF2669/id/3220307",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2669/versions/2/pdf/"
+    },
+    {
+      "docId": 3225591,
+      "date": "2025-04-30",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF2669/id/3225591",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2669/versions/3/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-27",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-10",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-23",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-04-28",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Melissa Wiklund",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Alice Mann",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

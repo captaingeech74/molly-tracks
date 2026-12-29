@@ -1,0 +1,66 @@
+{
+  "id": 2109123,
+  "hash": "1014f6680ed59b53e3ac95a584bab553",
+  "state": "KS",
+  "number": "HB2721",
+  "title": "Modifying an exception to the Kansas Open Records Act concerning software programs for electronic data processing.",
+  "description": "Modifying an exception to the Kansas Open Records Act concerning software programs for electronic data processing.",
+  "url": "https://legiscan.com/KS/bill/HB2721/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/hb2721/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "House Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "House Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3350014,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/HB2721/id/3350014",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2721_00_0000.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Judiciary",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

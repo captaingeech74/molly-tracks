@@ -1,0 +1,139 @@
+{
+  "id": 2087306,
+  "hash": "83e8a10f7a9f890efbdecd73d9e8bd7a",
+  "state": "KY",
+  "number": "HB442",
+  "title": "AN ACT relating to privacy for attorneys involved in criminal actions.",
+  "description": "Amend KRS 61.7991 to add state and federal prosecutors and public defenders to the definition of \"covered person\"; authorize standing for a civil action for injunctive or declaratory relief for unauthorized disclosure; provide that the removal of information does not apply to financial disclosures required under KRS Chapter 61.",
+  "url": "https://legiscan.com/KY/bill/HB442/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb442.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-03-18",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Committee on Committees",
+  "history": [
+    {
+      "date": "2026-01-20",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "to Judiciary (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "reported favorably, 1st reading, to Calendar with Committee Substitute (1)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "2nd reading, to Rules",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "floor amendment (1) filed to Committee Substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "posted for passage in the Regular Orders of the Day for Monday, March 16 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "3rd reading, passed 89-4 with Committee Substitute (1) and Floor Amendment (1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "received in Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "to Committee on Committees (S)",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3324772,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB442/id/3324772",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb442/orig_bill.pdf"
+    },
+    {
+      "docId": 3397679,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/KY/text/HB442/id/3397679",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb442/bill.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-11",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Annex Room 149",
+      "description": "House Committee On Judiciary"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Nicolas Wilson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-17",
+      "desc": "House: Veto Override RCS# 271",
+      "yea": 89,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KY/rollcall/HB442/id/1665140"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

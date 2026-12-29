@@ -1,0 +1,373 @@
+{
+  "id": 1971170,
+  "hash": "2dd9116e202f3de9d91aefc289d8c639",
+  "state": "VT",
+  "number": "H0243",
+  "title": "An act relating to the regulation of business organizations",
+  "description": "An act relating to the regulation of business organizations",
+  "url": "https://legiscan.com/VT/bill/H0243/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.243",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-01",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-18",
+      "action": "Read first time and referred to the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Notice Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Referred to Committee on Ways and Means per Rule 35(a)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Notice Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Action Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Rep. Cooper of Pownal reported for the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Rep. Burkhardt of South Burlington recommended for the Committee on Ways and Means",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Rep. Burkhardt of South Burlington and Cooper of Pownal moved to amend the report of the Committee on Ways and Means, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Report of the Committee on Commerce and Economic Development amended as recommended by the Committee on Ways and Means, as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Report of Committee on Commerce and Economic Development, as amended, agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Third Reading ordered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Action Calendar: Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Read third time and passed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Read 1st time & referred to Committee on Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Entered on Notice Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Favorable report with proposal of amendment by Committee on Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "New Business/Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Favorable report with proposal of amendment by Committee on Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Read 2nd time, reported favorably with proposal of amendment by Senator Mattos for Committee on Finance",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Proposal of amendment by Committee on Finance agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "3rd reading ordered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "New Business/Third Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Read 3rd time & passed in concurrence with proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-15",
+      "action": "Senate Message: Passed in concurrence with proposal of amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-16",
+      "action": "Notice Calendar: Senate Proposal of Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Action Calendar: Senate Proposal of Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Rep. Cooper of Pownal moved to postpone action until 4/23/2025, which was agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-18",
+      "action": "Action Calendar: Action postponed until 4/23/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Action Calendar: Action postponed until 4/23/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Action Calendar: Action postponed until 4/23/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Senate proposal of amendment concurred in",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-24",
+      "action": "House message: House concurred in Senate proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Delivered to the Governor on April 25, 2025",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Signed by Governor on May 1, 2025",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-02",
+      "action": "House message: Governor approved bill on May 1, 2025",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3121480,
+      "date": "2025-02-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0243/id/3121480",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0243/H-0243%20As%20Introduced.pdf"
+    },
+    {
+      "docId": 3187649,
+      "date": "2025-03-25",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/VT/text/H0243/id/3187649",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0243/H-0243%20As%20passed%20by%20the%20House%20Official.pdf"
+    },
+    {
+      "docId": 3221956,
+      "date": "2025-04-25",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VT/text/H0243/id/3221956",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0243/H-0243%20As%20Passed%20by%20Both%20House%20and%20Senate%20Official.pdf"
+    },
+    {
+      "docId": 3233990,
+      "date": "2025-05-07",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VT/text/H0243/id/3233990",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT010/ACT010%20As%20Enacted.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-11",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Ways and Means Hearing"
+    },
+    {
+      "date": "2025-03-18",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Ways and Means Hearing"
+    },
+    {
+      "date": "2025-04-04",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Finance Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Finance Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Michael Marcotte",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Edye Graning",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kirk White",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 69,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

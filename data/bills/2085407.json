@@ -1,0 +1,318 @@
+{
+  "id": 2085407,
+  "hash": "0629d8c6684fc48cf8eb7f3783c4eda4",
+  "state": "VA",
+  "number": "SB338",
+  "title": "Consumer Data Protection Act; data controller responsibilities, precise geolocation data.",
+  "description": "Consumer Data Protection Act; data controller responsibilities; precise geolocation data. Provides that, for purposes of the Consumer Data Protection Act, a controller of personal data shall not sell or offer for sale precise geolocation data concerning a consumer.",
+  "url": "https://legiscan.com/VA/bill/SB338/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB338",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100141D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Reported from General Laws and Technology (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Constitutional reading dispensed Block Vote (on 1st reading) (38-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Passed by for the day Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Engrossed by Senate (Voice Vote)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Read third time and passed Senate (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Reported from Communications, Technology and Innovation with amendment(s) (22-Y 0-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Read third time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "committee amendment agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Engrossed by House as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Passed House with amendment (96-Y 0-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "House Amendment agreed to by Senate (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB338)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Bill text as passed Senate and House (SB338ER)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB338)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Enrolled Bill communicated to Governor on March 10, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Approved by Governor-Chapter 820 (effective 7/1/2026)",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Acts of Assembly Chapter text (CHAP0820)",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3322757,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB338/id/3322757",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB338/text/SB338"
+    },
+    {
+      "docId": 3385660,
+      "date": "2026-03-05",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/SB338/id/3385660",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB338/text/SB338ER"
+    },
+    {
+      "docId": 3426218,
+      "date": "2026-04-13",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VA/text/SB338/id/3426218",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB338/text/CHAP0820"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    },
+    {
+      "date": "2026-02-23",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Russet Perry",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "David Suetterlein",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Reported from General Laws and Technology (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB338/id/1619573"
+    },
+    {
+      "date": "2026-01-30",
+      "desc": "Constitutional reading dispensed Block Vote (on 1st reading) (38-Y 0-N 0-A)",
+      "yea": 38,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB338/id/1620047"
+    },
+    {
+      "date": "2026-02-03",
+      "desc": "Read third time and passed Senate (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB338/id/1621713"
+    },
+    {
+      "date": "2026-02-23",
+      "desc": "Reported from Communications, Technology and Innovation with amendment(s) (22-Y 0-N)",
+      "yea": 22,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB338/id/1640855"
+    },
+    {
+      "date": "2026-02-26",
+      "desc": "Passed House with amendment (96-Y 0-N 0-A)",
+      "yea": 96,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB338/id/1646938"
+    },
+    {
+      "date": "2026-03-02",
+      "desc": "House Amendment agreed to by Senate",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB338/id/1648928"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

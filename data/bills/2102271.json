@@ -1,0 +1,144 @@
+{
+  "id": 2102271,
+  "hash": "b1aaa04c2158911b2a0b82e61b8f09a6",
+  "state": "IL",
+  "number": "SB2994",
+  "title": "GENETIC PRIVACY-NEUROTECH",
+  "description": "Amends the Genetic Information Privacy Act. Adds legislative findings. Defines \"neurotechnology\" and \"neurotechnology data\". Prohibits insurers from using genetic testing or neurotechnology data (rather than only genetic testing) for nontherapeutic purposes or underwriting, with limited exceptions. Prohibits employers, employment agencies, labor organizations, and licensing agencies from requesting, requiring, or using neurotechnology data in employment decisions, subject to specified exceptions. Adds new provisions governing confidentiality, consent, privacy policies, and security requirements for entities collecting neurotechnology data. Regulates disclosure to government agencies and sets conditions for clinical research. Makes conforming changes. Effective January 1, 2027.",
+  "url": "https://legiscan.com/IL/bill/SB2994/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2994&GAID=18&DocTypeID=SB&LegId=165491&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Filed with Secretary by Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate Committee Amendment No. 1 To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Senate Committee Amendment No. 1 Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341703,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2994/id/3341703",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206838&DocName=10400SB2994&DocNum=2994&DocTypeID=SB&LegID=165491&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

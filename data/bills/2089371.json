@@ -1,0 +1,199 @@
+{
+  "id": 2089371,
+  "hash": "86eb427c8e5d8edd98525c425ec86134",
+  "state": "NM",
+  "number": "SB40",
+  "title": "Driver Privacy And Safety Act",
+  "description": "Driver Privacy And Safety Act",
+  "url": "https://legiscan.com/NM/bill/SB40/2026",
+  "stateUrl": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legtype=B&legno=40&year=26",
+  "session": {
+    "id": 2251,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-04",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "Sent to SCC - Referrals: SCC/STBTC/SJC",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "SCC: Reported by committee to fall within the purview of a 30 day session",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-30",
+      "action": "STBTC: Reported by committee with Do Pass recommendation",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "SJC: Reported by committee with Do Not Pass but with a Do Pass recommendation on Committee Substitution",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Passed in the Senate - Y:32 N:8",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Sent to HJC - Referrals: HJC",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-14",
+      "action": "HJC: Reported by committee with Do Pass recommendation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Passed in the House of Representatives - Y:42 N:22",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Signed by Governor - Chapter 20 - Mar. 4",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3327226,
+      "date": "2026-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NM/text/SB40/id/3327226",
+      "stateUrl": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0040.pdf"
+    },
+    {
+      "docId": 3386165,
+      "date": "2026-03-05",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NM/text/SB40/id/3386165",
+      "stateUrl": "https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0040.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room 321",
+      "description": "Senate Tax, Business and Transportation Committee"
+    },
+    {
+      "date": "2026-02-07",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 321",
+      "description": "Senate Judiciary Committee"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room 321",
+      "description": "Senate Judiciary Committee"
+    },
+    {
+      "date": "2026-02-14",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 309",
+      "description": "House Judiciary Committee"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Peter Wirth",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Christine Chandler",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cindy Nava",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Heather Berghmans",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Debbie O'Malley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Marianna Anaya",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cristina Parajon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2026-02-12",
+      "desc": "Senate Final Passage",
+      "yea": 32,
+      "nay": 8,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NM/rollcall/SB40/id/1632874"
+    },
+    {
+      "date": "2026-02-17",
+      "desc": "House Final Passage",
+      "yea": 42,
+      "nay": 22,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NM/rollcall/SB40/id/1636280"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

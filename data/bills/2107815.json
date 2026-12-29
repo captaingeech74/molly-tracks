@@ -1,0 +1,472 @@
+{
+  "id": 2107815,
+  "hash": "33d0ffd0a72921e1106ca7240c6653a0",
+  "state": "IL",
+  "number": "SB3449",
+  "title": "MOBILE ID CARDS & LICENSES",
+  "description": "Amends the Illinois Identification Card Act. Changes references from \"electronic credential\" to \"mobile identification card\". Provides that no relying party, including law enforcement, may take physical possession of a mobile identification card holder's mobile device for purposes of verifying the mobile identification card holder's identity. Amends the Illinois Vehicle Code. Inserts conforming provisions concerning requirements for mobile driver's licenses. Makes other changes.",
+  "url": "https://legiscan.com/IL/bill/SB3449/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3449&GAID=18&DocTypeID=SB&LegId=166407&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-08-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Filed with Secretary by Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Postponed - Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate Committee Amendment No. 1 Postponed - Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Senate Committee Amendment No. 1 Postponed - Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Do Pass Executive; 012-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Placed on Calendar Order of 2nd Reading March 12, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Senate Floor Amendment No. 3 Filed with Secretary by Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Senate Floor Amendment No. 3 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Floor Amendment No. 2 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Floor Amendment No. 3 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Placed on Calendar Order of 3rd Reading April 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Senate Floor Amendment No. 3 Recommend Do Adopt Executive; 010-002-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Senate Floor Amendment No. 3 Adopted; Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Third Reading - Passed; 046-011-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Senate Committee Amendment No. 1 Tabled Pursuant to Rule 5-4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Senate Floor Amendment No. 2 Tabled Pursuant to Rule 5-4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added as Chief Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added as Co-Sponsor Sen. Laura M. Murphy",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Chief House Sponsor Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Assigned to Transportation: Vehicles & Safety",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Do Pass / Short Debate Transportation: Vehicles & Safety; 010-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Patrick Windhorst",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Third Reading/Final Action Deadline Extended-9(b) May 31, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Third Reading - Short Debate - Passed 109-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Norine K. Hammond",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Michael J. Coffey, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Effective Date August 7, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Public Act . . . . . . . . . 104-0821",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354878,
+      "date": "2026-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3449/id/3354878",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207753&DocName=10400SB3449&DocNum=3449&DocTypeID=SB&LegID=166407&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3420670,
+      "date": "2026-04-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB3449/id/3420670",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207753&DocName=10400SB3449eng&DocNum=3449&DocTypeID=SB&LegID=166407&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3441870,
+      "date": "2026-05-27",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB3449/id/3441870",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207753&DocName=10400SB3449enr&DocNum=3449&DocTypeID=SB&LegID=166407&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-04",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-11",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House Transportation: Vehicles & Safety Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lakesia Collins",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Laura Murphy",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Patrick Windhorst",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony McCombie",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Norine Hammond",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Coffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2026-03-11",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3449/id/1721546"
+    },
+    {
+      "date": "2026-04-15",
+      "desc": "Senate Executive Committee",
+      "yea": 10,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3449/id/1721547"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "House Transportation: Vehicles &amp; Safety Committee",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB3449/id/1721548"
+    },
+    {
+      "date": "2026-04-16",
+      "desc": "Senate Third Reading",
+      "yea": 46,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3449/id/1721549"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Third Reading",
+      "yea": 109,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB3449/id/1721550"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

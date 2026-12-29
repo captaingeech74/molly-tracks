@@ -1,0 +1,90 @@
+{
+  "id": 2086569,
+  "hash": "9372c57a25076000404fa05edad85957",
+  "state": "VA",
+  "number": "SB615",
+  "title": "Consumer Data Protection Act; online device pricing, prohibition.",
+  "description": "Consumer Data Protection Act; online device pricing; prohibition. Provides that no controller or processor shall, in connection with a consumer transaction, generate, in whole or in part, a price offered to a consumer through the consumer's online device based on (i) the hardware or hardware state of the online device, as those terms are defined in the bill, (ii) the presence or absence of any software on the online device, or (iii) precise geolocation data of the online device when used to set a price based on inferences about the consumer made from such data. The bill provides for exemptions in certain instances.",
+  "url": "https://legiscan.com/VA/bill/SB615/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB615",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26103781D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3323946,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB615/id/3323946",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB615/text/SB615"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Stella Pekarsky",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-01-28",
+      "desc": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB615/id/1619605"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

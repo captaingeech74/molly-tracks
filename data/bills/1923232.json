@@ -1,0 +1,244 @@
+{
+  "id": 1923232,
+  "hash": "b73510b7388b921bd1a63b98b714504e",
+  "state": "MN",
+  "number": "HF7",
+  "title": "Public safety; various provisions modified relating to data held by law enforcement agencies; agency bail or bond notice; sex trafficking minimum sentences; reason for dismissing charges; liability and vicarious liability; assaulting a police officer penalty; penalties increased for obstructing trunk highway, airport, or transit traffic; tracking device placement, requirements, and expanded uses; criminal penalties; and money appropriated.",
+  "description": "Public safety; various provisions modified relating to data held by law enforcement agencies; agency bail or bond notice; sex trafficking minimum sentences; reason for dismissing charges; liability and vicarious liability; assaulting a police officer penalty; penalties increased for obstructing trunk highway, airport, or transit traffic; tracking device placement, requirements, and expanded uses; criminal penalties; and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF7/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/7/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2025-02-06",
+      "action": "Introduction and first reading, referred to Public Safety Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-10",
+      "action": "Authors added Duran; Perryman; Engen; Zeleznikar; Knudsen; Bennett; Burkel; Dotseth; Anderson, P. H.; Hudson; Jacob; Swedzinski; Robbins; Harder; Allen; Backer; Gordon; and Warwas",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-13",
+      "action": "Committee report, to adopt as amended and re-refer to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-13",
+      "action": "Authors added McDonald, Rymer, Murphy and Koznick",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-17",
+      "action": "Author added Gander",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Committee report, to adopt as amended and re-refer to Public Safety Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "Author added Altendorf",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-24",
+      "action": "Authors added Gillman and Sexton",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Committee report, to adopt as amended and re-refer to Ways and Means",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Author added Repinski",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3060326,
+      "date": "2025-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF7/id/3060326",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/7/versions/0/pdf/"
+    },
+    {
+      "docId": 3119474,
+      "date": "2025-02-13",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF7/id/3119474",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/7/versions/1/pdf/"
+    },
+    {
+      "docId": 3134162,
+      "date": "2025-02-20",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF7/id/3134162",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/7/versions/2/pdf/"
+    },
+    {
+      "docId": 3178457,
+      "date": "2025-03-17",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF7/id/3178457",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/7/versions/3/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-01-22",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-01-28",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-02-11",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-02-18",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-03-04",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Paul Novotny",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Harry Niska",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bidal Duran",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bernie Perryman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elliott Engen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Natalie Zeleznikar",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Krista Knudsen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Peggy Bennett",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Burkel",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jeff Dotseth",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Paul H. Anderson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Walter Hudson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 28,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

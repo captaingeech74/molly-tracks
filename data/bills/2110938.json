@@ -1,0 +1,809 @@
+{
+  "id": 2110938,
+  "hash": "7173fb4f11917423d28a70e31ef876b7",
+  "state": "IL",
+  "number": "HB5511",
+  "title": "DIGITAL AGE ASSURANCE",
+  "description": "Reinserts the provisions of Senate Amendment No. 1 with the following changes. Provides that, by July 1, 2028, a covered operator shall request from a covered manufacturer an age bracket signal for the primary user of an Internet-enabled device when the user downloads or launches a covered platform. Provides that, if the signal indicates that a user is under 18, then the covered operator shall treat the signal as an authoritative indicator of the user's age bracket and the covered operator shall be deemed to have actual knowledge that a user is a covered minor with respect to that specific device. Limits the use of information collected to determine a user's age bracket to specified purposes. Provides that a parent of a covered minor or a covered minor determined by a covered operator to be over the age of 16 may override the default privacy settings. Provides that a parent of a covered minor may override the default privacy settings for a covered minor under the age of 16. Provides that the Act does not apply to any entity whose primary purpose is news media and that has a majority of its workforce consisting of individuals engaging in news media. Provides for enforcement of the Act by the Attorney General. Defines terms. Removes amendatory changes to the Consumer Fraud and Deceptive Business Practices Act. Effective January 1, 2028.",
+  "url": "https://legiscan.com/IL/bill/HB5511/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5511&GAID=18&DocTypeID=HB&LegId=167486&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-07-31",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-06",
+      "action": "Filed with the Clerk by Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Chief Co-Sponsor Rep. Margaret Croke",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Chief Co-Sponsor Rep. Janet Yang Rohr",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Added Co-Sponsor Rep. Michelle Mussman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Added Co-Sponsor Rep. Martha Deuter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Added Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Added Chief Co-Sponsor Rep. Kimberly Du Buclet",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Assigned to Judiciary - Civil Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Remove Chief Co-Sponsor Rep. Kimberly Du Buclet",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Do Pass / Short Debate Judiciary - Civil Committee; 013-007-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Added Co-Sponsor Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 1 Rules Refers to Judiciary - Civil Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted Judiciary - Civil Committee; 011-007-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Added Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Third Reading - Short Debate - Passed 082-027-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added Co-Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Chief Senate Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Alternate Chief Sponsor Changed to Sen. Laura Ellman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-08",
+      "action": "Rule 2-10 Committee Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Alternate Chief Sponsor Changed to Sen. Willie Preston",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Laura Ellman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Added as Alternate Co-Sponsor Sen. Mike Simmons",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Willie Preston",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Do Pass as Amended Executive; 011-002-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Placed on Calendar Order of 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Placed on Calendar Order of 3rd Reading May 28, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Willie Preston",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Added Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Senate Floor Amendment No. 2 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Senate Floor Amendment No. 2 Recommend Do Adopt Executive; 010-002-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Michael W. Halpin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Martin McLaughlin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added Co-Sponsor Rep. Daniel J. Ugaste",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Robert F. Martwick",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Added as Alternate Co-Sponsor Sen. David Koehler",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Added as Alternate Co-Sponsor Sen. Steve Stadelman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Added as Alternate Co-Sponsor Sen. Elgie R. Sims, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 2 Adopted; Preston",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Third Reading - Passed; 057-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Placed on Calendar Order of Concurrence Senate Amendment(s) 1, 2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Committee Amendment No. 1 Motion Filed Concur Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 2 Motion Filed Concur Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Committee Amendment No. 1 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Committee Amendment No. 1 Motion to Concur Recommends Be Adopted Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Recommends Be Adopted Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Motion Filed to Suspend House Rule(s) for Immediate Consideration Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "3/5 Vote Required",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Motion Prevailed 072-039-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Committee Amendment No. 1 House Concurs 113-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Floor Amendment No. 2 House Concurs 113-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "House Concurs",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "3/5 Vote Required",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Added as Alternate Co-Sponsor Sen. Li Arellano, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Added as Alternate Co-Sponsor Sen. Napoleon Harris III",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-05",
+      "action": "Added as Alternate Co-Sponsor Sen. Sue Rezin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-26",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-31",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-31",
+      "action": "Effective Date January 1, 2028",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-31",
+      "action": "Public Act . . . . . . . . . 104-0664",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355669,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5511/id/3355669",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208832&DocName=10400HB5511&DocNum=5511&DocTypeID=HB&LegID=167486&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3420612,
+      "date": "2026-04-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB5511/id/3420612",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208832&DocName=10400HB5511eng&DocNum=5511&DocTypeID=HB&LegID=167486&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3446398,
+      "date": "2026-06-05",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB5511/id/3446398",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208832&DocName=10400HB5511enr&DocNum=5511&DocTypeID=HB&LegID=167486&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-19",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "House Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "House Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jennifer Gong-Gershowitz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Margaret Croke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Janet Yang Rohr",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Natalie Manley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angelica Guerrero-Cuellar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rick Ryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Mussman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Martha Deuter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Camille Lilly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Kifowit",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 32,
+  "votes": [
+    {
+      "date": "2026-03-25",
+      "desc": "House Judiciary - Civil Committee",
+      "yea": 13,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722065"
+    },
+    {
+      "date": "2026-04-15",
+      "desc": "House Judiciary - Civil Committee",
+      "yea": 11,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722066"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722067"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "Senate Executive Committee",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722068"
+    },
+    {
+      "date": "2026-05-30",
+      "desc": "Senate Executive Committee",
+      "yea": 10,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722069"
+    },
+    {
+      "date": "2026-04-16",
+      "desc": "House Third Reading",
+      "yea": 82,
+      "nay": 27,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722070"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "Senate Third Reading",
+      "yea": 57,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722071"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "House Concurrence",
+      "yea": 113,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722072"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "House Concurrence",
+      "yea": 113,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5511/id/1722073"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 83,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

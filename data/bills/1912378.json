@@ -1,0 +1,78 @@
+{
+  "id": 1912378,
+  "hash": "9dafe18d2d474adcb5fa53e60828d1a8",
+  "state": "CA",
+  "number": "SB65",
+  "title": "Budget Act of 2025.",
+  "description": "An act making appropriations for the support of the government of the State of California and for several public purposes in accordance with the provisions of Section 12 of Article IV of the Constitution of the State of California, relating to the state budget, to take effect immediately, budget bill.",
+  "url": "https://legiscan.com/CA/bill/SB65/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB65",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-10",
+      "action": "Introduced. Referred to Com. on B. & F.R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-11",
+      "action": "From printer.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-13",
+      "action": "Read first time.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Returned to Secretary of Senate pursuant to Joint Rule 56.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3049158,
+      "date": "2025-01-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB65/id/3049158",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB65#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Scott Wiener",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 73,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

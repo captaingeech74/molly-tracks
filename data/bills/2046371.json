@@ -1,0 +1,96 @@
+{
+  "id": 2046371,
+  "hash": "2307f30d05be3ebe85f57f71a489a775",
+  "state": "IL",
+  "number": "SB2712",
+  "title": "IMMIGRATION ENFORCEMENT ACT",
+  "description": "Creates the Immigration Enforcement Act. Requires every school district to review its comprehensive school safety plan, and amend, if necessary, its comprehensive school safety plan to include procedures specifically designed to notify parents and guardians of pupils, teachers, administrators, and school personnel when the school confirms the presence of immigration enforcement on school premises. Requires postsecondary educational entities, and each campus of those postsecondary educational entities, to make good faith efforts to notify all students, faculty, and staff who work on campus when the presence of immigration enforcement is confirmed on campus. Provides that health care provider entity personnel shall immediately notify health care provider entity management, administration, or legal counsel of any request for access to a health care provider entity site or patient for immigration enforcement. Establishes the Deportation Defense Grant Program for the hiring of a public defender to assist those who will act as an attorney to a noncitizen in an immigration case or for a nonprofit who assists in the immigration legal casework. Makes a conforming change the Counties Code. Amends the Illinois Vehicle Code. Provides that ALPR information may be shared by a law enforcement agency only for purposes of locating vehicles or persons if there is probable cause of being involved in the commission of a criminal offense. Provides that before a request for ALPR information may be processed, a law enforcement agency must obtain and review a police report to ensure compliance, which, if granted and shared, the relevant information may only be accessed or retained for a maximum of 15 days before a new request is required. Provides that an ALPR system that gives out information in violation of the provisions shall be liable for civil penalties of up to $25,000 per violation. Provides that the commission of a deceptive practice by a law enforcement official in violation of the provisions is a Class B misdemeanor. Provides that each ALPR system shall produce an biannual audit report submitted to the Secretary of State showing all searches for a police department conducted by customers outside of the police department. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB2712/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2712&GAID=18&DocTypeID=SB&LegId=164255&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-10-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-10-14",
+      "action": "Filed with Secretary by Sen. Laura Fine",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-14",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Added as Co-Sponsor Sen. David Koehler",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Added as Chief Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Sponsor Removed Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3273112,
+      "date": "2025-10-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2712/id/3273112",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205543&DocName=10400SB2712&DocNum=2712&DocTypeID=SB&LegID=164255&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Laura Fine",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "David Koehler",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

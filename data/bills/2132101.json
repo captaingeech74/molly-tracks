@@ -1,0 +1,289 @@
+{
+  "id": 2132101,
+  "hash": "524e2993a46f53e6ff09493a73c83d67",
+  "state": "CT",
+  "number": "SB00477",
+  "title": "An Act Concerning The Failure To File For Certain Grand List Exemptions, A Municipal Option To Abate Delinquent Property Taxes On Certain Parcels Of Land, Allocations Of Certain State Funds And Items Implementing The State Budget For The Biennium Ending June 30, 2027.",
+  "description": "To allow certain persons to file for property tax exemptions, notwithstanding certain statutory deadlines.",
+  "url": "https://legiscan.com/CT/bill/SB00477/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB00477&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-11",
+      "action": "Referred to Joint Committee on Finance, Revenue and Bonding",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Public Hearing 03/16",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Joint Favorable Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Referred to Office of Legislative Research and Office of Fiscal Analysis 04/15/26 5:00 PM",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Favorable Report, Tabled for the Calendar, Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Senate Calendar Number 417",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "File Number 654",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Adopted Senate Amendment Schedule A 6140",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Adopted Senate Amendment Schedule B 6173",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Rejected Senate Amendment Schedule C 6177",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Passed as Amended by Senate Amendment Schedule A,B",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Transmitted Pursuant To Joint Rule 17",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Favorable Report, Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "House Calendar Number 580",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Rules Suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "House Adopted Senate Amendment Schedule A,B",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "House Passed as Amended by Senate Amendment Schedule A,B",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "In Concurrence",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Public Act 26-76",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Transmitted to the Secretary of State",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Transmitted by Secretary of the State to Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Signed by the Governor",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3390537,
+      "date": "2026-03-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/SB00477/id/3390537",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00477-R00-SB.PDF"
+    },
+    {
+      "docId": 3419969,
+      "date": "2026-04-16",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/SB00477/id/3419969",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00477-R01-SB.PDF"
+    },
+    {
+      "docId": 3436719,
+      "date": "2026-05-14",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CT/text/SB00477/id/3436719",
+      "stateUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00076-R00SB-00477-PA.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-16",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Finance, Revenue and Bonding Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Finance, Revenue and Bonding Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    },
+    {
+      "name": "Tom Delnicki",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Patricia Miller",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-04-01",
+      "desc": "FIN Vote Tally Sheet (Joint Favorable Substitute)",
+      "yea": 53,
+      "nay": 0,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/SB00477/id/1675204"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Roll Call Vote 295",
+      "yea": 26,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00477/id/1694329"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Roll Call Vote 297",
+      "yea": 25,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00477/id/1694330"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Roll Call Vote 296",
+      "yea": 11,
+      "nay": 25,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00477/id/1694331"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Roll Call Vote 294",
+      "yea": 24,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CT/rollcall/SB00477/id/1694332"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "House Roll Call Vote 271 AS AMENDED",
+      "yea": 105,
+      "nay": 45,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CT/rollcall/SB00477/id/1695518"
+    }
+  ],
+  "searchTopics": [
+    "alpr",
+    "comprehensive"
+  ],
+  "topics": [
+    "alpr",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

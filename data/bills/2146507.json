@@ -1,0 +1,197 @@
+{
+  "id": 2146507,
+  "hash": "a506dbb3af93da5e9ecf4412552b88d0",
+  "state": "DC",
+  "number": "B26-0670",
+  "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
+  "description": "As introduced, Bill 26-670 would establish a Chief Privacy Officer in the Office of the Chief Technology Officer. Among other things, it would establish comprehensive privacy protections governing the collection, use, and disclosure of covered individuals’ personal data by District government agencies. FISCAL NOTE - This bill is passed Subject to Appropriations. Please see the Fiscal Impact Statement for more information.",
+  "url": "https://legiscan.com/DC/bill/B26-0670/2025",
+  "stateUrl": "https://lims.dccouncil.gov/Legislation/B26-0670",
+  "session": {
+    "id": 2198,
+    "name": "26th Council",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-12-01",
+  "body": "C",
+  "currentBody": "C",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-04-27",
+      "action": "Introduced in Office of the Secretary",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-05-01",
+      "action": "Notice of Intent to Act on B26-0670 Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Referred to Committee on Public Works and Operations",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-06-09",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-06-12",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Public Hearing Held",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-11-19",
+      "action": "Committee Mark-up of B26-0670",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Amendment (Nadeau)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "First Reading",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Amendment (Mendelson)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Motion to Table (Pinto)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Amendment (Nadeau)",
+      "chamber": "C",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3427991,
+      "date": "2026-04-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/DC/text/B26-0670/id/3427991",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/61738/Introduction/B26-0670-Introduction.pdf"
+    },
+    {
+      "docId": 3470101,
+      "date": "2026-12-01",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/DC/text/B26-0670/id/3470101",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/61738/Meeting1/Engrossment/B26-0670-Engrossment2.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brianne Nadeau",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Janeese Lewis George",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Christina Henderson",
+      "party": "I",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Zachary Parker",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2026-12-01",
+      "desc": "Amendment (Nadeau)",
+      "yea": 9,
+      "nay": 3,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1729679"
+    },
+    {
+      "date": "2026-12-01",
+      "desc": "First Reading",
+      "yea": 9,
+      "nay": 3,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1729805"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Amendment (Nadeau)",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1730313"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Amendment (Mendelson)",
+      "yea": 1,
+      "nay": 11,
+      "passed": false,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1730314"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Motion to Table (Pinto)",
+      "yea": 10,
+      "nay": 2,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1730315"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

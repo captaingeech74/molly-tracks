@@ -1,0 +1,155 @@
+{
+  "id": 2013589,
+  "hash": "12b2726a52f044eedca5f9541a1eea53",
+  "state": "MN",
+  "number": "HF2700",
+  "title": "Minnesota Consumer Data Privacy Act modified to make consumer health data a form of sensitive data, and additional protections added for sensitive data.",
+  "description": "Minnesota Consumer Data Privacy Act modified to make consumer health data a form of sensitive data, and additional protections added for sensitive data.",
+  "url": "https://legiscan.com/MN/bill/HF2700/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2700/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-24",
+      "action": "Introduction and first reading, referred to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Motion to recall and re-refer, motion prevailed Commerce Finance and Policy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Committee report, to adopt as amended and re-refer to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Committee report, to adopt as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Second reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Author added Virnig",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3186254,
+      "date": "2025-03-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF2700/id/3186254",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2700/versions/0/pdf/"
+    },
+    {
+      "docId": 3386251,
+      "date": "2026-03-05",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2700/id/3386251",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2700/versions/1/pdf/"
+    },
+    {
+      "docId": 3413110,
+      "date": "2026-04-07",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2700/id/3413110",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2700/versions/2/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-26",
+      "time": "08:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Commerce Finance and Policy"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Finance and Civil Law"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Steve Elkins",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Peggy Scott",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sandra Feist",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Smith",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kristin Bahner",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kelly Moller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bianca Virnig",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

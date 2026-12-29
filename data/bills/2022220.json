@@ -1,0 +1,186 @@
+{
+  "id": 2022220,
+  "hash": "2cd58af2df39f9aa6a14b6c9afc16ee3",
+  "state": "NC",
+  "number": "H860",
+  "title": "Social Media Control in IT Act",
+  "description": "Social Media Control in IT Act",
+  "url": "https://legiscan.com/NC/bill/H860/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/H860",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-04-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Appropriations",
+  "history": [
+    {
+      "date": "2025-04-09",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Ref to the Com on Commerce and Economic Development, if favorable, Appropriations, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Re-ref Com On Appropriations",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3206886,
+      "date": "2025-04-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/H860/id/3206886",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H860v0.pdf"
+    },
+    {
+      "docId": 3208325,
+      "date": "2025-04-10",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H860/id/3208325",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H860v1.pdf"
+    },
+    {
+      "docId": 3256326,
+      "date": "2025-06-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H860/id/3256326",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H860v2.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-06",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-06-17",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-06-17",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Commerce and Economic Development Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jeffrey McNeely",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Chris Humphrey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jake Johnson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Wyatt Gable",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mary Belk",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Allen Buansi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maria Cervania",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bryan Cohn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Harrison",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Zack Forde-Hawkins",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Neal Jackson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Donnie Loftis",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 17,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

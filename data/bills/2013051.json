@@ -1,0 +1,139 @@
+{
+  "id": 2013051,
+  "hash": "3154aea4f20fdda504472940b3bfaeef",
+  "state": "NC",
+  "number": "S392",
+  "title": "Safeguard Fair Elections",
+  "description": "Safeguard Fair Elections",
+  "url": "https://legiscan.com/NC/bill/S392/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S392",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-03-24",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules and Operations of the Senate",
+  "history": [
+    {
+      "date": "2025-03-24",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3185724,
+      "date": "2025-03-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S392/id/3185724",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S392v0.pdf"
+    },
+    {
+      "docId": 3188342,
+      "date": "2025-03-25",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S392/id/3188342",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S392v1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jay Chaudhuri",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Natalie Murdock",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kandie Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Val Applewhite",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Garrett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lisa Grafstein",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mujtaba Mohammed",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Gladys Robinson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "DeAndrea Salvador",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Caleb Theodros",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joyce Waddell",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

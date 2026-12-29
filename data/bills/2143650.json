@@ -1,0 +1,227 @@
+{
+  "id": 2143650,
+  "hash": "eb63806f4341b09560fcfe68d05a0cbc",
+  "state": "DE",
+  "number": "HB380",
+  "title": "An Act To Amend Title 6 Of The Delaware Code Relating To Personal Data Privacy.",
+  "description": "An Act To Amend Title 6 Of The Delaware Code Relating To Personal Data Privacy.",
+  "url": "https://legiscan.com/DE/bill/HB380/2025",
+  "stateUrl": "https://legis.delaware.gov/BillDetail?LegislationId=143105",
+  "session": {
+    "id": 2163,
+    "name": "153rd General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-02",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-04-16",
+      "action": "Introduced and Assigned to Technology & Telecommunications Committee in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Reported Out of Committee (Technology & Telecommunications) in House with 5 On Its Merits",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Amendment HA 1 to HB 380 - Introduced and Placed With Bill",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Amendment HA 2 to HB 380 - Introduced and Placed With Bill",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Amendment HA 1 to HB 380 - Stricken in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Amendment HA 2 to HB 380 - Passed In House by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Passed By House. Votes: 30 YES 9 NO 2 ABSENT",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Assigned to Banking, Business, Insurance & Technology Committee in Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-10",
+      "action": "Reported Out of Committee (Banking, Business, Insurance & Technology) in Senate with 5 On Its Merits",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-16",
+      "action": "Passed By Senate. Votes: 15 YES 6 NO",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-09-02",
+      "action": "Signed by Governor",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3420246,
+      "date": "",
+      "type": "Draft",
+      "url": "https://legiscan.com/DE/text/HB380/id/3420246",
+      "stateUrl": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143105&legislationTypeId=1&docTypeId=2&legislationName=HB380"
+    },
+    {
+      "docId": 3448790,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/DE/text/HB380/id/3448790",
+      "stateUrl": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocumentEngrossment?engrossmentId=37933&docTypeId=6"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-21",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "House Chamber",
+      "description": "Technology & Telecommunications"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Senate Hearing Room",
+      "description": "Banking, Business, Insurance & Technology"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Krista Griffith",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kerri Harris",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Bush",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mara Gorman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Debra Heffernan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kendra Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Larry Lambert",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Eric Morrison",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "DeShanna Neal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sophie Phillips",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cyndie Romer",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Alonna Berry",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 33,
+  "votes": [
+    {
+      "date": "2026-05-21",
+      "desc": "House Third Reading",
+      "yea": 30,
+      "nay": 9,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/DE/rollcall/HB380/id/1701182"
+    },
+    {
+      "date": "2026-06-16",
+      "desc": "Senate Third Reading",
+      "yea": 15,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/DE/rollcall/HB380/id/1709692"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

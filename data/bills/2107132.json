@@ -1,0 +1,631 @@
+{
+  "id": 2107132,
+  "hash": "50f9c314e27e9892d4cf5729c8e03137",
+  "state": "IL",
+  "number": "HB4950",
+  "title": "REAL ESTATE-VARIOUS",
+  "description": "Reinserts the provisions of the engrossed bill with the following changes. Amends the Department of Labor Law of the Civil Administrative Code of Illinois. Provides that the Department of Labor shall establish a labor mediation services program to facilitate the settlement of disputes between employers and labor organizations. Provides that, if the Federal Mediation and Conciliation Service is unable to provide mediation services and the services of the Department have been invoked by a party or have been proffered by the Department, then the Department shall assign a mediator to facilitate a settlement to the dispute. Sets forth provisions concerning the appointment of mediators and reporting requirements. Amends the Illinois Power Agency Act. Sets forth additional requirements for specified facilities for which a renewable energy credit delivery contract is signed through the Illinois Power Agency's long-term renewable resources procurement plan. Amends the Broadband Infrastructure Advancement Act. Sets forth provisions concerning apprenticeship participation prioritization for covered broadband projects. Amends the Code of Civil Procedure. Provides that a mediator or an agency employing a mediator shall not be compelled to disclose in a proceeding any mediation communications or mediation documents received or created during a mediation. Provides that mediation communications and mediation documents shall not be admissible as evidence in any action or proceeding. Amends the Illinois Public Labor Relations Act and the Illinois Educational Labor Relations Act. Authorizes the Department of Labor to provide mediation services under those Acts. Amends the Illinois Procurement Code. Provides that the vendor portal for the Department of Transportation shall include any locally applicable project labor agreement requirements. Amends the Workplace Transparency Act. In provisions concerning recoverable damages, removes references to \"consequential damages\". Further amends the Prevailing Wage Act. Provides that the definition of \"public works\" also includes: (1) the routine inspection or testing of any fire sprinkler system; and (2) the installation, service, maintenance, programming, configuration, calibration, commissioning, repair, or integration of a building automation system used to monitor or control heating, ventilation, air conditioning, hydronic, steam, or other mechanical building systems. Sets forth exceptions to the definition. Provides that, if a laborer, mechanic, or other worker to whom the prevailing rate of wages is required to be paid is classified under 2 or more prevailing wage classifications in certified payroll on a single public works project, the individual shall be paid the higher applicable prevailing wage rate for all subsequent hours worked on that project. In provisions concerning the general prevailing rate of hourly wages for work on public works, provides that the construction or demolition of public works that laborers, workers, and mechanics employed by or on behalf of a public body are engaged in applies to field mechanics, technicians, or similar positions, including time spent transporting parts, materials, or equipment to and from a site, regardless of whether the person is employed by a contractor, subcontractor, seller, or supplier. Makes changes in provisions concerning certified payroll. Amends the Freedom of Information Act to make conforming changes. Makes other changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB4950/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4950&GAID=18&DocTypeID=HB&LegId=166302&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 3,
+  "statusDate": "2026-12-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Filed with the Clerk by Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Assigned to State Government Administration Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Do Pass / Short Debate State Government Administration Committee; 009-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 1 Rules Refers to State Government Administration Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted State Government Administration Committee; 009-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Third Reading - Short Debate - Passed 110-001-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Chief Senate Sponsor Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Alternate Chief Sponsor Changed to Sen. Don Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Placed on Calendar Order of 2nd Reading May 14, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Filed with Secretary by Sen. Don Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Recommend Do Adopt Executive; 009-004-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Senate Floor Amendment No. 1 Adopted; Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Placed on Calendar Order of 3rd Reading May 19, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Alternate Chief Sponsor Changed to Sen. Michael E. Hastings",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Placed on Calendar Order of 3rd Reading November 18, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Michael E. Hastings",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Senate Floor Amendment No. 2 Assignments Refers to Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Floor Amendment No. 2 Recommend Do Adopt Labor; 012-004-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Floor Amendment No. 2 Adopted; Hastings",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "3/5 Vote Required",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Third Reading - Passed; 038-016-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Placed on Calendar Order of Concurrence Senate Amendment(s) 1, 2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Cristina Castro",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Kimberly A. Lightford",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Added as Alternate Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Floor Amendment No. 1 Motion Filed Concur Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Floor Amendment No. 2 Motion Filed Concur Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Floor Amendment No. 1 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-18",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-23",
+      "action": "Added as Alternate Co-Sponsor Sen. Meg Loughran Cappel",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Senate Floor Amendment No. 1 Motion to Concur Rules Referred to Labor & Commerce Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Rules Referred to Labor & Commerce Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Senate Floor Amendment No. 1 Motion to Concur Recommends Be Adopted Labor & Commerce Committee; 015-009-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Senate Floor Amendment No. 2 Motion to Concur Recommends Be Adopted Labor & Commerce Committee; 015-009-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Senate Floor Amendment No. 1 House Concurs 078-029-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Senate Floor Amendment No. 2 House Concurs 078-029-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "3/5 Vote Required",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Added Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-02",
+      "action": "Added Co-Sponsor Rep. Sue Scherer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354661,
+      "date": "2026-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4950/id/3354661",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207648&DocName=10400HB4950&DocNum=4950&DocTypeID=HB&LegID=166302&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3420688,
+      "date": "2026-04-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB4950/id/3420688",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207648&DocName=10400HB4950eng&DocNum=4950&DocTypeID=HB&LegID=166302&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3468651,
+      "date": "2026-12-03",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB4950/id/3468651",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207648&DocName=10400HB4950enr&DocNum=4950&DocTypeID=HB&LegID=166302&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-25",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jay Hoffman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Matt Hanson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Kifowit",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sue Scherer",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Hastings",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cristina Castro",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kimberly Lightford",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Javier Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Meg Loughran Cappel",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [
+    {
+      "date": "2026-03-25",
+      "desc": "House State Government Administration Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1720238"
+    },
+    {
+      "date": "2026-04-15",
+      "desc": "House State Government Administration Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1720239"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate Executive Committee",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1720240"
+    },
+    {
+      "date": "2026-04-16",
+      "desc": "House Third Reading",
+      "yea": 110,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1720241"
+    },
+    {
+      "date": "2026-11-17",
+      "desc": "Senate Labor Committee",
+      "yea": 12,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1729363"
+    },
+    {
+      "date": "2026-11-18",
+      "desc": "Senate Third Reading",
+      "yea": 38,
+      "nay": 16,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1729444"
+    },
+    {
+      "date": "2026-12-02",
+      "desc": "House Concurrence",
+      "yea": 78,
+      "nay": 29,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1729559"
+    },
+    {
+      "date": "2026-12-02",
+      "desc": "House Concurrence",
+      "yea": 78,
+      "nay": 29,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1729560"
+    },
+    {
+      "date": "2026-12-02",
+      "desc": "House Labor &amp; Commerce Committee",
+      "yea": 15,
+      "nay": 9,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1729841"
+    },
+    {
+      "date": "2026-12-02",
+      "desc": "House Labor &amp; Commerce Committee",
+      "yea": 15,
+      "nay": 9,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4950/id/1729842"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 50,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

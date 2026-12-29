@@ -1,0 +1,72 @@
+{
+  "id": 2115993,
+  "hash": "ee0f5728edbf654eeefe45f6a596b89d",
+  "state": "KY",
+  "number": "HB633",
+  "title": "AN ACT relating to data privacy.",
+  "description": "Amend KRS 367.3611 to define \"actual knowledge,\" \"algorithmic feed,\" \"algorithmic recommendation system,\" \"covered design feature,\" \"covered minor,\" \"covered online service,\" \"dark pattern,\" \"knows to be a child,\" \"knows to be a minor,\" \"minor,\" \"online service,\" \"parent,\" \"personalized recommendation system,\" \"publicly available information,\" and \"user\"; create a new section of KRS 367.3611 to 367.3629, the Kentucky Consumer Data Protection Act, to require a covered online service to configure all default privacy settings provided to a covered minor through its online service, product, or feature to the highest level of privacy; provide a covered minor and his or her parents with certain default settings and tools to protect the minor from profiling, targeted advertising for prohibited products, or the use of dark patterns to impair a covered minor's choice; prohibit the use of notifications and push alerts to a covered minor between certain days and times; amend KRS 367.3613 to conform; provide that Section 2 of the Act may be cited as the Kentucky Kid's Code.",
+  "url": "https://legiscan.com/KY/bill/HB633/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb633.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Small Business & Information Technology",
+  "history": [
+    {
+      "date": "2026-02-12",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "to Small Business & Information Technology (H)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3360969,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB633/id/3360969",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb633/orig_bill.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Vanessa Grossl",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

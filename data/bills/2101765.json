@@ -1,0 +1,108 @@
+{
+  "id": 2101765,
+  "hash": "980edd2dc47d34fe95f0b6011765bee9",
+  "state": "IL",
+  "number": "HB4683",
+  "title": "FOIA-MASS REQUESTER",
+  "description": "Amends the Freedom of Information Act. Requires a public body to respond to a request for records submitted by a mass requester within 21 business days after receipt. Requires the response to (i) provide to the requester an estimate of the time required by the public body to provide the records requested and an estimate of the fees to be charged, which the public body may require the person to pay in full before copying the requested documents, (ii) deny the request pursuant to one or more of the exemptions set out in the Act, (iii) notify the requester that the request is unduly burdensome and extend an opportunity to the requester to attempt to reduce the request to manageable proportions, or (iv) provide the records requested. Provides that, unless the records are exempt from disclosure, a public body shall comply with a request for records within a reasonable period considering the size and complexity of the request and giving priority to records requested by requesters who are not mass requesters. Provides that it is a violation of the Act for a person to knowingly obtain a public record without disclosing the person's status as a mass requester, if requested to do so by the public body, within 5 business days. Allows the public body to deny the request based upon the violation. Requires a mass requester to notify the public body of an objection before seeking review of a denial of a request with the Public Access Counselor, and requires review by a Public Access Counselor before judicial review. Limits awards of attorney's fees to mass requesters under the Act. Defines \"mass requester\". Makes conforming changes.",
+  "url": "https://legiscan.com/IL/bill/HB4683/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4683&GAID=18&DocTypeID=HB&LegId=165656&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Added Co-Sponsor Rep. Diane Blair-Sherlock",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Added Co-Sponsor Rep. Michael J. Kelly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Added Co-Sponsor Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341045,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4683/id/3341045",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207003&DocName=10400HB4683&DocNum=4683&DocTypeID=HB&LegID=165656&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Diane Blair-Sherlock",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Kelly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

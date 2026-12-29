@@ -1,0 +1,156 @@
+{
+  "id": 1945918,
+  "hash": "f36c245da63216b247d73e878ddc3f46",
+  "state": "NY",
+  "number": "S03670",
+  "title": "Creates statewide emergency and crisis response council to work in conjunction with the commissioners of mental health and addiction services to jointly approve emergency and crisis services plans submitted by local governments, and provide supports regarding the operation and financing of high-quality emergency and crisis services provided to persons experiencing a mental health, alcohol use, or substance use crisis.",
+  "description": "Creates statewide emergency and crisis response council to work in conjunction with the commissioners of mental health and addiction services to jointly approve emergency and crisis services plans submitted by local governments, and provide supports regarding the operation and financing of high-quality emergency and crisis services provided to persons experiencing a mental health, alcohol use, or substance use crisis.",
+  "url": "https://legiscan.com/NY/bill/S03670/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S3670",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Mental Health",
+  "history": [
+    {
+      "date": "2025-01-29",
+      "action": "REFERRED TO MENTAL HEALTH",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-05",
+      "action": "REPORTED AND COMMITTED TO FINANCE",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO MENTAL HEALTH",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3088153,
+      "date": "2025-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S03670/id/3088153",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S03670&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S03670"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-05",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 813 LOB",
+      "description": "Senate Mental Health Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Samra Brouk",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Joseph Addabbo",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "April Baskin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jabari Brisport",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Siela Bynoe",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cordell Cleare",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Leroy Comrie",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeremy Cooney",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nathalia Fernandez",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Gianaris",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kristen Gonzalez",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Andrew Gounardes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 25,
+  "votes": [
+    {
+      "date": "2025-03-05",
+      "desc": "Senate Mental Health Committee Vote",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NY/rollcall/S03670/id/1505707"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 83,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

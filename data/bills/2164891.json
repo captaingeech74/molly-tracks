@@ -1,0 +1,60 @@
+{
+  "id": 2164891,
+  "hash": "a1658c631043f34eccbcc135089c115b",
+  "state": "MO",
+  "number": "SB6",
+  "title": "Enacts provisions relating to the use of automated traffic enforcement systems",
+  "description": "Enacts provisions relating to the use of automated traffic enforcement systems",
+  "url": "https://legiscan.com/MO/bill/SB6/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=249",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468886,
+      "date": "2026-12-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB6/id/3468886",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB6.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mike Moon",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

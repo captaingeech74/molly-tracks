@@ -1,0 +1,60 @@
+{
+  "id": 1903652,
+  "hash": "9961349adf068cb4f864b8c53356b11f",
+  "state": "NY",
+  "number": "S00963",
+  "title": "Relates to automatic license plate readers (ALPRs) and mandatory postings of policies and annual reporting requirements.",
+  "description": "Relates to automatic license plate readers (ALPRs) and mandatory postings of policies and annual reporting requirements.",
+  "url": "https://legiscan.com/NY/bill/S00963/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S963",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-08",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3040391,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S00963/id/3040391",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S00963&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S00963"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brad Hoylman-Sigal",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,84 @@
+{
+  "id": 2111036,
+  "hash": "d247f1c01fe497b1bc1308d0799d1481",
+  "state": "IL",
+  "number": "HB5539",
+  "title": "MOBILE ID CARDS & LICENSES",
+  "description": "Amends the Illinois Identification Card Act. Changes references from \"electronic credential\" to \"mobile identification card\". Provides that no relying party, including law enforcement, may take physical possession of a mobile identification card holder's mobile device for purposes of verifying the mobile identification card holder's identity. Amends the Illinois Vehicle Code. Inserts conforming provisions concerning requirements for mobile driver's licenses. Makes other changes.",
+  "url": "https://legiscan.com/IL/bill/HB5539/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5539&GAID=18&DocTypeID=HB&LegId=167547&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-06",
+      "action": "Filed with the Clerk by Rep. Ryan Spain",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355666,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5539/id/3355666",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208893&DocName=10400HB5539&DocNum=5539&DocTypeID=HB&LegID=167547&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2167651,
+  "hash": "13a5aec91694d3c728b2701e38fee6f5",
+  "state": "SC",
+  "number": "H3548",
+  "title": "Digital forms of identification",
+  "description": "Amend The South Carolina Code Of Laws By Adding Article 29 To Title 1, Chapter 1 So As To Define A “digital Form Of Identification,” And Provide That A Public Entity Is Not Authorized To Use Such Forms Of Identification; By Adding Section 56‑1‑560 So As To Define “mobile Driver’s License,” And Provide That A Person Is Not Required To Obtain A Mobile Driver’s License; And By Adding Section 39‑1‑100 So As To Allow A Private Entity To Use A Digital Form Of Identification When Interacting With A Person, To Provide For The Protection Of Personal Data, And To Provide Circumstances When A Person May Bring A Cause Of Action In A Court Of Competent Jurisdiction.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3548/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3548&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Education and Public Works",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Education and Public Works",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471245,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3548/id/3471245",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3548_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lee Gilreath",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

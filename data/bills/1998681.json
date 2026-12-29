@@ -1,0 +1,118 @@
+{
+  "id": 1998681,
+  "hash": "2eb7fd6cdd8b5cd4b3ca71c5c9813e2d",
+  "state": "MA",
+  "number": "S1210",
+  "title": "Concerning the disclosure of the home address and home contact information of certain public safety officials",
+  "description": "For legislation relative to the disclosure of the home address and home contact information of certain public safety officials. The Judiciary.",
+  "url": "https://legiscan.com/MA/bill/S1210/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S1210",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on The Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "House concurred",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-07-07",
+      "action": "Hearing scheduled for 07/15/2025 from 01:00 PM-05:00 PM in A-2",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-07-15",
+      "action": "Hearing rescheduled to 07/15/2025 from 01:00 PM-06:00 PM in A-2 and Virtual Hearing updated to New End Time",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-07-15",
+      "action": "Hearing rescheduled to 07/15/2025 from 01:00 PM-08:00 PM in A-2 and Virtual Hearing updated to New End Time",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-09-29",
+      "action": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-20",
+      "action": "Hearing scheduled for 07/15/2025 from 01:00 PM-08:00 PM in A-2",
+      "chamber": "J",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3163949,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S1210/id/3163949",
+      "stateUrl": "https://malegislature.gov/Bills/194/S1210.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-07-15",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-2",
+      "description": "Joint Committee on The Judiciary Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-2 and Virtual Hearing updated to New End Time",
+      "description": "Joint Committee on The Judiciary Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-2",
+      "description": "Senate Committee on Ways and Means Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Michael Moore",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

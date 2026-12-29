@@ -1,0 +1,118 @@
+{
+  "id": 2048978,
+  "hash": "da1708bc5289d60ee5257297b3edc884",
+  "state": "OK",
+  "number": "HB1012",
+  "title": "Data privacy; Oklahoma Computer Data Privacy Act; consumer protection; civil penalties; effective date.",
+  "description": "Data privacy; Oklahoma Computer Data Privacy Act; consumer protection; civil penalties; effective date.",
+  "url": "https://legiscan.com/OK/bill/HB1012/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=hb1012&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Authored by Representative West (Josh)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Second Reading referred to Commerce and Economic Development Oversight",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Referred to Government Modernization and Technology",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Policy recommendation to the Commerce and Economic Development Oversight committee; Do Pass Government Modernization and Technology",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Coauthored by Representative(s) Archer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Authored by Senator Howard (principal Senate author)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3277800,
+      "date": "2024-12-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/HB1012/id/3277800",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/hB/HB1012%20INT.PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Josh West",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brent Howard",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Nick Archer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2025-02-05",
+      "desc": "House: Government Modernization and Technology Committee: DO PASS",
+      "yea": 7,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/HB1012/id/1606033"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

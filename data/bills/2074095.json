@@ -1,0 +1,66 @@
+{
+  "id": 2074095,
+  "hash": "fd6690ee5f1cde5a3d1aabc62a34ac98",
+  "state": "NJ",
+  "number": "S562",
+  "title": "Requires redaction and nondisclosure of home address of elected officials and candidates for elected office.",
+  "description": "Requires redaction and nondisclosure of home address of elected officials and candidates for elected office.",
+  "url": "https://legiscan.com/NJ/bill/S562/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S562",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "State Government, Wagering, Tourism & Historic Preservation",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3311128,
+      "date": "2025-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S562/id/3311128",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1000/562_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "James Beach",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Robert Singer",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,265 @@
+{
+  "id": 1943893,
+  "hash": "b4b06eb6292a0a613a0b556babea5e92",
+  "state": "KS",
+  "number": "HB2134",
+  "title": "Amending the Kansas open records act by limiting certain charges for furnishing records and employee time required to make records available and exempting certain records from disclosure and amending the Kansas open meetings act by providing for the membership calculation of subordinate groups and requiring public bodies or agencies that live stream meetings to ensure that the public is able to observe.",
+  "description": "Amending the Kansas open records act by limiting certain charges for furnishing records and employee time required to make records available and exempting certain records from disclosure and amending the Kansas open meetings act by providing for the membership calculation of subordinate groups and requiring public bodies or agencies that live stream meetings to ensure that the public is able to observe.",
+  "url": "https://legiscan.com/KS/bill/HB2134/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/hb2134/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-04-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-28",
+      "action": "House Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "House Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "House Hearing: Monday, February 3, 2025, 3:30 PM Room 582-N",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "House Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "House Committee of the Whole - Committee Report be adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "House Committee of the Whole - Be passed as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-20",
+      "action": "House Emergency Final Action - Passed as amended; Yea: 123 Nay: 0",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Senate Received and Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Senate Referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-26",
+      "action": "House Engrossed on Tuesday, February 25, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-03",
+      "action": "Senate Hearing: Monday, March 3, 2025, 10:30 AM Room 346-S",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-07",
+      "action": "Senate Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Senate Committee of the Whole - Committee Report be adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Senate Committee of the Whole - Be passed as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Senate Emergency Final Action - Passed as amended; Yea: 40 Nay: 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "House Nonconcurred with amendments; Conference Committee requested; appointed Representative Humphries , Representative Williams, L. and Representative Osman as conferees",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Senate Motion to accede adopted; Senator Warren, Senator Titus and Senator Corson appointed as conferees",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Senate Conference committee report now available",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Senate Conference Committee Report was adopted; Yea: 40 Nay: 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "House Conference Committee Report was adopted; Yea: 124 Nay: 0",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "House Enrolled and presented to Governor on Friday, April 4, 2025",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "House Approved by Governor on Tuesday, April 8, 2025",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-11",
+      "action": "House Reengrossed on Monday, March 31, 2025",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3085561,
+      "date": "2025-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/HB2134/id/3085561",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2134_00_0000.pdf"
+    },
+    {
+      "docId": 3128966,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/HB2134/id/3128966",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2134_01_0000.pdf"
+    },
+    {
+      "docId": 3159610,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/HB2134/id/3159610",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2134_02_0000.pdf"
+    },
+    {
+      "docId": 3202437,
+      "date": "2025-04-10",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/KS/text/HB2134/id/3202437",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2134_enrolled.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-03",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "Room 582-N",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2025-03-03",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 346-S",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Judiciary",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-02-20",
+      "desc": "House Emergency Final Action - Passed as amended - Yea: 123 Nay: 0",
+      "yea": 123,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KS/rollcall/HB2134/id/1496107"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "Senate Emergency Final Action - Passed as amended - Yea: 40 Nay: 0",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KS/rollcall/HB2134/id/1521846"
+    },
+    {
+      "date": "2025-03-26",
+      "desc": "Senate Conference Committee Report was adopted - Yea: 40 Nay: 0",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KS/rollcall/HB2134/id/1528365"
+    },
+    {
+      "date": "2025-03-27",
+      "desc": "House Conference Committee Report was adopted - Yea: 124 Nay: 0",
+      "yea": 124,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KS/rollcall/HB2134/id/1529774"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

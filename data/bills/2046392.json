@@ -1,0 +1,548 @@
+{
+  "id": 2046392,
+  "hash": "2f4eb27fbcaf5a1a243a4a30e2091cc8",
+  "state": "IL",
+  "number": "SB2713",
+  "title": "HEALTH CARE VIOLENCE PREVENT",
+  "description": "Reinserts the provisions of the introduced bill with the following changes. Makes changes to defined terms. Removes provisions concerning workplace safety, violent incident investigations, and penalties. Provides that, on or before November 30, 2027, the Department of Public Health shall, by rule, develop and publish in a publicly accessible format a template or form for health care providers to use to log type 2 violent incidents occurring in the emergency department (rather than just type 2 violence). Makes changes to information that the form shall include. Requires health care providers to begin logging type 2 violent incidents using the template or form no later than 3 months after the Department publishes the template or form. Provides that, on or before May 31, 2028, and on or before May 31 of each year thereafter, each health care provider shall prepare and annually submit to the Department an aggregate deidentified summary of the type 2 violent incidents logged as specified for the preceding calendar year. Makes changes to reporting requirements for health care providers and for the Department. Effective January 1, 2027.",
+  "url": "https://legiscan.com/IL/bill/SB2713/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2713&GAID=18&DocTypeID=SB&LegId=164256&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-06-26",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-10-14",
+      "action": "Filed with Secretary by Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-14",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Added as Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Senate Committee Amendment No. 2 Filed with Secretary by Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Senate Committee Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Senate Committee Amendment No. 2 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Senate Committee Amendment No. 1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Senate Committee Amendment No. 2 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Do Pass as Amended Executive; 013-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Placed on Calendar Order of 2nd Reading May 7, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Placed on Calendar Order of 3rd Reading May 12, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Third Reading - Passed; 058-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Chief House Sponsor Rep. Lindsey LaPointe",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Alternate Chief Sponsor Changed to Rep. Sharon Chung",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Assigned to Labor & Commerce Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Committee Deadline Extended-Rule 9(b) May 15, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Motion Filed to Suspend Rule 21 Labor & Commerce Committee; Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Motion to Suspend Rule 21 - Prevailed 070-036-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Do Pass / Short Debate Labor & Commerce Committee; 026-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Martha Deuter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Debbie Meyers-Martin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Michael J. Kelly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Brandun Schweizer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Jason R. Bunting",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Dave Severin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. William E Hauter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Patrick Sheehan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Kevin Schmidt",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Alternate Co-Sponsor Rep. Dan Swanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Third Reading - Short Debate - Passed 110-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-18",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-26",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-26",
+      "action": "Effective Date January 1, 2027",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-26",
+      "action": "Public Act . . . . . . . . . 104-0526",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3273132,
+      "date": "2025-10-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2713/id/3273132",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205544&DocName=10400SB2713&DocNum=2713&DocTypeID=SB&LegID=164256&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3435930,
+      "date": "2026-05-13",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB2713/id/3435930",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205544&DocName=10400SB2713eng&DocNum=2713&DocTypeID=SB&LegID=164256&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3440362,
+      "date": "2026-05-21",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB2713/id/3440362",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205544&DocName=10400SB2713enr&DocNum=2713&DocTypeID=SB&LegID=164256&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-06",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Labor & Commerce Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Julie Morrison",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lakesia Collins",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sharon Chung",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Martha Deuter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Debbie Meyers-Martin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Kelly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Matt Hanson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angelica Guerrero-Cuellar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brandun Schweizer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 18,
+  "votes": [
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2713/id/1721498"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2713/id/1721499"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2713/id/1721500"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "House Labor &amp; Commerce Committee",
+      "yea": 26,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2713/id/1721501"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate Third Reading",
+      "yea": 58,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB2713/id/1721502"
+    },
+    {
+      "date": "2026-05-21",
+      "desc": "House Third Reading",
+      "yea": 110,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB2713/id/1721503"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

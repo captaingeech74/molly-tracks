@@ -1,0 +1,132 @@
+{
+  "id": 2154809,
+  "hash": "e36ec5c3981285f7dc563eb1b51cf028",
+  "state": "US",
+  "number": "HB9482",
+  "title": "Health and Location Data Protection Act of 2026",
+  "description": "To prohibit data brokers from selling and transferring certain sensitive data.",
+  "url": "https://legiscan.com/US/bill/HB9482/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9482/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-25",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Energy And Commerce",
+  "history": [
+    {
+      "date": "2026-06-25",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-25",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3451988,
+      "date": "2026-07-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB9482/id/3451988",
+      "stateUrl": "https://www.congress.gov/119/bills/hr9482/BILLS-119hr9482ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Gay Scanlon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nydia Velazquez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Adriano Espaillat",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pramila Jayapal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rashida Tlaib",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joyce Beatty",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shri Thanedar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Quigley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Laura Friedman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maxine Dexter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Zoe Lofgren",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Deluzio",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

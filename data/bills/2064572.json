@@ -1,0 +1,242 @@
+{
+  "id": 2064572,
+  "hash": "1bd13720d8e09fc69e34b38fce2dac0d",
+  "state": "VA",
+  "number": "SB85",
+  "title": "Consumer Data Protection Act; social media platforms & model operators, interoperability interfaces.",
+  "description": "Consumer Data Protection Act; social media platforms and operators; interoperability interfaces. Requires social media platforms and operators, defined in the bill, to implement third-party interoperability interfaces to allow users to share social graph data, defined in the bill, and contextual data associated with artificial intelligence systems, defined in the bill, as the user designates. The bill has a delayed effective date of July 1, 2027.",
+  "url": "https://legiscan.com/VA/bill/SB85/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB85",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-09",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-12-30",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100812D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-12-30",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Reported from General Laws and Technology with substitute (15-Y 0-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Constitutional reading dispensed (on 1st reading) (39-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Passed by for the day (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Committee substitute printed 26105623D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Committee substitute agreed to (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Engrossed by Senate - committee substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Read third time and passed Senate (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "House committee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Tabled in Communications, Technology and Innovation (18-Y 3-N)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3298708,
+      "date": "2025-12-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB85/id/3298708",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB85/text/SB85"
+    },
+    {
+      "docId": 3348346,
+      "date": "2026-02-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB85/id/3348346",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB85/text/SB85SC1"
+    },
+    {
+      "docId": 3353285,
+      "date": "2026-02-09",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB85/id/3353285",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB85/text/SB85S1"
+    },
+    {
+      "docId": 3388478,
+      "date": "2026-03-09",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB85/id/3388478",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB85/text/SB85HC1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    },
+    {
+      "date": "2026-03-09",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Schuyler VanValkenburg",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-06",
+      "desc": "Constitutional reading dispensed (on 1st reading) (39-Y 0-N 0-A)",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB85/id/1625659"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Reported from General Laws and Technology with substitute (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB85/id/1627161"
+    },
+    {
+      "date": "2026-02-10",
+      "desc": "Read third time and passed Senate (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB85/id/1628934"
+    },
+    {
+      "date": "2026-03-09",
+      "desc": "Tabled in Communications, Technology and Innovation (18-Y 3-N)",
+      "yea": 18,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB85/id/1656906"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

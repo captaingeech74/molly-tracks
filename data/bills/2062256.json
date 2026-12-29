@@ -1,0 +1,188 @@
+{
+  "id": 2062256,
+  "hash": "ffef93a6cbc4dd06d207286f242e69e4",
+  "state": "HI",
+  "number": "SB1286",
+  "title": "Relating To Motor Vehicles.",
+  "description": "Prohibits the collection, sale, or disclosure of any driver data that is obtained by a motor vehicle or other connected car service, feature, or application to any third-party without the explicit consent of the owner or lessee of the vehicle. Designates exemptions. Requires any disclosure notification for any data collection to be clear and conspicuous. Effective 7/1/2050. (SD1)",
+  "url": "https://legiscan.com/HI/bill/SB1286/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1286&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-21",
+      "action": "Pending Introduction.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-23",
+      "action": "Introduced and passed First Reading.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-27",
+      "action": "Referred to TCA, CPN.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-31",
+      "action": "The committee(s) on TCA has scheduled a public hearing on 02-04-25 3:00PM; Conference Room 224 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "The committee(s) on TCA recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in TCA were as follows: 5 Aye(s): Senator(s) Lee, C., Inouye, Elefante, Kanuha, DeCorte; Aye(s) with reservations: none ; 0 No(es): none; and 0 Excused: none.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Reported from TCA (Stand. Com. Rep. No. 483) with recommendation of passage on Second Reading, as amended (SD 1) and referral to CPN.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to CPN.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-20",
+      "action": "The committee(s) on CPN will hold a public decision making on 02-25-25 9:32AM; Conference Room 229 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-25",
+      "action": "The committee on CPN deferred the measure.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-12-08",
+      "action": "Carried over to 2026 Regular Session.",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3295344,
+      "date": "2025-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SB1286/id/3295344",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB1286_.HTM"
+    },
+    {
+      "docId": 3295345,
+      "date": "2025-02-13",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/SB1286/id/3295345",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB1286_SD1_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-04",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Conference Room 224 & Videoconference",
+      "description": "Senate Transportation and Culture and the Arts Hearing"
+    },
+    {
+      "date": "2025-02-25",
+      "time": "09:32",
+      "type": "Hearing",
+      "location": "Conference Room 229 & Videoconference",
+      "description": "Senate Commerce and Consumer Protection Decision"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Lee",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Henry Aquino",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Gabbard",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michelle Kidani",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Angus McKelvey",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Joy San Buenaventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Glenn Wakai",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2025-02-04",
+      "desc": "Senate Transportation and Culture and the Arts: Passed, With Amendments",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/SB1286/id/1611638"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

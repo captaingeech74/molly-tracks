@@ -1,0 +1,108 @@
+{
+  "id": 2160210,
+  "hash": "f4c8f6236e49efe1ef7c7543d0879718",
+  "state": "US",
+  "number": "HB10807",
+  "title": "Get the Flock Out of Our Communities Act",
+  "description": "To prohibit the use of automated mass surveillance systems and associated components, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB10807/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10807/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Oversight And Government Reform",
+  "history": [
+    {
+      "date": "2026-10-13",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-13",
+      "action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462385,
+      "date": "2026-10-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10807/id/3462385",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10807/BILLS-119hr10807ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rashida Tlaib",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sylvia Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Summer Lee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ilhan Omar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Delia Ramirez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nydia Velazquez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bonnie Coleman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jahana Hayes",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,108 @@
+{
+  "id": 2032046,
+  "hash": "27ba55bfaefdff8840fab91e3cde9263",
+  "state": "VT",
+  "number": "S0155",
+  "title": "An act relating to the use of automated traffic law enforcement (ATLE) systems by municipalities",
+  "description": "An act relating to the use of automated traffic law enforcement (ATLE) systems by municipalities",
+  "url": "https://legiscan.com/VT/bill/S0155/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/S.155",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-05-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-05-16",
+      "action": "Read 1st time & referred to Committee on Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3239027,
+      "date": "2025-05-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/S0155/id/3239027",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0155/S-0155%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Martine Gulick",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Randolph Brock",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Thomas Chittenden",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ruth Hardy",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Virginia Lyons",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joseph Major",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Plunkett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "David Weeks",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rebecca White",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

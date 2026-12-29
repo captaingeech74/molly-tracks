@@ -1,0 +1,178 @@
+{
+  "id": 2125575,
+  "hash": "f68e81470d45a6676e5e14b313a1f40a",
+  "state": "MI",
+  "number": "HB5619",
+  "title": "Appropriations: omnibus; appropriations for multiple departments and branches for fiscal year 2026-2027; provide for. Creates appropriation act.",
+  "description": "Appropriations: omnibus; appropriations for multiple departments and branches for fiscal year 2026-2027; provide for. Creates appropriation act.",
+  "url": "https://legiscan.com/MI/bill/HB5619/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5619",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-04-22",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-26",
+      "action": "Introduced By Representative Rep. Ann Bollin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Referred To Committee On Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Bill Electronically Reproduced 02/26/2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Reported With Recommendation With Substitute (h-1)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Referred To Second Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Read A Second Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Substitute (h-1) Adopted And Amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Placed On Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Placed On Immediate Passage",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Read A Third Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Passed; Given Immediate Effect Roll Call #122 Yeas 56 Nays 51 Excused 0 Not Voting 3",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "Transmitted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Rules Suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Referred To Committee Of The Whole",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3377917,
+      "date": "2026-02-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB5619/id/3377917",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5619.htm"
+    },
+    {
+      "docId": 3424868,
+      "date": "2026-04-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MI/text/HB5619/id/3424868",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/htm/2026-HEBH-5619.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-22",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room 352, State Capitol Building",
+      "description": "House Appropriations"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ann Bollin",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-22",
+      "desc": "Reported With Recommendation With Substitute H-1",
+      "yea": 16,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MI/rollcall/HB5619/id/1690278"
+    },
+    {
+      "date": "2026-04-22",
+      "desc": "House Third Reading: Given Immediate Effect Roll Call #122",
+      "yea": 56,
+      "nay": 51,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MI/rollcall/HB5619/id/1690279"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 56,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

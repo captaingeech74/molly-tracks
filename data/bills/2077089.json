@@ -1,0 +1,103 @@
+{
+  "id": 2077089,
+  "hash": "0cbf1aa3e97a53bd8cef97f88d2f5099",
+  "state": "NJ",
+  "number": "S203",
+  "title": "Requires redaction of certain personal identifying information on vehicle accident reports.",
+  "description": "Requires redaction of certain personal identifying information on vehicle accident reports.",
+  "url": "https://legiscan.com/NJ/bill/S203/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S203",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Senate Judiciary Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3314094,
+      "date": "2025-11-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S203/id/3314094",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S0500/203_I1.HTM"
+    },
+    {
+      "docId": 3470963,
+      "date": "2026-12-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S203/id/3470963",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S0500/203_R1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 6, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate State Government, Wagering, Tourism & Historic Preservation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "James Beach",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-12-10",
+      "desc": "Senate State Government, Wagering, Tourism & Historic Preservation Committee: Reported with Amendments",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S203/id/1730050"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

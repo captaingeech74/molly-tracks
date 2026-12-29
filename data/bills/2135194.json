@@ -1,0 +1,94 @@
+{
+  "id": 2135194,
+  "hash": "deff51b7735c576dbea08539b409dee0",
+  "state": "MN",
+  "number": "SF4618",
+  "title": "Operation of certain autonomous vehicles and on-demand autonomous vehicle networks authorization",
+  "description": "Operation of certain autonomous vehicles and on-demand autonomous vehicle networks authorization",
+  "url": "https://legiscan.com/MN/bill/SF4618/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4618/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-18",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary and Public Safety",
+  "history": [
+    {
+      "date": "2026-03-18",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Comm report: To pass as amended and re-refer to Judiciary and Public Safety",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3397253,
+      "date": "2026-03-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF4618/id/3397253",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4618/versions/0/pdf/"
+    },
+    {
+      "docId": 3412547,
+      "date": "2026-04-07",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF4618/id/3412547",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4618/versions/1/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-18",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Transportation"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Transportation"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David Dibble",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

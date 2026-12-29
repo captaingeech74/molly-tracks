@@ -1,0 +1,114 @@
+{
+  "id": 1942403,
+  "hash": "f5262c646dcb219d1445ad40202671d0",
+  "state": "NY",
+  "number": "S03484",
+  "title": "Proposes a constitutional amendment to divide the state into three autonomous regions; the New Amsterdam Region, the New York Region and the Montauk Region; provides regional governors and regional legislators; provides only for a state sales tax; divides various departments and agencies; provides for separate court systems and prison systems.",
+  "description": "Proposes a constitutional amendment to divide the state into three autonomous regions; the New Amsterdam Region, the New York Region and the Montauk Region; provides regional governors and regional legislators; provides only for a state sales tax; divides various departments and agencies; provides for separate court systems and prison systems.",
+  "url": "https://legiscan.com/NY/bill/S03484/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S3484",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2025-01-27",
+      "action": "REFERRED TO JUDICIARY",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "TO ATTORNEY-GENERAL FOR OPINION",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-05",
+      "action": "OPINION REFERRED TO JUDICIARY",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO JUDICIARY",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-08",
+      "action": "TO ATTORNEY-GENERAL FOR OPINION",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "OPINION REFERRED TO JUDICIARY",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3084827,
+      "date": "2025-01-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S03484/id/3084827",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S03484&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S03484"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Pamela Helming",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "George Borrello",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Dean Murray",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Peter Oberacker",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Thomas O'Mara",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

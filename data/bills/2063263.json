@@ -1,0 +1,90 @@
+{
+  "id": 2063263,
+  "hash": "deb61ea8738a2f682649e8cc77217ebc",
+  "state": "HI",
+  "number": "SB59",
+  "title": "Relating To Algorithmic Discrimination.",
+  "description": "Prohibits users of algorithmic decision-making from utilizing algorithmic eligibility determinations in a discriminatory manner. Requires users of algorithmic decision-making to send corresponding notices to individuals whose personal information is used. Requires users of algorithmic decision-making to submit annual reports to the Department of the Attorney General. Provides means of civil enforcement.",
+  "url": "https://legiscan.com/HI/bill/SB59/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=59&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Labor and Technology",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "Pending Introduction.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-15",
+      "action": "Introduced and passed First Reading.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-16",
+      "action": "Referred to LBT, CPN/JDC.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-12-08",
+      "action": "Carried over to 2026 Regular Session.",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3296913,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SB59/id/3296913",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB59_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Chris Lee",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

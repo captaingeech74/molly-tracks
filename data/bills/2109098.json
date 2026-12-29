@@ -1,0 +1,168 @@
+{
+  "id": 2109098,
+  "hash": "b248b948e9c9a6faf0ea8f0dd9de02d9",
+  "state": "NJ",
+  "number": "S3413",
+  "title": "\"New Jersey Kids Code Act\"; adopts New Jersey Age-Appropriate Design Code and requires certain online service providers to implement certain measures concerning minors' use of online service.",
+  "description": "\"New Jersey Kids Code Act\"; adopts New Jersey Age-Appropriate Design Code and requires certain online service providers to implement certain measures concerning minors' use of online service.",
+  "url": "https://legiscan.com/NJ/bill/S3413/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S3413",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-09",
+      "action": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Reported from Senate Committee as a Substitute, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Referred to Senate Budget and Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-28",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Substituted by A4015 (ACS/3R)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355910,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S3413/id/3355910",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3500/3413_I1.HTM"
+    },
+    {
+      "docId": 3448234,
+      "date": "2026-06-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/S3413/id/3448234",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3500/3413_U1.HTM"
+    },
+    {
+      "docId": 3451301,
+      "date": "2026-06-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S3413/id/3451301",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3500/3413_R1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-06-11",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 10, 3rd Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Law and Public Safety Hearing"
+    },
+    {
+      "date": "2026-06-28",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Committee Room 4, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Budget and Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Anthony M. Bucco",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James Beach",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Paul Moriarty",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Mcknight",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shirley Turner",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2026-06-11",
+      "desc": "Senate Law and Public Safety Committee: Reported with Substitution",
+      "yea": 3,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S3413/id/1708651"
+    },
+    {
+      "date": "2026-06-28",
+      "desc": "Senate Budget and Appropriations Committee: Reported with Amendments",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S3413/id/1712190"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

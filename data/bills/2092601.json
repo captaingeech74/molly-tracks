@@ -1,0 +1,350 @@
+{
+  "id": 2092601,
+  "hash": "c8940232b847d564b1691d7988c92353",
+  "state": "NJ",
+  "number": "A4015",
+  "title": "\"New Jersey Kids Code Act\"; adopts New Jersey Age-Appropriate Design Code and requires certain online service providers to implement certain measures concerning minors' use of online service.",
+  "description": "\"New Jersey Kids Code Act\"; adopts New Jersey Age-Appropriate Design Code and requires certain online service providers to implement certain measures concerning minors' use of online service.",
+  "url": "https://legiscan.com/NJ/bill/A4015/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4015",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-08-11",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Reported and Referred to Assembly Appropriations Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-08",
+      "action": "Reported from Assembly Comm. as a Substitute, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-11",
+      "action": "Assembly Floor Amendment Passed (Quijano)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-28",
+      "action": "Recommitted to Assembly Budget Committee",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-28",
+      "action": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed by the Assembly (72-5-0)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Received in the Senate without Reference, 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Senate Amendment (36-0) (Mukherji)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Substituted for S3413 (SCS/1R)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed by the Senate (36-4)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Received in the Assembly, 2nd Reading on Concurrence",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed Assembly (Passed Both Houses) (73-5-0)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-11",
+      "action": "Approved P.L.2026, c.73.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355880,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3355880",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4015_I1.HTM"
+    },
+    {
+      "docId": 3447042,
+      "date": "2026-06-09",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3447042",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4015_U1.HTM"
+    },
+    {
+      "docId": 3448212,
+      "date": "2026-06-12",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3448212",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4015_R1.HTM"
+    },
+    {
+      "docId": 3451327,
+      "date": "2026-06-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3451327",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4015_R2.HTM"
+    },
+    {
+      "docId": 3451850,
+      "date": "2026-07-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3451850",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4015_R3.HTM"
+    },
+    {
+      "docId": 3467707,
+      "date": "2026-11-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3467707",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/AL26/73_.HTM"
+    },
+    {
+      "docId": 3470437,
+      "date": "2026-12-10",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NJ/text/A4015/id/3470437",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/PL26/73_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-19",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Committee Room 13, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Science, Innovation and Technology Hearing"
+    },
+    {
+      "date": "2026-06-08",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-28",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Budget Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Andrea Katz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Marisa Sweeney",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Luanne Peterpaul",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Robert Karabinchak",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carmen Morales",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Vincent Kearney",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Balvir Singh",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Spearman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shanique Speight",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony M. Bucco",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 16,
+  "votes": [
+    {
+      "date": "2026-02-19",
+      "desc": "Assembly Science, Innovation and Technology Committee: Reported Favorably",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1639359"
+    },
+    {
+      "date": "2026-06-08",
+      "desc": "Assembly Appropriations Committee: Reported with Substitution",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1706849"
+    },
+    {
+      "date": "2026-06-28",
+      "desc": "Assembly Budget Committee: Reported with Amendments",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1712145"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Second Reading (Voice Vote)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1712669"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Substitute for S3413 (Voice Vote)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1712670"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Assembly Floor: Concur in Senate Amendments",
+      "yea": 73,
+      "nay": 5,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1713090"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Assembly Floor: Third Reading - Final Passage",
+      "yea": 72,
+      "nay": 5,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1713091"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Amend",
+      "yea": 36,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1713092"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Third Reading - Final Passage",
+      "yea": 36,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A4015/id/1713093"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

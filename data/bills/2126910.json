@@ -1,0 +1,128 @@
+{
+  "id": 2126910,
+  "hash": "ade2cc2fa449d35272b9a01a232c61dc",
+  "state": "RI",
+  "number": "H8119",
+  "title": "Prohibits warrantless purchases of personal data in connection with any criminal, civil, or other investigatory or enforcement activity.",
+  "description": "STATE AFFAIRS AND GOVERNMENT -- WARRANTLESS PURCHASES OF PERSONAL DATA -- THE 4TH AMENDMENT IS NOT FOR SALE ACT - Prohibits warrantless purchases of personal data in connection with any criminal, civil, or other investigatory or enforcement activity.",
+  "url": "https://legiscan.com/RI/bill/H8119/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-27",
+      "action": "Introduced, referred to House Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Scheduled for hearing and/or consideration (03/24/2026)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3379734,
+      "date": "2026-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/H8119/id/3379734",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/HouseText26/H8119.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-24",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Brandon Potter",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jason Knight",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edith Ajello",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Morales",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Matthew Dawson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jose Batista",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Hagan McEntee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Leonela Felix",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Place",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

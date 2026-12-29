@@ -1,0 +1,109 @@
+{
+  "id": 2146932,
+  "hash": "d741e198488ca05df3091bfd51ba2050",
+  "state": "NC",
+  "number": "S1022",
+  "title": "Consumer Privacy Act",
+  "description": "Consumer Privacy Act",
+  "url": "https://legiscan.com/NC/bill/S1022/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S1022",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-04-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Appropriations/Base Budget",
+  "history": [
+    {
+      "date": "2026-04-30",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Re-ref Com On Appropriations/Base Budget",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3429075,
+      "date": "2026-04-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S1022/id/3429075",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1022v0.pdf"
+    },
+    {
+      "docId": 3430617,
+      "date": "2026-05-04",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S1022/id/3430617",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1022v1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "DeAndrea Salvador",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Sydney Batch",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Kandie Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Caleb Theodros",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

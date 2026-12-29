@@ -1,0 +1,73 @@
+{
+  "id": 2160104,
+  "hash": "c560f2d81fc89d6051462ddbee632e68",
+  "state": "NJ",
+  "number": "S4806",
+  "title": "Requires data brokers to delete certain data upon consumer request; establishes \"Data Broker Fund.\"",
+  "description": "Requires data brokers to delete certain data upon consumer request; establishes \"Data Broker Fund.\"",
+  "url": "https://legiscan.com/NJ/bill/S4806/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4806",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce",
+  "history": [
+    {
+      "date": "2026-10-15",
+      "action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462530,
+      "date": "2026-10-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S4806/id/3462530",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S5000/4806_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "John McKeon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

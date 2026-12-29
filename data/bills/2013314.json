@@ -1,0 +1,67 @@
+{
+  "id": 2013314,
+  "hash": "d00751b2fd26c8ddbef695360d23f81f",
+  "state": "NY",
+  "number": "S06797",
+  "title": "Prohibits data brokers from selling the personal information of current and former military servicemembers or their households without consent.",
+  "description": "Prohibits data brokers from selling the personal information of current and former military servicemembers or their households without consent.",
+  "url": "https://legiscan.com/NY/bill/S06797/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S6797",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-24",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-03-24",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO CONSUMER PROTECTION",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3186057,
+      "date": "2025-03-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S06797/id/3186057",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S06797&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S06797"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "James Skoufis",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

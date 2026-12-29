@@ -1,0 +1,92 @@
+{
+  "id": 2003966,
+  "hash": "ceb49f041401747277d7b791b6f7b554",
+  "state": "MA",
+  "number": "H78",
+  "title": "Establishing the Massachusetts consumer data privacy act",
+  "description": "For legislation to establish the Massachusetts consumer data privacy act. Advanced Information Technology, the Internet and Cybersecurity.",
+  "url": "https://legiscan.com/MA/bill/H78/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H78",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Senate concurred",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Hearing scheduled for 04/09/2025 from 01:00 PM-05:00 PM in A-1",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-07-30",
+      "action": "Reporting date extended to Wednesday, November 12, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-11-17",
+      "action": "Accompanied a new draft, see H4746",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3170083,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H78/id/3170083",
+      "stateUrl": "https://malegislature.gov/Bills/194/H78.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-09",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-1",
+      "description": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Tricia Farley-Bouvier",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

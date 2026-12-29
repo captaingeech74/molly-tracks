@@ -1,0 +1,167 @@
+{
+  "id": 2075236,
+  "hash": "6463d82e6ea9b408927a40c99854bb5c",
+  "state": "NJ",
+  "number": "S2559",
+  "title": "Concerns parking violations that obstruct NJT bus stop zones; establishes pilot program for parking violations that obstruct certain bicycle lanes.",
+  "description": "Concerns parking violations that obstruct NJT bus stop zones; establishes pilot program for parking violations that obstruct certain bicycle lanes.",
+  "url": "https://legiscan.com/NJ/bill/S2559/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S2559",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Transportation Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Referred to Senate Budget and Appropriations Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-10-05",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-10-05",
+      "action": "Referred to Senate Law and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Reported from Senate Committee with Amendments, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312265,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S2559/id/3312265",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2559_I1.HTM"
+    },
+    {
+      "docId": 3435329,
+      "date": "2026-05-12",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S2559/id/3435329",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2559_R1.HTM"
+    },
+    {
+      "docId": 3461811,
+      "date": "2026-10-06",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S2559/id/3461811",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2559_R2.HTM"
+    },
+    {
+      "docId": 3471013,
+      "date": "2026-12-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/S2559/id/3471013",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2559_R3.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-11",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Committee Room 10, 3rd Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Transportation Hearing"
+    },
+    {
+      "date": "2026-10-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 4, 1st Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Budget and Appropriations Hearing"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 10, 3rd Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Law and Public Safety Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Declan O'Scanlon",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-05-11",
+      "desc": "Senate Transportation Committee: Reported with Amendments",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S2559/id/1696415"
+    },
+    {
+      "date": "2026-10-05",
+      "desc": "Senate Budget and Appropriations Committee: Reported with Amendments",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S2559/id/1728169"
+    },
+    {
+      "date": "2026-12-10",
+      "desc": "Senate Law and Public Safety Committee: Reported with Amendments",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S2559/id/1730103"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

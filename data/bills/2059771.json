@@ -1,0 +1,126 @@
+{
+  "id": 2059771,
+  "hash": "413c6b88754eba997be6af990838da16",
+  "state": "PA",
+  "number": "HB2108",
+  "title": "Providing for duties of covered entities to protect the best interests of children that use online services, products or features and for data protection impact assessments; prohibiting certain actions by covered entities; and imposing penalties.",
+  "description": "An Act providing for duties of covered entities to protect the best interests of children that use online services, products or features and for data protection impact assessments; prohibiting certain actions by covered entities; and imposing penalties.",
+  "url": "https://legiscan.com/PA/bill/HB2108/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb2108",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-12-18",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Children & Youth",
+  "history": [
+    {
+      "date": "2025-12-18",
+      "action": "Referred to Children & Youth",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3291809,
+      "date": "2025-12-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB2108/id/3291809",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2108/PN2727"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jeanne McNeill",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mandy Steele",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Benjamin Waxman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Freeman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joe McAndrew",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nikki Rivera",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Hill-Evans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Darisha Parker",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Inglis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Johanny Cepeda-Freytiz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

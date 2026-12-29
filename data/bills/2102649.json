@@ -1,0 +1,108 @@
+{
+  "id": 2102649,
+  "hash": "c51c73e4547376ee6876610ef71c36dc",
+  "state": "PA",
+  "number": "HB2174",
+  "title": "In enforcement, providing for use of automated license plate reader information prohibited.",
+  "description": "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in enforcement, providing for use of automated license plate reader information prohibited.",
+  "url": "https://legiscan.com/PA/bill/HB2174/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb2174",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-30",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-30",
+      "action": "Referred to Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3343059,
+      "date": "2026-01-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB2174/id/3343059",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2174/PN2830"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nathan Davidson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mary Jo Daley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Danielle Otten",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melissa Shusterman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Benjamin Waxman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nikki Rivera",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Hanbidge",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Pielli",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,203 @@
+{
+  "id": 2046169,
+  "hash": "768a6b9ccd6ce4389e81e6bcd3987f1c",
+  "state": "DC",
+  "number": "B26-0425",
+  "title": "St. Elizabeths East Parcels 7, 8, and 9 Surplus Declaration and Disposition Approval Act of 2025",
+  "description": "As introduced, Bill 26-425 would declare District-owned real property known as St. Elizabeths East, Parcels 7, 8, and 9, located at 1100 Alabama Avenue, S.E., as no longer required for public purposes and authorize its disposition by the Mayor.",
+  "url": "https://legiscan.com/DC/bill/B26-0425/2025",
+  "stateUrl": "https://lims.dccouncil.gov/Legislation/B26-0425",
+  "session": {
+    "id": 2198,
+    "name": "26th Council",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-12-01",
+  "body": "C",
+  "currentBody": "C",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-10-08",
+      "action": "Introduced in Office of the Secretary",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2025-10-17",
+      "action": "Notice of Intent to Act on B26-0425 Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-10-21",
+      "action": "Referred to Committee on Facilities",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Referred to Committee on Facilities",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Referred to Committee on Facilities",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-06-05",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-07-13",
+      "action": "Public Hearing Held",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-11-23",
+      "action": "Committee Mark-up of B26-0425",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-11-23",
+      "action": "Committee Mark-up of B26-0425",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Amendment (White)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Motion to Reconsider (Holtz-Bonds)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Amendment (White)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "First Reading",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Amendment (White)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Final Reading",
+      "chamber": "C",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3272614,
+      "date": "2025-10-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/DC/text/B26-0425/id/3272614",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/60492/Introduction/B26-0425-Introduction.pdf"
+    },
+    {
+      "docId": 3474856,
+      "date": "2026-12-15",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/DC/text/B26-0425/id/3474856",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/60492/Meeting2/Enrollment/B26-0425-Enrollment2.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Phil Mendelson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-12-01",
+      "desc": "Amendment (White)",
+      "yea": 7,
+      "nay": 6,
+      "passed": false,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0425/id/1729691"
+    },
+    {
+      "date": "2026-12-01",
+      "desc": "Motion to Reconsider (Holtz-Bonds)",
+      "yea": 12,
+      "nay": 1,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0425/id/1729692"
+    },
+    {
+      "date": "2026-12-01",
+      "desc": "Amendment (White)",
+      "yea": 3,
+      "nay": 10,
+      "passed": false,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0425/id/1729693"
+    },
+    {
+      "date": "2026-12-01",
+      "desc": "First Reading",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0425/id/1729694"
+    },
+    {
+      "date": "2026-12-15",
+      "desc": "Final Reading",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0425/id/1730642"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,78 @@
+{
+  "id": 2020178,
+  "hash": "d93b8d2c6b8aecc92d0348c0ffded2db",
+  "state": "US",
+  "number": "SB1287",
+  "title": "DELETE Act Data Elimination and Limiting Extensive Tracking and Exchange Act",
+  "description": "A bill to establish a centralized system to allow individuals to request the simultaneous deletion of their personal information across all data brokers, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB1287/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1287/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-04-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2025-04-03",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3215765,
+      "date": "2025-04-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB1287/id/3215765",
+      "stateUrl": "https://www.congress.gov/119/bills/s1287/BILLS-119s1287is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bill Cassidy",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jon Ossoff",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ben Lujan",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adam Schiff",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

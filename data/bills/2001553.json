@@ -1,0 +1,105 @@
+{
+  "id": 2001553,
+  "hash": "2d0a8d4c8719cfc934634fbdd7fc7a7b",
+  "state": "MA",
+  "number": "H1766",
+  "title": "Relative to judicial security",
+  "description": "Relative to the public posting or displaying of the personal information of certain protected judicial officials and their family members. The Judiciary.",
+  "url": "https://legiscan.com/MA/bill/H1766/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H1766",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on The Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Senate concurred",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Hearing scheduled for 11/04/2025 from 01:00 PM-05:00 PM in A-1",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-11-04",
+      "action": "Hearing rescheduled to 11/04/2025 from 01:00 PM-02:30 PM in A-1 and Virtual Hearing updated to New End Time",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-11-04",
+      "action": "Hearing rescheduled to 11/04/2025 from 01:00 PM-05:00 PM in A-1 and Virtual Hearing updated to New End Time",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Accompanied a new draft, see H5059",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3167542,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H1766/id/3167542",
+      "stateUrl": "https://malegislature.gov/Bills/194/H1766.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-11-04",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-1",
+      "description": "Joint Committee on The Judiciary Hearing"
+    },
+    {
+      "date": "2025-11-04",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "A-1 and Virtual Hearing updated to New End Time",
+      "description": "Joint Committee on The Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Daniel Hunt",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

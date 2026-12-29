@@ -1,0 +1,142 @@
+{
+  "id": 2088371,
+  "hash": "9ff59a32aa694bb163b78b20eeb020a0",
+  "state": "NY",
+  "number": "S09000",
+  "title": "Makes appropriations for the support of government - State Operations Budget.",
+  "description": "Makes appropriations for the support of government - State Operations Budget.",
+  "url": "https://legiscan.com/NY/bill/S09000/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S9000",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-21",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "REFERRED TO FINANCE",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "AMEND AND RECOMMIT TO FINANCE",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "PRINT NUMBER 9000A",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "AMEND AND RECOMMIT TO FINANCE",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "PRINT NUMBER 9000B",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "AMEND AND RECOMMIT TO FINANCE",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "PRINT NUMBER 9000C",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "AMEND AND RECOMMIT TO FINANCE",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "PRINT NUMBER 9000D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "ORDERED TO THIRD READING CAL.1329",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "SUBSTITUTED BY A10000D",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3370904,
+      "date": "2026-01-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/S09000/id/3370904",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09000A"
+    },
+    {
+      "docId": 3389492,
+      "date": "2026-01-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/S09000/id/3389492",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09000B"
+    },
+    {
+      "docId": 3441361,
+      "date": "2026-01-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/S09000/id/3441361",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09000D"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "Room 332 CAP",
+      "description": "Senate Finance Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Budget",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 52,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,126 @@
+{
+  "id": 2029553,
+  "hash": "0eefa9cd16705dc0e712482c1edf0a03",
+  "state": "PA",
+  "number": "HB1430",
+  "title": "Providing for protection of minors on social media; and imposing penalties.",
+  "description": "An Act amending Title 50 (Mental Health) of the Pennsylvania Consolidated Statutes, providing for protection of minors on social media; and imposing penalties.",
+  "url": "https://legiscan.com/PA/bill/HB1430/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb1430",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-05-08",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Communications and Technology",
+  "history": [
+    {
+      "date": "2025-05-08",
+      "action": "Referred to Communications & Technology",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3233046,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB1430/id/3233046",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1430/PN1665"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brian Munroe",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Melissa Cerrato",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carol Hill-Evans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Rabb",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jose Giral",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tarah Probst",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mandy Steele",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andre Carroll",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Roni Green",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Keith Harris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

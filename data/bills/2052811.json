@@ -1,0 +1,72 @@
+{
+  "id": 2052811,
+  "hash": "f88fbff14f32a37fc92b469d9e1bbb8d",
+  "state": "MA",
+  "number": "H4746",
+  "title": "Establishing the Massachusetts consumer data privacy act",
+  "description": "Establishing the Massachusetts consumer data privacy act",
+  "url": "https://legiscan.com/MA/bill/H4746/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H4746",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-11-17",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2025-11-17",
+      "action": "Reported from the committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-11-17",
+      "action": "New draft of H78, H80, H86, H96, H103 and H104",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-11-17",
+      "action": "Bill reported favorably by committee and referred to the committee on House Ways and Means",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3284579,
+      "date": "2025-11-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H4746/id/3284579",
+      "stateUrl": "https://malegislature.gov/Bills/194/H4746.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Advanced Information Technology, the Internet and Cybersecurity",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

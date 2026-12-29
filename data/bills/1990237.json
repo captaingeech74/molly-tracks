@@ -1,0 +1,544 @@
+{
+  "id": 1990237,
+  "hash": "4de0bd6e2a298a328b9a464b0017d148",
+  "state": "NC",
+  "number": "H268",
+  "title": "2026 Budget Technical Corrections - II",
+  "description": "2026 Budget Technical Corrections - II",
+  "url": "https://legiscan.com/NC/bill/H268/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/H268",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-08-11",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-03",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Ref to the Com on Higher Education, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Placed On Cal For 03/26/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Withdrawn From Cal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Placed On Cal For 04/01/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Regular Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Regular Message Received From House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Re-ref Com On Appropriations/Base Budget",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Placed on Today's Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Passed 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Passed 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Special Message Sent To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Special Message Received For Concurrence in S Com Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Re-ref to the Com on Appropriations, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Serial Referral To Rules, Calendar, and Operations of the House Stricken",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Added to Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Failed Concur In S Com Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Conf Com Appointed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Conferees Changed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Conf Com Appointed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Conf Com Reported",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Ruled Material",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Cal Pursuant Rule 44(d)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Placed On Cal For 08/04/2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Conf Com Reported",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Held As Material",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-27",
+      "action": "Placed On Cal For 07/28/2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-28",
+      "action": "Conf Report Passed 2nd",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-29",
+      "action": "Conf Report Adopted 3rd",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-04",
+      "action": "Conf Report Adopted 2nd",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-08-05",
+      "action": "Conf Report Adopted 3rd",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-08-05",
+      "action": "Ordered Enrolled",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-08-06",
+      "action": "Ratified",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-08-07",
+      "action": "Pres. To Gov. 8/7/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-08-11",
+      "action": "Signed by Gov. 8/11/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-08-11",
+      "action": "Ch. SL 2026-61",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3150704,
+      "date": "2025-03-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/H268/id/3150704",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H268v0.pdf"
+    },
+    {
+      "docId": 3154862,
+      "date": "2025-03-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H268/id/3154862",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H268v1.pdf"
+    },
+    {
+      "docId": 3270481,
+      "date": "2025-09-22",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H268/id/3270481",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H268v2.pdf"
+    },
+    {
+      "docId": 3454733,
+      "date": "2026-08-06",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NC/text/H268/id/3454733",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H268v3.pdf"
+    },
+    {
+      "docId": 3455113,
+      "date": "2026-08-11",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NC/text/H268/id/3455113",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H268v4.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Higher Education Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Higher Education Hearing"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kelly Hastings",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ray Pickett",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Vernetta Alston",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dean Arp",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cynthia Ball",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Bell",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brian Biggs",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jerry Branson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Brisson",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Celeste Cairns",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Grant Campbell",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 33,
+  "votes": [
+    {
+      "date": "2025-03-26",
+      "desc": "Second Reading",
+      "yea": 112,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1528330"
+    },
+    {
+      "date": "2025-04-01",
+      "desc": "Third Reading",
+      "yea": 117,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1533033"
+    },
+    {
+      "date": "2025-09-22",
+      "desc": "Second Reading",
+      "yea": 47,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1603090"
+    },
+    {
+      "date": "2026-04-21",
+      "desc": "M11 Not Concur",
+      "yea": 69,
+      "nay": 44,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1687327"
+    },
+    {
+      "date": "2026-07-28",
+      "desc": "Conference Rpt Second Reading",
+      "yea": 34,
+      "nay": 8,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1715973"
+    },
+    {
+      "date": "2026-07-29",
+      "desc": "Conference Rpt Third Reading",
+      "yea": 31,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1715982"
+    },
+    {
+      "date": "2026-08-04",
+      "desc": "R2 Ruled Mat&#x27;l C RPT Adoption",
+      "yea": 78,
+      "nay": 31,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1716500"
+    },
+    {
+      "date": "2026-08-05",
+      "desc": "R3 Ruled Mat&#x27;l C RPT Adoption",
+      "yea": 78,
+      "nay": 28,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H268/id/1716503"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 77,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

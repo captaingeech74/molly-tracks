@@ -1,0 +1,62 @@
+{
+  "id": 2168517,
+  "hash": "d3dca828f09f32503748910a406e27b7",
+  "state": "NV",
+  "number": "SB100",
+  "title": "Revises provisions relating to data privacy. (BDR 52-79)",
+  "description": "AN ACT relating to data privacy; prohibiting certain persons from using or operating an automated license plate reader system or collecting data through the use of such a system; prohibiting a person from purchasing, selling or sharing data collected through the use of an automated license plate reader system; providing a penalty; and providing other matters properly relating thereto.",
+  "url": "https://legiscan.com/NV/bill/SB100/2027",
+  "stateUrl": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13303/Overview",
+  "session": {
+    "id": 2265,
+    "name": "84th Legislature (2027)",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce and Labor",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "action": "Prefiled. Referred to Committee on Commerce and Labor. To printer.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472882,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NV/text/SB100/id/3472882",
+      "stateUrl": "https://www.leg.state.nv.us/Session/84th2027/Bills/SB/SB100.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Richard Daly",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "alpr",
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

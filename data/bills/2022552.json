@@ -1,0 +1,688 @@
+{
+  "id": 2022552,
+  "hash": "e39f49235641469c741c0303877efb73",
+  "state": "NC",
+  "number": "H926",
+  "title": "Regulatory Reform Act of 2025",
+  "description": "Regulatory Reform Act of 2025",
+  "url": "https://legiscan.com/NC/bill/H926/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/H926",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2025-10-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-04-10",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-14",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-14",
+      "action": "Ref to the Com on Regulatory Reform, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-05",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "Re-ref to the Com on Regulatory Reform, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Reptd Fav Com Sub 2",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Re-ref to the Com on Finance, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Reptd Fav Com Sub 3",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Ruled Material",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Added to Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Placed On Cal For 06/24/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Amend Adopted A1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Amend Adopted A2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Amend Adopted A3",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Amend Adopted A4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Amend Failed A5",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Ordered Engrossed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Special Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Special Message Received From House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-24",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-24",
+      "action": "Re-ref to Regulatory Reform. If fav, re-ref to Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-29",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-29",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-29",
+      "action": "Re-ref Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Re-ref to Judiciary. If fav, re-ref to Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Re-ref Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Reptd Fav",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Placed on Today's Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Amend Tabled A1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Amend Adopted A3",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Amend Failed A2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Passed 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Passed 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Engrossed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Special Message Sent To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Special Message Received For Concurrence in S Com Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Cal Pursuant 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-09-22",
+      "action": "Placed On Cal For 09/23/2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-09-23",
+      "action": "Concurred In S Com Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-09-23",
+      "action": "Ordered Enrolled",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-09-24",
+      "action": "Ratified",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Pres. To Gov. 9/25/2025",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-06",
+      "action": "Became Law W/o Signature",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-06",
+      "action": "Ch. SL 2025-94",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3208164,
+      "date": "2025-04-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/H926/id/3208164",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v0.pdf"
+    },
+    {
+      "docId": 3211238,
+      "date": "2025-04-14",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3211238",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v1.pdf"
+    },
+    {
+      "docId": 3224229,
+      "date": "2025-04-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3224229",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v2.pdf"
+    },
+    {
+      "docId": 3229771,
+      "date": "2025-05-06",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3229771",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v3.pdf"
+    },
+    {
+      "docId": 3256494,
+      "date": "2025-06-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3256494",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v4.pdf"
+    },
+    {
+      "docId": 3258265,
+      "date": "2025-06-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3258265",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v5.pdf"
+    },
+    {
+      "docId": 3263222,
+      "date": "2025-07-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3263222",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v6.pdf"
+    },
+    {
+      "docId": 3270413,
+      "date": "2025-09-22",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3270413",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v7.pdf"
+    },
+    {
+      "docId": 3270453,
+      "date": "2025-09-22",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H926/id/3270453",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v8.pdf"
+    },
+    {
+      "docId": 3270627,
+      "date": "2025-09-24",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NC/text/H926/id/3270627",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v9.pdf"
+    },
+    {
+      "docId": 3271878,
+      "date": "2025-10-06",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NC/text/H926/id/3271878",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H926v10.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-29",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Regulatory Reform Hearing"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Regulatory Reform Hearing"
+    },
+    {
+      "date": "2025-05-05",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-05-05",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Regulatory Reform Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Regulatory Reform Hearing"
+    },
+    {
+      "date": "2025-06-10",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Regulatory Reform -- CANCELLED Hearing"
+    },
+    {
+      "date": "2025-06-17",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2025-06-17",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2025-06-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-06-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Auditorium LB",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2025-07-29",
+      "time": "11:30",
+      "type": "Hearing",
+      "location": "1027/1128 LB",
+      "description": "Regulatory Reform Hearing"
+    },
+    {
+      "date": "2025-07-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1027/1128 LB",
+      "description": "Session Convenes Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Dennis Riddell",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeff Zenger",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Allen Chesser",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "James Dixon",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bill Ward",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2025-06-18",
+      "desc": "Second Reading",
+      "yea": 81,
+      "nay": 29,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1592361"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "A1 Riddell Third Reading",
+      "yea": 106,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1594527"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "A2 Hall, K. Third Reading",
+      "yea": 110,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1594528"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "A3 Hall, K. Third Reading",
+      "yea": 111,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1594529"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "A4 Cairns Third Reading",
+      "yea": 111,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1594530"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "A5 Brown, G. Third Reading",
+      "yea": 49,
+      "nay": 61,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1594531"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "Third Reading",
+      "yea": 79,
+      "nay": 31,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1594532"
+    },
+    {
+      "date": "2025-09-22",
+      "desc": "Amendment 1 Motion 1 To Table",
+      "yea": 28,
+      "nay": 20,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1603082"
+    },
+    {
+      "date": "2025-09-22",
+      "desc": "Amendment 3",
+      "yea": 34,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1603083"
+    },
+    {
+      "date": "2025-09-22",
+      "desc": "Second Reading",
+      "yea": 31,
+      "nay": 17,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1603084"
+    },
+    {
+      "date": "2025-09-23",
+      "desc": "M11 Concur",
+      "yea": 72,
+      "nay": 37,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/H926/id/1603097"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 63,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

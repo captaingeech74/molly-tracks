@@ -1,0 +1,108 @@
+{
+  "id": 1955620,
+  "hash": "7da17d381400c05a76876e71df942f3f",
+  "state": "IL",
+  "number": "HB2722",
+  "title": "FOIA-PRELIMINARY DRAFT-STUDY",
+  "description": "Amends the Freedom of Information Act. Exempts from disclosure any studies, drafts, notes, recommendations, memoranda, and other records in which opinions are expressed, or policies or actions are formulated, except that a specific record or relevant portion of a record is not exempt if the record has remained in draft form for more than a 12-month period and public dollars were spent by a unit of local government to conduct such a study.",
+  "url": "https://legiscan.com/IL/bill/HB2722/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2722&GAID=18&DocTypeID=HB&LegId=160714&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-04",
+      "action": "Filed with the Clerk by Rep. Harry Benton",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3100340,
+      "date": "2025-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB2722/id/3100340",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200501&DocName=10400HB2722&DocNum=2722&DocTypeID=HB&LegID=160714&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Harry Benton",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

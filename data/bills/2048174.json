@@ -1,0 +1,372 @@
+{
+  "id": 2048174,
+  "hash": "67eeff0975a283c1298006c9372d7e85",
+  "state": "OK",
+  "number": "SB546",
+  "title": "Data privacy; establishing consumer rights; appeal process; privacy notice; data protection assessments; penalties; liability. Effective date.",
+  "description": "Data privacy; establishing consumer rights; appeal process; privacy notice; data protection assessments; penalties; liability. Effective date.",
+  "url": "https://legiscan.com/OK/bill/SB546/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=sb546&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-20",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Authored by Senator Howard",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Second Reading referred to Technology and Telecommunications",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-13",
+      "action": "Reported Do Pass as amended Technology and Telecommunications committee; CR filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-17",
+      "action": "Coauthored by Representative West (Josh) (principal House author)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-19",
+      "action": "Placed on General Order",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "General Order, Amended by Floor Substitute",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Title stricken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Measure passed: Ayes: 46 Nays: 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Referred for engrossment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Engrossed to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-27",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Second Reading referred to Commerce and Economic Development Oversight",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Referred to Government Modernization and Technology",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Policy recommendation to the Commerce and Economic Development Oversight committee; Do Pass Government Modernization and Technology",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-24",
+      "action": "CR; Do Pass Commerce and Economic Development Oversight Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "General Order",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Coauthored by Representative(s) Archer, Pae, Provenzano, Waldron",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Amended by floor substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Title restored",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Third Reading, Measure passed: Ayes: 84 Nays: 4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Referred for engrossment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Engrossed, signed, to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "HAs read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Coauthored by Representative Alonso-Sandoval",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "HAs adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Measure passed: Ayes: 38 Nays: 7",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Referred for enrollment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Enrolled, to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Signed, returned to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Sent to Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Approved by Governor 03/20/2026",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3276040,
+      "date": "2025-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/SB546/id/3276040",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/SB/SB546%20INT.PDF"
+    },
+    {
+      "docId": 3276041,
+      "date": "2025-04-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/SB546/id/3276041",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/HFLR/SB546%20HFLR.PDF"
+    },
+    {
+      "docId": 3276042,
+      "date": "2025-02-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/SB546/id/3276042",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/SB546%20SFLR.PDF"
+    },
+    {
+      "docId": 3276043,
+      "date": "2025-03-27",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/SB546/id/3276043",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/SB/SB546%20ENGR.PDF"
+    },
+    {
+      "docId": 3372050,
+      "date": "2026-02-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/SB546/id/3372050",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20AMENDMENTS/Amendment%20and%20Engr/SB546%20HASB%20AND%20ENGR.PDF"
+    },
+    {
+      "docId": 3396737,
+      "date": "2026-03-17",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OK/text/SB546/id/3396737",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brent Howard",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Josh West",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Daniel Pae",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melissa Provenzano",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Waldron",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nick Archer",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Arturo Alonso-Sandoval",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2025-02-13",
+      "desc": "Senate: Technology & Telecommunications Committee: DO PASS AMENDED",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB546/id/1604922"
+    },
+    {
+      "date": "2025-03-26",
+      "desc": "Senate: THIRD READING",
+      "yea": 46,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB546/id/1604923"
+    },
+    {
+      "date": "2025-04-09",
+      "desc": "House: Government Modernization and Technology Committee: DO PASS",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB546/id/1604924"
+    },
+    {
+      "date": "2025-04-24",
+      "desc": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+      "yea": 15,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB546/id/1604925"
+    },
+    {
+      "date": "2026-02-19",
+      "desc": "House: THIRD READING",
+      "yea": 84,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB546/id/1638575"
+    },
+    {
+      "date": "2026-03-16",
+      "desc": "Senate: FOURTH READING",
+      "yea": 38,
+      "nay": 7,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB546/id/1663354"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

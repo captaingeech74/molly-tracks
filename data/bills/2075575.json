@@ -1,0 +1,60 @@
+{
+  "id": 2075575,
+  "hash": "598fcfb7552d7f9960d4fca67d4af65b",
+  "state": "NJ",
+  "number": "S2602",
+  "title": "\"New Jersey Disclosure and Accountability Transparency Act (NJ DaTA)\"; establishes certain requirements for disclosure and processing of personally identifiable information; establishes Office of Data Protection and Responsible Use in Division of Consumer Affairs.",
+  "description": "\"New Jersey Disclosure and Accountability Transparency Act (NJ DaTA)\"; establishes certain requirements for disclosure and processing of personally identifiable information; establishes Office of Data Protection and Responsible Use in Division of Consumer Affairs.",
+  "url": "https://legiscan.com/NJ/bill/S2602/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S2602",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Commerce Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312603,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S2602/id/3312603",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2602_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Vin Gopal",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

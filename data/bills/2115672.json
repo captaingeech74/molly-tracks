@@ -1,0 +1,60 @@
+{
+  "id": 2115672,
+  "hash": "30d31f7ffe129d2fd5b6df3045ab3dfc",
+  "state": "NJ",
+  "number": "S3531",
+  "title": "Prohibits disclosure of certain information of probation officers.",
+  "description": "Prohibits disclosure of certain information of probation officers.",
+  "url": "https://legiscan.com/NJ/bill/S3531/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S3531",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3369791,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S3531/id/3369791",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S4000/3531_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

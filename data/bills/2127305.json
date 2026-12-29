@@ -1,0 +1,307 @@
+{
+  "id": 2127305,
+  "hash": "3aa8dc6ecccd3a56011ad5fcf07a40ea",
+  "state": "LA",
+  "number": "SB386",
+  "title": "Provides for opting out of providing personal information on social media websites. (1/1/27)",
+  "description": "Provides for opting out of providing personal information on social media websites. (1/1/27)",
+  "url": "https://legiscan.com/LA/bill/SB386/2026",
+  "stateUrl": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26rs&b=SB386&sbi=y",
+  "session": {
+    "id": 2248,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-05-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-27",
+      "action": "Prefiled and under the rules provisionally referred to the Committee on Commerce, Consumer Protection and International Affairs.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Introduced in the Senate; read by title. Rules suspended. Read second time and referred to the Committee on Commerce, Consumer Protection and International Affairs.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Reported with amendments.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Read by title. Committee amendments read and adopted. Ordered engrossed and passed to third reading and final passage.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Senate floor amendments read and adopted. Read by title and passed by a vote of 36 yeas and 0 nays; ordered reengrossed and sent to the House. Motion to reconsider tabled.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Received in the House from the Senate, read by title, lies over under the rules.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Read by title, under the rules, referred to the Committee on Commerce.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Reported with amendments (9-0). Referred to the Legislative Bureau.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Reported without Legislative Bureau amendments.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Read by title, amended, passed to 3rd reading.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Scheduled for floor debate on 05/18/2026.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Read third time by title, amended, roll called on final passage, yeas 94, nays 0. Finally passed, ordered to the Senate.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Received from the House with amendments.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Amendments proposed by the House read and concurred in by a vote of 34 yeas and 0 nays.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Enrolled. Signed by the President of the Senate.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Sent to the Governor by the Secretary of the Senate.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-25",
+      "action": "Signed by the Speaker of the House.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Signed by the Governor. Becomes Act No. 502.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Effective date 1/1/2027.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3380156,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/LA/text/SB386/id/3380156",
+      "stateUrl": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1447820"
+    },
+    {
+      "docId": 3413403,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/LA/text/SB386/id/3413403",
+      "stateUrl": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1458444"
+    },
+    {
+      "docId": 3414462,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/LA/text/SB386/id/3414462",
+      "stateUrl": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1460321"
+    },
+    {
+      "docId": 3440154,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/LA/text/SB386/id/3440154",
+      "stateUrl": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475339"
+    },
+    {
+      "docId": 3445728,
+      "date": "",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/LA/text/SB386/id/3445728",
+      "stateUrl": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480202"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-01",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room E",
+      "description": "Senate Committee on Commerce, Consumer Protection and International Affairs"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Patrick Connick",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Regina Barrow",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cameron Henry",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Katrina Jackson-Andrews",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Samuel Jenkins",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "W. Jay Luneau",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Gregory Miller",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Edward Price",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Larry Selders",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeremy Stine",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Glen Womack",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tehmi Chassion",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [
+    {
+      "date": "2026-04-08",
+      "desc": "Senate Vote on SB 386 FINAL PASSAGE (#284)",
+      "yea": 36,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/LA/rollcall/SB386/id/1679137"
+    },
+    {
+      "date": "2026-04-08",
+      "desc": "Senate Vote on SB 386 CO-AUTHORS (#285)",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/LA/rollcall/SB386/id/1679138"
+    },
+    {
+      "date": "2026-05-18",
+      "desc": "House Vote on SB 386 FINAL PASSAGE (#1341)",
+      "yea": 94,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/LA/rollcall/SB386/id/1699536"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "Senate Vote on SB 386 CONCUR (#1044)",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/LA/rollcall/SB386/id/1700775"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

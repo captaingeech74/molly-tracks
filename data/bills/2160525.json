@@ -1,0 +1,84 @@
+{
+  "id": 2160525,
+  "hash": "ad4cdf91ab847e6dbb50f73373a87f24",
+  "state": "VA",
+  "number": "SB615",
+  "title": "Consumer Data Protection Act; online device pricing, prohibition.",
+  "description": "Consumer Data Protection Act; online device pricing; prohibition. Provides that no controller or processor shall, in connection with a consumer transaction, generate, in whole or in part, a price offered to a consumer through the consumer's online device based on (i) the hardware or hardware state of the online device, as those terms are defined in the bill, (ii) the presence or absence of any software on the online device, or (iii) precise geolocation data of the online device when used to set a price based on inferences about the consumer made from such data. The bill provides for exemptions in certain instances.",
+  "url": "https://legiscan.com/VA/bill/SB615/2027",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20271/SB615",
+  "session": {
+    "id": 2270,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "General Laws and Technology",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26103781D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-21",
+      "action": "Continued from last session",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Left in General Laws and Technology",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462845,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB615/id/3462845",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/SB615/text/SB615"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Stella Pekarsky",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

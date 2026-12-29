@@ -1,0 +1,171 @@
+{
+  "id": 2081825,
+  "hash": "6785938c9c71c7d7286c19fe097b7c7f",
+  "state": "KS",
+  "number": "HB2460",
+  "title": "Modifying an exception to the Kansas open records act that authorizes certain individuals to have identifying information restricted from public access on public websites that identify home addresses or home ownership by providing that certain individuals who were employed for five or more years, certain elected officials and persons who reside at an address that is subject to restriction from public access may request to have such information restricted and removing an exception related to information or reports obtained and prepared by the office of the state bank commissioner.",
+  "description": "Modifying an exception to the Kansas open records act that authorizes certain individuals to have identifying information restricted from public access on public websites that identify home addresses or home ownership by providing that certain individuals who were employed for five or more years, certain elected officials and persons who reside at an address that is subject to restriction from public access may request to have such information restricted and removing an exception related to information or reports obtained and prepared by the office of the state bank commissioner.",
+  "url": "https://legiscan.com/KS/bill/HB2460/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/hb2460/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-24",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-15",
+      "action": "House Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "House Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "House Hearing: Wednesday, January 21, 2026, 3:30 PM Room 582-N",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "House Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "House Withdrawn from Calendar, Rereferred to Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "House Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "House Committee of the Whole - Committee Report be adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "House Committee of the Whole - Be passed as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "House Final Action - Passed as amended; Yea: 97 Nay: 27",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate Received and Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Senate Referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "House Engrossed on Thursday, February 19, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Senate Hearing: Monday, March 9, 2026, 10:30 AM Room 346-S",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3319003,
+      "date": "2026-01-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/HB2460/id/3319003",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2460_00_0000.pdf"
+    },
+    {
+      "docId": 3353346,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/HB2460/id/3353346",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2460_01_0000.pdf"
+    },
+    {
+      "docId": 3363742,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/HB2460/id/3363742",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2460_02_0000.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-21",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "Room 582-N",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-03-09",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 346-S",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Judiciary",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-18",
+      "desc": "House Final Action - Passed as amended - Yea: 97 Nay: 27",
+      "yea": 97,
+      "nay": 27,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KS/rollcall/HB2460/id/1636720"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

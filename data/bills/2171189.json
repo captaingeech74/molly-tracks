@@ -1,0 +1,80 @@
+{
+  "id": 2171189,
+  "hash": "869193cb493e4c2859ab1b01c6fad943",
+  "state": "UT",
+  "number": "HB0145",
+  "title": "Surveillance Amendments",
+  "description": "Surveillance Amendments",
+  "url": "https://legiscan.com/UT/bill/HB0145/2027",
+  "stateUrl": "https://le.utah.gov/~2027/bills/static/HB0145.html",
+  "session": {
+    "id": 2263,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "Bill Numbered but not Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "LFA/ bill assigned to staff for fiscal analysis for HB0145 in Legislative Fiscal Analyst",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "LFA/ bill sent to agencies for fiscal input for HB0145 in Legislative Fiscal Agency",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3475384,
+      "date": "2026-12-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/UT/text/HB0145/id/3475384",
+      "stateUrl": "https://le.utah.gov/Session/2027/bills/introduced/HB0145.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Drew Howells",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

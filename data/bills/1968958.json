@@ -1,0 +1,72 @@
+{
+  "id": 1968958,
+  "hash": "0c71525941fba1fcd45cd1c88814fda7",
+  "state": "MN",
+  "number": "HF542",
+  "title": "Placement of automated license plate readers authorized in certain highway rights-of-way.",
+  "description": "Placement of automated license plate readers authorized in certain highway rights-of-way.",
+  "url": "https://legiscan.com/MN/bill/HF542/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/542/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation Finance and Policy",
+  "history": [
+    {
+      "date": "2025-02-13",
+      "action": "Introduction and first reading, referred to Transportation Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3118324,
+      "date": "2025-02-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF542/id/3118324",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/542/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Terry Stier",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Bidal Duran",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Thomas Sexton",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,96 @@
+{
+  "id": 2086450,
+  "hash": "89a340fffef8fbc2bcd1bb7d990f7c05",
+  "state": "VA",
+  "number": "SB671",
+  "title": "Cannabis control; retail market, penalties.",
+  "description": "Cannabis control; retail market; penalties. Establishes a framework for the creation of a retail marijuana market in the Commonwealth, to be administered by the Virginia Cannabis Control Authority. The bill allows the Authority to begin issuing all marijuana licenses on September 1, 2026, but provides that no retail sales may occur prior to May 1, 2027. This bill was incorporated into SB 542.",
+  "url": "https://legiscan.com/VA/bill/SB671/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB671",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26105245D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on Rehabilitation and Social Services",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Incorporated by Rehabilitation and Social Services (SB542-Aird) (14-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Fiscal Impact statement From VCSC (1/23/2026 12:04 pm)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3324519,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB671/id/3324519",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB671/text/SB671"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-23",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Room A, Room 305, General Assembly Building",
+      "description": "Senate Rehabilitation and Social Services Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Aaron Rouse",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-01-23",
+      "desc": "Incorporated by Rehabilitation and Social Services (SB542-Aird) (14-Y 0-N)",
+      "yea": 14,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB671/id/1620511"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

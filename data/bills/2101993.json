@@ -1,0 +1,66 @@
+{
+  "id": 2101993,
+  "hash": "15eac9a7e419506f1f4f408b0da24169",
+  "state": "NM",
+  "number": "SB192",
+  "title": "Data Broker Privacy Act",
+  "description": "Data Broker Privacy Act",
+  "url": "https://legiscan.com/NM/bill/SB192/2026",
+  "stateUrl": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legtype=B&legno=192&year=26",
+  "session": {
+    "id": 2251,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Sent to SCC - Referrals: SCC/SJC/SFC",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Action Postponed Indefinitely",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341422,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NM/text/SB192/id/3341422",
+      "stateUrl": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0192.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joseph Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

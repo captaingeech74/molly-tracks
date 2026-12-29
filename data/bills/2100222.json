@@ -1,0 +1,60 @@
+{
+  "id": 2100222,
+  "hash": "50fbe52fb1feddb254b019a6a416a4cc",
+  "state": "VT",
+  "number": "H0812",
+  "title": "An act relating to data loyalty",
+  "description": "An act relating to data loyalty",
+  "url": "https://legiscan.com/VT/bill/H0812/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.812",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce and Economic Development",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Read first time and referred to the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3339313,
+      "date": "2026-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0812/id/3339313",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0812/H-0812%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Monique Priestley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

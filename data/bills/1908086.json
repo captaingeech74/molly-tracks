@@ -1,0 +1,172 @@
+{
+  "id": 1908086,
+  "hash": "3b8bc0ee6e2da9fa97878e2e94af6438",
+  "state": "CA",
+  "number": "AB101",
+  "title": "Budget Act of 2025.",
+  "description": "An act making appropriations for the support of the government of the State of California and for several public purposes in accordance with the provisions of Section 12 of Article IV of the Constitution of the State of California, relating to the state budget, to take effect immediately, budget bill.",
+  "url": "https://legiscan.com/CA/bill/AB101/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB101",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-03-20",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "Budget and Fiscal Review",
+  "history": [
+    {
+      "date": "2025-01-08",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-01-09",
+      "action": "From printer. May be heard in committee February 8.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Referred to Com. on BUDGET.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Withdrawn from committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Ordered to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-17",
+      "action": "(Ayes 53. Noes 17. Page 643.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 53. Noes 17. Page 713.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-09",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-11",
+      "action": "From committee: Do pass. (Ayes 10. Noes 6.) (June 11).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Re-referred to Com. on B. & F. R.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3043982,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB101/id/3043982",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB101#99INT"
+    },
+    {
+      "docId": 3254423,
+      "date": "2025-06-09",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB101/id/3254423",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB101#98AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-06-11",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Budget and Fiscal Review Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jesse Gabriel",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-03-20",
+      "desc": "AB 101 Gabriel Assembly Third Reading",
+      "yea": 53,
+      "nay": 17,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB101/id/1523669"
+    },
+    {
+      "date": "2025-06-11",
+      "desc": "Do pass",
+      "yea": 10,
+      "nay": 6,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB101/id/1589128"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 70,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

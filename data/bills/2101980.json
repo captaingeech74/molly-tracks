@@ -1,0 +1,100 @@
+{
+  "id": 2101980,
+  "hash": "5ec44c647142229b627e07b55f3f8a94",
+  "state": "IL",
+  "number": "HB4704",
+  "title": "FOIA-STUDENT HOTLINES",
+  "description": "Amends the Student Confidential Reporting Act to provide that any report or information submitted to a similar independent school helpline to the Safe2Help Illinois program is also confidential, may not be released except as otherwise provided in the Act or in the Juvenile Court Act of 1987, and is not subject to disclosure under the Freedom of Information Act. Provides that a person who intentionally discloses information in violation of the added provision commits a Class C misdemeanor. Defines \"similar independent school helpline\". Amends the Freedom of Information Act to make conforming changes.",
+  "url": "https://legiscan.com/IL/bill/HB4704/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4704&GAID=18&DocTypeID=HB&LegId=165723&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Filed with the Clerk by Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "To FOIA & OMA Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341408,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4704/id/3341408",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207070&DocName=10400HB4704&DocNum=4704&DocTypeID=HB&LegID=165723&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2121478,
+  "hash": "ef804492ecb6b270cc85b4a3398a5664",
+  "state": "CA",
+  "number": "AB2401",
+  "title": "Video imaging of parking violations.",
+  "description": "An act to amend Section 40240 of the Vehicle Code, relating to parking violations.",
+  "url": "https://legiscan.com/CA/bill/AB2401/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2401",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-20",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-20",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-21",
+      "action": "From printer. May be heard in committee March 23.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3371021,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2401/id/3371021",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2401#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tri Ta",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

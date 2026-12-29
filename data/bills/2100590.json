@@ -1,0 +1,106 @@
+{
+  "id": 2100590,
+  "hash": "f900f7dfadd439d0d4eced20c11e28c8",
+  "state": "IL",
+  "number": "HB4668",
+  "title": "DOMESTIC VIOLENCE-LETHALITY",
+  "description": "Amends the Illinois State Police Law and the Illinois Police Training Act to require instruction during training on the policies and procedures for administering a lethality assessment, including referrals to domestic violence services. Amends the Illinois Domestic Violence Act of 1986. Provides that, on or before January 1, 2028, every law enforcement agency shall provide to all of its law enforcement officers instruction on the policies and procedures for administering a lethality assessment as part of basic training. Provides that, on or before July 1, 2028, a law enforcement officer investigating an alleged incident of domestic violence shall administer a lethality assessment if the allegation of domestic violence is against an intimate partner, regardless of whether an arrest is made. Provides that if a victim does not, or is unable to, provide information to a law enforcement officer sufficient to allow the law enforcement officer to administer a lethality assessment, the law enforcement officer must document the lack of a lethality assessment in the written police report and refer the victim to the nearest locally certified domestic violence center. Prohibits a law enforcement officer from including in or attaching to a probable cause statement, written police report, or incident report the domestic violence center to which a victim was referred. Prohibits a law enforcement officer from administering a lethality assessment if the law enforcement officer has not received training on administering a lethality assessment. Makes a conforming change in the Freedom of Information Act.",
+  "url": "https://legiscan.com/IL/bill/HB4668/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4668&GAID=18&DocTypeID=HB&LegId=165630&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-28",
+      "action": "Filed with the Clerk by Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Police & Fire Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3339729,
+      "date": "2026-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4668/id/3339729",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206977&DocName=10400HB4668&DocNum=4668&DocTypeID=HB&LegID=165630&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-26",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Police & Fire Committee Hearing"
+    },
+    {
+      "date": "2026-03-20",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room 122",
+      "description": "House Police & Fire Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House Police & Fire Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ann Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 74,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

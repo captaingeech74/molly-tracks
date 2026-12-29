@@ -1,0 +1,311 @@
+{
+  "id": 2037693,
+  "hash": "db0f6e01ed97b4502e8c7b5fb7c75d31",
+  "state": "OH",
+  "number": "SB225",
+  "title": "Expand the Address Confidentiality Program",
+  "description": "To amend sections 111.41, 111.42, 111.99, 149.43, 321.04, 1345.032, 2937.011, 3503.13, 3503.24, and 5103.17 and to enact sections 3107.018, 3107.019, 3513.053, 4501.273, 5103.171, 5180.23, and 5503.102 of the Revised Code to expand the Address Confidentiality Program, to exempt judges', prosecutors', and court of common pleas clerks' addresses from disclosure, to make related changes to the Election Law, to address county treasurer conflicts of interest, to establish requirements for soliciting a fee for providing a copy of a military discharge record, to require a surety to include specific descriptions of property offered as security in the surety's affidavit and any additional evidence of financial responsibility, and regarding availability of information on an advertisement of adoptable children.",
+  "url": "https://legiscan.com/OH/bill/SB225/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/sb225",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 3,
+  "statusDate": "2026-12-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-06-18",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Referred to committee: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Reported - Substitute: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Passed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Referred to committee: General Government",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Reported - Substitute: General Government",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Concurred in House amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-21",
+      "action": "Sent To The Governor",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3257224,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/SB225/id/3257224",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/00_IN/pdf/"
+    },
+    {
+      "docId": 3439671,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/SB225/id/3439671",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/01_RS/pdf/"
+    },
+    {
+      "docId": 3439672,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/SB225/id/3439672",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/02_PS/pdf/"
+    },
+    {
+      "docId": 3473059,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/SB225/id/3473059",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/03_RH/pdf/"
+    },
+    {
+      "docId": 3474126,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/SB225/id/3474126",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/04_PH/pdf/"
+    },
+    {
+      "docId": 3475111,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OH/text/SB225/id/3475111",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/05_EN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-10-15",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 1st Hearing, Sponsor"
+    },
+    {
+      "date": "2025-11-05",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 2nd Hearing, Proponent"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary (Cont.) 3rd Hearing, Opponent/Interested Party"
+    },
+    {
+      "date": "2026-05-20",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 4th Hearing, Proponent/Opponent/Interested Party"
+    },
+    {
+      "date": "2026-11-17",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "Room 115",
+      "description": "House General Government 1st Hearing, Sponsor/Prop Testimony"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 017",
+      "description": "House General Government 2nd Hearing, Opp/IP Testimony"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 122",
+      "description": "House General Government 3rd Hearing, Prop/Opp/IP Testimony"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Susan Manchester",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jerry Cirino",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Terry Johnson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Al Landis",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Thomas Patton",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michele Reynolds",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Timothy Schaffer",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Shane Wilkin",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cindy Abrams",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rachel Baker",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sean Brennan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Juanita Brent",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 38,
+  "votes": [
+    {
+      "date": "2026-05-20",
+      "desc": "Senate Favorable Passage",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/SB225/id/1700750"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "Senate Passed",
+      "yea": 30,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/SB225/id/1700751"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Senate Passed",
+      "yea": 31,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/SB225/id/1730356"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "House Passed",
+      "yea": 95,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/SB225/id/1730687"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "House Favorable Passage",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/SB225/id/1730688"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 83,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

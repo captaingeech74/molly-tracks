@@ -1,0 +1,457 @@
+{
+  "id": 1961946,
+  "hash": "bd72e2e936730596ff9dbd666d540885",
+  "state": "IL",
+  "number": "HB3494",
+  "title": "HEALTH DATA PRIVACY ACT",
+  "description": "Creates the Protect Health Data Privacy Act. Provides that a regulated entity shall disclose and maintain a health data privacy policy that clearly and conspicuously discloses specified information. Sets forth provisions concerning health data privacy policies. Provides that a regulated entity shall not collect, share, or store health data, except in specified circumstances. Provides that it is unlawful for any person to sell or offer to sell health data concerning an individual without first obtaining valid authorization from the individual. Provides that a valid authorization to sell individual health data must contain specified information; a copy of the signed valid authorization must be provided to the individual; and the seller and purchaser of health data must retain a copy of all valid authorizations for sale of health data for 6 years after the date of its signature or the date when it was last in effect, whichever is later. Sets forth provisions concerning the consent required for collection, sharing, and storage of health data. Provides that an individual has the right to withdraw consent from the processing of the individual's health data. Provides that it is unlawful for a regulated entity to engage in discriminatory practices against individuals solely because they have not provided consent to the processing of their health data or have exercised any other rights provided by the provisions or guaranteed by law. Sets forth provisions concerning an individual's right to confirm whether a regulated entity is collecting, selling, sharing, or storing any of the individual's health data; an individual's right to have the individual's health data that is collected by a regulated entity deleted; prohibitions regarding geofencing; and individual health data security. Provides that any person aggrieved by a violation of the provisions shall have a right of action in a State circuit court or as a supplemental claim in federal district court against an offending party. Provides that the Attorney General may enforce a violation of the provisions as an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Defines terms. Makes a conforming change in the Consumer Fraud and Deceptive Business Practices Act.",
+  "url": "https://legiscan.com/IL/bill/HB3494/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3494&GAID=18&DocTypeID=HB&LegId=162167&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with the Clerk by Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Assigned to Judiciary - Civil Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass / Short Debate Judiciary - Civil Committee; 013-007-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Added Co-Sponsor Rep. Anne Stava",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Added Co-Sponsor Rep. Kelly M. Cassidy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Added Co-Sponsor Rep. Barbara Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Chief Sponsor Changed to Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Approved for Consideration Rules Committee; 003-002-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Kam Buckner",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Maura Hirschauer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Theresa Mah",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Janet Yang Rohr",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Added Co-Sponsor Rep. Margaret Croke",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Added Chief Co-Sponsor Rep. Maurice A. West, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Added Chief Co-Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Remove Chief Co-Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Added Chief Co-Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Remove Chief Co-Sponsor Rep. Maurice A. West, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Added Co-Sponsor Rep. Nabeela Syed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Dagmara Avelar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Kevin John Olickal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Anna Moeller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Laura Faver Dias",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Katie Stuart",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added Co-Sponsor Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Added Co-Sponsor Rep. Rita Mayfield",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Added Co-Sponsor Rep. Diane Blair-Sherlock",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Added Co-Sponsor Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added Co-Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Added Co-Sponsor Rep. Aarón M. Ortíz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added Co-Sponsor Rep. Justin Cochran",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added Co-Sponsor Rep. Norma Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Added Co-Sponsor Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Co-Sponsor Rep. Elizabeth \"Lisa\" Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Added Co-Sponsor Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3108206,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB3494/id/3108206",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201955&DocName=10400HB3494&DocNum=3494&DocTypeID=HB&LegID=162167&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Judiciary - Civil Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Judiciary - Civil Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mary Canty",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ann Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anne Stava-Murray",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kelly Cassidy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Barbara Hernandez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Camille Lilly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kambium Buckner",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maura Hirschauer",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Will Guzzardi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Theresa Mah",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Janet Yang Rohr",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 36,
+  "votes": [
+    {
+      "date": "2025-03-19",
+      "desc": "House Judiciary - Civil Committee",
+      "yea": 8,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3494/id/1719313"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

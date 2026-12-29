@@ -1,0 +1,72 @@
+{
+  "id": 2159646,
+  "hash": "d963e460b04e9f033c558cd9b8af61dc",
+  "state": "US",
+  "number": "SB5673",
+  "title": "Car Privacy Rights Act of 2026",
+  "description": "A bill to restrict car manufacturers and other companies from selling consumer car-related data, to increase transparency regarding data practices, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB5673/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5673/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-09-30",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462096,
+      "date": "2026-10-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB5673/id/3462096",
+      "stateUrl": "https://www.congress.gov/119/bills/s5673/BILLS-119s5673is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jeff Merkley",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ben Lujan",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

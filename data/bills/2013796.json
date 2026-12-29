@@ -1,0 +1,115 @@
+{
+  "id": 2013796,
+  "hash": "b013f740aa7f8e01e23dae7f0687fcb1",
+  "state": "NC",
+  "number": "S514",
+  "title": "Social Media Control in IT Act",
+  "description": "Social Media Control in IT Act",
+  "url": "https://legiscan.com/NC/bill/S514/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S514",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-03-25",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Appropriations/Base Budget",
+  "history": [
+    {
+      "date": "2025-03-25",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Re-ref Com On Appropriations/Base Budget",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3187304,
+      "date": "2025-03-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S514/id/3187304",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S514v0.pdf"
+    },
+    {
+      "docId": 3189479,
+      "date": "2025-03-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S514/id/3189479",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S514v1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bobby Hanig",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Woodson Bradley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jim Burgin",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Paul Lowe",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Norman Sanderson",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

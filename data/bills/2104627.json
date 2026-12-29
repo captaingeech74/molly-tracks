@@ -1,0 +1,84 @@
+{
+  "id": 2104627,
+  "hash": "6cdce1ec9f29b0eafd73990b24b9273b",
+  "state": "WV",
+  "number": "HB5123",
+  "title": "Consumer Data Protection Act",
+  "description": "The purpose of this bill is to protect consumer data privacy by establishing a consumer right to request copy of personal data collected; establishing a consumer right to have personal information deleted or corrected; establishing a consumer right to request personal data sold or shared; establishing a consumer right to opt out of the sale or sharing of personal information to third parties; prohibiting discrimination against consumers who exercise their right under this article; establishing procedures for requests for personal information under this article; establish a form to opt out of sale or sharing of personal information; creating a private cause of action; empowering the West Virginia Division of Consumer Protection to establish rules under this article for enforcement; and empowering the West Virginia Division of Consumer Protection to bring suit for violation of this article.",
+  "url": "https://legiscan.com/WV/bill/HB5123/2026",
+  "stateUrl": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5123&year=2026&sessiontype=RS&btype=bill",
+  "session": {
+    "id": 2254,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Environment, Infrastructure, and Technology",
+  "history": [
+    {
+      "date": "2026-02-03",
+      "action": "Filed for introduction",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "To Energy and Public Works then Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "To House Energy and Public Works",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "To House Environment, Infrastructure, and Technology",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3344716,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WV/text/HB5123/id/3344716",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb5123%20intr.htm&yr=2026&sesstype=RS&i=5123"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kayla Young",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

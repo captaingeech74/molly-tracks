@@ -1,0 +1,117 @@
+{
+  "id": 1944302,
+  "hash": "75ced688e164c8d2bbf2b4300258d995",
+  "state": "IA",
+  "number": "SF143",
+  "title": "A bill for an act relating to consumer data protection, and including retroactive applicability provisions.",
+  "description": "A bill for an act relating to consumer data protection, and including retroactive applicability provisions.",
+  "url": "https://legiscan.com/IA/bill/SF143/2025",
+  "stateUrl": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=SF143",
+  "session": {
+    "id": 2177,
+    "name": "91st General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-28",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Technology",
+  "history": [
+    {
+      "date": "2025-01-28",
+      "action": "Introduced, referred to Technology. S.J. 147.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Subcommittee: Alons, Bennett, and Campbell. S.J. 153.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-29",
+      "action": "Subcommittee Meeting: 01/30/2025 11:30AM Room 217 Conference Room.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-30",
+      "action": "Subcommittee recommends passage.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3085965,
+      "date": "2025-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IA/text/SF143/id/3085965",
+      "stateUrl": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/SF143.html"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-01-30",
+      "time": "11:30",
+      "type": "Hearing",
+      "location": "Room 217 Conference Room",
+      "description": "Senate Technology Subcommittee"
+    },
+    {
+      "date": "2025-02-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "RM 116",
+      "description": "Senate Technology Committee"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kevin Alons",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cherielynn Westrich",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Sandy Salmon",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Dennis Guth",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mark Lofgren",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

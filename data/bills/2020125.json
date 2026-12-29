@@ -1,0 +1,66 @@
+{
+  "id": 2020125,
+  "hash": "495e832398e783a353437eb06e0ac3c9",
+  "state": "US",
+  "number": "HB2612",
+  "title": "DELETE Act Data Elimination and Limiting Extensive Tracking and Exchange Act",
+  "description": "To establish a centralized system to allow individuals to request the simultaneous deletion of their personal information across all data brokers, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB2612/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2612/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-04-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Energy And Commerce",
+  "history": [
+    {
+      "date": "2025-04-02",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3206259,
+      "date": "2025-04-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB2612/id/3206259",
+      "stateUrl": "https://www.congress.gov/119/bills/hr2612/BILLS-119hr2612ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lori Trahan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

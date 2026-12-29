@@ -1,0 +1,90 @@
+{
+  "id": 2029038,
+  "hash": "d62e7a84e75345a6c4a4c10e397f5d1c",
+  "state": "MN",
+  "number": "SF3492",
+  "title": "REAL ID implementation law repealer",
+  "description": "REAL ID implementation law repealer",
+  "url": "https://legiscan.com/MN/bill/SF3492/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3492/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-05-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-05-07",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3230190,
+      "date": "2025-05-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF3492/id/3230190",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3492/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Eric Lucero",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Nathan Wesenberg",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Bill Lieske",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steve Green",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Hoffman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+  "id": 2052170,
+  "hash": "373be1de19cd759ac74fe072f8c9f3c0",
+  "state": "IL",
+  "number": "HB4199",
+  "title": "TEMP/NONCOMPLY DRIVERS LICENSE",
+  "description": "Amends the Consular Identification Document Act, the Election Code, the Illinois Identification Card Act, and the Illinois Vehicle Code. Repeals the changes made by and restores language removed by Public Act 103-210 regarding temporary visitor's driver's licenses and non-compliant licenses. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB4199/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4199&GAID=18&DocTypeID=HB&LegId=164563&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-11-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-11-10",
+      "action": "Filed with the Clerk by Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-14",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3283740,
+      "date": "2025-11-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4199/id/3283740",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205911&DocName=10400HB4199&DocNum=4199&DocTypeID=HB&LegID=164563&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tony McCombie",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

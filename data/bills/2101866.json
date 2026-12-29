@@ -1,0 +1,96 @@
+{
+  "id": 2101866,
+  "hash": "2b9a32970cdc81e6a27fd349a55e75b5",
+  "state": "IL",
+  "number": "HB4681",
+  "title": "FOIA-MASS REQ & VEXATIOUS REQ",
+  "description": "Amends the Freedom of Information Act. Changes the definition of \"commercial purpose\". Defines \"business day\" or \"working day\", as well as \"mass requester\" and \"vexatious requester\". Requires a public body to respond to a request for records submitted by a mass requester within 21 days after receipt. Sets forth procedures and requirements regarding mass requesters. Provides that it is a violation of the Act to knowingly obtain a public record as a mass requester without disclosing the person's status as a mass requester, if requested to do so by the public body. Requires persons denied access to inspect or copy any public record to first notify the public body of intent to file suit and provide an opportunity to confer orally, within 10 business days after receipt of the notification, about curing or resolving the issue. Requires a court to award a public body attorney's fees and costs against a commercial purpose requester, a recurrent requester, a mass requester, or a vexatious requester. Allows a public body to petition the Public Access Counselor for relief from a requester that the public body alleges is a vexatious requester, including an order that the public body need not comply with the current request and other requests from the vexatious requester for up to one year. Sets forth procedures and requirements regarding vexatious requesters. Makes conforming changes.",
+  "url": "https://legiscan.com/IL/bill/HB4681/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4681&GAID=18&DocTypeID=HB&LegId=165654&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Added Co-Sponsor Rep. Michael J. Kelly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Added Co-Sponsor Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341142,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4681/id/3341142",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207001&DocName=10400HB4681&DocNum=4681&DocTypeID=HB&LegID=165654&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Kelly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

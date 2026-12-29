@@ -1,0 +1,66 @@
+{
+  "id": 2152849,
+  "hash": "189af4177a835dc20bbb634d776378f5",
+  "state": "MA",
+  "number": "H5472",
+  "title": "Amendment H.5472",
+  "description": "Text of amendments, recommended by the committee on Ways and Means, to the Senate Bill establishing the Massachusetts data privacy act. (Senate, No. 2619, amended). June 3, 2026.",
+  "url": "https://legiscan.com/MA/bill/H5472/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H5472",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-06-04",
+      "action": "Text of an amendment, see S2619",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Published as amended, see H5479",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3445037,
+      "date": "2026-06-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H5472/id/3445037",
+      "stateUrl": "https://malegislature.gov/Bills/194/H5472.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "House Committee on Ways and Means",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

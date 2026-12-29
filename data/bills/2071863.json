@@ -1,0 +1,308 @@
+{
+  "id": 2071863,
+  "hash": "fd7cb69d7ef1d71fa643cb09c7eeca7f",
+  "state": "WA",
+  "number": "SB6086",
+  "title": "Strengthening security for Washington state judicial officers and court personnel.",
+  "description": "Strengthening security for Washington state judicial officers and court personnel.",
+  "url": "https://legiscan.com/WA/bill/SB6086/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=6086&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-16",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "First reading, referred to Law & Justice.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Public hearing in the Senate Committee on Law & Justice at 10:30 AM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Executive action taken in the Senate Committee on Law & Justice at 8:30 AM.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "LAW - Majority; 1st substitute bill be substituted, do pass.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Minority; do not pass.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Minority; without recommendation.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Passed to Rules Committee for second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Placed on second reading by Rules Committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "1st substitute bill substituted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Floor amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Rules suspended. Placed on Third Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Third reading, passed; yeas, 46; nays, 3; absent, 0; excused, 0.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "First reading, referred to Civil Rights & Judiciary.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Public hearing in the House Committee on Civil Rights & Judiciary at 10:30 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Executive action taken in the House Committee on Civil Rights & Judiciary at 8:00 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "CRJ - Majority; do pass.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Minority; do not pass.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Minority; without recommendation.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Referred to Rules 2 Review.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "By resolution, returned to Senate Rules Committee for third reading.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3306699,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/SB6086/id/3306699",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6086.pdf"
+    },
+    {
+      "docId": 3346750,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/WA/text/SB6086/id/3346750",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6086-S.pdf"
+    },
+    {
+      "docId": 3364109,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/WA/text/SB6086/id/3364109",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6086-S.E.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-22",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Senate Committee on Law & Justice",
+      "description": "Senate Committee on Law & Justice Public Hearing"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Senate Committee on Law & Justice",
+      "description": "Senate Committee on Law & Justice Executive Session"
+    },
+    {
+      "date": "2026-02-03",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Senate Committee on Law & Justice",
+      "description": "Senate Committee on Law & Justice Executive Session"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Committee on Civil Rights & Judiciary",
+      "description": "House Committee on Civil Rights & Judiciary Public Hearing"
+    },
+    {
+      "date": "2026-02-25",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee on Civil Rights & Judiciary",
+      "description": "House Committee on Civil Rights & Judiciary Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Manka Dhingra",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Steven Conway",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adrian Cortes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Marko Liias",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "T'wina Nobles",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tina Orwall",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jamie Pedersen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Marcus Riccelli",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jesse Salomon",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Claire Wilson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [
+    {
+      "date": "2026-02-03",
+      "desc": "Senate Committee on Law & Justice: 1st substitute bill be substituted, do pass",
+      "yea": 5,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6086/id/1622141"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Senate 3rd Reading & Final Passage",
+      "yea": 46,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/WA/rollcall/SB6086/id/1634821"
+    },
+    {
+      "date": "2026-02-25",
+      "desc": "House Committee on Civil Rights & Judiciary: do pass",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/SB6086/id/1644751"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

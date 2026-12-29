@@ -1,0 +1,194 @@
+{
+  "id": 1960449,
+  "hash": "ac06c50f991547fba3952ceab812a2d3",
+  "state": "IL",
+  "number": "SB2030",
+  "title": "PROP TX-INCOME PROPERTY",
+  "description": "Amends the Property Tax Code. Provides that, in counties in which the county board so provides, by ordinance or resolution, owners of income-producing properties in the county shall file physical descriptions of their properties with the chief county assessment officer upon request of the chief county assessment officer. Sets forth the period of time during which those provisions apply. Provides that the request for information shall include an individualized statement specifying all physical description information that the assessor's office has on record or recorded against the property and shall contain a statement that the owner may confirm the information if no changes are required. Imposes certain penalties if the property owner fails to respond to a request for information. Amends the Freedom of Information Act to provide that financial records and data related to real estate income, expenses, and occupancy submitted by or on behalf of a property owner to a chief county assessment officer, except if submitted as part of an assessment appeal, are exempt from disclosure. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB2030/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2030&GAID=18&DocTypeID=SB&LegId=161451&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-06",
+      "action": "Filed with Secretary by Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Added as Chief Co-Sponsor Sen. Graciela Guzmán",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added as Co-Sponsor Sen. Robert Peters",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added as Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added as Co-Sponsor Sen. Michael W. Halpin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-07",
+      "action": "Added as Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Added as Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-04",
+      "action": "Added as Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added as Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added as Co-Sponsor Sen. Napoleon Harris III",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added as Co-Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3106553,
+      "date": "2025-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2030/id/3106553",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201239&DocName=10400SB2030&DocNum=2030&DocTypeID=SB&LegID=161451&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Celina Villanueva",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Graciela Guzman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Peters",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mattie Hunter",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Halpin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Karina Villa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mary Edly-Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Napoleon Harris",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 83,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

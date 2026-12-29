@@ -1,0 +1,132 @@
+{
+  "id": 2129010,
+  "hash": "97642cb2e313e8e9a508a9d929d94e8c",
+  "state": "RI",
+  "number": "S2766",
+  "title": "Requires any entity that knowingly collects, shares or sells to third parties the personal data of a consumer to register with the department of business regulations and permits for the consumer to request deletion of the personal data.",
+  "description": "COMMERCIAL LAW -- GENERAL REGULATORY PROVISIONS -- RHODE ISLAND DELETE ACT - Requires any entity that knowingly collects, shares or sells to third parties the personal data of a consumer to register with the department of business regulations and permits for the consumer to request deletion of the personal data.",
+  "url": "https://legiscan.com/RI/bill/S2766/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-04",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Artificial Intelligence & Emerging Technology",
+  "history": [
+    {
+      "date": "2026-03-04",
+      "action": "Introduced, referred to Senate Commerce",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Committee transferred to Senate Artificial Intelligence & Emerging Technol",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Scheduled for hearing and/or consideration (03/31/2026)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-31",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3384252,
+      "date": "2026-03-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/S2766/id/3384252",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2766.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-31",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Artificial Intelligence & Emerging Technol Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Victoria Gu",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Louis Dipalma",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lori Urso",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lammis Vargas",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Samuel Zurier",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Thomas Paolino",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Burke",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2026-03-31",
+      "desc": "Senate Committee on Artificial Intelligence & Emerging Tech: Be held for further study",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/RI/rollcall/S2766/id/1674395"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

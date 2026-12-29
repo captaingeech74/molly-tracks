@@ -1,0 +1,264 @@
+{
+  "id": 2007526,
+  "hash": "3319dfb194c8d3686f3f86a8f4b1ce29",
+  "state": "ME",
+  "number": "LD1088",
+  "title": "An Act to Enact the Maine Consumer Data Privacy Act",
+  "description": "An Act to Enact the Maine Consumer Data Privacy Act",
+  "url": "https://legiscan.com/ME/bill/LD1088/2025",
+  "stateUrl": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1088&snum=132",
+  "session": {
+    "id": 2181,
+    "name": "132nd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2025-06-25",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-14",
+      "action": "Received by the Clerk of the House on March 14, 2025.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-14",
+      "action": "The Bill was REFERRED to the Committee on JUDICIARY pursuant to Joint Rule 308.2 and ordered printed pursuant to Joint Rule 401.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Carried over, in the same posture, to the next special or regular session of the 132nd Legislature, pursuant to Joint Order SP 519.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Work Session Held: TABLED",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Work Session Held: TABLED",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Work Session Held",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Voted: ANT, DIV. REP.",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-06-04",
+      "action": "Work Session Reconsidered",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-06-04",
+      "action": "Voted: Divided Report",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-06-13",
+      "action": "Reported Out: ONTP/OTP-AM/OTP-AM",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Reports READ.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "On motion of Representative KUHN of Falmouth, TABLED pending ACCEPTANCE of Any Report.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Later today assigned.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-16",
+      "action": "Unfinished Business",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-17",
+      "action": "Unfinished Business",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Speaker laid before the House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Subsequently, on motion of Representative KUHN of Falmouth, REPORT A Ought Not to Pass was ACCEPTED.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "ROLL CALL NO. 584 (Yeas 77 - Nays 70 - Absent 2 - Excused 2)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Sent for concurrence.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "HELD at the Request of Representative MOONEN of Portland.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "RELEASED.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Reports READ",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "On motion by Senator CARNEY of Cumberland Report A Ought Not To Pass Report ACCEPTED in concurrence. PREVAILED",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Roll Call Ordered Roll Call Number 645 Yeas 18 - Nays 14 - Excused 3 - Absent 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Placed in Legislative Files (DEAD)",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3175132,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/ME/text/LD1088/id/3175132",
+      "stateUrl": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0710&item=1&snum=132"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-14",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-30",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "State House, Room 438",
+      "description": "Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Rachel Henderson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jennifer Poirier",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tiffany Roberts-Lovell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2025-06-18",
+      "desc": "Acc Report \"a\" Ontp RC #584",
+      "yea": 77,
+      "nay": 70,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/ME/rollcall/LD1088/id/1592656"
+    },
+    {
+      "date": "2025-06-25",
+      "desc": "Accept Report 'a' Ought Not To Pass RC #645",
+      "yea": 18,
+      "nay": 14,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/ME/rollcall/LD1088/id/1594940"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

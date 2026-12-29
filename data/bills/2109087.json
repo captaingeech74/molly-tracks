@@ -1,0 +1,281 @@
+{
+  "id": 2109087,
+  "hash": "f11121610900ab290fbe3b9a4a96cc36",
+  "state": "IL",
+  "number": "SB3731",
+  "title": "FIRST 2026 GENERAL REVISORY",
+  "description": "Creates the First 2026 General Revisory Act. Combines multiple versions of Sections amended by more than one Public Act. Renumbers Sections of various Acts to eliminate duplication. Corrects obsolete cross-references and technical errors. Makes stylistic changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB3731/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3731&GAID=18&DocTypeID=SB&LegId=167004&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-08-21",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with Secretary by Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assigned to State Government",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Do Pass State Government; 007-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Placed on Calendar Order of 2nd Reading March 10, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Placed on Calendar Order of 3rd Reading March 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Placed on Calendar Order of 3rd Reading ** April 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-16",
+      "action": "Third Reading - Passed; 057-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Chief House Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Assigned to State Government Administration Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Do Pass / Short Debate State Government Administration Committee; 009-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Third Reading/Final Action Deadline Extended-9(b) May 31, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Third Reading - Short Debate - Passed 115-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-31",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Effective Date August 21, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Public Act . . . . . . . . . 104-0852",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355120,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3731/id/3355120",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208350&DocName=10400SB3731&DocNum=3731&DocTypeID=SB&LegID=167004&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3420486,
+      "date": "2026-04-16",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB3731/id/3420486",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208350&DocName=10400SB3731eng&DocNum=3731&DocTypeID=SB&LegID=167004&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3443672,
+      "date": "2026-05-31",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB3731/id/3443672",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208350&DocName=10400SB3731enr&DocNum=3731&DocTypeID=SB&LegID=167004&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-04",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 409",
+      "description": "Senate State Government Committee Hearing"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "House State Government Administration Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Robyn Gabel",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-03-04",
+      "desc": "Senate State Government Committee",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB3731/id/1716790"
+    },
+    {
+      "date": "2026-05-06",
+      "desc": "House State Government Administration Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB3731/id/1716791"
+    },
+    {
+      "date": "2026-05-31",
+      "desc": "House Third Reading",
+      "yea": 115,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB3731/id/1716792"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

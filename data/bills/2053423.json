@@ -1,0 +1,105 @@
+{
+  "id": 2053423,
+  "hash": "7022951ffa5ad213c34106b0dbafc4b3",
+  "state": "MA",
+  "number": "S2742",
+  "title": "Enhancing safety and security for candidates and professionals",
+  "description": "For legislation to enhance safety and security for candidates and professionals. Election Laws.",
+  "url": "https://legiscan.com/MA/bill/S2742/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S2742",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-06-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-06-23",
+      "action": "Senate Rule 20 and Joint Rule 12 suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-23",
+      "action": "Referred to the Joint Committee on Election Laws",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-11-20",
+      "action": "House concurred",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-03",
+      "action": "Hearing scheduled for 12/12/2025 from 09:00 AM-05:00 PM in Written Testimony Only",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-12-10",
+      "action": "Hearing rescheduled to 12/12/2025 from 09:00 AM-05:00 PM in Written Testimony Only Hearing date changed",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Accompanied a new draft, see S2918",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3285355,
+      "date": "2025-06-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S2742/id/3285355",
+      "stateUrl": "https://malegislature.gov/Bills/194/S2742.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-12-12",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Written Testimony Only",
+      "description": "Joint Committee on Election Laws Hearing"
+    },
+    {
+      "date": "2025-12-12",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Written Testimony Only Hearing date changed",
+      "description": "Joint Committee on Election Laws Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Rebecca Rausch",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

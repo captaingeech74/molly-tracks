@@ -1,0 +1,68 @@
+{
+  "id": 2160049,
+  "hash": "f7ac3c8b2512bdea22aa926ba6b784d4",
+  "state": "NJ",
+  "number": "A5637",
+  "title": "Concerns automated license plate readers.",
+  "description": "Concerns automated license plate readers.",
+  "url": "https://legiscan.com/NJ/bill/A5637/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5637",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-15",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-10-15",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3462515,
+      "date": "2026-10-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5637/id/3462515",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5637_I1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-10-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 16, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Public Safety and Preparedness Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Joe Danielsen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

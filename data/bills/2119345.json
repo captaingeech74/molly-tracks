@@ -1,0 +1,60 @@
+{
+  "id": 2119345,
+  "hash": "035461a4843cdff6aedd3817248640e0",
+  "state": "WA",
+  "number": "HB2738",
+  "title": "Establishing an income tax on individuals with Washington taxable income over $1,000,000 per year and households with income over $2,000,000 per year.",
+  "description": "Establishing an income tax on individuals with Washington taxable income over $1,000,000 per year and households with income over $2,000,000 per year.",
+  "url": "https://legiscan.com/WA/bill/HB2738/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=2738&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "First reading, referred to Finance.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3366790,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB2738/id/3366790",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2738.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Amy Walen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

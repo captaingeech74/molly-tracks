@@ -1,0 +1,164 @@
+{
+  "id": 2108527,
+  "hash": "b6d57b8c4d52ac609745f1e367778b48",
+  "state": "IL",
+  "number": "HB5168",
+  "title": "HEALTH CARE VIOLENCE PREVENT",
+  "description": "Amends the Health Care Violence Prevention Act. Makes changes to defined terms. In provisions concerning workplace safety, provides that a health care worker may not be discouraged from contacting law enforcement or the Department of Public Health regarding workplace violence, and a health care provider may not maintain a policy that limits such contact. Adds additional requirements to the workplace violence prevention program, including reporting requirements and identifying the need for additional security and alarms, adequate exit routes, monitoring systems, barrier protections, lighting, entry procedures, and systems to identify and flag persons who have previously committed violent acts in the health care provider space. Sets forth provisions concerning violent incident investigations, and recordkeeping and reporting requirements for health care providers regarding violent incidents. Establishes penalties for failure to comply with the Act. Amends the Freedom of Information Act. Exempts from public disclosure workplace violence records maintained by health care providers as required under a specified provision of the Health Care Violence Prevention Act.",
+  "url": "https://legiscan.com/IL/bill/HB5168/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5168&GAID=18&DocTypeID=HB&LegId=166789&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with the Clerk by Rep. Sharon Chung",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Assigned to Health Care Licenses Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Do Pass / Short Debate Health Care Licenses Committee; 010-005-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Added Co-Sponsor Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Sharon Chung",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 1 Rules Refers to Health Care Licenses Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "House Floor Amendment No. 1 Rule 19(c) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354951,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5168/id/3354951",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208135&DocName=10400HB5168&DocNum=5168&DocTypeID=HB&LegID=166789&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 122",
+      "description": "House Health Care Licenses Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Sharon Chung",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-03-19",
+      "desc": "House Health Care Licenses Committee",
+      "yea": 10,
+      "nay": 5,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB5168/id/1717916"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

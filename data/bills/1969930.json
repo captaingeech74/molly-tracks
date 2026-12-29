@@ -1,0 +1,529 @@
+{
+  "id": 1969930,
+  "hash": "44d577f6b9a250dfb79859d9da4a0ec0",
+  "state": "VT",
+  "number": "S0069",
+  "title": "An act relating to an age-appropriate design code",
+  "description": "An act relating to an age-appropriate design code",
+  "url": "https://legiscan.com/VT/bill/S0069/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/S.69",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-06-13",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-13",
+      "action": "Read 1st time & referred to Committee on Institutions",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-28",
+      "action": "Entered on Notice Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-28",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-28",
+      "action": "Favorable report with recommendation of amendment by Committee on Institutions",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Favorable report with recommendation of amendment by Committee on Institutions",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Unfinished Business/Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Favorable report with recommendation of amendment by Committee on Institutions",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Read 2nd time, reported favorably with recommendation of amendment by Senator Harrison for Committee on Institutions",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Roll Call, Requested by Sen. Ram Hinsdale",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Recommendation of amendment by Committee on Institutions agreed to on roll call, requested by Senator Ram Hinsdale, Passed -- Needed 15 of 30 to Pass -- Yeas = 25, Nays = 5",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Senator Beck explained vote",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Senator Douglass explained vote",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Senator Hart explained vote",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "3rd reading ordered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "New Business/Third Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Read 3rd time & passed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Read first time and referred to the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Notice Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Action Calendar: Favorable with Amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rep. Micklus of Milton reported for the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rep. Harvey of Castleton demanded yeas and nays",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Report of Committee on Commerce and Economic Development agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Which was agreed to on a Roll Call Passed -- Needed 71 of 142 to Pass -- Yeas = 133, Nays = 9",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Third Reading ordered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Action Calendar: Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Read third time and passed in concurrence with proposal of amendment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Rules suspended and bill messaged forthwith to the Senate as moved by Rep. McCoy of Poultney",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "House message: House passed bill in concurrence with proposal(s) of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Entered on Notice Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "House proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "New Business/House Proposal of Amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "House proposal of amendment; text",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "House proposal of amendment concurred in with further proposal of amendment as moved by Senator(s) Harrison and Plunkett",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Rules suspended & messaged to House forthwith, on motion of Senator Baruth",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate Message: House proposal of amendment concurred in with further proposal of amendment thereto",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Rules suspended and taken up for immediate consideration, pending entry on Notice Calendar, as moved by Rep. McCoy of Poultney",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate proposal of amendment to House proposal of amendment concurred in",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Rules suspended and bill messaged forthwith to the Senate as moved by Rep. McCoy of Poultney",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "House message: House concurred in Senate proposal of amendment to House proposal of amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "As passed by Senate and House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-06",
+      "action": "Delivered to Governor on June 6, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-13",
+      "action": "Signed by Governor on June 12, 2025",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-13",
+      "action": "Senate Message: Signed by Governor June 12, 2025",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3119288,
+      "date": "2025-02-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/S0069/id/3119288",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0069/S-0069%20As%20Introduced.pdf"
+    },
+    {
+      "docId": 3179396,
+      "date": "2025-03-18",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/VT/text/S0069/id/3179396",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0069/S-0069%20As%20passed%20by%20the%20Senate%20Official.pdf"
+    },
+    {
+      "docId": 3250473,
+      "date": "2025-06-03",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VT/text/S0069/id/3250473",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0069/S-0069%20As%20Passed%20by%20Both%20House%20and%20Senate%20Official.pdf"
+    },
+    {
+      "docId": 3257167,
+      "date": "2025-06-19",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VT/text/S0069/id/3257167",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT063/ACT063%20As%20Enacted.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-18",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-19",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-20",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-21",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-25",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-26",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-02-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-05-20",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-05-21",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    },
+    {
+      "date": "2025-05-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    },
+    {
+      "date": "2025-05-28",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Committee on Institutions Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Wendy Harrison",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Seth Bongartz",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Patrick Brennan",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Alison Clarkson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Brian Collamore",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ann Cummings",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nader Hashim",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Virginia Lyons",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joseph Major",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Andrew Perchlik",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Plunkett",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Anne Watson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 15,
+  "votes": [
+    {
+      "date": "2025-03-12",
+      "desc": "Recommendation of amendment by Committee on Institutions agreed to on roll call, requested by Senator Ram Hinsdale, Passed -- Needed 15 of 30 to Pass -- Yeas = 25, Nays = 5",
+      "yea": 25,
+      "nay": 5,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VT/rollcall/S0069/id/1515703"
+    },
+    {
+      "date": "2025-05-23",
+      "desc": "Which was agreed to on a Roll Call Passed -- Needed 71 of 142 to Pass -- Yeas = 133, Nays = 9",
+      "yea": 133,
+      "nay": 9,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VT/rollcall/S0069/id/1576893"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

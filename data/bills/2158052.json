@@ -1,0 +1,110 @@
+{
+  "id": 2158052,
+  "hash": "15bb76ce1af37af38af203d457d5a50b",
+  "state": "NJ",
+  "number": "A5483",
+  "title": "Prohibits private use and regulates government use of automated license plate readers.",
+  "description": "Prohibits private use and regulates government use of automated license plate readers.",
+  "url": "https://legiscan.com/NJ/bill/A5483/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5483",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458642,
+      "date": "2026-09-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5483/id/3458642",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5483_I1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-10-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 16, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Public Safety and Preparedness Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David Bailey",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Annette Quijano",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cody Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Katie Brennan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrea Katz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony Angelozzi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dan Hutchison",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Luanne Peterpaul",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

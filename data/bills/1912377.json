@@ -1,0 +1,90 @@
+{
+  "id": 1912377,
+  "hash": "46eead7d8c5bc92a0e2f227a6f3a6a04",
+  "state": "CA",
+  "number": "AB227",
+  "title": "Budget Act of 2025.",
+  "description": "An act making appropriations for the support of the government of the State of California and for several public purposes in accordance with the provisions of Section 12 of Article IV of the Constitution of the State of California, relating to the state budget, to take effect immediately, budget bill.",
+  "url": "https://legiscan.com/CA/bill/AB227/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB227",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-10",
+      "action": "Introduced. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-01-11",
+      "action": "From printer. May be heard in committee February 10.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-01-13",
+      "action": "Read first time.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Referred to Com. on BUDGET.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-31",
+      "action": "Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3049157,
+      "date": "2025-01-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB227/id/3049157",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB227#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jesse Gabriel",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 74,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

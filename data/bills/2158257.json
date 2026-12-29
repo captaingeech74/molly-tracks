@@ -1,0 +1,72 @@
+{
+  "id": 2158257,
+  "hash": "f63178246786ab04b2b7f907ca1cb0e1",
+  "state": "OH",
+  "number": "HB1011",
+  "title": "Enact the 1984 No More Act",
+  "description": "To enact sections 5507.01, 5507.02, and 5507.03 of the Revised Code to limit the use of automated license plate recognition systems and mass surveillance technology for one year, to repeal sections 5507.01, 5507.02, and 5507.03 of the Revised Code one year after the effective date, to abolish the General Assembly limitations governing such systems and technology at that time, and to name this act the 1984 No More Act.",
+  "url": "https://legiscan.com/OH/bill/HB1011/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb1011",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "General Government",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-10",
+      "action": "Referred to committee: General Government",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3459622,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB1011/id/3459622",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1011/00_IN/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Gary Click",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Heidi Workman",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

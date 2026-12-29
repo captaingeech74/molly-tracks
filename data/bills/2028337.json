@@ -1,0 +1,80 @@
+{
+  "id": 2028337,
+  "hash": "3b64bbee4749e548d51b020b29266f3c",
+  "state": "NY",
+  "number": "A08158",
+  "title": "Enacts the New York privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+  "description": "Enacts the New York privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+  "url": "https://legiscan.com/NY/bill/A08158/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A8158",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-05-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2025-05-02",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3228202,
+      "date": "2025-05-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A08158/id/3228202",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08158&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08158"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nily Rozic",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Conrad",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jo Simon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

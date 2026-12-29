@@ -1,0 +1,109 @@
+{
+  "id": 2077573,
+  "hash": "35f49fd8a557cd8a956b78c69acd9ea8",
+  "state": "VA",
+  "number": "SB237",
+  "title": "App Store Accountability Act; civil penalties, civil action.",
+  "description": "App Store Accountability Act; civil penalties; civil action. Requires an app store provider, defined in the bill, to verify the age category of an account holder, obtain verifiable parental consent for a minor account holder, and share such age category and consent information with the developer of an app, defined in the bill. The bill requires a developer to verify the age category of an account holder with a developer's app and notify app store providers of any significant change to a developer's app. The bill also requires a developer to provide a parental consent disclosure for each of its apps to each app store provider that makes the developer's app available on its app store, and such provider shall provide such disclosure on its app store. The bill allows the Attorney General and any minor or parent of a minor who suffers harm by reason of a violation of this bill to initiate an action. The bill has a delayed effective date of July 1, 2027.",
+  "url": "https://legiscan.com/VA/bill/SB237/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB237",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-12",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-12",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26102074D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB237)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Senate committee offered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3314581,
+      "date": "2026-01-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB237/id/3314581",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB237/text/SB237"
+    },
+    {
+      "docId": 3349326,
+      "date": "2026-02-04",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB237/id/3349326",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB237/text/SB237SC1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-04",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Head",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-04",
+      "desc": "Continued to next session in General Laws and Technology (15-Y 0-N)",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB237/id/1623803"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+  "id": 2050133,
+  "hash": "d41484ebd03d9283b1092fa1d0c674fb",
+  "state": "OK",
+  "number": "SB857",
+  "title": "Automatic license plate reader systems; authorizing certain use by law enforcement. Effective date.",
+  "description": "Automatic license plate reader systems; authorizing certain use by law enforcement. Effective date.",
+  "url": "https://legiscan.com/OK/bill/SB857/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=sb857&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Public Safety",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Authored by Senator Weaver",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Second Reading referred to Public Safety",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3280321,
+      "date": "2025-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/SB857/id/3280321",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/SB/SB857%20INT.PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Darrell Weaver",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

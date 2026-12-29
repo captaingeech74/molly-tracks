@@ -1,0 +1,73 @@
+{
+  "id": 2046416,
+  "hash": "0bb66a60833a133802fefc3311d27f20",
+  "state": "IL",
+  "number": "SB2680",
+  "title": "GOVERNMENT OFFICIAL PRIVACY",
+  "description": "Amends the Judicial Privacy Act. Changes the name of the short title of the Act to the Government Official Privacy Act. Provides that the Act applies to a government official. Defines \"government official\" as a judicial officer, legislative officer, or executive officer. Defines \"legislative officer\" and \"executive officer\". Amends various Acts to make conforming changes.",
+  "url": "https://legiscan.com/IL/bill/SB2680/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2680&GAID=18&DocTypeID=SB&LegId=164006&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-10-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-10-14",
+      "action": "Filed with Secretary by Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-14",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3273156,
+      "date": "2025-10-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2680/id/3273156",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205293&DocName=10400SB2680&DocNum=2680&DocTypeID=SB&LegID=164006&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

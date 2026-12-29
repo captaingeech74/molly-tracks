@@ -1,0 +1,120 @@
+{
+  "id": 1937786,
+  "hash": "65efb6e3fa85b7c683bfc6f2fbf308be",
+  "state": "IL",
+  "number": "HB1641",
+  "title": "SOS-ID CARD",
+  "description": "Amends the Illinois Identification Card Act. Provides that the Secretary of State shall (rather than may) provide by rule for the issuance of Illinois Person with a Disability Identification Cards without photographs if the applicant has a bona fide religious objection to being photographed or to the display of his or her photograph. Makes technical changes.",
+  "url": "https://legiscan.com/IL/bill/HB1641/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1641&GAID=18&DocTypeID=HB&LegId=158382&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-23",
+      "action": "Filed with the Clerk by Rep. Chris Miller",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Assigned to State Government Administration Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3075220,
+      "date": "2025-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1641/id/3075220",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=198172&DocName=10400HB1641&DocNum=1641&DocTypeID=HB&LegID=158382&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-26",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "115 and Virtual Room 4",
+      "description": "State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "State Government Administration Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room C-1 Stratton Building",
+      "description": "State Government Administration Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Miller",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,256 @@
+{
+  "id": 1968089,
+  "hash": "44de8406656d9c922f1ccdf846763e15",
+  "state": "GA",
+  "number": "SB153",
+  "title": "Official Code of Georgia Annotated; revise, modernize, correct errors or omissions in, and reenact the statutory portion of said Code",
+  "description": "A BILL to be entitled an Act to amend the Official Code of Georgia Annotated, so as to revise, modernize, correct errors or omissions in, and reenact the statutory portion of said Code, as amended, in furtherance of the work of the Code Revision Commission; to repeal portions of said Code, or Acts in amendment thereof, which have become obsolete, have been declared to be unconstitutional, or have been preempted or superseded by subsequent laws; to codify principles of law derived from decisions of the state Supreme Court; to provide for other matters relating to revision, reenactment, and publication of said Code; to provide for effect in event of conflicts; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/SB153/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/70247",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-14",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-12",
+      "action": "Senate Hopper",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-13",
+      "action": "Senate Read and Referred",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Senate Committee Favorably Reported",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Senate Read Second Time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-28",
+      "action": "Senate Third Read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-28",
+      "action": "Senate Passed/Adopted",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-03",
+      "action": "House First Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "House Second Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "House Committee Favorably Reported By Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "House Third Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "House Passed/Adopted By Substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Senate Agreed House Amend or Sub",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Senate Sent to Governor",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Senate Date Signed by Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Act 371",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Effective Date 2025-07-01",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3117055,
+      "date": "2025-02-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/SB153/id/3117055",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/232205"
+    },
+    {
+      "docId": 3148992,
+      "date": "2025-02-28",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/GA/text/SB153/id/3148992",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/234671"
+    },
+    {
+      "docId": 3180761,
+      "date": "2025-03-18",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/GA/text/SB153/id/3180761",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/236190"
+    },
+    {
+      "docId": 3192825,
+      "date": "2025-03-27",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/GA/text/SB153/id/3192825",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/237769"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-24",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "307 CLOB",
+      "description": "Senate Judiciary Committee"
+    },
+    {
+      "date": "2025-02-24",
+      "time": "16:30",
+      "type": "Hearing",
+      "location": "307 CLOB",
+      "description": "Senate Judiciary Committee"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Bo Hatchett",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "John Kennedy",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Harold Jones",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bill Cowsert",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Elena Parent",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Brian Strickland",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Blake Tillery",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bill Yearta",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2025-02-28",
+      "desc": "Passage: Senate Vote #110",
+      "yea": 51,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/GA/rollcall/SB153/id/1502824"
+    },
+    {
+      "date": "2025-03-20",
+      "desc": "Passage: House Vote #288",
+      "yea": 169,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/GA/rollcall/SB153/id/1523891"
+    },
+    {
+      "date": "2025-03-27",
+      "desc": "Agree To House Substitute: Senate Vote #310",
+      "yea": 50,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/GA/rollcall/SB153/id/1529883"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

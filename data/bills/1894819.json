@@ -1,0 +1,218 @@
+{
+  "id": 1894819,
+  "hash": "871d37e4f7f88a9ac6335a1ab2720702",
+  "state": "CA",
+  "number": "SB44",
+  "title": "Brain-computer interfaces: neural data.",
+  "description": "An act to add Section 1798.122 to the Civil Code, relating to personal information.",
+  "url": "https://legiscan.com/CA/bill/SB44/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB44",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2024-12-05",
+      "action": "Introduced. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2024-12-06",
+      "action": "From printer. May be acted upon on or after January 5.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-06",
+      "action": "Read first time.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-29",
+      "action": "Referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-05",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Re-referred to Coms. on B. P. & E.D. and JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on B. P. & E.D.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Withdrawn from committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Re-referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Set for hearing April 22.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. with recommendation: To consent calendar. (Ayes 13. Noes 0. Page 833.) (April 22). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Set for hearing May 5.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "May 5 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Set for hearing May 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "May 23 hearing: Held in committee and under submission.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Returned to Secretary of Senate pursuant to Joint Rule 56.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3030616,
+      "date": "2024-12-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB44/id/3030616",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB44#99INT"
+    },
+    {
+      "docId": 3155581,
+      "date": "2025-03-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB44/id/3155581",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB44#98AMD"
+    },
+    {
+      "docId": 3186866,
+      "date": "2025-03-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB44/id/3186866",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB44#97AMD"
+    },
+    {
+      "docId": 3206084,
+      "date": "2025-04-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB44/id/3206084",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB44#96AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-22",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Tom Umberg",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations] with the recommendation: To Consent Calendar",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB44/id/1555943"
+    },
+    {
+      "date": "2025-05-05",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB44/id/1565311"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

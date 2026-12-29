@@ -1,0 +1,439 @@
+{
+  "id": 1961550,
+  "hash": "5bbc00e4fffb45584851b11a83d77d81",
+  "state": "IL",
+  "number": "HB3435",
+  "title": "HEALTH CARE VIOLENCE PREVENT",
+  "description": "Amends the Uniform Emergency Volunteer Health Practitioners Act. Provides that, if a state licensed health or mental health professional with a valid license from another state or territory is operating under the auspices of the American Red Cross, the professional may practice in the State to the extent authorized by the Act as if the practitioner were licensed in the State, regardless of whether an emergency declaration is in effect.",
+  "url": "https://legiscan.com/IL/bill/HB3435/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3435&GAID=18&DocTypeID=HB&LegId=162063&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-08-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with the Clerk by Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Assigned to Health Care Licenses Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass / Short Debate Health Care Licenses Committee; 014-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "House Floor Amendment No. 1 Rules Refers to Health Care Licenses Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted Health Care Licenses Committee; 015-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Chief Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Chief Co-Sponsor Rep. Lindsey LaPointe",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Chief Co-Sponsor Rep. Sharon Chung",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Chief Co-Sponsor Rep. Joyce Mason",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Third Reading - Short Debate - Passed 116-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Hoan Huynh",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-14",
+      "action": "Chief Senate Sponsor Sen. Meg Loughran Cappel",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-14",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-14",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "Assigned to Licensed Activities",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Do Pass Licensed Activities; 007-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Placed on Calendar Order of 2nd Reading May 6, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Placed on Calendar Order of 3rd Reading May 8, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Suzy Glowiak Hilton",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Third Reading/Passage Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Third Reading - Passed; 056-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Added as Alternate Co-Sponsor Sen. Li Arellano, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Effective Date January 1, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Public Act . . . . . . . . . 104-0306",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3107766,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB3435/id/3107766",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201851&DocName=10400HB3435&DocNum=3435&DocTypeID=HB&LegID=162063&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3207917,
+      "date": "2025-04-09",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB3435/id/3207917",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201851&DocName=10400HB3435eng&DocNum=3435&DocTypeID=HB&LegID=162063&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3248805,
+      "date": "2025-05-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB3435/id/3248805",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201851&DocName=10400HB3435enr&DocNum=3435&DocTypeID=HB&LegID=162063&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Health Care Licenses Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Health Care Licenses Committee Hearing"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Health Care Licenses Committee Hearing"
+    },
+    {
+      "date": "2025-04-30",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room 400",
+      "description": "Licensed Activities Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Natalie Manley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Rick Ryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lindsey LaPointe",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon Chung",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joyce Mason",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Camille Lilly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Hoan Huynh",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Meg Loughran Cappel",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Suzanne Glowiak Hilton",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Li Arellano",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [
+    {
+      "date": "2025-04-09",
+      "desc": "Third Reading in House",
+      "yea": 116,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3435/id/1542177"
+    },
+    {
+      "date": "2025-05-30",
+      "desc": "Third Reading in Senate",
+      "yea": 56,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3435/id/1582157"
+    },
+    {
+      "date": "2025-03-19",
+      "desc": "House Health Care Licenses Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3435/id/1718072"
+    },
+    {
+      "date": "2025-04-09",
+      "desc": "House Health Care Licenses Committee",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3435/id/1718073"
+    },
+    {
+      "date": "2025-04-30",
+      "desc": "Senate Licensed Activities Committee",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3435/id/1718074"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 81,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

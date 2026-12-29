@@ -1,0 +1,145 @@
+{
+  "id": 2009008,
+  "hash": "522a82a3df0800f5aa5ec5ac76f9f4e7",
+  "state": "MN",
+  "number": "HF2441",
+  "title": "Payroll reporting portal and database established, prevailing wage notice requirements modified, and money appropriated.",
+  "description": "Payroll reporting portal and database established, prevailing wage notice requirements modified, and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF2441/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2441/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-17",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-17",
+      "action": "Introduction and first reading, referred to Workforce, Labor, and Economic Development Finance and Policy",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Committee report, to adopt as amended and re-refer to Ways and Means",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Joint rule 2.03, Deadlines, re-referred to Rules and Legislative Administration",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Committee report, to adopt as amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Second reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Referred to Chief Clerk for comparison with SF2373",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Bills not identical, SF substituted on General Register",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "HF indefinitely postponed",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3177610,
+      "date": "2025-03-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF2441/id/3177610",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2441/versions/0/pdf/"
+    },
+    {
+      "docId": 3231669,
+      "date": "2025-05-07",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2441/id/3231669",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2441/versions/1/pdf/"
+    },
+    {
+      "docId": 3432520,
+      "date": "2026-05-06",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/HF2441/id/3432520",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2441/versions/2/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-26",
+      "time": "08:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "08:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "Hearing"
+    },
+    {
+      "date": "2026-04-27",
+      "time": "10:15",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Ways and Means"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Ways and Means"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Dave Pinto",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

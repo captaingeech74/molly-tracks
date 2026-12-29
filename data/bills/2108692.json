@@ -1,0 +1,100 @@
+{
+  "id": 2108692,
+  "hash": "bab49a6a068606b63c2940ae56d81c9c",
+  "state": "IL",
+  "number": "HB5145",
+  "title": "FOIA-LAW ENFORCEMENT RECORDS",
+  "description": "Amends the Freedom of Information Act. Specifies that the Act is not intended to circumvent the process used by the courts to address whether arrest and booking records, mug shots, body-worn camera footage, in-car camera footage, 9-1-1 audio files, crime scene photographs, or other similar law enforcement records are to be made publicly available, except when those records may be relevant to a current or potential case or claim by the requester. Increases the cap on the fee that may be imposed for black and white copies from 15 cents per page to 25 cents per page. Makes changes to the fees public bodies may charge for time spent by personnel in searching for and retrieving a requested record or examining the record for necessary redactions. Exempts from disclosure under the Act specified law enforcement records, except when those records may be relevant to a current or potential case or claim by the requester.",
+  "url": "https://legiscan.com/IL/bill/HB5145/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5145&GAID=18&DocTypeID=HB&LegId=166749&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Filed with the Clerk by Rep. Suzanne M. Ness",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "To FOIA & OMA Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354983,
+      "date": "2026-02-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5145/id/3354983",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208095&DocName=10400HB5145&DocNum=5145&DocTypeID=HB&LegID=166749&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Suzanne Ness",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

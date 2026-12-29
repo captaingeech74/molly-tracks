@@ -1,0 +1,126 @@
+{
+  "id": 2104935,
+  "hash": "5e44ebfa81d2eb6b52fabc5eaa06f1f9",
+  "state": "IL",
+  "number": "SB3257",
+  "title": "VEH CD-ALPR-RECORD RETENTION",
+  "description": "Amends the Illinois Vehicle Code. Changes the definition of \"automated license plate reader\" or \" ALPR\" to mean a camera or system of cameras using computer algorithms to convert images of license plates into automated computer-recognized searchable alphanumeric data (rather than an electronic device) that is mounted on a law enforcement vehicle or positioned in a stationary location and that is capable of recording data on or taking a photograph of a vehicle or its license plate and comparing the collected data and photographs to existing law enforcement databases for investigative purposes. Allows a law enforcement agency to retain ALPR system detection records for 5 years after the date of the creation of the records. Requires the detection records to be archived 90 days after the creation of the records unless the information is relevant to an ongoing investigation or pending criminal trial. Provides that any detection records that are older than 90 days shall only be accessed with the written approval of the law enforcement agency head. Prohibits all detection records archived after 90 days from being searchable by out-of-state agencies. Requires all detection records to be destroyed 5 years after the records were created unless the information is relevant to an ongoing investigation or pending criminal trial. Requires the Illinois State Police to retain ALPR detection records for a period that is consistent with the provisions of the Expressway Camera Act and the State Records Act.",
+  "url": "https://legiscan.com/IL/bill/SB3257/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3257&GAID=18&DocTypeID=SB&LegId=166027&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-03",
+      "action": "Filed with Secretary by Sen. Laura M. Murphy",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added as Chief Co-Sponsor Sen. Meg Loughran Cappel",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "To Special Issues",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354519,
+      "date": "2026-02-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3257/id/3354519",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207373&DocName=10400SB3257&DocNum=3257&DocTypeID=SB&LegID=166027&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Laura Murphy",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Meg Loughran Cappel",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

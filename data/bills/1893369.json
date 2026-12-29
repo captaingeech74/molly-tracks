@@ -1,0 +1,180 @@
+{
+  "id": 1893369,
+  "hash": "d83e9c1c844cfb5e71226217bff06e9a",
+  "state": "CA",
+  "number": "AB32",
+  "title": "Tribal judges.",
+  "description": "An act to amend Section 2166.7 of the Elections Code, to amend Section 217.1 of the Penal Code, and to amend Section 1808.4 of the Vehicle Code, relating to public officials.",
+  "url": "https://legiscan.com/CA/bill/AB32/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB32",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2024-12-02",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2024-12-03",
+      "action": "From printer. May be heard in committee January 2.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Referred to Coms. on PUB. S. and TRANS.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "From committee: Do pass and re-refer to Com. on TRANS. with recommendation: To Consent Calendar. (Ayes 9. Noes 0.) (March 4). Re-referred to Com. on TRANS.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. with recommendation: To Consent Calendar. (Ayes 16. Noes 0.) (March 24). Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Coauthors revised.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "In committee: Held under submission.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-31",
+      "action": "Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3029582,
+      "date": "2024-12-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB32/id/3029582",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB32#99INT"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-04",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 126",
+      "description": "Assembly Public Safety Hearing"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Transportation Hearing"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Esmeralda Soria",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Blanca Pacheco",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "James Ramos",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Pilar Schiavo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2025-03-04",
+      "desc": "Do pass and be re-referred to the Committee on [Transportation] with recommendation: To Consent Calendar",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB32/id/1505311"
+    },
+    {
+      "date": "2025-03-24",
+      "desc": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+      "yea": 16,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB32/id/1525418"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

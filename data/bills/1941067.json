@@ -1,0 +1,1142 @@
+{
+  "id": 1941067,
+  "hash": "3300f04261c299a95599da32c2579c43",
+  "state": "IL",
+  "number": "SB0315",
+  "title": "BUSINESS-TECH",
+  "description": "Creates the Artificial Intelligence Safety Measures Act. Defines terms. Requires large frontier developers to create, implement, publish, and annually update a frontier AI framework addressing catastrophic-risk assessment, mitigations, cybersecurity, internal governance, third-party evaluations, and risks from internal use of frontier models. Requires transparency reports before deploying new or substantially modified frontier models and requires summaries of catastrophic-risk assessments. Mandates annual independent third-party audits and establishes access, reporting, retention, and publication requirements for audit results. Requires frontier developers to report critical safety incidents and requires large frontier developers to submit periodic summaries of internal-use risk assessments. Directs the Illinois Emergency Management Agency and Office of Homeland Security, in consultation with the Attorney General, to administer reporting mechanisms, issue guidance, and prepare annual reports. Establishes interoperability with certain regulatory regimes. Requires large frontier developers to file disclosure statements and pay fees. Provides whistleblower protections and internal reporting processes for covered employees. Establishes civil penalties for violations and clarifies that no private right of action is created. Amends the Freedom of Information Act to exempt specified information related to the Act from disclosure. Amends the Whistleblower Act to prohibit retaliation for good-faith disclosures of violations of the Artificial Intelligence Safety Measures Act. Contains home rule limitations and severability provisions. Effective January 1, 2027.",
+  "url": "https://legiscan.com/IL/bill/SB0315/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=315&GAID=18&DocTypeID=SB&LegId=157797&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-07-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-23",
+      "action": "Chief Sponsor Changed to Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-24",
+      "action": "Filed with Secretary by Sen. Don Harmon",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-01-24",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Do Pass Executive; 011-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar Order of 2nd Reading March 20, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Placed on Calendar Order of 3rd Reading April 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Placed on Calendar Order of 3rd Reading May 12, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Senate Floor Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Senate Floor Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Chief Sponsor Changed to Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Added as Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Added as Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Added as Co-Sponsor Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Added as Co-Sponsor Sen. Mike Simmons",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Senate Floor Amendment No. 1 Recommend Do Adopt Executive; 013-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Added as Co-Sponsor Sen. Steve Stadelman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Added as Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Third Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Senate Floor Amendment No. 2 Filed with Secretary by Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Senate Floor Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Added as Co-Sponsor Sen. Laura Fine",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Senate Floor Amendment No. 2 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Senate Floor Amendment No. 3 Filed with Secretary by Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Senate Floor Amendment No. 3 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Added as Chief Co-Sponsor Sen. Sue Rezin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Senate Floor Amendment No. 2 Recommend Do Adopt Executive; 013-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 4 Filed with Secretary by Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 4 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 3 Be Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 4 Be Approved for Consideration Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Recalled to Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 1 Adopted; Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 2 Adopted; Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 3 Adopted; Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Senate Floor Amendment No. 4 Adopted; Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Placed on Calendar Order of 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Third Reading - Passed; 052-005-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Chief House Sponsor Rep. Emanuel \"Chris\" Welch",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added as Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added as Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added as Co-Sponsor Sen. Meg Loughran Cappel",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added as Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added as Co-Sponsor Sen. Suzy Glowiak Hilton",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Alternate Chief Sponsor Changed to Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Committee/Final Action Deadline Extended-9(b) May 31, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-25",
+      "action": "Added as Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-25",
+      "action": "Moved to Suspend Rule 21 Rep. Elizabeth \"Lisa\" Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-25",
+      "action": "Suspend Rule 21 - Prevailed 066-029-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Do Pass / Short Debate Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Emanuel \"Chris\" Welch",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Norine K. Hammond",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Chief Co-Sponsor Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. La Shawn K. Ford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Carol Ammons",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Jeff Keicher",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Maurice A. West, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Bob Morgan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Edgar González, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Abdelnasser Rashid",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Nabeela Syed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Justin Cochran",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Kimberly Du Buclet",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Joyce Mason",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Mary Gill",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Hoan Huynh",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Rita Mayfield",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Laura Faver Dias",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Norma Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Anne Stava",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Jawaharial Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Theresa Mah",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Diane Blair-Sherlock",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Margaret A. DeLaRosa",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Katie Stuart",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Michelle Mussman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Janet Yang Rohr",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Kevin John Olickal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Sharon Chung",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Maura Hirschauer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Suzanne M. Ness",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Debbie Meyers-Martin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Margaret Croke",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Barbara Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Dagmara Avelar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Chair Rules Standard Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Third Reading - Short Debate - Passed 110-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Motion Filed to Reconsider Vote Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Anna Moeller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Martha Deuter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Gregg Johnson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added Alternate Co-Sponsor Rep. Jehan Gordon-Booth",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added as Chief Co-Sponsor Sen. John F. Curran",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Added as Chief Co-Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. David Koehler",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Elgie R. Sims, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Chris Balkema",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Graciela Guzmán",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Sara Feigenholtz",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Darby A. Hills",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Laura Ellman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added as Co-Sponsor Sen. Paul Faraci",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Co-Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Motion to Reconsider Vote - Withdrawn Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Passed Both Houses",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Co-Sponsor Sen. Donald P. DeWitte",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Co-Sponsor Sen. Li Arellano, Jr.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Co-Sponsor Sen. Sally J. Turner",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Chief Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Co-Sponsor Sen. John F. Curran",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Chief Co-Sponsor Sen. Darby A. Hills",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Chief Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-29",
+      "action": "Added as Co-Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Added as Co-Sponsor Sen. Erica Harriss",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-30",
+      "action": "Added as Co-Sponsor Sen. Cristina Castro",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-26",
+      "action": "Sent to the Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-06",
+      "action": "Governor Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-06",
+      "action": "Effective Date January 1, 2027",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-06",
+      "action": "Public Act . . . . . . . . . 104-0538",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3078707,
+      "date": "2025-01-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB0315/id/3078707",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3440309,
+      "date": "2026-05-21",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/SB0315/id/3440309",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315eng&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3442967,
+      "date": "2026-05-29",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/SB0315/id/3442967",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-19",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-20",
+      "time": "14:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Executive Committee Hearing"
+    },
+    {
+      "date": "2026-05-26",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mary Edly-Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Susan Rezin",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Darby Hills",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Karina Villa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adriane Johnson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ram Villivalam",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Simmons",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steve Stadelman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Laura Fine",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 91,
+  "votes": [
+    {
+      "date": "2025-03-19",
+      "desc": "Senate Executive Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0315/id/1717423"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0315/id/1717424"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0315/id/1717425"
+    },
+    {
+      "date": "2026-05-26",
+      "desc": "House Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB0315/id/1717426"
+    },
+    {
+      "date": "2026-05-21",
+      "desc": "Senate Third Reading",
+      "yea": 52,
+      "nay": 5,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/SB0315/id/1717427"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "House Third Reading",
+      "yea": 110,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/SB0315/id/1717428"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 78,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

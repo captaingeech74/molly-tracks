@@ -1,0 +1,510 @@
+{
+  "id": 2095318,
+  "hash": "4da96aa8a4e917ea633fb89ad0a1ccca",
+  "state": "CA",
+  "number": "SB913",
+  "title": "Resource adequacy: aggregated distributed energy resources.",
+  "description": "An act to add Section 380.1 to the Public Utilities Code, relating to energy.",
+  "url": "https://legiscan.com/CA/bill/SB913/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB913",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-27",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "From printer. May be acted upon on or after February 27.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-11",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Re-referred to Coms. on E., U & C. and P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Set for hearing April 7.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "From committee: Do pass as amended and re-refer to Com. on P., D.T., & C.P. (Ayes 15. Noes 0. Page 3755.) (April 7).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Read second time and amended. Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-16",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Withdrawn from committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Set for hearing May 4.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "May 4 hearing postponed by committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Set for hearing May 11.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "May 11 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Set for hearing May 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "From committee: Do pass as amended. (Ayes 5. Noes 0. Page 4257.) (May 14).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Read second time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Read third time. Passed. (Ayes 39. Noes 0. Page 4497.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Referred to Com. on U. & E.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on U. & E.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-25",
+      "action": "From committee: Do pass as amended and re-refer to Com. on APPR. (Ayes 15. Noes 0.) (June 24).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-05",
+      "action": "August 5 set for first hearing. Placed on suspense file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Assembly Rule 63 suspended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "From committee: Do pass. (Ayes 12. Noes 1.) (August 13).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Assembly Rule 69(b)(1) suspended. (Ayes 55. Noes 17. Page 6296.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Read third time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-25",
+      "action": "Read third time. Passed. (Ayes 59. Noes 3. Page 6528.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-25",
+      "action": "In Senate. Concurrence in Assembly amendments pending.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6008.) Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-09-02",
+      "action": "Enrolled and presented to the Governor at 3 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Chaptered by Secretary of State. Chapter 987, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3334257,
+      "date": "2026-01-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB913/id/3334257",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#99INT"
+    },
+    {
+      "docId": 3392131,
+      "date": "2026-03-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3392131",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#98AMD"
+    },
+    {
+      "docId": 3417579,
+      "date": "2026-04-13",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3417579",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#97AMD"
+    },
+    {
+      "docId": 3420769,
+      "date": "2026-04-16",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3420769",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#96AMD"
+    },
+    {
+      "docId": 3437521,
+      "date": "2026-05-14",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3437521",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#95AMD"
+    },
+    {
+      "docId": 3449694,
+      "date": "2026-06-15",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3449694",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#94AMD"
+    },
+    {
+      "docId": 3451410,
+      "date": "2026-06-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3451410",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#93AMD"
+    },
+    {
+      "docId": 3456386,
+      "date": "2026-08-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB913/id/3456386",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#92AMD"
+    },
+    {
+      "docId": 3457451,
+      "date": "2026-08-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB913/id/3457451",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#91ENR"
+    },
+    {
+      "docId": 3461105,
+      "date": "2026-09-30",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB913/id/3461105",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB913#90CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-07",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Energy, Utilities and Communications Hearing"
+    },
+    {
+      "date": "2026-05-04",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-11",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-24",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Utilities And Energy Hearing"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Josh Becker",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Catherine Blakespear",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Tasha Boerner Horvath",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dave Cortese",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "John Harabedian",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jacqui Irwin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Henry Stern",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2026-04-07",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1679393"
+    },
+    {
+      "date": "2026-05-11",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1696649"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "Do pass as amended",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1698906"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "Senate 3rd Reading SB913 Becker et al",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1702513"
+    },
+    {
+      "date": "2026-06-24",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1711713"
+    },
+    {
+      "date": "2026-08-13",
+      "desc": "Do pass",
+      "yea": 12,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1724838"
+    },
+    {
+      "date": "2026-08-25",
+      "desc": "SB 913 Becker Senate Third Reading By Harabedian",
+      "yea": 59,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1725958"
+    },
+    {
+      "date": "2026-08-27",
+      "desc": "Unfinished Business SB913 Becker et al. Concurrence",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB913/id/1726674"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

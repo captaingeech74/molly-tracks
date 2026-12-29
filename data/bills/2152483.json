@@ -1,0 +1,66 @@
+{
+  "id": 2152483,
+  "hash": "d2d0aaabbf5fa42f9fe281116d9de058",
+  "state": "MA",
+  "number": "S3105",
+  "title": "Amendment S.3105",
+  "description": "Relative to parking enforcement in the city of Cambridge (House, No. 4231).",
+  "url": "https://legiscan.com/MA/bill/S3105/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/S3105",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-01",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-06-01",
+      "action": "New text (Brownsberger) for H4231",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "See H4231",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3443870,
+      "date": "2026-06-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/S3105/id/3443870",
+      "stateUrl": "https://malegislature.gov/Bills/194/S3105.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "William Brownsberger",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

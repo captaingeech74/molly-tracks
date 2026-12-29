@@ -1,0 +1,66 @@
+{
+  "id": 2168292,
+  "hash": "4ac0f05277ee1bc0415b7623a594a74e",
+  "state": "SC",
+  "number": "H3639",
+  "title": "Child Data Privacy and Protection Act",
+  "description": "Amend The South Carolina Code Of Laws By Enacting The “child Data Privacy And Protection Act” By Adding Article 9 To Chapter 5, Title 39 So As To Provide Definitions, To Provide For Certain Data Protection Impact Assessments, To Provide That Certain Entities May Not Collect, Retain, Process, Or Sell Certain Personal Data, To Provide That Certain Entities Shall Utilize Privacy By Default, To Provide That Users Must Have Access To Their Accounts, To Provide That Certain Civil And Criminal Subpoenas And Warrants Must Be Expedited, To Provide That Privacy Policies Must Be Prominently Displayed, To Provide For Methods For Notifications, To Provide For A Public Awareness Campaign, To Require A Report, And To Provide For A Cause Of Action.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3639/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3639&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471886,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3639/id/3471886",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3639_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

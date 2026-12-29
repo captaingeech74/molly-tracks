@@ -1,0 +1,188 @@
+{
+  "id": 2116280,
+  "hash": "332d50d0c6a0be15906328479e93332b",
+  "state": "CA",
+  "number": "AB1898",
+  "title": "Workplace artificial intelligence tools.",
+  "description": "An act to add Part 5.9 (commencing with Section 1600) to Division 2 of the Labor Code, relating to employment.",
+  "url": "https://legiscan.com/CA/bill/AB1898/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1898",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-12",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-12",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "From printer. May be heard in committee March 15.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Referred to Coms. on L. & E., P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on L. & E. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Re-referred to Com. on L. & E.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 7. Noes 0.) (March 18). Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-20",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "From committee: Do pass and re-refer to Com. on JUD. (Ayes 10. Noes 3.) (March 25). Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Re-referred to Com. on APPR. pursuant to Assembly Rule 96.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-29",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "In committee: Held under submission.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3361419,
+      "date": "2026-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1898/id/3361419",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1898#99INT"
+    },
+    {
+      "docId": 3393627,
+      "date": "2026-03-12",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1898/id/3393627",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1898#98AMD"
+    },
+    {
+      "docId": 3401078,
+      "date": "2026-03-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1898/id/3401078",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1898#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-18",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 447",
+      "description": "Assembly Labor And Employment Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 447",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-04-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Nick Schultz",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-18",
+      "desc": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1898/id/1665838"
+    },
+    {
+      "date": "2026-03-25",
+      "desc": "Do pass and be re-referred to the Committee on [Judiciary]",
+      "yea": 10,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1898/id/1670328"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

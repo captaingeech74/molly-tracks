@@ -1,0 +1,221 @@
+{
+  "id": 2055843,
+  "hash": "dc261051695351bdc41b4d0d924431a1",
+  "state": "IN",
+  "number": "HB1040",
+  "title": "Battery against school and healthcare employees.",
+  "description": "Battery against school and healthcare employees. Increases the penalty for battery on certain health care employees and school employees. Specifies that the enhancement for battery committed against a department of child services (DCS) employee applies only to those DCS employees whose responsibilities include personally supervising a child or parent, personally providing services to a child or parent, or personally interviewing a child or parent as part of an investigation. Requires the employer of a health care or school employee who is the victim of battery to make a semiannual report to the department of labor concerning workplace batteries.",
+  "url": "https://legiscan.com/IN/bill/HB1040/2026",
+  "stateUrl": "https://iga.in.gov/legislative/2026/bills/house/1040/details",
+  "session": {
+    "id": 2234,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-01-14",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-12-02",
+      "action": "Coauthored by Representatives Engleman, Barrett",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-02",
+      "action": "Authored by Representative McNamara",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-02",
+      "action": "First reading: referred to Committee on Courts and Criminal Code",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-08",
+      "action": "Committee report: amend do pass, adopted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-08",
+      "action": "Representative Pfaff added as coauthor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Second reading: ordered engrossed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Senate sponsors: Senators Freeman, Carrasco, Raatz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Third reading: passed; Roll Call 44: yeas 92, nays 1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to the Senate",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "First reading: referred to Committee on Corrections and Criminal Law",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Committee report: amend do pass, adopted",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Amendment #2 (Freeman) prevailed; voice vote",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Second reading: amended, ordered engrossed",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3286795,
+      "date": "2025-12-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IN/text/HB1040/id/3286795",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1040/HB1040.01.INTR.pdf"
+    },
+    {
+      "docId": 3302984,
+      "date": "2026-01-08",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/IN/text/HB1040/id/3302984",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1040/HB1040.02.COMH.pdf"
+    },
+    {
+      "docId": 3361254,
+      "date": "2026-02-12",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/IN/text/HB1040/id/3361254",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1040/HB1040.03.COMS.pdf"
+    },
+    {
+      "docId": 3369417,
+      "date": "2026-02-19",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IN/text/HB1040/id/3369417",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1040/HB1040.04.ENGS.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-07",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 156-A",
+      "description": "House Courts and Criminal Code Hearing"
+    },
+    {
+      "date": "2026-02-03",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 130",
+      "description": "Senate Corrections and Criminal Law Hearing"
+    },
+    {
+      "date": "2026-02-10",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 130",
+      "description": "Senate Corrections and Criminal Law Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Wendy McNamara",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Karen Engleman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Bradford Barrett",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tonya Pfaff",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Aaron Freeman",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cyndi Carrasco",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeff Raatz",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2026-01-13",
+      "desc": "House - Third reading",
+      "yea": 92,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IN/rollcall/HB1040/id/1613557"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

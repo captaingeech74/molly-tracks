@@ -1,0 +1,330 @@
+{
+  "id": 1954047,
+  "hash": "cf1e0da9529cb79a0e660655a13d7173",
+  "state": "OH",
+  "number": "HB31",
+  "title": "Require electronic recordings of all parole board hearings",
+  "description": "To amend sections 149.43, 2929.20, 5120.115, 5120.21, 5149.10, and 5149.101 and to enact section 5149.102 of the Revised Code to require electronic recordings to be made of certain parole board hearings, to make electronic recordings of full parole board hearings public records, and to provide the prosecuting attorney access to Department of Rehabilitation and Correction health care records for certain parole and judicial release cases.",
+  "url": "https://legiscan.com/OH/bill/HB31/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb31",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-07",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-05",
+      "action": "Referred to committee: Government Oversight",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-04",
+      "action": "Reported: Government Oversight",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-11",
+      "action": "Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-12",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-18",
+      "action": "Referred to committee: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Reported - Substitute: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Passed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Concurred in Senate amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Sent To The Governor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-06-08",
+      "action": "Signed By The Governor",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-07",
+      "action": "Effective",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3098404,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB31/id/3098404",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb31/00_IN/pdf/"
+    },
+    {
+      "docId": 3251661,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB31/id/3251661",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb31/01_RH/pdf/"
+    },
+    {
+      "docId": 3254758,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB31/id/3254758",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb31/02_PH/pdf/"
+    },
+    {
+      "docId": 3391255,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB31/id/3391255",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb31/03_RS/pdf/"
+    },
+    {
+      "docId": 3435901,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB31/id/3435901",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb31/04_PS/pdf/"
+    },
+    {
+      "docId": 3440060,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OH/text/HB31/id/3440060",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb31/05_EN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-11",
+      "time": "13:15",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Government Oversight Stewart, 1st Hearing, Sponsor Testimony"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "14:15",
+      "type": "Hearing",
+      "location": "Room 121",
+      "description": "House Education Stewart, 2nd Hearing, Proponent Testimony"
+    },
+    {
+      "date": "2025-05-20",
+      "time": "14:45",
+      "type": "Hearing",
+      "location": "Room 018",
+      "description": "House Government Oversight Stewart, 3rd Hearing, Opp/IP Testimony"
+    },
+    {
+      "date": "2025-06-03",
+      "time": "14:15",
+      "type": "Hearing",
+      "location": "Room 018",
+      "description": "House Government Oversight Stewart, 4th Hearing, Prop/Opp/IP Testimony PV"
+    },
+    {
+      "date": "2025-11-19",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 1st Hearing, Sponsor"
+    },
+    {
+      "date": "2026-02-18",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 2nd Hearing, Proponent"
+    },
+    {
+      "date": "2026-03-04",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 3rd Hearing, Opponent/Interested Party"
+    },
+    {
+      "date": "2026-03-11",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary 4th Hearing, Proponent/Opponent/Interested Party"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Latyna Humphrey",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brian Stewart",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nickie Antonio",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Willis Blackshear",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jerry Cirino",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Hearcel Craig",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "William DeMora",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Theresa Gavarone",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "George Lang",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Thomas Patton",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michele Reynolds",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kent Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 64,
+  "votes": [
+    {
+      "date": "2025-06-04",
+      "desc": "House Favorable Passage",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB31/id/1584716"
+    },
+    {
+      "date": "2025-06-11",
+      "desc": "House Passed",
+      "yea": 92,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB31/id/1588986"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "Senate Favorable Passage",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB31/id/1659816"
+    },
+    {
+      "date": "2026-05-13",
+      "desc": "Senate Passed",
+      "yea": 31,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB31/id/1697905"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "House Passed",
+      "yea": 96,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB31/id/1700739"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 73,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

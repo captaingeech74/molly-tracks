@@ -1,0 +1,78 @@
+{
+  "id": 1979385,
+  "hash": "e9206bcf00d10eae9e448b5280a91897",
+  "state": "NY",
+  "number": "S05434",
+  "title": "Enacts the \"data economy labor compensation and accountability act\"; establishes the office of consumer data protection for the purpose of properly safeguarding personal data; imposes a tax on data controllers and data processors required to register with such office.",
+  "description": "Enacts the \"data economy labor compensation and accountability act\"; establishes the office of consumer data protection for the purpose of properly safeguarding personal data; imposes a tax on data controllers and data processors required to register with such office.",
+  "url": "https://legiscan.com/NY/bill/S05434/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S5434",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-21",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2025-02-21",
+      "action": "REFERRED TO FINANCE",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO FINANCE",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3135907,
+      "date": "2025-02-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S05434/id/3135907",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S05434&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S05434"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Andrew Gounardes",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Brad Hoylman-Sigal",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Jackson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

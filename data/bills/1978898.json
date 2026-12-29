@@ -1,0 +1,154 @@
+{
+  "id": 1978898,
+  "hash": "962d8652708b16517ca8d2bac7b1ba5f",
+  "state": "CA",
+  "number": "SB665",
+  "title": "Personal Income Tax Law: Corporation Tax Law: credits: retail security measures.",
+  "description": "An act to add and repeal Sections 17053.89 and 23683 of the Revenue and Taxation Code, relating to taxation, to take effect immediately, tax levy.",
+  "url": "https://legiscan.com/CA/bill/SB665/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB665",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-21",
+      "action": "From printer. May be acted upon on or after March 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Referred to Com. on REV. & TAX.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Set for hearing May 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on REV. & TAX.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "May 14 set for first hearing. Failed passage in committee. (Ayes 1. Noes 4. Page 1083.) Reconsideration granted.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Returned to Secretary of Senate pursuant to Joint Rule 56.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3135059,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB665/id/3135059",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB665#99INT"
+    },
+    {
+      "docId": 3232075,
+      "date": "2025-05-07",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB665/id/3232075",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB665#98AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-14",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Revenue and Taxation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Steven Choi",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Juan Alanis",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marie Alvarado-Gil",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rosilicie Ochoa Bogh",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Greg Wallis",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2025-05-14",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 1,
+      "nay": 4,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB665/id/1571538"
+    },
+    {
+      "date": "2025-05-14",
+      "desc": "[First] hearing set for [05-14-2025]: Failed passage in Committee. Reconsideration granted",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB665/id/1571539"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

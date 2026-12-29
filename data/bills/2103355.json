@@ -1,0 +1,309 @@
+{
+  "id": 2103355,
+  "hash": "e7d52ebb86673478bb68c7726ab04e8b",
+  "state": "IL",
+  "number": "HB4743",
+  "title": "TRANSPORT NETWORK LABOR",
+  "description": "Creates the Transportation Network Driver Labor Relations Act. Defines \"transportation network driver\" as an individual who operates a motor vehicle that: (i) is owned, leased, or otherwise authorized for use by the individual; (ii) is not a taxicab or for-hire public passenger vehicle; (iii) is used to provide transportation network company services; and (iv) operates under the license of a transportation network company. Provides that transportation network drivers have the right of self-organization, to form, join, or assist transportation network driver organizations, and to bargain collectively. Sets forth provisions concerning unfair work practices; the prevention of unfair work practices; the designation of bargaining representatives; administrative fees; bargaining, impasse resolution procedures, and final determinations by the Department of Labor; applicability of other labor standards; rulemaking; and public records. Amends the Freedom of Information Act and the Labor Dispute Act to make conforming changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB4743/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4743&GAID=18&DocTypeID=HB&LegId=165861&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with the Clerk by Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Added Chief Co-Sponsor Rep. Kam Buckner",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Added Chief Co-Sponsor Rep. Jay Hoffman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Added Chief Co-Sponsor Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Diane Blair-Sherlock",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Added Co-Sponsor Rep. Justin Cochran",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "House Committee Amendment No. 1 Filed with Clerk by Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "House Committee Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "House Committee Amendment No. 1 Rules Refers to Executive Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Do Pass / Short Debate Executive Committee; 008-004-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-26",
+      "action": "House Committee Amendment No. 1 Tabled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Added Co-Sponsor Rep. Anne Stava",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Added Co-Sponsor Rep. Kevin John Olickal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Added Co-Sponsor Rep. La Shawn K. Ford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-26",
+      "action": "Added Co-Sponsor Rep. Aarón M. Ortíz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-28",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354064,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4743/id/3354064",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207207&DocName=10400HB4743&DocNum=4743&DocTypeID=HB&LegID=165861&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "118 and Virtual Room 2",
+      "description": "House Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kambium Buckner",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jay Hoffman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marcus Evans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Diane Blair-Sherlock",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Justin Cochran",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anne Stava-Murray",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kevin Olickal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "LaShawn Ford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Aaron Ortiz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lilian Jimenez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [
+    {
+      "date": "2026-03-26",
+      "desc": "House Executive Committee",
+      "yea": 8,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB4743/id/1717476"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 73,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

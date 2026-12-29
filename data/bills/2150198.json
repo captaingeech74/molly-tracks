@@ -1,0 +1,74 @@
+{
+  "id": 2150198,
+  "hash": "2684161e86931ae0e6fc16987edb3138",
+  "state": "IL",
+  "number": "HB5778",
+  "title": "FOIA-STUDENT COMMS",
+  "description": "Amends the Freedom of Information Act. Exempts from inspection and copying under the Act written communication and attachments that pertain to a current or former student and that were sent between an educational institution and the student or between an educational institution and the student's parent or guardian, except if the Illinois School Student Records Act or the federal Family Educational Rights and Privacy Act applies.",
+  "url": "https://legiscan.com/IL/bill/HB5778/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5778&GAID=18&DocTypeID=HB&LegId=168561&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-05-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-05-15",
+      "action": "Filed with the Clerk by Rep. Justin Cochran",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-05-19",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3437148,
+      "date": "2026-05-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB5778/id/3437148",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=211080&DocName=10400HB5778&DocNum=5778&DocTypeID=HB&LegID=168561&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Justin Cochran",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

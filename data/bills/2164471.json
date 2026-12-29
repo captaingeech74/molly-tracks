@@ -1,0 +1,75 @@
+{
+  "id": 2164471,
+  "hash": "89437c670e93eaad6b14a024ba8b96f4",
+  "state": "AZ",
+  "number": "SB1003",
+  "title": "License plate readers; data use",
+  "description": "License plate readers; data use",
+  "url": "https://legiscan.com/AZ/bill/SB1003/2027",
+  "stateUrl": "https://apps.azleg.gov/BillStatus/BillOverview/85771",
+  "session": {
+    "id": 2286,
+    "name": "Fifty-eighth Legislature - First Regular Session (2027)",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-23",
+      "action": "Prefile",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3467293,
+      "date": "2026-11-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/SB1003/id/3467293",
+      "stateUrl": "https://www.azleg.gov/legtext/58leg/1r/bills/sb1003p.htm"
+    },
+    {
+      "docId": 3469469,
+      "date": "2026-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/SB1003/id/3469469",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1003p.htm"
+    },
+    {
+      "docId": 3469470,
+      "date": "2026-02-23",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/AZ/text/SB1003/id/3469470",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1003s.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jake Hoffman",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

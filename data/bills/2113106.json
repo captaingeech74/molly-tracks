@@ -1,0 +1,311 @@
+{
+  "id": 2113106,
+  "hash": "09078dd0fb0c145fc8efd76b53d57985",
+  "state": "OH",
+  "number": "HB689",
+  "title": "Align and modernize fingerprinting and disposition reporting",
+  "description": "To amend sections 9.39, 109.42, 109.57, 109.573, 109.60, 109.87, 113.051, 149.43, 1901.02, 1901.021, 1901.08, 1901.31, 1905.033, 1907.20, 2335.35, 2743.191, 2930.04, 2930.07, 2930.09, 2930.131, 2935.09, 2935.10, 2935.11, 2951.03, 2953.32, 3781.06, 3781.061, 4503.10, 4505.06, 4505.11, 4507.09, 5122.311, 5321.19, 5321.20, 5322.06, 5589.21, 5589.211, 5713.30, and 5739.029 of the Revised Code and to amend Section 221.40 of H.B. 96 of the 136th General Assembly as subsequently amended to align and modernize fingerprinting and disposition reporting, to allow disclosure of information related to actions to determine paternity, to provide victims with access to the presentence investigation report, to make changes to unclaimed crime victims reparations funds management, to require personal knowledge and a determination of sufficient averments in a private citizen affidavit for arrest or prosecution prior to proceeding, to rename the Garfield Heights Municipal Court to the Newburgh Heights Municipal Court and to require the Court to sit in Newburgh Heights, to make changes to the telemarketing law, to make changes regarding reporting requirements of mayor's courts, to authorize a motor vehicle dealer to apply for a certificate of title on behalf of a nonresident buyer in the buyer's home state, to exempt certain court records and documents from the Public Records Law, to modify the threshold of liability relating to self-service storage spaces, to prohibit political subdivisions from restricting certain actions taken by landlords, to modify the law governing motor vehicle driver's license expiration notifications, to allow electronic signatures for a salvage certificate of title application under certain circumstances, to amend the law related to the custodians of custodial funds, relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation.",
+  "url": "https://legiscan.com/OH/bill/HB689/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb689",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 3,
+  "statusDate": "2026-12-16",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to committee: Public Safety",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Reported - Substitute: Public Safety",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Referred to committee: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Reported - Substitute: Judiciary",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Passed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Concurred in Senate amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-21",
+      "action": "Sent To The Governor",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3356263,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB689/id/3356263",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/00_IN/pdf/"
+    },
+    {
+      "docId": 3438927,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB689/id/3438927",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/01_RH/pdf/"
+    },
+    {
+      "docId": 3439874,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB689/id/3439874",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/02_PH/pdf/"
+    },
+    {
+      "docId": 3473273,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OH/text/HB689/id/3473273",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/03_RS/pdf/"
+    },
+    {
+      "docId": 3473274,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OH/text/HB689/id/3473274",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/04_PS/pdf/"
+    },
+    {
+      "docId": 3475290,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/OH/text/HB689/id/3475290",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/05_CH/pdf/"
+    },
+    {
+      "docId": 3475291,
+      "date": "",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OH/text/HB689/id/3475291",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/06_EN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-24",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety A., 1st Hearing, Sponsor Testimony"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety A., 2nd Hearing, Proponent Testimony"
+    },
+    {
+      "date": "2026-03-11",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Public Safety A., 3rd Hearing, Prop/Opp/IP Testimony PA"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary A., 1st Hearing, Sponsor"
+    },
+    {
+      "date": "2026-11-17",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary A., 3rd Hearing, Opponent/Interested Party"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:45",
+      "type": "Hearing",
+      "location": "North Hearing Room",
+      "description": "Senate Judiciary A., 4th Hearing, Proponent/Opponent/Interested Party"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Andrea White",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nickie Antonio",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jerry Cirino",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Hearcel Craig",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "William DeMora",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Theresa Gavarone",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Paula Hicks-Hudson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Beth Liston",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bill Reineke",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kristina Roegner",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Timothy Schaffer",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Kent Smith",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 25,
+  "votes": [
+    {
+      "date": "2026-05-19",
+      "desc": "House Favorable Passage",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB689/id/1700125"
+    },
+    {
+      "date": "2026-05-20",
+      "desc": "House Passed",
+      "yea": 97,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB689/id/1700875"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Senate Favorable Passage",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB689/id/1730382"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Senate Passed",
+      "yea": 32,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OH/rollcall/HB689/id/1730383"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "House Passed",
+      "yea": 56,
+      "nay": 31,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OH/rollcall/HB689/id/1730720"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 84,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

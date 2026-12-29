@@ -1,0 +1,60 @@
+{
+  "id": 2142652,
+  "hash": "97defe5de3c39923754db17c087d5470",
+  "state": "MN",
+  "number": "HF4935",
+  "title": "Vehicle transfer requirements modified, vehicle certificate of title procedures modified, electronic credentials authorized, peace officer death benefits modified, driver and vehicle services information system audit eliminated, and money appropriated.",
+  "description": "Vehicle transfer requirements modified, vehicle certificate of title procedures modified, electronic credentials authorized, peace officer death benefits modified, driver and vehicle services information system audit eliminated, and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF4935/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4935/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-04-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules and Legislative Administration",
+  "history": [
+    {
+      "date": "2026-04-13",
+      "action": "Introduction and first reading, referred to Rules and Legislative Administration",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3417230,
+      "date": "2026-04-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4935/id/3417230",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4935/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brad Tabke",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

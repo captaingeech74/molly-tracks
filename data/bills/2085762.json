@@ -1,0 +1,399 @@
+{
+  "id": 2085762,
+  "hash": "9b9c99f31b9afffbc39b3c904ddef9cf",
+  "state": "VA",
+  "number": "SB609",
+  "title": "Virginia Lottery and Gaming Authority; established, definitions, prohibited acts, etc.",
+  "description": "Virginia Lottery and Gaming Authority established. Establishes the Virginia Lottery and Gaming Authority to oversee and regulate all forms of legal gambling in the Commonwealth.",
+  "url": "https://legiscan.com/VA/bill/SB609/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB609",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-02-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26101011D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on Finance and Appropriations",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB609)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Incorporates SB195 (Aird)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Reported from Finance and Appropriations with substitute (10-Y 5-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Passed by for the day Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Passed by for the day",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Committee substitute printed 26107587D-S1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Finance and Appropriations Substitute agreed to",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Engrossed by Senate - committee substitute (Voice Vote)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Substitute bill reprinted 26107587D",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Read third time and passed Senate (20-Y 19-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Placed on Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Referred to Committee on General Laws",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB609)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "House committee offered",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Reported from General Laws with substitute (19-Y 1-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Committee substitute printed 26108506D-H1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Fiscal Impact statement From VCSC (2/25/2026 12:58 pm)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Read second time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (SB609)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Read third time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "committee substitute agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Engrossed by House - committee substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Passed House with substitute (90-Y 6-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "House substitute rejected by Senate (2-Y 38-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "House insisted on substitute",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "House requested conference committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate acceded to request (39-Y 1-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Conferees appointed by Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Senate Conferees: Lucas, Deeds, Pillion, Aird",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Conferees appointed by House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "House Conferees: Krizek, Torian, Austin",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "No further action taken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-14",
+      "action": "Failed to Pass from conference",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3323122,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/SB609/id/3323122",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB609/text/SB609"
+    },
+    {
+      "docId": 3361641,
+      "date": "2026-02-13",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB609/id/3361641",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB609/text/SB609S1"
+    },
+    {
+      "docId": 3373576,
+      "date": "2026-02-24",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB609/id/3373576",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB609/text/SB609HC1"
+    },
+    {
+      "docId": 3375088,
+      "date": "2026-02-25",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/VA/text/SB609/id/3375088",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/SB609/text/SB609H1"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-24",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Louise Lucas",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lashrecse Aird",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2026-02-10",
+      "desc": "Reported from Finance and Appropriations with substitute (10-Y 5-N)",
+      "yea": 10,
+      "nay": 5,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1627854"
+    },
+    {
+      "date": "2026-02-11",
+      "desc": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1631027"
+    },
+    {
+      "date": "2026-02-16",
+      "desc": "Read third time and passed Senate (20-Y 19-N 0-A)",
+      "yea": 20,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1634324"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Reported from General Laws with substitute (19-Y 1-N)",
+      "yea": 19,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1643525"
+    },
+    {
+      "date": "2026-02-27",
+      "desc": "Passed House with substitute (90-Y 6-N 0-A)",
+      "yea": 90,
+      "nay": 6,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1648092"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "House substitute rejected by Senate (2-Y 38-N 0-A)",
+      "yea": 2,
+      "nay": 38,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1651484"
+    },
+    {
+      "date": "2026-03-04",
+      "desc": "Senate acceded to request (39-Y 1-N 0-A)",
+      "yea": 39,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/SB609/id/1653378"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

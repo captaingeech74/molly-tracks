@@ -1,0 +1,96 @@
+{
+  "id": 2110031,
+  "hash": "61d523abfeddd0222437c675d4d4cd09",
+  "state": "GA",
+  "number": "HR1250",
+  "title": "Mathis, Chief Stone; Columbus Police Department; named the Georgia Chapter of the FBI National Academy Associates' Phyllis Goodwin Agency of the Year; commend",
+  "description": "A RESOLUTION congratulating Chief Stone Mathis and Columbus Police Department for being named the Georgia Chapter of the FBI National Academy Associates' Phyllis Goodwin Agency of the Year; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/HR1250/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/72924",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-02-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "House Hopper",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "House First Readers",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "House Read and Adopted",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3350837,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/HR1250/id/3350837",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/241742"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Teddy Reese",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Carolyn Hugley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Carmen Rice",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Debbie Buckner",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Vance Smith",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

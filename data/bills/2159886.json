@@ -1,0 +1,126 @@
+{
+  "id": 2159886,
+  "hash": "b1f960c683d7afe20fc7f1220da8d942",
+  "state": "PA",
+  "number": "HB2825",
+  "title": "Providing for automated license plate reader systems; imposing duties on the Pennsylvania State Police; and imposing penalties.",
+  "description": "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, providing for automated license plate reader systems; imposing duties on the Pennsylvania State Police; and imposing penalties.",
+  "url": "https://legiscan.com/PA/bill/HB2825/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb2825",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-10-05",
+      "action": "Referred to Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3461670,
+      "date": "2026-10-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB2825/id/3461670",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2825/PN3994"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brenda Pugh",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jamie Walsh",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Hanbidge",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Catherine Wallen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Kauffman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Zimmerman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Kuzma",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dane Watro",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jill Cooper",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Rowe",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joe Hamm",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jacob Banta",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

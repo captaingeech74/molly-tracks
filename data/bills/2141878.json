@@ -1,0 +1,61 @@
+{
+  "id": 2141878,
+  "hash": "d92c486d8a957e11594014edfb40d8bb",
+  "state": "NY",
+  "number": "A10911",
+  "title": "Prohibits data brokers from selling the personal information of current and former military servicemembers or their households without consent.",
+  "description": "Prohibits data brokers from selling the personal information of current and former military servicemembers or their households without consent.",
+  "url": "https://legiscan.com/NY/bill/A10911/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A10911",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-04-08",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Science and Technology",
+  "history": [
+    {
+      "date": "2026-04-08",
+      "action": "referred to science and technology",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3413891,
+      "date": "2026-04-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A10911/id/3413891",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10911&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10911"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Steve Stern",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,198 @@
+{
+  "id": 2010836,
+  "hash": "2ca223c64307ff274aef922c3cd6d1af",
+  "state": "NC",
+  "number": "H462",
+  "title": "Personal Data Privacy/Social Media Safety",
+  "description": "Personal Data Privacy/Social Media Safety",
+  "url": "https://legiscan.com/NC/bill/H462/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/H462",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-03-19",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce and Economic Development",
+  "history": [
+    {
+      "date": "2025-03-19",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Ref to the Com on Judiciary 2, if favorable, Commerce and Economic Development, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-17",
+      "action": "Re-ref to the Com on Judiciary 3, if favorable, Commerce and Economic Development, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-29",
+      "action": "Re-ref Com On Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3181074,
+      "date": "2025-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/H462/id/3181074",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H462v0.pdf"
+    },
+    {
+      "docId": 3182737,
+      "date": "2025-03-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H462/id/3182737",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H462v1.pdf"
+    },
+    {
+      "docId": 3224121,
+      "date": "2025-04-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/H462/id/3224121",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H462v2.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-29",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Judiciary 3 Hearing"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "1228/1327 LB",
+      "description": "Judiciary 3 Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "643 LOB",
+      "description": "Commerce and Economic Development Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Terry Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Allen Chesser",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Neal Jackson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tim Longest",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Eric Ager",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Vernetta Alston",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amber Baker",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cynthia Ball",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Belk",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gloristine Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Colvin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 25,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

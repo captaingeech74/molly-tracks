@@ -1,0 +1,146 @@
+{
+  "id": 2119696,
+  "hash": "270c0e637805b552fef8eb9a8ee0bf55",
+  "state": "CA",
+  "number": "AB2169",
+  "title": "Social media platforms: artificial intelligence models.",
+  "description": "An act to add Chapter 22.2.10 (commencing with Section 22589.10) to Division 8 of the Business and Professions Code, relating to personal information.",
+  "url": "https://legiscan.com/CA/bill/AB2169/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2169",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-18",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-18",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "From printer. May be heard in committee March 21.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 8. Noes 2.) (April 21).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-13",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Joint Rule 62(a), file notice suspended. (Page 5030.)",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "In committee: Held under submission.",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3367371,
+      "date": "2026-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2169/id/3367371",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2169#99INT"
+    },
+    {
+      "docId": 3425400,
+      "date": "2026-04-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB2169/id/3425400",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2169#98AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-21",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-05-13",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Josh Lowenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-21",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 8,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB2169/id/1688131"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

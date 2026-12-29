@@ -1,0 +1,84 @@
+{
+  "id": 2155785,
+  "hash": "f30863ef8c6fb14bc0c732549ef378c8",
+  "state": "US",
+  "number": "SB4946",
+  "title": "Health and Location Data Protection Act of 2026",
+  "description": "A bill to prohibit data brokers from selling and transferring certain sensitive data.",
+  "url": "https://legiscan.com/US/bill/SB4946/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4946/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-07-13",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3453382,
+      "date": "2026-07-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB4946/id/3453382",
+      "stateUrl": "https://www.congress.gov/119/bills/s4946/BILLS-119s4946is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bernard Sanders",
+      "party": "I",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeff Merkley",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

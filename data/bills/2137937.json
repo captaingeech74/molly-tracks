@@ -1,0 +1,60 @@
+{
+  "id": 2137937,
+  "hash": "bed41a4fe7f06d91b49608326a461b4e",
+  "state": "MN",
+  "number": "HF4661",
+  "title": "Automated license plate reader provisions updated to address the role of third-party service providers.",
+  "description": "Automated license plate reader provisions updated to address the role of third-party service providers.",
+  "url": "https://legiscan.com/MN/bill/HF4661/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4661/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-25",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary Finance and Civil Law",
+  "history": [
+    {
+      "date": "2026-03-25",
+      "action": "Introduction and first reading, referred to Judiciary Finance and Civil Law",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3404008,
+      "date": "2026-03-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4661/id/3404008",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4661/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Peggy Scott",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

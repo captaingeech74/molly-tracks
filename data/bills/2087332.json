@@ -1,0 +1,286 @@
+{
+  "id": 2087332,
+  "hash": "1c1c39c403f1b6396e53c59abca6b2d4",
+  "state": "MS",
+  "number": "HB1224",
+  "title": "MS Keeping Kids Safe Online Act;",
+  "description": "An Act To Require The Mississippi Department Of Education To Prepare And Publish On Its Website Internet Safety Resources; To Require The Mississippi Department Of Education To Create A Curriculum For Social Media Safety; To Create The \"mississippi Keeping Kids Safe Online Act\"; To Regulate Interactive Computer Service Providers From Offering Certain Services To Minors; To Regulate Certain Public Performances In Commercial Enterprises; And For Related Purposes.",
+  "url": "https://legiscan.com/MS/bill/HB1224/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1224.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-08",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-19",
+      "action": "Referred To Judiciary A",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Title Suff Do Pass Comm Sub",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Committee Substitute Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Passed As Amended",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Transmitted To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Referred To Judiciary, Division A",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Title Suff Do Pass As Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Passed As Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Returned For Concurrence",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Decline to Concur/Invite Conf",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Conferees Named Hood,Yates,Yancey",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Conferees Named Wiggins,Thompson,Barrett",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Conference Report Filed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Conference Report Filed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Conference Report Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Motion to Reconsider Entered (Johnson, Hood, Yates)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Conference Report Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Motion to Reconsider Entered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Motion to Reconsider Tabled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Motion to Reconsider Tabled",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Enrolled Bill Signed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Enrolled Bill Signed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Approved by Governor",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3324796,
+      "date": "2026-01-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/HB1224/id/3324796",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224IN.htm"
+    },
+    {
+      "docId": 3347054,
+      "date": "2026-02-03",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/MS/text/HB1224/id/3347054",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224CS.htm"
+    },
+    {
+      "docId": 3362026,
+      "date": "2026-02-13",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MS/text/HB1224/id/3362026",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224PS.htm"
+    },
+    {
+      "docId": 3411801,
+      "date": "2026-04-06",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/MS/text/HB1224/id/3411801",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1200-1299/HB1224SG.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joey Hood",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jill Ford",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Clay Mansell",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "William Arnold",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jeff Hale",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2026-02-11",
+      "desc": "House Passed As Amended",
+      "yea": 102,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MS/rollcall/HB1224/id/1630782"
+    },
+    {
+      "date": "2026-03-11",
+      "desc": "Senate Passed As Amended",
+      "yea": 51,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MS/rollcall/HB1224/id/1660694"
+    },
+    {
+      "date": "2026-04-01",
+      "desc": "House Conference Report Adopted",
+      "yea": 95,
+      "nay": 17,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MS/rollcall/HB1224/id/1674904"
+    },
+    {
+      "date": "2026-04-01",
+      "desc": "Senate Conference Report Adopted",
+      "yea": 52,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MS/rollcall/HB1224/id/1675350"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

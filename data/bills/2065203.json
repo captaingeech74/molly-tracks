@@ -1,0 +1,79 @@
+{
+  "id": 2065203,
+  "hash": "fba789152e944e220935ee86df4ee4aa",
+  "state": "FL",
+  "number": "S1064",
+  "title": "Disclosure of Public Servants' Personal Information",
+  "description": "Authorizing certain public employees and officials to provide a written notice to a data broker to prevent disclosure of specified personal data concerning themselves and related persons; prohibiting a data broker from disclosing or redisclosing certain data after receipt of such notice; authorizing data brokers to provide e-mail addresses for receipt of such notice under specified conditions; providing for civil actions against a data broker for failure to comply, etc.",
+  "url": "https://legiscan.com/FL/bill/S1064/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1064",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-05",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Referred to Governmental Oversight and Accountability; Judiciary; Rules",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Died in Governmental Oversight and Accountability",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3299539,
+      "date": "2026-01-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/S1064/id/3299539",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/1064/BillText/Filed/HTML"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jennifer Bradley",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

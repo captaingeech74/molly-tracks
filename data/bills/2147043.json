@@ -1,0 +1,604 @@
+{
+  "id": 2147043,
+  "hash": "2b42b515ee453a9536d4cd25ae745d49",
+  "state": "NC",
+  "number": "S1041",
+  "title": "Public Workforce Modernization Act",
+  "description": "Public Workforce Modernization Act",
+  "url": "https://legiscan.com/NC/bill/S1041/2025",
+  "stateUrl": "https://www.ncleg.gov/BillLookUp/2025/S1041",
+  "session": {
+    "id": 2189,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-07-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-04-30",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Passed 1st Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Re-ref to State and Local Government. If fav, re-ref to Judiciary. If fav, re-ref to Rules and Operations of the Senate. If fav, re-ref to Appropriations/Base Budget",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Sequential Referral To Judiciary Stricken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Sequential Referral To Appropriations/Base Budget Stricken",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-02",
+      "action": "Sequential Referral To Finance Added After State and Local Government",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Re-ref Com On Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-16",
+      "action": "Reptd Fav Com Substitute",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-16",
+      "action": "Com Substitute Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-16",
+      "action": "Re-ref Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-17",
+      "action": "Reptd Fav",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-18",
+      "action": "Amend Adopted A1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-18",
+      "action": "Passed 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-18",
+      "action": "Passed 3rd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-18",
+      "action": "Engrossed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-22",
+      "action": "Regular Message Sent To House",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-22",
+      "action": "Regular Message Received From Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Passed 1st Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Ref to the Com on State and Local Government, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-23",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-24",
+      "action": "Withdrawn From Com",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-24",
+      "action": "Re-ref to the Com on Finance, if favorable, Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Reptd Fav",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Cal Pursuant Rule 36(b)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Added to Calendar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Amend Adopted A1",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed 2nd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed 3rd Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Special Message Sent To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Special Message Received For Concurrence in H Amend",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Ref To Com On Rules and Operations of the Senate",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Withdrawn From Com",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Placed on Today's Calendar",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Concurred In H Amend S1041v4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Ordered Enrolled",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Ratified",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-06",
+      "action": "Pres. To Gov. 7/6/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-06",
+      "action": "Signed by Gov. 7/6/2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-07-07",
+      "action": "Ch. SL 2026-40",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3429190,
+      "date": "2026-04-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NC/text/S1041/id/3429190",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v0.pdf"
+    },
+    {
+      "docId": 3430858,
+      "date": "2026-05-04",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S1041/id/3430858",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v1.pdf"
+    },
+    {
+      "docId": 3445053,
+      "date": "2026-06-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S1041/id/3445053",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v2.pdf"
+    },
+    {
+      "docId": 3448717,
+      "date": "2026-06-16",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S1041/id/3448717",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v3.pdf"
+    },
+    {
+      "docId": 3449301,
+      "date": "2026-06-18",
+      "type": "Amended",
+      "url": "https://legiscan.com/NC/text/S1041/id/3449301",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v4.pdf"
+    },
+    {
+      "docId": 3452015,
+      "date": "2026-07-02",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NC/text/S1041/id/3452015",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v5.pdf"
+    },
+    {
+      "docId": 3452696,
+      "date": "2026-07-07",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NC/text/S1041/id/3452696",
+      "stateUrl": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1041v6.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-05",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "544 LOB Stream",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "544 LOB Ended",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-02",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "423 LOB Stream",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-02",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "423 LOB Ended",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "423 LOB Stream",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "423 LOB Ended",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-16",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "544 LOB Stream",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2026-06-16",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "544 LOB Ended",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2026-06-17",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "1027/1128 LB Stream",
+      "description": "Rules and Operations of the Senate Hearing"
+    },
+    {
+      "date": "2026-06-17",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "1027/1128 LB Ended",
+      "description": "Rules and Operations of the Senate Hearing"
+    },
+    {
+      "date": "2026-06-23",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "423 LOB Stream",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-23",
+      "time": "12:00",
+      "type": "Hearing",
+      "location": "423 LOB Ended",
+      "description": "State and Local Government Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB Stream",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Auditorium LB Stream",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "11:30",
+      "type": "Hearing",
+      "location": "Auditorium LB Stream",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "643 LOB Ended",
+      "description": "Finance Hearing"
+    },
+    {
+      "date": "2026-06-30",
+      "time": "11:30",
+      "type": "Hearing",
+      "location": "Auditorium LB Ended",
+      "description": "Rules, Calendar, and Operations of the House Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Kevin Corbin",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Todd Johnson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michael Lee",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ted Alexander",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Danny Britt",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jim Burgin",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Warren Daniel",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Carl Ford",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Ralph Hise",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mark Hollo",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Steve Jarvis",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Lazzara",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 19,
+  "votes": [
+    {
+      "date": "2026-06-18",
+      "desc": "Amendment 1",
+      "yea": 42,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S1041/id/1710264"
+    },
+    {
+      "date": "2026-06-18",
+      "desc": "Second Reading",
+      "yea": 42,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S1041/id/1710265"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "A1 Loftis Second Reading",
+      "yea": 108,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S1041/id/1712666"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Second Reading",
+      "yea": 108,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/NC/rollcall/S1041/id/1712667"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "Motion 9 To Concur House Amend",
+      "yea": 47,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NC/rollcall/S1041/id/1713352"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2090190,
+  "hash": "187b769d712b783d25cd2d04b1ec2b09",
+  "state": "MS",
+  "number": "SB2633",
+  "title": "Personally Identifiable Informatioin (PII); define and provide exemptions.",
+  "description": "An Act To Amend The Mississippi Public Records Act Of 1983 To Provide Exemptions For Personally Identifiable Information (pii); To Amend Section 25-61-3, Mississippi Code Of 1972, To Define Personally Identifiable Information And Protected Personally Identifiable Information; To Amend Section 25-61-12, Mississippi Code Of 1972, To Exempt Personally Identifiable Information; And For Related Purposes.",
+  "url": "https://legiscan.com/MS/bill/SB2633/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2633.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-02-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-19",
+      "action": "Referred To Accountability, Efficiency, Transparency",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Died In Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3328341,
+      "date": "2026-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/SB2633/id/3328341",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2600-2699/SB2633IN.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Scott DeLano",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

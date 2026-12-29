@@ -1,0 +1,102 @@
+{
+  "id": 2076804,
+  "hash": "cede51f05fbe24ebcc39267935629698",
+  "state": "NJ",
+  "number": "S1291",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal identifying information of victim support advocates and victim support care providers.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal identifying information of victim support advocates and victim support care providers.",
+  "url": "https://legiscan.com/NJ/bill/S1291/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S1291",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-18",
+      "action": "Reported from Senate Committee, 2nd Reading",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3313815,
+      "date": "2025-12-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S1291/id/3313815",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1500/1291_I1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Committee Room 10, 3rd Floor, State House Annex, Trenton, NJ",
+      "description": "Senate Law and Public Safety Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Linda Greenstein",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nicholas Scutari",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Mcknight",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2026-05-18",
+      "desc": "Senate Law and Public Safety Committee: Reported Favorably",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/S1291/id/1699505"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

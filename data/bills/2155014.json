@@ -1,0 +1,218 @@
+{
+  "id": 2155014,
+  "hash": "8c23e73f76741219927e8df79b5b2bc1",
+  "state": "NJ",
+  "number": "A5328",
+  "title": "Regulates data brokers, data collectors, and collection and dissemination of certain sensitive information.",
+  "description": "Regulates data brokers, data collectors, and collection and dissemination of certain sensitive information.",
+  "url": "https://legiscan.com/NJ/bill/A5328/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5328",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-06-30",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-06-28",
+      "action": "Introduced, Referred to Assembly Budget Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-28",
+      "action": "Reported out of Assembly Committee, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed by the Assembly (52-21-0)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Received in the Senate without Reference, 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Senate Amendment (32-0) (McKeon)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Substituted for S2316/4109 (SCS/1R)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed by the Senate (25-15)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Received in the Assembly, 2nd Reading on Concurrence",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Passed Assembly (Passed Both Houses) (53-20-1)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Approved P.L.2026, c.25.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3451268,
+      "date": "2026-06-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5328/id/3451268",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5328_I1.HTM"
+    },
+    {
+      "docId": 3451728,
+      "date": "2026-06-30",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A5328/id/3451728",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A5500/5328_R1.HTM"
+    },
+    {
+      "docId": 3455473,
+      "date": "2026-08-13",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NJ/text/A5328/id/3455473",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/AL26/25_.HTM"
+    },
+    {
+      "docId": 3458943,
+      "date": "2026-09-17",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NJ/text/A5328/id/3458943",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/PL26/25_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "William Moen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "John McKeon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Britnee Timberlake",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2026-06-28",
+      "desc": "Assembly Budget Committee: Reported Favorably",
+      "yea": 11,
+      "nay": 4,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1712207"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Second Reading (Voice Vote)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1712717"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Substitute for S2316 (Voice Vote)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1712718"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Assembly Floor: Concur in Senate Amendments",
+      "yea": 53,
+      "nay": 20,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1713164"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Assembly Floor: Third Reading - Final Passage",
+      "yea": 52,
+      "nay": 21,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1713165"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Amend",
+      "yea": 32,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1713166"
+    },
+    {
+      "date": "2026-06-30",
+      "desc": "Senate Floor: Third Reading - Final Passage",
+      "yea": 25,
+      "nay": 15,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A5328/id/1713167"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

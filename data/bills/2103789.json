@@ -1,0 +1,351 @@
+{
+  "id": 2103789,
+  "hash": "014910689ef2ff53bf1e6526881637fa",
+  "state": "IL",
+  "number": "HB4801",
+  "title": "PROP TX-LOW-INCOME SENIORS",
+  "description": "Amends the Property Tax Code. Authorizes Chief County Assessment Officers in counties with 3,000,000 or more inhabitants to renew an individual's low-income senior citizen exemption under the Code without an annual application if the applicant has previously provided the full social security number or individual taxpayer identification numbers for all members of the applicant's household. Provides that, if a Chief County Assessment Officer is unable to verify that an applicant remains eligible for the low-income senior citizen exemption, then the Chief County Assessment Officer shall notify the applicant and provide the applicant with an opportunity to demonstrate the applicant's eligibility for the exemption. Amends the Freedom of Information Act. Exempts from disclosure under the Act information submitted to a Chief County Assessment Officer in applications for the low-income senior citizen exemption under the Property Tax Code.",
+  "url": "https://legiscan.com/IL/bill/HB4801/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4801&GAID=18&DocTypeID=HB&LegId=165985&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with the Clerk by Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Added Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Added Co-Sponsor Rep. Ann M. Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Added Co-Sponsor Rep. Anna Moeller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Harry Benton",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Jawaharial Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. William \"Will\" Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Michelle Mussman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Kelly M. Cassidy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Aarón M. Ortíz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Added Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Norma Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. La Shawn K. Ford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Added Chief Co-Sponsor Rep. Fred Crespo",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Assigned to Revenue & Finance Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "To Property Tax Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Added Co-Sponsor Rep. Abdelnasser Rashid",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354129,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4801/id/3354129",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207331&DocName=10400HB4801&DocNum=4801&DocTypeID=HB&LegID=165985&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-19",
+      "time": "08:02",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Property Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Revenue & Finance Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:04",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Credit and Incentives Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:02",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Property Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:01",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Finance Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:07",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Other Taxes Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:01",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Income Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:06",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Income Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:03",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Sales Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:05",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Finance Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:08",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Tax Policy: Sales Tax Subcommittee Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "House Revenue & Finance Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Will Guzzardi",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Fred Crespo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Ann Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anna Moeller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Harry Benton",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jawaharial Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Mussman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kelly Cassidy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 19,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

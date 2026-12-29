@@ -1,0 +1,326 @@
+{
+  "id": 2050827,
+  "hash": "898fc328ac3b8182f300f1a03cabec62",
+  "state": "OK",
+  "number": "SB535",
+  "title": "Oklahoma Open Records Act; modifying requirements for public body to complete certain records requests. Effective date.",
+  "description": "Oklahoma Open Records Act; modifying requirements for public body to complete certain records requests. Effective date.",
+  "url": "https://legiscan.com/OK/bill/SB535/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=sb535&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-05-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Authored by Senator Daniels",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Coauthored by Representative Pae (principal House author)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Second Reading referred to Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-25",
+      "action": "Reported Do Pass, amended by committee substitute Judiciary committee; CR filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Placed on General Order",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "General Order, Considered",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "Measure passed: Ayes: 45 Nays: 2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "Referred for engrossment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Engrossed to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Second Reading referred to Judiciary and Public Safety Oversight",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Referred to Civil Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Policy recommendation to the Judiciary and Public Safety Oversight committee; Do Pass, amended by committee substitute Civil Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-17",
+      "action": "CR; Do Pass, amended by committee substitute Judiciary and Public Safety Oversight Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "General Order",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Third Reading, Measure passed: Ayes: 83 Nays: 5",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Referred for engrossment",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Engrossed, signed, to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "HAs read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "HAs adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Measure passed: Ayes: 38 Nays: 4",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Referred for enrollment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Enrolled, to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Signed, returned to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-19",
+      "action": "Sent to Governor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Becomes law without Governor's signature 05/26/2025",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3281923,
+      "date": "2025-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281923",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/SB/SB535%20INT.PDF"
+    },
+    {
+      "docId": 3281924,
+      "date": "2025-04-17",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281924",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/HCSS/SB535%20HCS.PDF"
+    },
+    {
+      "docId": 3281925,
+      "date": "2025-02-25",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281925",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/SCS/SB535%20CS.PDF"
+    },
+    {
+      "docId": 3281926,
+      "date": "2025-04-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281926",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/HFLR/SB535%20HFLR.PDF"
+    },
+    {
+      "docId": 3281927,
+      "date": "2025-02-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281927",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/SB535%20SFLR.PDF"
+    },
+    {
+      "docId": 3281928,
+      "date": "2025-03-11",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281928",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/SB/SB535%20ENGR.PDF"
+    },
+    {
+      "docId": 3281929,
+      "date": "2025-05-08",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281929",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20AMENDMENTS/Amendment%20and%20Engr/SB535%20HASB%20AND%20ENGR.PDF"
+    },
+    {
+      "docId": 3281930,
+      "date": "2025-05-19",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/OK/text/SB535/id/3281930",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB535%20ENR.PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Julie Daniels",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Daniel Pae",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2025-02-25",
+      "desc": "Senate: Judiciary Committee: DO PASS AMENDED CS",
+      "yea": 8,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB535/id/1608587"
+    },
+    {
+      "date": "2025-03-10",
+      "desc": "Senate: THIRD READING",
+      "yea": 45,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB535/id/1608588"
+    },
+    {
+      "date": "2025-04-10",
+      "desc": "House: Civil Judiciary Committee: DO PASS AS AMENDED BY CS",
+      "yea": 8,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB535/id/1608589"
+    },
+    {
+      "date": "2025-04-17",
+      "desc": "House: Judiciary and Public Safety Oversight Committee: DO PASS AS AMENDED BY CS",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB535/id/1608590"
+    },
+    {
+      "date": "2025-05-07",
+      "desc": "House: THIRD READING",
+      "yea": 83,
+      "nay": 5,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/OK/rollcall/SB535/id/1608591"
+    },
+    {
+      "date": "2025-05-15",
+      "desc": "Senate: FOURTH READING",
+      "yea": 38,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/OK/rollcall/SB535/id/1608592"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

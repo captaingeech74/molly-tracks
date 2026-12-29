@@ -1,0 +1,336 @@
+{
+  "id": 2158040,
+  "hash": "8494504845bd49908a3071f66503d012",
+  "state": "PA",
+  "number": "HB2771",
+  "title": "Providing for automated license plate reader systems; and imposing penalties.",
+  "description": "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, providing for automated license plate reader systems; and imposing penalties.",
+  "url": "https://legiscan.com/PA/bill/HB2771/2025",
+  "stateUrl": "https://www.palegis.us/legislation/bills/2025/hb2771",
+  "session": {
+    "id": 2192,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-10-19",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Referred to Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-10-05",
+      "action": "Reported as amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-05",
+      "action": "First consideration",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-05",
+      "action": "Laid on the table",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-06",
+      "action": "Removed from table",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-07",
+      "action": "Second consideration, with amendments",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-07",
+      "action": "Re-committed to Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-10-19",
+      "action": "Re-reported as committed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-10-19",
+      "action": "Third consideration and final passage (190-13)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-10-19",
+      "action": "In the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-10-26",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458601,
+      "date": "2026-09-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/PA/text/HB2771/id/3458601",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2771/PN3875"
+    },
+    {
+      "docId": 3461671,
+      "date": "2026-10-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB2771/id/3461671",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2771/PN4000"
+    },
+    {
+      "docId": 3462145,
+      "date": "2026-10-07",
+      "type": "Amended",
+      "url": "https://legiscan.com/PA/text/HB2771/id/3462145",
+      "stateUrl": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2771/PN4026"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jennifer O'Mara",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ben Sanchez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robert Merski",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Manuel Guzman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Melissa Shusterman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Benjamin Waxman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Johanny Cepeda-Freytiz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gina Curry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joseph Ciresi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mark Gillen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jessica Benham",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Fiedler",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 20,
+  "votes": [
+    {
+      "date": "2026-10-05",
+      "desc": "House Judiciary: PN3875 A04472, Adopt Amendment",
+      "yea": 14,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728227"
+    },
+    {
+      "date": "2026-10-05",
+      "desc": "House Judiciary: PN3875, Report Bill As Amended",
+      "yea": 14,
+      "nay": 12,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728228"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04543, MOTION TO TABLE",
+      "yea": 103,
+      "nay": 100,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728498"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04544",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728499"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04547",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728500"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04548",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728501"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04550",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728502"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04551",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728503"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04553",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728504"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04555",
+      "yea": 202,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728505"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04558",
+      "yea": 203,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728506"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04562",
+      "yea": 100,
+      "nay": 103,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728507"
+    },
+    {
+      "date": "2026-10-07",
+      "desc": "House Floor: PN4000 A04569, MOTION TO TABLE",
+      "yea": 103,
+      "nay": 100,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728508"
+    },
+    {
+      "date": "2026-10-19",
+      "desc": "House Appropriations: PN4026, Re-report Bill As Committed",
+      "yea": 37,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728718"
+    },
+    {
+      "date": "2026-10-19",
+      "desc": "House Floor: PN4026, FINAL PASSAGE",
+      "yea": 190,
+      "nay": 13,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/PA/rollcall/HB2771/id/1728719"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

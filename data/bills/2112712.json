@@ -1,0 +1,80 @@
+{
+  "id": 2112712,
+  "hash": "bbdef3cfcd52785ed8101058daeb07e0",
+  "state": "MD",
+  "number": "HB1089",
+  "title": "Consumer Protection - Data Broker Registry - Establishment",
+  "description": "Establishing a data broker registry; defining \"data broker\" as a business that knowingly collects and sells or licenses personal consumer data to third parties with whom the consumer does not have a direct relationship; requiring certain data brokers to register each year with the Office of the Attorney General; requiring a data broker to report certain material changes to the Office of the Attorney General; and requiring the Office of the Attorney General to establish a certain publicly accessible, searchable database.",
+  "url": "https://legiscan.com/MD/bill/HB1089/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB1089?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-10",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Economic Matters",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "action": "First Reading Economic Matters",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Hearing 3/10 at 1:00 p.m.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3357407,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/HB1089/id/3357407",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1089f.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Economic Matters Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chao Wu",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kris Fair",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

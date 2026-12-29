@@ -1,0 +1,140 @@
+{
+  "id": 2139696,
+  "hash": "a9a312e3c2d695bfa5e6d36ddcf76a75",
+  "state": "OH",
+  "number": "HB807",
+  "title": "Prohibit selling sensitive personal data for profit",
+  "description": "To amend sections 1347.01, 1347.10, and 1347.99 and to enact section 1347.072 of the Revised Code to prohibit various government and private entities from selling sensitive personal data to a data broker or private entity with the intent of generating profit, unless used for a permitted purpose.",
+  "url": "https://legiscan.com/OH/bill/HB807/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb807",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-31",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Government Oversight",
+  "history": [
+    {
+      "date": "2026-03-31",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Referred to committee: Government Oversight",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3408548,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB807/id/3408548",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb807/00_IN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-01",
+      "time": "15:15",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "House Government Oversight Rader, 1st Hearing, Sponsor Testimony"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Christine Cockley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tristan Rader",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Munira Abdullahi",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Sean Brennan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Juanita Brent",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Darnell Brewer",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Karen Brownlee",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Ashley Bryant Bailey",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michele Grim",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Dontavius Jarrells",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Crystal Lett",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joseph Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 18,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

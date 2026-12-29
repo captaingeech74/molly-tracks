@@ -1,0 +1,198 @@
+{
+  "id": 2112551,
+  "hash": "93e56fb5b0bafcce4492760c5eee950e",
+  "state": "MD",
+  "number": "SB757",
+  "title": "Economic Development - Local Sourcing Database",
+  "description": "Requiring the Department of Commerce to develop and maintain a searchable online database, to be known as the Maryland Local Sourcing Portal, to connect businesses in the State with local sources for supplies and inventory; and requiring the Department to report on or before December 31 each year on the use and effectiveness of the portal.",
+  "url": "https://legiscan.com/MD/bill/SB757/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0757?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-05-12",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-06",
+      "action": "First Reading Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Hearing 3/05 at 1:00 p.m.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Favorable with Amendments Report by Finance",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Favorable with Amendments {393025/1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Motion Laid Over (Senator Jennings) Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Favorable with Amendments {393025/1 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Second Reading Passed with Amendments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-20",
+      "action": "Third Reading Passed (30-11)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-21",
+      "action": "Referred Government, Labor, and Elections",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Hearing 3/31 at 1:00 p.m.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-11",
+      "action": "Favorable Report by Government, Labor, and Elections",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-11",
+      "action": "Favorable Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-11",
+      "action": "Second Reading Passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Third Reading Passed (96-38)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Returned Passed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Approved by the Governor - Chapter 423",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3356476,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/SB757/id/3356476",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0757f.pdf"
+    },
+    {
+      "docId": 3399679,
+      "date": "2026-03-19",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MD/text/SB757/id/3399679",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0757t.pdf"
+    },
+    {
+      "docId": 3439110,
+      "date": "2026-05-18",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/MD/text/SB757/id/3439110",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_423_sb0757t.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-05",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Finance Hearing"
+    },
+    {
+      "date": "2026-03-31",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Government, Labor, and Elections Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jim Rosapepe",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-20",
+      "desc": "Third Reading Passed",
+      "yea": 30,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MD/rollcall/SB757/id/1672885"
+    },
+    {
+      "date": "2026-04-13",
+      "desc": "Third Reading Passed",
+      "yea": 96,
+      "nay": 38,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MD/rollcall/SB757/id/1685295"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,108 @@
+{
+  "id": 2155920,
+  "hash": "e41984536f922ed0eaa580682300e84e",
+  "state": "US",
+  "number": "HB9716",
+  "title": "PRIVACY Act Protecting Rights in Video and Equipment Acquired Discovery Act",
+  "description": "To prohibit Federal law enforcement agencies from using or accessing State or local surveillance equipment or data to circumvent warrant requirements, to establish a Jurisdictional Wall List of covered technologies, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB9716/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9716/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-07-15",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-15",
+      "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3453625,
+      "date": "2026-07-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB9716/id/3453625",
+      "stateUrl": "https://www.congress.gov/119/bills/hr9716/BILLS-119hr9716ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Keith Self",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Elijah Crane",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Clyde",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Eric Burlison",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Russ Fulcher",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicholas Begich",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Cloud",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andy Harris",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

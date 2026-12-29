@@ -1,0 +1,60 @@
+{
+  "id": 2116124,
+  "hash": "9776c4c70147a6c6a06811abb3474639",
+  "state": "NJ",
+  "number": "A4403",
+  "title": "Requires access to law enforcement guidelines for processing firearms permit applications upon public records request.",
+  "description": "Requires access to law enforcement guidelines for processing firearms permit applications upon public records request.",
+  "url": "https://legiscan.com/NJ/bill/A4403/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A4403",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3371750,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A4403/id/3371750",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4500/4403_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jay Webber",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,432 @@
+{
+  "id": 1963084,
+  "hash": "0c974f129cb5b0edc16f9a898cf0996d",
+  "state": "IL",
+  "number": "HB3842",
+  "title": "TOWNSHIP CD-POLICE PROTECTION",
+  "description": "Amends the Township Code. Authorizes funds generated through a levy on property located in a special police district in an unincorporated area of a township in a county with a population of 1,000,000 or more inhabitants to be used to provide for public safety in unincorporated areas of the township. Prohibits the levied funds from being used to pay for (i) any portion of a school resource officer's wages or to facilitate any agreement with any law enforcement agency to hire a school resource officer or (ii) any portion of a red light camera, speed camera, or automated license plate reader. Defines \"public safety\" and \"resource officer\". Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB3842/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3842&GAID=18&DocTypeID=HB&LegId=162734&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-08-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with the Clerk by Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Assigned to Counties & Townships Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "House Committee Amendment No. 1 Filed with Clerk by Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "House Committee Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "House Committee Amendment No. 1 Rules Refers to Counties & Townships Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Added Co-Sponsor Rep. Edgar González, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Added Co-Sponsor Rep. Kevin John Olickal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Added Co-Sponsor Rep. Mary Beth Canty",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Added Co-Sponsor Rep. Abdelnasser Rashid",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Added Co-Sponsor Rep. Aarón M. Ortíz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "House Committee Amendment No. 1 Adopted in Counties & Townships Committee; by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Do Pass as Amended / Short Debate Counties & Townships Committee; 010-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Chief Sponsor Changed to Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-28",
+      "action": "Added Chief Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Third Reading - Short Debate - Passed 112-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Chief Senate Sponsor Sen. Laura Fine",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Added as Alternate Co-Sponsor Sen. Robert F. Martwick",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Rule 2-10 Committee Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Do Pass Executive; 011-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Placed on Calendar Order of 2nd Reading May 22, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Placed on Calendar Order of 3rd Reading May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Third Reading/Passage Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Third Reading - Passed; 057-000-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Effective Date August 15, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Public Act . . . . . . . . . 104-0335",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3109541,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB3842/id/3109541",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202518&DocName=10400HB3842&DocNum=3842&DocTypeID=HB&LegID=162734&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3205982,
+      "date": "2025-04-08",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB3842/id/3205982",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202518&DocName=10400HB3842eng&DocNum=3842&DocTypeID=HB&LegID=162734&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3248708,
+      "date": "2025-05-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB3842/id/3248708",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202518&DocName=10400HB3842enr&DocNum=3842&DocTypeID=HB&LegID=162734&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-20",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 115",
+      "description": "Counties & Townships Committee Hearing"
+    },
+    {
+      "date": "2025-05-21",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Angelica Guerrero-Cuellar",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Edgar Gonzalez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kevin Olickal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mary Canty",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Abdelnasser Rashid",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Aaron Ortiz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Laura Fine",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Martwick",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [
+    {
+      "date": "2025-04-08",
+      "desc": "Third Reading in House",
+      "yea": 112,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3842/id/1540717"
+    },
+    {
+      "date": "2025-05-30",
+      "desc": "Third Reading in Senate",
+      "yea": 57,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3842/id/1582134"
+    },
+    {
+      "date": "2025-03-20",
+      "desc": "House Counties &amp; Townships Committee",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3842/id/1720573"
+    },
+    {
+      "date": "2025-05-21",
+      "desc": "Senate Executive Committee",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3842/id/1720574"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

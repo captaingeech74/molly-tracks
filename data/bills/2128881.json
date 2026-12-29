@@ -1,0 +1,120 @@
+{
+  "id": 2128881,
+  "hash": "db9e682fb3a8d0d540880d5395fd29dd",
+  "state": "RI",
+  "number": "S2992",
+  "title": "Creates the reproductive health and gender-affirming healthcare data privacy act.",
+  "description": "HEALTH AND SAFETY -- REPRODUCTIVE HEALTH AND GENDER-AFFIRMING HEALTHCARE DATA PRIVACY ACT - Creates the reproductive health and gender-affirming healthcare data privacy act.",
+  "url": "https://legiscan.com/RI/bill/S2992/2026",
+  "stateUrl": "https://status.rilegislature.gov/",
+  "session": {
+    "id": 2253,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-04",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-03-04",
+      "action": "Introduced, referred to Senate Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-01",
+      "action": "Scheduled for hearing and/or consideration (05/07/2026)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Committee recommended measure be held for further study",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3385008,
+      "date": "2026-03-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/RI/text/S2992/id/3385008",
+      "stateUrl": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2992.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-05-07",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Matthew LaMountain",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Melissa Murray",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Burke",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jacob Bissaillon",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lori Urso",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lammis Vargas",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [
+    {
+      "date": "2026-05-07",
+      "desc": "Senate Committee on Judiciary: Be held for further study",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/RI/rollcall/S2992/id/1714657"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

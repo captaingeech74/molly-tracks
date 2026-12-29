@@ -1,0 +1,351 @@
+{
+  "id": 2114705,
+  "hash": "a6e63440b0d50d63510e0a42320fb272",
+  "state": "CA",
+  "number": "AB1837",
+  "title": "Video imaging of parking violations.",
+  "description": "An act to amend Sections 40240, 40240.5, and 40241 of the Vehicle Code, relating to parking violations.",
+  "url": "https://legiscan.com/CA/bill/AB1837/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1837",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-30",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-11",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "From printer. May be heard in committee March 14.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Referred to Coms. on TRANS. and P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on TRANS. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Re-referred to Com. on TRANS.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-24",
+      "action": "From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 14. Noes 1.) (March 23). Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-31",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-22",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 13. Noes 2.) (April 21).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 61. Noes 6. Page 5177.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-05-21",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "Referred to Coms. on TRANS. and P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-15",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on TRANS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-24",
+      "action": "From committee: Do pass and re-refer to Com. on P., D.T., & C.P. (Ayes 9. Noes 4.) (June 23). Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-29",
+      "action": "From committee: Do pass. (Ayes 7. Noes 2.) (June 29).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-30",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-19",
+      "action": "Read third time. Passed. Ordered to the Assembly. (Ayes 28. Noes 9. Page 5545.).",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-19",
+      "action": "In Assembly. Concurrence in Senate amendments pending.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-20",
+      "action": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 64. Noes 8. Page 6319.).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Enrolled and presented to the Governor at 4 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-30",
+      "action": "Chaptered by Secretary of State - Chapter 900, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3359466,
+      "date": "2026-02-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1837/id/3359466",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#99INT"
+    },
+    {
+      "docId": 3393608,
+      "date": "2026-03-12",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1837/id/3393608",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#98AMD"
+    },
+    {
+      "docId": 3425437,
+      "date": "2026-04-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1837/id/3425437",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#97AMD"
+    },
+    {
+      "docId": 3448412,
+      "date": "2026-06-15",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1837/id/3448412",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#96AMD"
+    },
+    {
+      "docId": 3456648,
+      "date": "2026-08-24",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/AB1837/id/3456648",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#95ENR"
+    },
+    {
+      "docId": 3461137,
+      "date": "2026-09-30",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/AB1837/id/3461137",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#94CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Transportation Hearing"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-04-21",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-06-23",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Transportation Hearing"
+    },
+    {
+      "date": "2026-06-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mark Gonzalez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jesse Arreguin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Josh Hoover",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tina McKinnor",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Nguyen",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [
+    {
+      "date": "2026-03-23",
+      "desc": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+      "yea": 14,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1668181"
+    },
+    {
+      "date": "2026-04-21",
+      "desc": "Do pass as amended",
+      "yea": 13,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1688112"
+    },
+    {
+      "date": "2026-05-21",
+      "desc": "AB 1837 Mark González Assembly Third Reading",
+      "yea": 61,
+      "nay": 6,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1701277"
+    },
+    {
+      "date": "2026-06-23",
+      "desc": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+      "yea": 9,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1711158"
+    },
+    {
+      "date": "2026-06-29",
+      "desc": "Do pass",
+      "yea": 7,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1712400"
+    },
+    {
+      "date": "2026-08-19",
+      "desc": "Assembly 3rd Reading AB1837 Mark González et al. By Arreguín",
+      "yea": 28,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1725498"
+    },
+    {
+      "date": "2026-08-20",
+      "desc": "AB 1837 Mark González Concurrence in Senate Amendments",
+      "yea": 64,
+      "nay": 8,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1837/id/1725591"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

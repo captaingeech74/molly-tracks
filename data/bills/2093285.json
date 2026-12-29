@@ -1,0 +1,114 @@
+{
+  "id": 2093285,
+  "hash": "74461952ab963398ce330abeda68c372",
+  "state": "HI",
+  "number": "SB3017",
+  "title": "Relating To Privacy.",
+  "description": "Prohibits the sale of geolocation information and internet browser information without consent. Prohibits the sale of data collected through eavesdropping or through an application operating in the background of a device that uses the device's microphone.",
+  "url": "https://legiscan.com/HI/bill/SB3017/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3017&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Labor and Technology",
+  "history": [
+    {
+      "date": "2026-01-23",
+      "action": "Introduced.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Passed First Reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Referred to LBT, CPN.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3331880,
+      "date": "2026-01-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SB3017/id/3331880",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB3017_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Chris Lee",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Stanley Chang",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Brandon Elefante",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Jarrett Keohokalole",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michelle Kidani",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Karl Rhoads",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Dru Kanuha",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Angus McKelvey",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

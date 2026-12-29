@@ -1,0 +1,193 @@
+{
+  "id": 2128492,
+  "hash": "7ba8e93b114b5101520a47295528ef21",
+  "state": "CT",
+  "number": "HB05449",
+  "title": "An Act Concerning Automated License Plate Reader Systems.",
+  "description": "To regulate the use of automated license plate reader systems and safeguard data derived from such systems.",
+  "url": "https://legiscan.com/CT/bill/HB05449/2026",
+  "stateUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05449&which_year=2026",
+  "session": {
+    "id": 2244,
+    "name": "2026 General Assembly",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-04",
+      "action": "Referred to Joint Committee on Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Public Hearing 03/09",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Joint Favorable Substitute",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Filed with Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-02",
+      "action": "Referred to Office of Legislative Research and Office of Fiscal Analysis 04/08/26 5:00 PM",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Reported Out of Legislative Commissioners' Office",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Favorable Report, Tabled for the Calendar, House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "House Calendar Number 355",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "File Number 536",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3383088,
+      "date": "2026-03-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CT/text/HB05449/id/3383088",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05449-R00-HB.PDF"
+    },
+    {
+      "docId": 3414779,
+      "date": "2026-04-09",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/CT/text/HB05449/id/3414779",
+      "stateUrl": "https://www.cga.ct.gov/2026/TOB/H/PDF/2026HB-05449-R01-HB.PDF"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-09",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Judiciary Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Judiciary Committee",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    },
+    {
+      "name": "Saud Anwar",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Joshua Elliott",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nick Gauthier",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Fred Gee",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anthony Nolan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maryam Khan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gary Winfield",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Matt Blumenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julie Kushner",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Aundre Bumgardner",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [
+    {
+      "date": "2026-03-23",
+      "desc": "JUD Vote Tally Sheet (Joint Favorable Substitute)",
+      "yea": 32,
+      "nay": 9,
+      "passed": true,
+      "chamber": "J",
+      "url": "https://legiscan.com/CT/rollcall/HB05449/id/1668438"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

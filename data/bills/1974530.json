@@ -1,0 +1,545 @@
+{
+  "id": 1974530,
+  "hash": "4c2623d9686b15c14ad2091e57584cf2",
+  "state": "CA",
+  "number": "SB420",
+  "title": "Property tax: welfare exemption: detention facilities.",
+  "description": "An act to add Section 214.12 to the Revenue and Taxation Code, relating to taxation.",
+  "url": "https://legiscan.com/CA/bill/SB420/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB420",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-18",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-19",
+      "action": "From printer. May be acted upon on or after March 21.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-26",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on RLS.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-01",
+      "action": "Set for hearing April 8 in JUD. pending receipt.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "Re-referred to Coms. on JUD. and G.O.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "From committee: Do pass and re-refer to Com. on G.O. (Ayes 11. Noes 1. Page 706.) (April 8). Re-referred to Com. on G.O.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Set for hearing April 22.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 10. Noes 4. Page 830.) (April 22). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-25",
+      "action": "Set for hearing May 5.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "May 5 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-16",
+      "action": "Set for hearing May 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "From committee: Do pass as amended. (Ayes 4. Noes 1. Page 1199.) (May 23).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Read second time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Read third time. Passed. (Ayes 26. Noes 9. Page 1401.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-03",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-09",
+      "action": "Referred to Coms. on P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-03",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-08",
+      "action": "Re-referred to Com. on REV. & TAX. pursuant to Assembly Rule 96.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-23",
+      "action": "June 22 set for first hearing. Placed on suspense file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-30",
+      "action": "From committee: Do pass as amended. (Ayes 5. Noes 2.) (June 29).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Read second time and amended. Ordered to second reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Re-referred to Com. on APPR. pursuant to Assembly Rule 97.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-05",
+      "action": "August 5 set for first hearing. Placed on suspense file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Assembly Rule 63 suspended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Coauthors revised.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "From committee: Do pass. (Ayes 11. Noes 3.) (August 13).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-25",
+      "action": "Read third time. Passed. (Ayes 62. Noes 10. Page 6524.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-25",
+      "action": "In Senate. Concurrence in Assembly amendments pending.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-26",
+      "action": "Re-referred to Com. on RLS. pursuant to Senate Rule 29.10(d).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-26",
+      "action": "From committee: Be re-referred to Com. on REV. & TAX. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on REV. & TAX.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-08-27",
+      "action": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 0. Page 6046.)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-28",
+      "action": "Assembly amendments concurred in. (Ayes 32. Noes 0. Page 6069.) Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-09-04",
+      "action": "Enrolled and presented to the Governor at 2 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-29",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-29",
+      "action": "Chaptered by Secretary of State. Chapter 750, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3129428,
+      "date": "2025-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB420/id/3129428",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#99INT"
+    },
+    {
+      "docId": 3191164,
+      "date": "2025-03-26",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB420/id/3191164",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#98AMD"
+    },
+    {
+      "docId": 3245358,
+      "date": "2025-05-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB420/id/3245358",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#97AMD"
+    },
+    {
+      "docId": 3445453,
+      "date": "2026-06-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB420/id/3445453",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#96AMD"
+    },
+    {
+      "docId": 3451938,
+      "date": "2026-07-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB420/id/3451938",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#95AMD"
+    },
+    {
+      "docId": 3457551,
+      "date": "2026-08-31",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB420/id/3457551",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#94ENR"
+    },
+    {
+      "docId": 3460990,
+      "date": "2026-09-29",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB420/id/3460990",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420#93CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-08",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Governmental Organization Hearing"
+    },
+    {
+      "date": "2025-05-05",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-22",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 126",
+      "description": "Assembly Revenue And Taxation Hearing"
+    },
+    {
+      "date": "2026-06-29",
+      "time": "15:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 126",
+      "description": "Assembly Revenue And Taxation Hearing"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Revenue and Taxation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jerry McNerney",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Steve Padilla",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Tom Umberg",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Gipson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jesse Arreguin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Juan Carrillo",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Rodriguez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Ortega",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sasha Renee Perez",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Sharon Quirk-Silva",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Susan Rubio",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [
+    {
+      "date": "2025-04-08",
+      "desc": "Do pass, but first be re-referred to the Committee on [Governmental Organization]",
+      "yea": 11,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1542781"
+    },
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 10,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1554430"
+    },
+    {
+      "date": "2025-05-05",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1565269"
+    },
+    {
+      "date": "2025-05-23",
+      "desc": "Do pass as amended",
+      "yea": 4,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1577212"
+    },
+    {
+      "date": "2025-06-02",
+      "desc": "Senate 3rd Reading SB420 Padilla",
+      "yea": 26,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1586410"
+    },
+    {
+      "date": "2026-06-29",
+      "desc": "Do pass as amended",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1712884"
+    },
+    {
+      "date": "2026-08-13",
+      "desc": "Do pass",
+      "yea": 11,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1725090"
+    },
+    {
+      "date": "2026-08-25",
+      "desc": "SB 420 Padilla Senate Third Reading By Gipson",
+      "yea": 62,
+      "nay": 10,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1726020"
+    },
+    {
+      "date": "2026-08-27",
+      "desc": "That the Assembly amendments be concurred in",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1726470"
+    },
+    {
+      "date": "2026-08-28",
+      "desc": "Unfinished Business SB420 Padilla et al. Concurrence",
+      "yea": 32,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB420/id/1726843"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

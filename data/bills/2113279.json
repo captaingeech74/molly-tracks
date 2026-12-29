@@ -1,0 +1,66 @@
+{
+  "id": 2113279,
+  "hash": "dbfa91a88c57337a4c8b5bd60c96a0c7",
+  "state": "MO",
+  "number": "SB1650",
+  "title": "Modifies provisions relating to the offense of tampering with a judicial officer",
+  "description": "Modifies provisions relating to the offense of tampering with a judicial officer",
+  "url": "https://legiscan.com/MO/bill/SB1650/2026",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=4207466",
+  "session": {
+    "id": 2239,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-10",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary And Civil And Criminal Jurisprudence",
+  "history": [
+    {
+      "date": "2026-02-10",
+      "action": "S First Read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Second Read and Referred S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3356704,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB1650/id/3356704",
+      "stateUrl": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1650.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jill Carter",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

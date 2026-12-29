@@ -1,0 +1,79 @@
+{
+  "id": 2090508,
+  "hash": "a25a29173c8151257ae372c518bd5eff",
+  "state": "KS",
+  "number": "SB373",
+  "title": "Creating a maximum length of time for an agreement between a utility and law enforcement to install law enforcement equipment on a utility pole or structure.",
+  "description": "Creating a maximum length of time for an agreement between a utility and law enforcement to install law enforcement equipment on a utility pole or structure.",
+  "url": "https://legiscan.com/KS/bill/SB373/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/sb373/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-22",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-22",
+      "action": "Senate Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Senate Referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Senate Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3329455,
+      "date": "2026-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/SB373/id/3329455",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb373_00_0000.pdf"
+    },
+    {
+      "docId": 3353262,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/SB373/id/3353262",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb373_01_0000.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Judiciary",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

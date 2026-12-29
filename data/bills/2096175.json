@@ -1,0 +1,60 @@
+{
+  "id": 2096175,
+  "hash": "a06197ce04f7921aac4862d06ab4716d",
+  "state": "NJ",
+  "number": "A2552",
+  "title": "Requires public institutions of higher education to disclose all financial donors.",
+  "description": "Requires public institutions of higher education to disclose all financial donors.",
+  "url": "https://legiscan.com/NJ/bill/A2552/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2552",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Higher Education",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Higher Education Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3335212,
+      "date": "2026-01-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2552/id/3335212",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A3000/2552_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rosy Bagolie",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

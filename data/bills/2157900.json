@@ -1,0 +1,66 @@
+{
+  "id": 2157900,
+  "hash": "4e2dbfc96e7f33caae3360ff39edc780",
+  "state": "US",
+  "number": "HB10300",
+  "title": "Big Tech Accountability Act",
+  "description": "To foster accountability for digital content providers.",
+  "url": "https://legiscan.com/US/bill/HB10300/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10300/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-04",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-09-04",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-04",
+      "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458293,
+      "date": "2026-09-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10300/id/3458293",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10300/BILLS-119hr10300ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "James McGovern",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

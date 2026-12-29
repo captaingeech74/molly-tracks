@@ -1,0 +1,66 @@
+{
+  "id": 2156622,
+  "hash": "16b4a3c405545baddc84eb5c7106482b",
+  "state": "MI",
+  "number": "SB1131",
+  "title": "Law enforcement: other; guidelines for use of registration plate reader systems; provide for. Creates new act.",
+  "description": "Law enforcement: other; guidelines for use of registration plate reader systems; provide for. Creates new act.",
+  "url": "https://legiscan.com/MI/bill/SB1131/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1131",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Civil Rights, Judiciary, And Public Safety",
+  "history": [
+    {
+      "date": "2026-07-29",
+      "action": "Introduced By Senator Jim Runestad",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-29",
+      "action": "Referred To Committee On Civil Rights, Judiciary, And Public Safety",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3454267,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/SB1131/id/3454267",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-1131.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "James Runestad",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

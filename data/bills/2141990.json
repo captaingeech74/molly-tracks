@@ -1,0 +1,149 @@
+{
+  "id": 2141990,
+  "hash": "87a4531002de9d1e41c09f207535ea90",
+  "state": "DC",
+  "number": "B26-0655",
+  "title": "Protecting Judicial Privacy Act of 2026",
+  "description": "As introduced, Bill 26-655 would prohibit government agencies, individuals, businesses, private associations and organizations from, upon receipt of a written request, publicly displaying publicly available content that includes a judicial officer's personal information. FISCAL NOTE - This bill is passed Subject to Appropriations. Please see Fiscal Impact Statement for more information.",
+  "url": "https://legiscan.com/DC/bill/B26-0655/2025",
+  "stateUrl": "https://lims.dccouncil.gov/Legislation/B26-0655",
+  "session": {
+    "id": 2198,
+    "name": "26th Council",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2026-12-01",
+  "body": "C",
+  "currentBody": "C",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-04-06",
+      "action": "Introduced in Office of the Secretary",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Notice of Intent to Act on B26-0655 Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Referred to Committee on Judiciary and Public Safety",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-08-31",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-09-04",
+      "action": "Notice of Public Hearing Published in the DC Register",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-09-23",
+      "action": "Public Hearing Held",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-11-23",
+      "action": "Committee Mark-up of B26-0655",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "Amendment (Mendelson-Pinto-Bonds)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-01",
+      "action": "First Reading",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2026-12-15",
+      "action": "Final Reading",
+      "chamber": "C",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3414875,
+      "date": "2026-04-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/DC/text/B26-0655/id/3414875",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/61617/Introduction/B26-0655-Introduction.pdf"
+    },
+    {
+      "docId": 3470085,
+      "date": "2026-12-01",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/DC/text/B26-0655/id/3470085",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/61617/Meeting1/Engrossment/B26-0655-Engrossment3.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Phil Mendelson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-12-01",
+      "desc": "AMENDMENT (Nadeau and Bonds)",
+      "yea": 3,
+      "nay": 9,
+      "passed": false,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0655/id/1729764"
+    },
+    {
+      "date": "2026-12-01",
+      "desc": "Final Reading",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0655/id/1729765"
+    },
+    {
+      "date": "2026-12-15",
+      "desc": "Final Reading",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0655/id/1730634"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+  "id": 2160386,
+  "hash": "dbb823115dcfd64117717807649bafd5",
+  "state": "US",
+  "number": "HB10822",
+  "title": "ALPR Accountability Act of 2026 Automated License Plate Reader Accountability Act of 2026",
+  "description": "To restrict the usage of an automated license plate reader system by governmental entities, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB10822/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10822/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-10-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Oversight And Government Reform",
+  "history": [
+    {
+      "date": "2026-10-15",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-10-15",
+      "action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3464208,
+      "date": "2026-11-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10822/id/3464208",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10822/BILLS-119hr10822ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Pat Harrigan",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Paul Gosar",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

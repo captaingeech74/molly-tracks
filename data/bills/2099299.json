@@ -1,0 +1,60 @@
+{
+  "id": 2099299,
+  "hash": "d4f81809a5a8ff9bab197954129da665",
+  "state": "NJ",
+  "number": "A1116",
+  "title": "Establishes motor vehicle insurance compliance programs; allows law enforcement agencies to utilize license plate readers to enforce motor vehicle insurance requirements.",
+  "description": "Establishes motor vehicle insurance compliance programs; allows law enforcement agencies to utilize license plate readers to enforce motor vehicle insurance requirements.",
+  "url": "https://legiscan.com/NJ/bill/A1116/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A1116",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Public Safety and Preparedness Committee",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3338384,
+      "date": "2025-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A1116/id/3338384",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A1500/1116_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joe Danielsen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

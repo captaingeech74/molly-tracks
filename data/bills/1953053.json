@@ -1,0 +1,136 @@
+{
+  "id": 1953053,
+  "hash": "0cf96b6e02a141e84940ddd79bc2807d",
+  "state": "CA",
+  "number": "AB364",
+  "title": "Personal information: maintenance.",
+  "description": "An act to amend Section 1798.100 of, and to add Section 1798.122 to, the Civil Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/AB364/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB364",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "From printer. May be heard in committee March 6.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-13",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-13",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-17",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-24",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-31",
+      "action": "Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3097142,
+      "date": "2025-02-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB364/id/3097142",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB364#99INT"
+    },
+    {
+      "docId": 3174493,
+      "date": "2025-03-13",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB364/id/3174493",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB364#98AMD"
+    },
+    {
+      "docId": 3186922,
+      "date": "2025-03-24",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB364/id/3186922",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB364#97AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Carl DeMaio",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

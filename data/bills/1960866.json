@@ -1,0 +1,132 @@
+{
+  "id": 1960866,
+  "hash": "19929f219423c1a8a8f25f6d58b70621",
+  "state": "WA",
+  "number": "HB1887",
+  "title": "Creating a data broker registry for the purpose of imposing a data broker severance tax.",
+  "description": "Creating a data broker registry for the purpose of imposing a data broker severance tax.",
+  "url": "https://legiscan.com/WA/bill/HB1887/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=1887&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Consumer Protection & Business",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "First reading, referred to Consumer Protection & Business.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Public hearing in the House Committee on Consumer Protection & Business at 1:30 PM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-19",
+      "action": "Public hearing in the House Committee on Consumer Protection & Business at 1:30 PM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-21",
+      "action": "Executive session scheduled, but no action was taken in the House Committee on Consumer Protection & Business at 8:00 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "By resolution, reintroduced and retained in present status.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3106924,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB1887/id/3106924",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1887.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-18",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Public Hearing"
+    },
+    {
+      "date": "2025-02-19",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Public Hearing"
+    },
+    {
+      "date": "2025-02-21",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Executive Session"
+    },
+    {
+      "date": "2026-01-14",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "House Committee on Consumer Protection & Business",
+      "description": "House Committee on Consumer Protection & Business Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tarra Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gerry Pollet",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 2055977,
+  "hash": "ee35c9fe7de642bcb2e8246393794ea2",
+  "state": "MO",
+  "number": "SB1235",
+  "title": "Modifies the offense of tampering with a judicial officer and the offense of tampering with a judicial proceeding",
+  "description": "Modifies the offense of tampering with a judicial officer and the offense of tampering with a judicial proceeding",
+  "url": "https://legiscan.com/MO/bill/SB1235/2026",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=162",
+  "session": {
+    "id": 2239,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary And Civil And Criminal Jurisprudence",
+  "history": [
+    {
+      "date": "2025-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "S First Read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Second Read and Referred S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Hearing Cancelled S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3286869,
+      "date": "2025-12-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB1235/id/3286869",
+      "stateUrl": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1235.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-04",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "Senate Lounge - 3rd Floor",
+      "description": "Judiciary and Civil and Criminal Jurisprudence Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Curtis Trent",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

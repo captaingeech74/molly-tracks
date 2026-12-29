@@ -1,0 +1,92 @@
+{
+  "id": 2001336,
+  "hash": "535e2b301ad0092fbf378f6ca4efca2f",
+  "state": "MA",
+  "number": "H3755",
+  "title": "Establishing driver privacy protections",
+  "description": "For legislation to establish driver privacy protections. Transportation.",
+  "url": "https://legiscan.com/MA/bill/H3755/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H3755",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-02-27",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Ways and Means",
+  "history": [
+    {
+      "date": "2025-02-27",
+      "action": "Referred to the Joint Committee on Transportation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Senate concurred",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-25",
+      "action": "Hearing scheduled for 10/07/2025 from 11:00 AM-01:00 PM in A-1",
+      "chamber": "J",
+      "major": false
+    },
+    {
+      "date": "2025-12-24",
+      "action": "Reporting date extended to Wednesday, March 18, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Bill reported favorably by committee and referred to the committee on House Ways and Means",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3167320,
+      "date": "2025-02-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H3755/id/3167320",
+      "stateUrl": "https://malegislature.gov/Bills/194/H3755.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-10-07",
+      "time": "11:00",
+      "type": "Hearing",
+      "location": "A-1",
+      "description": "Joint Committee on Transportation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Steven Owens",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

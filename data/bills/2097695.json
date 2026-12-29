@@ -1,0 +1,60 @@
+{
+  "id": 2097695,
+  "hash": "7859f6393391b555e8686e62b1875364",
+  "state": "NJ",
+  "number": "A2257",
+  "title": "Expands \"Daniel's Law\" to prohibit disclosure of personal identifying information of victim support advocates and victim support care providers.",
+  "description": "Expands \"Daniel's Law\" to prohibit disclosure of personal identifying information of victim support advocates and victim support care providers.",
+  "url": "https://legiscan.com/NJ/bill/A2257/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2257",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly Judiciary Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3336758,
+      "date": "2026-01-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A2257/id/3336758",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A2500/2257_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Shanique Speight",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

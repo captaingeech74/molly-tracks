@@ -1,0 +1,90 @@
+{
+  "id": 2102086,
+  "hash": "a98ae23f4ee00880112e907537fa4ebe",
+  "state": "NM",
+  "number": "HB214",
+  "title": "Consumer Information And Data Protection Act",
+  "description": "Consumer Information And Data Protection Act",
+  "url": "https://legiscan.com/NM/bill/HB214/2026",
+  "stateUrl": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legtype=B&legno=214&year=26",
+  "session": {
+    "id": 2251,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Not Printed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Action Postponed Indefinitely",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341516,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NM/text/HB214/id/3341516",
+      "stateUrl": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0214.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Linda Serrato",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Joshua Hernandez",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anita Gonzales",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Doreen Gallegos",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rebecca Dow",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

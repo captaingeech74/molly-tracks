@@ -1,0 +1,74 @@
+{
+  "id": 1962172,
+  "hash": "01147de9ff5ac78a1126fb8bc180f8a7",
+  "state": "IL",
+  "number": "SB2294",
+  "title": "HEALTH CARE VIOLENCE PREVENT",
+  "description": "Amends the Health Care Violence Prevention Act. Makes changes to defined terms. In provisions concerning workplace safety, provides that a health care worker may not be discouraged from contacting law enforcement or the Department of Public Health regarding workplace violence, and a health care provider may not hold a policy that limits such contact. Adds additional requirements to the workplace violence prevention program, including reporting requirements and identifying the need for additional security and alarms, adequate exit routes, monitoring systems, barrier protections, lighting, entry procedures, and systems to identify and flag persons who have previously committed violent acts in the health care provider space. Sets forth provisions concerning violent incident investigations, and recordkeeping and reporting requirements for health care providers regarding violent incidents. Establishes penalties for failure to comply with the Act. Amends the Freedom of Information Act. Exempts from public disclosure workplace violence records maintained by health care providers as required under a specified provision of the Health Care Violence Prevention Act.",
+  "url": "https://legiscan.com/IL/bill/SB2294/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2294&GAID=18&DocTypeID=SB&LegId=162121&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with Secretary by Sen. Laura Fine",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3108420,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2294/id/3108420",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201909&DocName=10400SB2294&DocNum=2294&DocTypeID=SB&LegID=162121&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Laura Fine",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 82,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

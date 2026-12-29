@@ -1,0 +1,178 @@
+{
+  "id": 2108433,
+  "hash": "e61f440635de5a99cad821308002c6ca",
+  "state": "CO",
+  "number": "HB1148",
+  "title": "Protections for Youth on Social Media",
+  "description": "Concerning protections for minors who access certain social media.",
+  "url": "https://legiscan.com/CO/bill/HB1148/2026",
+  "stateUrl": "https://leg.colorado.gov/bills/HB26-1148",
+  "session": {
+    "id": 2243,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-04-07",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Introduced In House - Assigned to Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "House Committee on Judiciary Witness Testimony and/or Committee Discussion Only",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "House Committee on Judiciary Postpone Indefinitely",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3349429,
+      "date": "1969-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CO/text/HB1148/id/3349429",
+      "stateUrl": "https://leg.colorado.gov/bill_files/111319/download"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-18",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 0107",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-04-07",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Floor",
+      "description": "House Second Reading Calendar"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jenny Willford",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Yara Zokaie",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Dylan Roberts",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Weissman",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Postpone House Bill 26-1148 indefinitely.",
+      "yea": 8,
+      "nay": 3,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1677949"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Adopt amendment L.005 (Attachment A).",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685042"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Adopt amendment L.006 (Attachment B).",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685043"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Adopt amendment L.007 (Attachment C).",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685044"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Adopt amendment L.009 (Attachment D).",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685045"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Adopt amendment L.010 (Attachment E).",
+      "yea": 11,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685046"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Adopt amendment L.011 (Attachment F).",
+      "yea": 4,
+      "nay": 6,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685047"
+    },
+    {
+      "date": "2026-04-07",
+      "desc": "House Judiciary: Refer House Bill 26-1148, as amended, to the Committee of the Whole.",
+      "yea": 5,
+      "nay": 6,
+      "passed": false,
+      "chamber": "H",
+      "url": "https://legiscan.com/CO/rollcall/HB1148/id/1685048"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

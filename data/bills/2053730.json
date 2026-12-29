@@ -1,0 +1,91 @@
+{
+  "id": 2053730,
+  "hash": "a0197ce99c6ce61c3df5e2fd78c65c7d",
+  "state": "NY",
+  "number": "A09253",
+  "title": "Requires policing agencies to conduct an inventory of, and develop a publicly-available policy for, any artificial intelligence used to aid criminal investigations.",
+  "description": "Requires policing agencies to conduct an inventory of, and develop a publicly-available policy for, any artificial intelligence used to aid criminal investigations.",
+  "url": "https://legiscan.com/NY/bill/A09253/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A9253",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-11-21",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Codes",
+  "history": [
+    {
+      "date": "2025-11-21",
+      "action": "referred to codes",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to codes",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-03-17",
+      "action": "amend and recommit to codes",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "print number 9253a",
+      "chamber": "A",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3285547,
+      "date": "2025-11-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A09253/id/3285547",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09253&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09253"
+    },
+    {
+      "docId": 3397156,
+      "date": "2025-11-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/NY/text/A09253/id/3397156",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09253&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09253A"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Linda Rosenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Karines Reyes",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

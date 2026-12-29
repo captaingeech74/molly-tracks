@@ -1,0 +1,60 @@
+{
+  "id": 2163511,
+  "hash": "b76af1b3b5f9e63f077072c9430c887b",
+  "state": "TX",
+  "number": "HB1167",
+  "title": "Relating to the collection, use, retention, disclosure, and auditing of automated license plate reader data by employers of peace officers or fire fighters.",
+  "description": "Relating to the collection, use, retention, disclosure, and auditing of automated license plate reader data by employers of peace officers or fire fighters.",
+  "url": "https://legiscan.com/TX/bill/HB1167/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1167",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-16",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-16",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3466343,
+      "date": "2026-11-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/HB1167/id/3466343",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01167I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Salman Bhojani",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

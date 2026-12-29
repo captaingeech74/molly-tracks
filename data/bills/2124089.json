@@ -1,0 +1,66 @@
+{
+  "id": 2124089,
+  "hash": "96b3d1109a0c0567fbc5cb41557f4f63",
+  "state": "MS",
+  "number": "HB4103",
+  "title": "Appropriation; City of Carthage for certain purchases for the police department.",
+  "description": "An Act Making An Appropriation To The Governing Authorities Of The City Of Carthage To Assist In Paying Costs Associated With Certain Purchases For The Police Department For The Fiscal Year 2027.",
+  "url": "https://legiscan.com/MS/bill/HB4103/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB4103.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-02-25",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-25",
+      "action": "Referred To Appropriations A",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Died In Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3375573,
+      "date": "2026-02-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/HB4103/id/3375573",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/4100-4199/HB4103IN.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kenji Holloway",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

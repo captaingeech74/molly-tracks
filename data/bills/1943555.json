@@ -1,0 +1,176 @@
+{
+  "id": 1943555,
+  "hash": "a25f2cde639f8658fe86d0d25fe8d374",
+  "state": "WA",
+  "number": "HB1671",
+  "title": "Protecting personal data privacy.",
+  "description": "Protecting personal data privacy.",
+  "url": "https://legiscan.com/WA/bill/HB1671/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=1671&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Appropriations",
+  "history": [
+    {
+      "date": "2025-01-28",
+      "action": "First reading, referred to Technology, Economic Development, & Veterans.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Public hearing in the House Committee on Technology, Economic Development, & Veterans at 10:30 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Executive action taken in the House Committee on Technology, Economic Development, & Veterans at 10:30 AM.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-14",
+      "action": "TEDV - Majority; 1st substitute bill be substituted, do pass.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-14",
+      "action": "Minority; do not pass.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Appropriations.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "By resolution, reintroduced and retained in present status.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3085005,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB1671/id/3085005",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1671.pdf"
+    },
+    {
+      "docId": 3126053,
+      "date": "",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/WA/text/HB1671/id/3126053",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1671-S.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-04",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Committee on Technology, Economic Development, & Veterans",
+      "description": "House Committee on Technology, Economic Development, & Veterans Public Hearing"
+    },
+    {
+      "date": "2025-02-14",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Committee on Technology, Economic Development, & Veterans",
+      "description": "House Committee on Technology, Economic Development, & Veterans Executive Session"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Mary Fosse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Beth Doglio",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Parshley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Berry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Ramel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shaun Scott",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jamila Taylor",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tarra Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [
+    {
+      "date": "2025-02-14",
+      "desc": "House Committee on Technology, Economic Development, & Veterans: 1st substitute bill be substituted, do pass",
+      "yea": 7,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/WA/rollcall/HB1671/id/1490841"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

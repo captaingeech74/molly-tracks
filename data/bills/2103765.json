@@ -1,0 +1,78 @@
+{
+  "id": 2103765,
+  "hash": "e0a76f7d291934d2c05bb7c09891ffae",
+  "state": "AZ",
+  "number": "SB1794",
+  "title": "Election officers; privacy protections.",
+  "description": "Election officers; privacy protections.",
+  "url": "https://legiscan.com/AZ/bill/SB1794/2026",
+  "stateUrl": "https://apps.azleg.gov/BillStatus/BillOverview/85463",
+  "session": {
+    "id": 2235,
+    "name": "Fifty-seventh Legislature - Second Regular Session (2026)",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary and Elections",
+  "history": [
+    {
+      "date": "2026-02-05",
+      "action": "Introduced in Senate and read first time",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Assigned to Senate JUDE Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Assigned to Senate RULES Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Senate read second time",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3343730,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/SB1794/id/3343730",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1794p.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Priya Sundareshan",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

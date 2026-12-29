@@ -1,0 +1,124 @@
+{
+  "id": 2107861,
+  "hash": "42cfda92a9c6b0c09a6ed03549ebb6f1",
+  "state": "KS",
+  "number": "SB478",
+  "title": "Creating a maximum length of time for an agreement between a utility and law enforcement to install law enforcement equipment on a utility pole or structure and increasing the criminal penalties for assault or battery of a utility or communications employee.",
+  "description": "Creating a maximum length of time for an agreement between a utility and law enforcement to install law enforcement equipment on a utility pole or structure and increasing the criminal penalties for assault or battery of a utility or communications employee.",
+  "url": "https://legiscan.com/KS/bill/SB478/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/sb478/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-04",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "Senate Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Senate Referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Senate Withdrawn from Committee on Judiciary; Referred to Committee on Ways and Means",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate Withdrawn from Committee on Ways and Means; Rereferred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Senate Hearing: Friday, March 13, 2026, 10:30 AM Room 346-S",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Senate Hearing: Monday, March 16, 2026, 10:30 AM Room 346-S",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Senate Committee Report recommending bill be passed as amended by Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3348799,
+      "date": "2026-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/SB478/id/3348799",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb478_00_0000.pdf"
+    },
+    {
+      "docId": 3397672,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/SB478/id/3397672",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb478_01_0000.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-13",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 346-S",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2026-03-16",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 346-S",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ethan Corson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Joe Claeys",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 83,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

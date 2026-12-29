@@ -1,0 +1,66 @@
+{
+  "id": 2039812,
+  "hash": "03a9d4bfb30ebb7f4b0ee7a95c726e17",
+  "state": "US",
+  "number": "SB2352",
+  "title": "PROTECTED Act Preventing Regulatory Overreach to Empower Communities to Thrive and Ensure Data Privacy Act",
+  "description": "A bill to amend the Equal Credit Opportunity Act to modify the requirements associated with small business loan data collection, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB2352/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2352/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-07-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Banking, Housing, And Urban Affairs",
+  "history": [
+    {
+      "date": "2025-07-17",
+      "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3263697,
+      "date": "2025-07-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB2352/id/3263697",
+      "stateUrl": "https://www.congress.gov/119/bills/s2352/BILLS-119s2352is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Katie Boyd Britt",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "John Boozman",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

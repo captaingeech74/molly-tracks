@@ -1,0 +1,234 @@
+{
+  "id": 2105063,
+  "hash": "2772f37a3098dac10ff45953df093d0b",
+  "state": "IL",
+  "number": "SB3312",
+  "title": "AI SAFETY MEASURES ACT",
+  "description": "Creates the Artificial Intelligence Safety Measures Act. Defines \"frontier model\", \"frontier developer\", and \"large frontier developer\". Requires large frontier developers to adopt and publish a frontier AI framework addressing catastrophic risk management, transparency, and cybersecurity. Mandates reporting of critical safety incidents to the Illinois Emergency Management Agency and Office of Homeland Security and establishes civil penalties for noncompliance. Directs the Department of Innovation and Technology to review and recommend updates to definitions and standards. Creates a consortium to develop ILCompute, a public cloud computing resource. Exempts specified information under the Freedom of Information Act. Makes conforming changes to the Freedom of Information Act.",
+  "url": "https://legiscan.com/IL/bill/SB3312/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3312&GAID=18&DocTypeID=SB&LegId=166117&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-03",
+      "action": "Filed with Secretary by Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "To AI and Social Media",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Added as Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added as Co-Sponsor Sen. Meg Loughran Cappel",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Added as Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Added as Co-Sponsor Sen. Suzy Glowiak Hilton",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Added as Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Added as Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-01",
+      "action": "Added as Chief Co-Sponsor Sen. David Koehler",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-04",
+      "action": "Added as Co-Sponsor Sen. Emil Jones, III",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Added as Co-Sponsor Sen. Laura M. Murphy",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Added as Co-Sponsor Sen. Napoleon Harris III",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354584,
+      "date": "2026-02-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3312/id/3354584",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207463&DocName=10400SB3312&DocNum=3312&DocTypeID=SB&LegID=166117&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mary Edly-Allen",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "David Koehler",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Meg Loughran Cappel",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mark Walker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Suzanne Glowiak Hilton",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Karina Villa",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Emil Jones",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Laura Murphy",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Napoleon Harris",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 11,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 79,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

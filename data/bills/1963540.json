@@ -1,0 +1,132 @@
+{
+  "id": 1963540,
+  "hash": "b7705612a5400fd0ddd190b889f94555",
+  "state": "NY",
+  "number": "S04600",
+  "title": "Enacts the New York child data privacy protection act to prevent the exploitation of children's data; requires data controllers to assess the impact of its products on children for review by the bureau of internet and technology.",
+  "description": "Enacts the New York child data privacy protection act to prevent the exploitation of children's data; requires data controllers to assess the impact of its products on children for review by the bureau of internet and technology.",
+  "url": "https://legiscan.com/NY/bill/S04600/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/S4600",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-10",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Internet and Technology",
+  "history": [
+    {
+      "date": "2025-02-10",
+      "action": "REFERRED TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-07",
+      "action": "REFERRED TO INTERNET AND TECHNOLOGY",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3113300,
+      "date": "2025-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/S04600/id/3113300",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=S04600&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S04600"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Andrew Gounardes",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Joseph Addabbo",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Samra Brouk",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Leroy Comrie",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nathalia Fernandez",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Gianaris",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michelle Hinchey",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Brad Hoylman-Sigal",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Liz Krueger",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Shelley Mayer",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Zellnor Myrie",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Luis Sepulveda",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

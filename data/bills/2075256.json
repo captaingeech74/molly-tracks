@@ -1,0 +1,60 @@
+{
+  "id": 2075256,
+  "hash": "dcf64670ff73143fe9f776f358d28ce3",
+  "state": "NJ",
+  "number": "S1472",
+  "title": "Exempts personal information from redaction and nondisclosure requirements in certain public filings and records.",
+  "description": "Exempts personal information from redaction and nondisclosure requirements in certain public filings and records.",
+  "url": "https://legiscan.com/NJ/bill/S1472/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S1472",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "State Government, Wagering, Tourism & Historic Preservation",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312285,
+      "date": "2025-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S1472/id/3312285",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S1500/1472_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joseph Cryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

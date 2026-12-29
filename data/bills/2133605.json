@@ -1,0 +1,78 @@
+{
+  "id": 2133605,
+  "hash": "7f83577a7e317c7e027436ffd2847231",
+  "state": "US",
+  "number": "SB4082",
+  "title": "Government Surveillance Reform Act of 2026",
+  "description": "A bill to implement reforms relating to foreign intelligence surveillance authorities, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB4082/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4082/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-12",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-03-12",
+      "action": "Read twice and referred to the Committee on the Judiciary.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3405379,
+      "date": "2026-03-26",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB4082/id/3405379",
+      "stateUrl": "https://www.congress.gov/119/bills/s4082/BILLS-119s4082is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Lee",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Warren",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 2165022,
+  "hash": "2ab83bc59527c23607bac13c53abf8c3",
+  "state": "MO",
+  "number": "HB119",
+  "title": "Establishes the \"Missouri Artificial Intelligence Surveillance Accountability and Civil Liberties Protection Act\"",
+  "description": "Establishes the \"Missouri Artificial Intelligence Surveillance Accountability and Civil Liberties Protection Act\"",
+  "url": "https://legiscan.com/MO/bill/HB119/2027",
+  "stateUrl": "https://house.mo.gov/Bill.aspx?bill=HB119&year=2027&code=R",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled (H)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468047,
+      "date": "2026-12-01",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/HB119/id/3468047",
+      "stateUrl": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/1140H.01I.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Marty Murray",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "topics": [
+    "data-brokers",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

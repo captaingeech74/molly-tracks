@@ -1,0 +1,60 @@
+{
+  "id": 2164948,
+  "hash": "00769ce1b3fb8ea629943f3a9f7c093a",
+  "state": "MO",
+  "number": "SB351",
+  "title": "Establishes provisions relating to comprehensive genetic testing, including insurance coverage and a research gene library",
+  "description": "Establishes provisions relating to comprehensive genetic testing, including insurance coverage and a research gene library",
+  "url": "https://legiscan.com/MO/bill/SB351/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=616",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3472551,
+      "date": "2026-12-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB351/id/3472551",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB351.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kurtis Gregory",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

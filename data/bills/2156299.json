@@ -1,0 +1,78 @@
+{
+  "id": 2156299,
+  "hash": "1730d91a7587f3dc94553a156f40b715",
+  "state": "US",
+  "number": "SB5090",
+  "title": "Digital Age Assurance Act of 2026",
+  "description": "A bill to require operating system providers to require users to indicate their age and developers of applications, covered internet website operators, and browser providers to request a signal from operating system providers that indicates a user's age, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB5090/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5090/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-22",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-07-22",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3454350,
+      "date": "2026-07-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB5090/id/3454350",
+      "stateUrl": "https://www.congress.gov/119/bills/s5090/BILLS-119s5090is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Andy Kim",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cynthia Lummis",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Adam Schiff",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "John Barrasso",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

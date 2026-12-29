@@ -1,0 +1,60 @@
+{
+  "id": 2044477,
+  "hash": "bebfae6a39039144d04d802c204a0126",
+  "state": "US",
+  "number": "SB2850",
+  "title": "Protecting Legislators and Survivors of Sexual Assault and Domestic Violence from Doxing and Political Violence Act",
+  "description": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff.",
+  "url": "https://legiscan.com/US/bill/SB2850/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2850/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2025-09-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Homeland Security And Governmental Affairs",
+  "history": [
+    {
+      "date": "2025-09-17",
+      "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3272137,
+      "date": "2025-10-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB2850/id/3272137",
+      "stateUrl": "https://www.congress.gov/119/bills/s2850/BILLS-119s2850is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,150 @@
+{
+  "id": 1948373,
+  "hash": "b01d0bc104ee475ba6058f600c1f2f2f",
+  "state": "NY",
+  "number": "A03778",
+  "title": "Proposes a constitutional amendment to divide the state into three autonomous regions; the New Amsterdam Region, the New York Region and the Montauk Region; provides regional governors and regional legislators; provides only for a state sales tax; divides various departments and agencies; provides for separate court systems and prison systems.",
+  "description": "Proposes a constitutional amendment to divide the state into three autonomous regions; the New Amsterdam Region, the New York Region and the Montauk Region; provides regional governors and regional legislators; provides only for a state sales tax; divides various departments and agencies; provides for separate court systems and prison systems.",
+  "url": "https://legiscan.com/NY/bill/A03778/2025",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2025/A3778",
+  "session": {
+    "id": 2188,
+    "name": "2025-2026 General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-30",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2025-01-30",
+      "action": "referred to local governments",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-01-31",
+      "action": "to attorney-general for opinion",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-07",
+      "action": "opinion referred to judiciary",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-20",
+      "action": "held for consideration in local governments",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "referred to local governments",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-01-08",
+      "action": "to attorney-general for opinion",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "opinion referred to judiciary",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3091211,
+      "date": "2025-01-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A03778/id/3091211",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03778&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A03778"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-20",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Assembly Local Governments Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "David DiPietro",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Christopher Friend",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Karl Brabenec",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Tague",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jeff Gallahan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephen Hawley",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anil Beephan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [
+    {
+      "date": "2025-05-20",
+      "desc": "Assembly Local Governments Committee: Held for Consideration",
+      "yea": 13,
+      "nay": 5,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NY/rollcall/A03778/id/1574262"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

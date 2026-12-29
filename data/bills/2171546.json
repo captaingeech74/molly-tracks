@@ -1,0 +1,126 @@
+{
+  "id": 2171546,
+  "hash": "b0d7212bb5adac66d79fa9085e924f95",
+  "state": "NY",
+  "number": "A00132",
+  "title": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+  "description": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+  "url": "https://legiscan.com/NY/bill/A00132/2027",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2027/A132",
+  "session": {
+    "id": 2308,
+    "name": "2027-2028 General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2027-01-06",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2027-01-06",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3475805,
+      "date": "2027-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A00132/id/3475805",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00132&term=2027&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00132"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Pamela Hunter",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Emily Gallagher",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Christopher Burdick",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Diana Moreno",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emerita Torres",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anna Kelles",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Linda Rosenthal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Andrew Hevesi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jonathan Jacobson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jennifer Lunsford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarahana Shrestha",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Albert Stirpe",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

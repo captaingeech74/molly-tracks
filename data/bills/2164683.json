@@ -1,0 +1,60 @@
+{
+  "id": 2164683,
+  "hash": "3dfb6de543a0a23a3d9dcc18aeb8e93e",
+  "state": "US",
+  "number": "SB5827",
+  "title": "A bill to prohibit data brokers from selling geolocation information on Department of Defense locations.",
+  "description": "A bill to prohibit data brokers from selling geolocation information on Department of Defense locations.",
+  "url": "https://legiscan.com/US/bill/SB5827/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5827/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-30",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3468818,
+      "date": "2026-12-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB5827/id/3468818",
+      "stateUrl": "https://www.congress.gov/119/bills/s5827/BILLS-119s5827is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Elissa Slotkin",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

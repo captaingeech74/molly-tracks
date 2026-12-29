@@ -1,0 +1,72 @@
+{
+  "id": 2145580,
+  "hash": "4f1c0fdd31896569f66bd234529b0bcc",
+  "state": "US",
+  "number": "HB8470",
+  "title": "Surveillance Accountability Act",
+  "description": "To amend title 18, United States Code, to ensure that all searches that significantly impinge on the privacy or security of a person require a warrant based on probable cause, to provide a right of action for violations of Fourth Amendment rights, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB8470/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8470/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-04-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-04-23",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-23",
+      "action": "Referred to the House Committee on the Judiciary.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3425538,
+      "date": "2026-04-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB8470/id/3425538",
+      "stateUrl": "https://www.congress.gov/119/bills/hr8470/BILLS-119hr8470ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Thomas Massie",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lauren Boebert",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

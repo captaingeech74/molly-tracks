@@ -1,0 +1,86 @@
+{
+  "id": 2103864,
+  "hash": "d28e440927d1ff4452410aac68026a3c",
+  "state": "IL",
+  "number": "SB3137",
+  "title": "RESTORES PRE-P.A. 101-652",
+  "description": "Amends, repeals, and reenacts various Acts. Restores the statutes to the form in which they existed before their amendment by Public Acts 101-652, 102-28, and 102-1104. Makes other technical changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB3137/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3137&GAID=18&DocTypeID=SB&LegId=165771&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with Secretary by Sen. Neil Anderson",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-13",
+      "action": "Added as Co-Sponsor Sen. Chris Balkema",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354163,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3137/id/3354163",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207119&DocName=10400SB3137&DocNum=3137&DocTypeID=SB&LegID=165771&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Neil Anderson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Chris Balkema",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

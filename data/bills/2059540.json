@@ -1,0 +1,78 @@
+{
+  "id": 2059540,
+  "hash": "c1706c46c533574b24921a072b4d5bf3",
+  "state": "FL",
+  "number": "S0942",
+  "title": "Motor Vehicle Operator Privacy",
+  "description": "Citing this act as the \"Driver Privacy Act\"; prohibiting certain personal information and e-mail addresses from being sold to or shared with a third-party company, foreign country of concern, or foreign principal; providing for retroactive application; providing penalties for a third-party company that uses or releases certain information for a specified purpose, etc.",
+  "url": "https://legiscan.com/FL/bill/S0942/2026",
+  "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/942",
+  "session": {
+    "id": 2220,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-03-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-12-17",
+      "action": "Filed",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-05",
+      "action": "Referred to Transportation; Governmental Oversight and Accountability; Rules",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Introduced",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Died in Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3291495,
+      "date": "2025-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/FL/text/S0942/id/3291495",
+      "stateUrl": "https://www.flsenate.gov/Session/Bill/2026/942/BillText/Filed/HTML"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Alexis Calatayud",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

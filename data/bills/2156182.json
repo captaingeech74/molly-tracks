@@ -1,0 +1,114 @@
+{
+  "id": 2156182,
+  "hash": "a56fcad18ce25d9abe27deb51056dbda",
+  "state": "US",
+  "number": "HB9800",
+  "title": "Protection Against Mass Surveillance Act",
+  "description": "To prohibit Federal agencies from purchasing or accessing automated surveillance systems that identify, track, or record individuals, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB9800/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9800/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-07-21",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Oversight And Government Reform",
+  "history": [
+    {
+      "date": "2026-07-21",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-21",
+      "action": "Referred to the House Committee on Oversight and Government Reform.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3453838,
+      "date": "2026-07-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB9800/id/3453838",
+      "stateUrl": "https://www.congress.gov/119/bills/hr9800/BILLS-119hr9800ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Tim Burchett",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Victoria Spartz",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Josh Brecheen",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony Wied",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Eric Burlison",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tom Barrett",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Cloud",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Morgan Griffith",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Marlin Stutzman",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

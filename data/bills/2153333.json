@@ -1,0 +1,60 @@
+{
+  "id": 2153333,
+  "hash": "f36d6bf3776396c5750f20a46541a3ee",
+  "state": "US",
+  "number": "SB4697",
+  "title": "HALO Act of 2026 Human Authority in Lethal Operations Act of 2026",
+  "description": "A bill to provide for design and safety requirements for autonomous and semi-autonomous weapon systems, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB4697/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4697/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-06-08",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Armed Services",
+  "history": [
+    {
+      "date": "2026-06-08",
+      "action": "Read twice and referred to the Committee on Armed Services.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3449324,
+      "date": "2026-06-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB4697/id/3449324",
+      "stateUrl": "https://www.congress.gov/119/bills/s4697/BILLS-119s4697is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Adam Schiff",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 85,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

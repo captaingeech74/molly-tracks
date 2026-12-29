@@ -1,0 +1,72 @@
+{
+  "id": 2122775,
+  "hash": "9d1055253ce87813e452cac3e39b13ed",
+  "state": "MO",
+  "number": "HB3389",
+  "title": "Modifies the offense of tampering with a judicial officer",
+  "description": "Modifies the offense of tampering with a judicial officer",
+  "url": "https://legiscan.com/MO/bill/HB3389/2026",
+  "stateUrl": "https://house.mo.gov/Bill.aspx?bill=HB3389&year=2026&code=R",
+  "session": {
+    "id": 2239,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Emerging Issues",
+  "history": [
+    {
+      "date": "2026-02-24",
+      "action": "Introduced and Read First Time (H)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Read Second Time (H)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Referred: Emerging Issues(H)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3374070,
+      "date": "2026-02-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/HB3389/id/3374070",
+      "stateUrl": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/7300H.01I.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Scott Cupps",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,449 @@
+{
+  "id": 2135488,
+  "hash": "0f3ef406bea617f2a39e33c5113efcfa",
+  "state": "MI",
+  "number": "SB0878",
+  "title": "Appropriations: omnibus; supplemental appropriations for multiple departments and branches for the fiscal year 2026-2027 and supplemental appropriations for fiscal year 2025-2026; provide for. Creates appropriation act.",
+  "description": "Appropriations: omnibus; supplemental appropriations for multiple departments and branches for the fiscal year 2026-2027 and supplemental appropriations for fiscal year 2025-2026; provide for. Creates appropriation act.",
+  "url": "https://legiscan.com/MI/bill/SB0878/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0878",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-07-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-18",
+      "action": "Introduced By Senator Sarah Anthony",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Rules Suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Referred To Committee Of The Whole",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Referred To Committee On Appropriations",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Discharge Committee Approved",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Placed On Order Of General Orders",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-28",
+      "action": "Rules Suspended For Immediate Consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Reported By Committee Of The Whole Favorably With Substitute (s-1)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Substitute (s-1) Concurred In",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Placed On Order Of Third Reading With Substitute (s-1)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Rules Suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Placed On Immediate Passage",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Amendment(s) Defeated",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Amendment(s) Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-29",
+      "action": "Passed Roll Call # 78 Yeas 19 Nays 18 Excused 0 Not Voting 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Received On 04/30/2026",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Referred To Committee On Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Rule Suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Motion To Discharge Committee Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Placed On Second Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Read A Second Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Substitute (h-1) Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Placed On Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Placed On Immediate Passage",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Read A Third Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Passed; Given Immediate Effect Roll Call #282 Yeas 104 Nays 1 Excused 0 Not Voting 5",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Title Amended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Returned To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Passed By House With Substitute (h-1) With Immediate Effect",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "House Amended Title",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Rules Suspended For Immediate Consideration",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "House Substitute (h-1) Nonconcurred In",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Roll Call: Roll Call # 168 Yeas 2 Nays 32 Excused 4 Not Voting 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Senate Named Conferees 7/1/2026: Sens. Sarah Anthony, Sean Mccann, Rick Outman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Re-received From Senate With Notice Of Nonconcurrence In House Substitute (h-1)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "Senate Conferees Named 07/01/2026: Sens. Sarah Anthony Sean Mccann Rick Outman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-01",
+      "action": "House Conferees Named 07/01/2026: Reps. Ann Bollin Matt Maddock Joe Tate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "House Named Conferees 7/1/2026: Reps. Ann Bollin, Matt Maddock, Joe Tate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-02",
+      "action": "Referred To Conference Committee 7/1/2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Conference Report Received In Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Senate Adopted Conference Report With Immediate Effect Roll Call # 227 Yeas 27 Nays 9 Excused 2 Not Voting 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Conference Report Received",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Conference Report Adopted By Senate With Immediate Effect",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Rule Suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Conference Report Adopted Roll Call #342 Yeas 99 Nays 7 Excused 0 Not Voting 4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-03",
+      "action": "Re-returned To Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-15",
+      "action": "Ordered Enrolled Out Of Session",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-07-15",
+      "action": "Presented To Governor 7/14/2026 10:30 Am",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-29",
+      "action": "Approved By Governor 7/21/2026 12:50 Pm",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-29",
+      "action": "Filed With Secretary Of State 7/21/2026 2:20 Pm",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-07-29",
+      "action": "Assigned Pa 0021'26 With Immediate Effect",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3397897,
+      "date": "2026-03-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/SB0878/id/3397897",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-0878.htm"
+    },
+    {
+      "docId": 3428472,
+      "date": "2026-04-29",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MI/text/SB0878/id/3428472",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billengrossed/Senate/htm/2026-SEBS-0878.htm"
+    },
+    {
+      "docId": 3451866,
+      "date": "2026-07-01",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MI/text/SB0878/id/3451866",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billengrossed/Senate/htm/2026-SEBH-0878.htm"
+    },
+    {
+      "docId": 3453137,
+      "date": "2026-07-14",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/MI/text/SB0878/id/3453137",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billenrolled/Senate/htm/2026-SNB-0878.htm"
+    },
+    {
+      "docId": 3453730,
+      "date": "2026-07-22",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/MI/text/SB0878/id/3453730",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0021.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-29",
+      "desc": "Senate Third Reading: Passed Roll Call # 78",
+      "yea": 19,
+      "nay": 18,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MI/rollcall/SB0878/id/1693801"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "House Third Reading: Given Immediate Effect Roll Call #282",
+      "yea": 104,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MI/rollcall/SB0878/id/1713886"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "Senate Third Reading: House Amendment(s) Concurred In Roll Call # 168",
+      "yea": 2,
+      "nay": 32,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/MI/rollcall/SB0878/id/1713954"
+    },
+    {
+      "date": "2026-07-03",
+      "desc": "Senate Third Reading: Senate Adopted Conference Report With Immediate Effect Roll Call # 227",
+      "yea": 27,
+      "nay": 9,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MI/rollcall/SB0878/id/1713955"
+    },
+    {
+      "date": "2026-07-01",
+      "desc": "Senate Third Reading: Roll Call: Roll Call # 168",
+      "yea": 2,
+      "nay": 32,
+      "passed": false,
+      "chamber": "S",
+      "url": "https://legiscan.com/MI/rollcall/SB0878/id/1714401"
+    },
+    {
+      "date": "2026-07-03",
+      "desc": "House Third Reading: Conference Report Adopted Roll Call #342",
+      "yea": 99,
+      "nay": 7,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MI/rollcall/SB0878/id/1715724"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 58,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,135 @@
+{
+  "id": 1967494,
+  "hash": "555d82d15fa545f14d9ae7f053ad4d12",
+  "state": "VT",
+  "number": "H0208",
+  "title": "An act relating to consumer data privacy and online surveillance",
+  "description": "An act relating to consumer data privacy and online surveillance",
+  "url": "https://legiscan.com/VT/bill/H0208/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.208",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce and Economic Development",
+  "history": [
+    {
+      "date": "2025-02-12",
+      "action": "Read first time and referred to the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3116104,
+      "date": "2025-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0208/id/3116104",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0208/H-0208%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-05-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Commerce and Economic Development Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Monique Priestley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Marcotte",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Arsenault",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarita Austin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daisy Berbeco",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Bos-Lun",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Bosch",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lucy Boyden",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jana Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mollie Burke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Burrows",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Scott Campbell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 51,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,113 @@
+{
+  "id": 2038540,
+  "hash": "424f3296829e6f98cf445d91cef36921",
+  "state": "DC",
+  "number": "B26-0294",
+  "title": "Contract No. CW123725 with Modaxo Traffic Management USA, Inc. Approval and Payment Authorization Emergency Act of 2025",
+  "description": "Contract No. CW123725 with Modaxo Traffic Management USA, Inc. Approval and Payment Authorization Emergency Act of 2025",
+  "url": "https://legiscan.com/DC/bill/B26-0294/2025",
+  "stateUrl": "https://lims.dccouncil.gov/Legislation/B26-0294",
+  "session": {
+    "id": 2198,
+    "name": "26th Council",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2025-07-11",
+  "body": "C",
+  "currentBody": "C",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-06-25",
+      "action": "Introduced in Office of the Secretary",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Retained by the Council",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-07-01",
+      "action": "Final Reading, CC",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-07-07",
+      "action": "Transmitted to Mayor, Response Due on July 21, 2025",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2025-07-11",
+      "action": "Signed by the Mayor and Enacted with Act Number A26-0108, Expires on Oct 09, 2025",
+      "chamber": "C",
+      "major": true
+    },
+    {
+      "date": "2025-07-15",
+      "action": "Returned from Mayor",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2025-07-18",
+      "action": "Act A26-0108 Published in DC Register Vol 72 and Page 008011, Expires on Oct 09, 2025",
+      "chamber": "C",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3259377,
+      "date": "2025-06-25",
+      "type": "Introduced",
+      "url": "https://legiscan.com/DC/text/B26-0294/id/3259377",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/58022/Introduction/B26-0294-Introduction.pdf"
+    },
+    {
+      "docId": 3260717,
+      "date": "2025-07-01",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/DC/text/B26-0294/id/3260717",
+      "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/58022/Meeting1/Enrollment/B26-0294-Enrollment1.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Phil Mendelson",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-07-01",
+      "desc": "Final Reading, CC",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0294/id/1597111"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

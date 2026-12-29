@@ -1,0 +1,579 @@
+{
+  "id": 1906535,
+  "hash": "057947d5f44c3bca7a58836f83c4cf2f",
+  "state": "IL",
+  "number": "HB0576",
+  "title": "GOVERNMENT-TECH",
+  "description": "Creates the Public Official Safety and Privacy Act. Prohibits governmental agencies from displaying or otherwise publicly posting or displaying publicly available content that includes a public official's personal information when the governmental agency has received a written request from the public official that it refrain from disclosing the public official's personal information. Requires governmental agencies to remove publicly available content within 5 business days. Prohibits persons, businesses, and associations from publicly posting or otherwise displaying a public official's personal information online when the public official has made a written request that the person, business, or association refrain from disclosing that information. Permits public officials to seek declaratory or injunctive relief for violations of the Act. In the event of a violation by a person, business, or association, requires the person, business, or association to pay the public official's costs and attorney's fees if a court grants injunctive or declaratory relief. Makes knowingly posting a public official's personal information a Class 3 felony, if the person knows or reasonably should know that publicly posting the information poses an immediate threat to the public official's health and safety or that of a member of the public official's immediate family and if posting that information is the proximate cause of death or bodily injury. Amends the Freedom of Information Act. Exempts the personal information of public officials from disclosure. Amends the Election Code. Specifies that a provision that limits expenditures by a political committee for debts or for the payment of any expenses relating to a personal residence does not apply to expenses related to: (i) a public official's or candidate's personal security services or security enhancements to a public official's or candidate's primary residence; or (ii) cybersecurity measures or tools used to protect and secure a public official's or candidate's devices, Internet networks, or other technology. Requires the State Board of Elections to redact the home addresses of all current and past officers of political committees upon the written request of the supported candidate or the current chair of the political committee. Requires the State Board of Elections to redact a public official's home address information upon request. Provides that, upon expiration of the period for filing an objection to a public official's certificate of nomination or nomination papers, a public official who is a candidate may file a written request with the State Board of Elections, election authority, or local election official with whom the certificate of nomination or nomination papers are required to be filed for redaction of the public official's home address information from the public official's certificate of nomination or nomination papers. Specifies that, after receipt of the public official's written request, the State Board of Elections, election authority, or local election official with whom the certificate of nomination or nomination papers are required to be filed shall redact or cause redaction of the public official's home address from the public official's certificate of nomination or nomination papers within 5 business days. Amends the Illinois Identification Card Act. Permits public officials to have their work addresses listed on their identification card (rather than their home or mailing address). Amends the Vehicle Code. Permits public officials to provide their work address in their vehicle registration application rather than their home or mailing address. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB0576/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=576&GAID=18&DocTypeID=HB&LegId=156254&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-12-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2024-12-17",
+      "action": "Prefiled with Clerk by Rep. Emanuel \"Chris\" Welch",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-09",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-09",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Do Pass / Short Debate Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Placed on Calendar 2nd Reading - Short Debate **",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Held on Calendar Order of Second Reading - Short Debate **",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Third Reading Deadline Extended-Rule May 31, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Approved for Consideration Rules Committee; 003-002-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-14",
+      "action": "Chief Sponsor Changed to Rep. Katie Stuart",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Robyn Gabel",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Katie Stuart",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "House Floor Amendment No. 1 Rules Refers to Ethics & Elections",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted Ethics & Elections; 018-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Chief Co-Sponsor Rep. Emanuel \"Chris\" Welch",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Chief Co-Sponsor Rep. Maurice A. West, II",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Chief Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Chief Co-Sponsor Rep. Nicole La Ha",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Jaime M. Andrade, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Gregg Johnson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "3/5 Vote Required",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Third Reading - Short Debate - Passed 110-001-001",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Michael J. Kelly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Mary Gill",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Joyce Mason",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Added Co-Sponsor Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Chief Senate Sponsor Sen. Don Harmon",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-28",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Alternate Chief Sponsor Changed to Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Christopher Belt",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Waive Posting Notice",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Doris Turner",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Added Co-Sponsor Rep. Sue Scherer",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Added Co-Sponsor Rep. Carol Ammons",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Do Pass Executive; 013-000-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Placed on Calendar Order of 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-29",
+      "action": "Placed on Calendar Order of 3rd Reading October 30, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-30",
+      "action": "3/5 Vote Required",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-30",
+      "action": "Third Reading - Passed; 048-011-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-30",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-30",
+      "action": "Added as Alternate Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-11-05",
+      "action": "Added as Alternate Co-Sponsor Sen. Julie A. Morrison",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-11-21",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-12",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-12",
+      "action": "Effective Date January 1, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-12-12",
+      "action": "Public Act . . . . . . . . . 104-0443",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3045049,
+      "date": "2025-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB0576/id/3045049",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=196020&DocName=10400HB0576&DocNum=576&DocTypeID=HB&LegID=156254&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3275086,
+      "date": "2025-10-28",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB0576/id/3275086",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=196020&DocName=10400HB0576eng&DocNum=576&DocTypeID=HB&LegID=156254&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3282738,
+      "date": "2025-10-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB0576/id/3282738",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=196020&DocName=10400HB0576enr&DocNum=576&DocTypeID=HB&LegID=156254&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Katie Stuart",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Emanuel Welch",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Maurice West",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicole La Ha",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Robyn Gabel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jaime Andrade",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tracy Katz Muhl",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gregg Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Matt Hanson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lilian Jimenez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 27,
+  "votes": [
+    {
+      "date": "2025-03-12",
+      "desc": "House Executive Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB0576/id/1719175"
+    },
+    {
+      "date": "2025-10-28",
+      "desc": "House Ethics &amp; Elections Committee",
+      "yea": 18,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB0576/id/1719176"
+    },
+    {
+      "date": "2025-10-29",
+      "desc": "Senate Executive Committee",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB0576/id/1719177"
+    },
+    {
+      "date": "2025-10-28",
+      "desc": "House Third Reading",
+      "yea": 110,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB0576/id/1719178"
+    },
+    {
+      "date": "2025-10-30",
+      "desc": "Senate Third Reading",
+      "yea": 48,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB0576/id/1719179"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2162041,
+  "hash": "5a922d342bcb680abc0241e1369176c5",
+  "state": "TX",
+  "number": "HB331",
+  "title": "Relating to the use of automatic license plate readers by governmental entities.",
+  "description": "Relating to the use of automatic license plate readers by governmental entities.",
+  "url": "https://legiscan.com/TX/bill/HB331/2027",
+  "stateUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB331",
+  "session": {
+    "id": 2278,
+    "name": "90th Legislature Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-11-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "action": "Filed",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3464662,
+      "date": "2026-11-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/TX/text/HB331/id/3464662",
+      "stateUrl": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00331I.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "John Bucy",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

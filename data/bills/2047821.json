@@ -1,0 +1,72 @@
+{
+  "id": 2047821,
+  "hash": "341f33a53548c94ded3afa52bd9c5a2f",
+  "state": "OK",
+  "number": "HB1626",
+  "title": "Motor vehicles; defining terms; authorizing certain use of automatic license plate reader systems; effective date.",
+  "description": "Motor vehicles; defining terms; authorizing certain use of automatic license plate reader systems; effective date.",
+  "url": "https://legiscan.com/OK/bill/HB1626/2026",
+  "stateUrl": "https://www.oklegislature.gov/BillInfo.aspx?Bill=hb1626&Session=2600",
+  "session": {
+    "id": 2219,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-03",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-03",
+      "action": "Authored by Representative George",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Second Reading referred to Rules",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3275243,
+      "date": "2025-01-16",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OK/text/HB1626/id/3275243",
+      "stateUrl": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/hB/HB1626%20INT.PDF"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "John George",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

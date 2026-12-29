@@ -1,0 +1,78 @@
+{
+  "id": 2158175,
+  "hash": "6f1ba2a5e1a92c638bd00e7024980ec0",
+  "state": "US",
+  "number": "HB10366",
+  "title": "NO FLOCK Act No Federal License-Plate Observation and Camera Keeping Act",
+  "description": "To amend title 23, United States Code, to withhold apportioned surface transportation funding from a State if such State fails to enact certain prohibitions relating to the use of automated license plate readers, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB10366/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10366/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation And Infrastructure",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-09-14",
+      "action": "Referred to the House Committee on Transportation and Infrastructure.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3458881,
+      "date": "2026-09-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB10366/id/3458881",
+      "stateUrl": "https://www.congress.gov/119/bills/hr10366/BILLS-119hr10366ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Raja Krishnamoorthi",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Cloud",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike Quigley",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

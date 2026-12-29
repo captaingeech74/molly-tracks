@@ -1,0 +1,66 @@
+{
+  "id": 1935667,
+  "hash": "c1f42971986684664503cc2cbc5a9cc4",
+  "state": "KS",
+  "number": "SB56",
+  "title": "Authorizing home delivery of alcoholic liquor and cereal malt beverage by licensed retailers, drinking establishments and third-party delivery services.",
+  "description": "Authorizing home delivery of alcoholic liquor and cereal malt beverage by licensed retailers, drinking establishments and third-party delivery services.",
+  "url": "https://legiscan.com/KS/bill/SB56/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/sb56/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-22",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Federal and State Affairs",
+  "history": [
+    {
+      "date": "2025-01-22",
+      "action": "Senate Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-01-23",
+      "action": "Senate Referred to Committee on Federal and State Affairs",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3072992,
+      "date": "2025-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/SB56/id/3072992",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb56_00_0000.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Federal and State Affairs",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

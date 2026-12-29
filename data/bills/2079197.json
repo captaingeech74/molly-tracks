@@ -1,0 +1,66 @@
+{
+  "id": 2079197,
+  "hash": "88aec5df6bf1349d10f96ffb9283cf6a",
+  "state": "MS",
+  "number": "HB708",
+  "title": "App store providers and developers; require to obtain age verification and parental consent for minor's activity.",
+  "description": "An Act To Require App Store Providers To Request And Verify A User's Age Category At The Time The User Creates An Account, To Require A Minor's Account To Be Affiliated With A Parent Account, To Obtain Verifiable Parental Consent Before Allowing The Minor To Download An App, Purchase An App, Or Make An In-app Purchase, And To Share Age Category Data With Developers; To Prohibit App Store Providers And Developers From Enforcing Contracts Against Minors Without Verifiable Parental Consent And From Misrepresenting Parental Consent Disclosures; To Require Developers To Verify Age Category Data Of Account Holders And To Determine Whether Verifiable Parental Consent Has Been Obtained; To Require The Office Of Consumer Protection To Establish Standards For Age Verification Methods; To Create A Private Right Of Action For Parents Of Minors Harmed By A Violation Of This Act; To Authorize The Attorney General To Bring An Action Against An App Store Provider Or A Developer Who Violates This Act; To Provide A Safe Harbor For Compliant Developers; To Amend Section 75-24-5, Mississippi Code Of 1972, To Provide That A Violation Of This Act Is An Unfair Method Of Competition Or Unfair Or Deceptive Trade Practice Under The Consumer Protection Laws; To Bring Forward Sections 45-38-3 Through 45-38-13, Mississippi Code Of 1972, Which Are The Provisions Of The Walker Montgomery Protecting Children Online Act, For The Purposes Of Possible Amendment; And For Related Purposes.",
+  "url": "https://legiscan.com/MS/bill/HB708/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB0708.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-02-03",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Referred To Judiciary A",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Died In Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3316175,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/HB708/id/3316175",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/0700-0799/HB0708IN.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brent Powell",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

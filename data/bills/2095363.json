@@ -1,0 +1,121 @@
+{
+  "id": 2095363,
+  "hash": "7ea2950bd0662d1dba51aaf42e2637f9",
+  "state": "HI",
+  "number": "HB2463",
+  "title": "Relating To Consumer Privacy.",
+  "description": "Establishes the Hawaii Drop and Delete Act to limit the information data brokers collect and sell regarding consumer information. Establishes a deletion mechanism allowing consumers to request data brokers to drop their personal information. Establishes the consumer privacy fund. Establishes a private right of action.",
+  "url": "https://legiscan.com/HI/bill/HB2463/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2463&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Economic Development",
+  "history": [
+    {
+      "date": "2026-01-27",
+      "action": "Pending introduction.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Introduced and Pass First Reading.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Referred to ECD, CPC, JHA, referral sheet 6",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Re-referred to ECD, CPC/JHA, FIN, referral sheet 7",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3334338,
+      "date": "2026-01-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/HB2463/id/3334338",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2463_.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joe Gedeon",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "David Alcos",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Della au Belatti",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Diamond Garcia",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Lauren Matsumoto",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Chris Muraoka",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Elijah Pierick",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Garner Shimizu",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

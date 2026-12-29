@@ -1,0 +1,379 @@
+{
+  "id": 1947077,
+  "hash": "43fe34d84b2348e73433f29a7b72492b",
+  "state": "IL",
+  "number": "HB2273",
+  "title": "TRANSPORTATION-TECH",
+  "description": "Amends the Illinois Identification Card Act. Changes references from \"electronic credential\" to \"mobile identification card\". Provides that no relying party, including law enforcement, may take physical possession of a mobile identification card holder's mobile device for purposes of verifying the mobile identification card holder's identity. Amends the Illinois Vehicle Code. Inserts conforming provisions concerning requirements for mobile driver's licenses. Makes other changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB2273/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2273&GAID=18&DocTypeID=HB&LegId=159921&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 2,
+  "statusDate": "2026-04-17",
+  "body": "H",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2025-01-29",
+      "action": "Filed with the Clerk by Rep. Tony M. McCombie",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-04",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-04",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Do Pass / Short Debate Executive Committee; 012-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Placed on Calendar 2nd Reading - Short Debate **",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-27",
+      "action": "Held on Calendar Order of Second Reading - Short Debate **",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Third Reading Deadline Extended-Rule May 31, 2025",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Approved for Consideration Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-18",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Chief Sponsor Changed to Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-07",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "House Floor Amendment No. 1 Rules Refers to Transportation: Vehicles & Safety",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted Transportation: Vehicles & Safety; 010-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 2 Filed with Clerk by Rep. Ryan Spain",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 2 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "House Floor Amendment No. 2 Recommends Be Adopted Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "House Floor Amendment No. 2 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Third Reading - Short Debate - Passed 102-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Sharon Chung",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Kimberly Du Buclet",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Camille Y. Lilly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Michelle Mussman",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Added Co-Sponsor Rep. Jawaharial Williams",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Chief Senate Sponsor Sen. John F. Curran",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-21",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-27",
+      "action": "Alternate Chief Sponsor Changed to Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3089682,
+      "date": "2025-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB2273/id/3089682",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199709&DocName=10400HB2273&DocNum=2273&DocTypeID=HB&LegID=159921&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3422356,
+      "date": "2026-04-20",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB2273/id/3422356",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199709&DocName=10400HB2273eng&DocNum=2273&DocTypeID=HB&LegID=159921&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ryan Spain",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon Chung",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Crawford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kimberly Du Buclet",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Camille Lilly",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Mussman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jawaharial Williams",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 10,
+  "votes": [
+    {
+      "date": "2025-03-12",
+      "desc": "House Executive Committee",
+      "yea": 6,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB2273/id/1719287"
+    },
+    {
+      "date": "2026-04-09",
+      "desc": "House Transportation: Vehicles &amp; Safety Committee",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB2273/id/1719288"
+    },
+    {
+      "date": "2026-04-17",
+      "desc": "House Third Reading",
+      "yea": 102,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB2273/id/1719289"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

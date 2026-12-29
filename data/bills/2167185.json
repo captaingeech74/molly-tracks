@@ -1,0 +1,72 @@
+{
+  "id": 2167185,
+  "hash": "94cbc5b55f9e1312b3fa83df29aa84bf",
+  "state": "US",
+  "number": "HB11301",
+  "title": "TRACE Act",
+  "description": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/HB11301/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Energy And Commerce",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-09",
+      "action": "Referred to the House Committee on Energy and Commerce.",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471144,
+      "date": "2026-12-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/HB11301/id/3471144",
+      "stateUrl": "https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Josh Gottheimer",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "John Moolenaar",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

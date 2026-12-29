@@ -1,0 +1,60 @@
+{
+  "id": 2163884,
+  "hash": "b354ac13903ebd90a63e6d5d590f8cf6",
+  "state": "NV",
+  "number": "AB94",
+  "title": "Revises provisions relating to financial institutions. (BDR 55-186)",
+  "description": "AN ACT relating to financial institutions; revising various requirements and restrictions relating to the organization, licensing and operations of various financial institutions regulated by the Commissioner of Financial Institutions and the Division of Financial Institutions of the Department of Business and Industry; revising certain powers and duties of the Commissioner, the Division and the State Board of Finance; revising certain qualifications required to perform duties as an examiner for the Commissioner; transferring certain powers and duties from the Commissioner to the Director of the Department of Motor Vehicles; revising provisions relating to confidentiality of certain records; revising provisions relating to the State Infrastructure Bank; providing penalties; and providing other matters properly relating thereto.",
+  "url": "https://legiscan.com/NV/bill/AB94/2027",
+  "stateUrl": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13284/Overview",
+  "session": {
+    "id": 2265,
+    "name": "84th Legislature (2027)",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Commerce and Labor",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "action": "Prefiled. Referred to Committee on Commerce and Labor. To printer.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3467553,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NV/text/AB94/id/3467553",
+      "stateUrl": "https://www.leg.state.nv.us/Session/84th2027/Bills/AB/AB94.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Commerce and Labor",
+      "party": "",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

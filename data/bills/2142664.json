@@ -1,0 +1,74 @@
+{
+  "id": 2142664,
+  "hash": "3e38fd1097877fa1134d612647fc0350",
+  "state": "OH",
+  "number": "HB817",
+  "title": "Create the NextGen Public Safety Pilot Program",
+  "description": "To create the NextGen Public Safety Pilot Program, to authorize Local Government Fund reductions if Lucas County or the City of Toledo fail to abide by certain terms of a grant under that Program, and to make an appropriation.",
+  "url": "https://legiscan.com/OH/bill/HB817/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb817",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-04-13",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Finance",
+  "history": [
+    {
+      "date": "2026-04-13",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-05-13",
+      "action": "Referred to committee: Finance",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3417242,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB817/id/3417242",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb817/00_IN/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-11-17",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 313",
+      "description": "House Finance 1st Hearing, Sponsor Testimony"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Josh Williams",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

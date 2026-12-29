@@ -1,0 +1,246 @@
+{
+  "id": 2088818,
+  "hash": "e43a5a91f9b32a70a4e65da904ece7f6",
+  "state": "KS",
+  "number": "HB2507",
+  "title": "Removing the requirement for migratory waterfowl stamps to be validated by a signature across the face of each such stamp and increasing the fees for such stamps, authorizing the adoption of certain rules and regulations related to fees, registrations and other charges by the department of wildlife and parks and providing an exception from the disclosure requirements of the Kansas open records act for department of wildlife and parks records regarding the location of any species that is threatened, endangered or in need of conservation.",
+  "description": "Removing the requirement for migratory waterfowl stamps to be validated by a signature across the face of each such stamp and increasing the fees for such stamps, authorizing the adoption of certain rules and regulations related to fees, registrations and other charges by the department of wildlife and parks and providing an exception from the disclosure requirements of the Kansas open records act for department of wildlife and parks records regarding the location of any species that is threatened, endangered or in need of conservation.",
+  "url": "https://legiscan.com/KS/bill/HB2507/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/hb2507/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "House Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-21",
+      "action": "House Referred to Committee on Federal and State Affairs",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "House Hearing: Wednesday, February 4, 2026, 9:00 AM Room 346-S",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-16",
+      "action": "House Committee Report recommending bill be passed by Committee on Federal and State Affairs",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "House Committee of the Whole - Be passed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "House Final Action - Passed; Yea: 122 Nay: 2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Senate Received and Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate Referred to Committee on Agriculture and Natural Resources",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Senate Hearing: Thursday, February 26, 2026, 8:30 AM Room 144-S",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Senate Committee Report recommending bill be passed as amended by Committee on Agriculture and Natural Resources",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Senate Committee of the Whole - Committee Report be adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Senate Committee of the Whole - Be passed as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Senate Final Action - Passed as amended; Yea: 37 Nay: 2",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "House Nonconcurred with amendments; Conference Committee requested; appointed Representative Kessler , Representative Schmoe and Representative Meyer as conferees",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-17",
+      "action": "Senate Motion to accede adopted; Senator Peck, Senator Alley and Senator Francisco appointed as conferees",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Senate Conference committee report now available",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "Senate Conference Committee Report was adopted; Yea: 29 Nay: 11",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-26",
+      "action": "House Conference Committee Report was adopted; Yea: 120 Nay: 4",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "House Engrossed on Friday, March 27, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "House Enrolled and presented to Governor on Friday, April 3, 2026",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "House Approved by Governor on Thursday, April 9, 2026",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3326544,
+      "date": "2026-01-21",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/HB2507/id/3326544",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2507_00_0000.pdf"
+    },
+    {
+      "docId": 3383692,
+      "date": "",
+      "type": "Amended",
+      "url": "https://legiscan.com/KS/text/HB2507/id/3383692",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2507_01_0000.pdf"
+    },
+    {
+      "docId": 3411651,
+      "date": "2026-04-09",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/KS/text/HB2507/id/3411651",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2507_enrolled.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-04",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room 346-S",
+      "description": "House Federal and State Affairs Hearing"
+    },
+    {
+      "date": "2026-02-26",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "Room 144-S",
+      "description": "Senate Agriculture and Natural Resources Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Will Carpenter",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-18",
+      "desc": "House Final Action - Passed - Yea: 122 Nay: 2",
+      "yea": 122,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KS/rollcall/HB2507/id/1636744"
+    },
+    {
+      "date": "2026-03-13",
+      "desc": "Senate Final Action - Passed as amended - Yea: 37 Nay: 2",
+      "yea": 37,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KS/rollcall/HB2507/id/1662335"
+    },
+    {
+      "date": "2026-03-26",
+      "desc": "Senate Conference Committee Report was adopted - Yea: 29 Nay: 11",
+      "yea": 29,
+      "nay": 11,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/KS/rollcall/HB2507/id/1670712"
+    },
+    {
+      "date": "2026-03-26",
+      "desc": "House Conference Committee Report was adopted - Yea: 120 Nay: 4",
+      "yea": 120,
+      "nay": 4,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/KS/rollcall/HB2507/id/1671250"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

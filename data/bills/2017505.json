@@ -1,0 +1,68 @@
+{
+  "id": 2017505,
+  "hash": "e8629a13b03c816667d6f066a075c96d",
+  "state": "VT",
+  "number": "H0500",
+  "title": "An act relating to automated license plate recognition systems",
+  "description": "An act relating to automated license plate recognition systems",
+  "url": "https://legiscan.com/VT/bill/H0500/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.500",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-04-01",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-04-01",
+      "action": "Read first time and referred to the Committee on Transportation",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3195079,
+      "date": "2025-03-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0500/id/3195079",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0500/H-0500%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-24",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Committee on Transportation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Barbara Rachelson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

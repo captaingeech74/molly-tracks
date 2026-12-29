@@ -1,0 +1,60 @@
+{
+  "id": 2136975,
+  "hash": "9de57828bb9209ea579f19f4a98f3e73",
+  "state": "MN",
+  "number": "HF4521",
+  "title": "Autonomous vehicles and on-demand autonomous vehicle networks operation authorized, and rulemaking authorized.",
+  "description": "Autonomous vehicles and on-demand autonomous vehicle networks operation authorized, and rulemaking authorized.",
+  "url": "https://legiscan.com/MN/bill/HF4521/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4521/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation Finance and Policy",
+  "history": [
+    {
+      "date": "2026-03-23",
+      "action": "Introduction and first reading, referred to Transportation Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3401808,
+      "date": "2026-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF4521/id/3401808",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4521/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Samantha Sencer-Mura",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 90,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

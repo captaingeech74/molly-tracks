@@ -1,0 +1,66 @@
+{
+  "id": 2169989,
+  "hash": "a7ad4420a02ef587f75f7cdc3bb509ef",
+  "state": "SC",
+  "number": "H3767",
+  "title": "Automatic license plate readers",
+  "description": "Amend The South Carolina Code Of Laws By Adding Section 23‑1‑260 So As To Provide For The Regulation Of The Use Of Automated License Plate Reader Systems; By Adding Section 23‑1‑270 So As To Create An Offense For The Unlawful Access To Criminal Justice Information And To Establish Penalties For The Offense; By Adding Section 23‑23‑52 So As To Require Annual Training For Law Enforcement Officers Who Have Authorized Access To Use Automated License Plate Reader Systems; By Adding Section 57‑3‑786 So As To Authorize The Department Of Transportation To Establish A Permitting Process For Installation Of Cameras On Noninterstate Highways; And By Amending Section 23‑23‑85, Relating To The Establishment Of Required Minimum Standards For All Law Enforcement Agencies, So As To Add The Use Of Automated License Plate Reader Systems.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3767/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3767&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3473936,
+      "date": "2026-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3767/id/3473936",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3767_20261217.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Christopher Wooten",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

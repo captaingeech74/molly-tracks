@@ -1,0 +1,60 @@
+{
+  "id": 2075900,
+  "hash": "0af764a13c81eb4067e7090fa128a2e0",
+  "state": "NJ",
+  "number": "S2969",
+  "title": "Establishes certain data privacy protection requirements for consumer health data, health care providers, and patients.",
+  "description": "Establishes certain data privacy protection requirements for consumer health data, health care providers, and patients.",
+  "url": "https://legiscan.com/NJ/bill/S2969/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S2969",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Health, Human Services and Senior Citizens",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3312922,
+      "date": "2026-01-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S2969/id/3312922",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2969_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,126 @@
+{
+  "id": 2136170,
+  "hash": "63430eab990a6354f521db60f03838c3",
+  "state": "MI",
+  "number": "HB5769",
+  "title": "Consumer protection: privacy; reproductive health data privacy act; create. Creates new act.",
+  "description": "Consumer protection: privacy; reproductive health data privacy act; create. Creates new act.",
+  "url": "https://legiscan.com/MI/bill/HB5769/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5769",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-03-19",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Government Operations",
+  "history": [
+    {
+      "date": "2026-03-19",
+      "action": "Introduced By Representative Rep. Mai Xiong",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Referred To Committee On Government Operations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Bill Electronically Reproduced 03/19/2026",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3399308,
+      "date": "2026-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB5769/id/3399308",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5769.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Mai Xiong",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Morgan Foreman",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Reggie Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon MacDonell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Betsy Coffia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jason Morgan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Carrie Rheingans",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Matt Longjohn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

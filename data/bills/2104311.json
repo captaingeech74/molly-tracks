@@ -1,0 +1,72 @@
+{
+  "id": 2104311,
+  "hash": "768c2960a4fd6d7a13d4f1084dc290c1",
+  "state": "IL",
+  "number": "HB4799",
+  "title": "AI SAFETY MEASURES ACT",
+  "description": "Creates the Transparency in Frontier Artificial Intelligence Act. Requires large frontier artificial intelligence developers to adopt and publish a frontier artificial intelligence framework addressing catastrophic risk management, transparency, and cybersecurity. Mandates reporting of critical safety incidents to the Attorney General and establishes civil penalties for noncompliance. Directs the Department of Innovation and Technology to review and recommend updates to definitions and standards. Creates a consortium to develop ILCompute, a public cloud computing resource that advances the development and deployment of artificial intelligence that is safe, ethical, equitable, and sustainable. Exempts specified information under the Freedom of Information Act. Makes conforming changes to the Freedom of Information Act.",
+  "url": "https://legiscan.com/IL/bill/HB4799/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4799&GAID=18&DocTypeID=HB&LegId=165961&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-02",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-02-02",
+      "action": "Filed with the Clerk by Rep. Kimberly Du Buclet",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3354373,
+      "date": "2026-02-02",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4799/id/3354373",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207307&DocName=10400HB4799&DocNum=4799&DocTypeID=HB&LegID=165961&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kimberly Du Buclet",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 79,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

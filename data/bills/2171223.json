@@ -1,0 +1,90 @@
+{
+  "id": 2171223,
+  "hash": "7a9593567b6f3add2364df2ea6e49354",
+  "state": "NY",
+  "number": "A00071",
+  "title": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+  "description": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+  "url": "https://legiscan.com/NY/bill/A00071/2027",
+  "stateUrl": "https://www.nysenate.gov/legislation/bills/2027/A71",
+  "session": {
+    "id": 2308,
+    "name": "2027-2028 General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2027-01-06",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Consumer Affairs and Protection",
+  "history": [
+    {
+      "date": "2027-01-06",
+      "action": "referred to consumer affairs and protection",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3475414,
+      "date": "2027-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NY/text/A00071/id/3475414",
+      "stateUrl": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00071&term=2027&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00071"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Nily Rozic",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Christopher Burdick",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dana Levenberg",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steven Otis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rebecca Seawright",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tony Simone",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

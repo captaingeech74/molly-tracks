@@ -1,0 +1,110 @@
+{
+  "id": 2112765,
+  "hash": "24c7125ed8219ac8f8758f667986d5aa",
+  "state": "MD",
+  "number": "SB909",
+  "title": "Vehicle Laws - Fully Autonomous Vehicles",
+  "description": "Establishing certain standards and requirements for the operation of fully autonomous vehicles on highways in the State; and establishing that certain data collected by fully autonomous vehicles is subject to the Online Data Privacy Act.",
+  "url": "https://legiscan.com/MD/bill/SB909/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0909?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judicial Proceedings",
+  "history": [
+    {
+      "date": "2026-02-06",
+      "action": "First Reading Judicial Proceedings",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Hearing 3/04 at 1:00 p.m.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3359135,
+      "date": "2026-02-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/SB909/id/3359135",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0909f.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-04",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judicial Proceedings Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Sara Love",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Benjamin Brooks",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "William Ferguson",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Dawn Gile",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Nancy King",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Jeff Waldstreicher",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Craig Zucker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

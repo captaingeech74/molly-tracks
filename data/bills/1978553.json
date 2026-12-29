@@ -1,0 +1,446 @@
+{
+  "id": 1978553,
+  "hash": "bfc8a6e830282f54e30d827ace5cb117",
+  "state": "CA",
+  "number": "AB1018",
+  "title": "Automated decision systems.",
+  "description": "An act to add Chapter 24.6 (commencing with Section 22756) to Division 8 of the Business and Professions Code, to add Section 51.1.1 to the Civil Code, and to add Article 3 (commencing with Section 12959) to Chapter 6 of Part 2.8 of Division 3 of Title 2 of the Government Code, relating to artificial intelligence.",
+  "url": "https://legiscan.com/CA/bill/AB1018/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1018",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-06-02",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-21",
+      "action": "From printer. May be heard in committee March 23.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "Referred to Coms. on P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-28",
+      "action": "In committee: Set, first hearing. Hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on P. & C.P. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-23",
+      "action": "From committee: Do pass and re-refer to Com. on JUD. (Ayes 9. Noes 3.) (April 22). Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-04-30",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 8. Noes 3.) (April 29).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-05",
+      "action": "Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-14",
+      "action": "In committee: Set, first hearing. Referred to APPR. suspense file.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-23",
+      "action": "From committee: Do pass. (Ayes 10. Noes 3.) (May 23).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-02",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 50. Noes 16. Page 1931.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-03",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-11",
+      "action": "Referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-06-26",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-07-03",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to committee. Read second time, amended, and re-referred to Com. on JUD.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-16",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 11. Noes 2.) (July 15).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-17",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-18",
+      "action": "In committee: Referred to suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-29",
+      "action": "From committee: Do pass. (Ayes 5. Noes 2.) (August 29).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-29",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-05",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-08",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-13",
+      "action": "Ordered to inactive file at the request of Senator Wiener.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "From inactive file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-21",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-24",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-28",
+      "action": "Read third time and amended. Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-30",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3134719,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3134719",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#99INT"
+    },
+    {
+      "docId": 3209302,
+      "date": "2025-04-10",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3209302",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#98AMD"
+    },
+    {
+      "docId": 3227486,
+      "date": "2025-05-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3227486",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#97AMD"
+    },
+    {
+      "docId": 3260548,
+      "date": "2025-07-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3260548",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#96AMD"
+    },
+    {
+      "docId": 3262226,
+      "date": "2025-07-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3262226",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#95AMD"
+    },
+    {
+      "docId": 3267938,
+      "date": "2025-09-05",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3267938",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#94AMD"
+    },
+    {
+      "docId": 3456588,
+      "date": "2026-08-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3456588",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#93AMD"
+    },
+    {
+      "docId": 3457220,
+      "date": "2026-08-28",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB1018/id/3457220",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018#92AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-22",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-29",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-14",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-05-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-08-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-08-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Rebecca Bauer-Kahan",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Cecilia Aguiar-Curry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Isaac Bryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Ortega",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Steve Padilla",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Chris Ward",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 6,
+  "votes": [
+    {
+      "date": "2025-04-22",
+      "desc": "Do pass and be re-referred to the Committee on [Judiciary]",
+      "yea": 9,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1556161"
+    },
+    {
+      "date": "2025-04-29",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+      "yea": 8,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1561043"
+    },
+    {
+      "date": "2025-05-23",
+      "desc": "Do pass",
+      "yea": 10,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1577597"
+    },
+    {
+      "date": "2025-06-02",
+      "desc": "AB 1018 Bauer-Kahan Assembly Third Reading",
+      "yea": 50,
+      "nay": 16,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1583386"
+    },
+    {
+      "date": "2025-07-15",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1598578"
+    },
+    {
+      "date": "2025-08-18",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1599568"
+    },
+    {
+      "date": "2025-08-29",
+      "desc": "Do pass",
+      "yea": 5,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB1018/id/1600724"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

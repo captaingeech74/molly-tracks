@@ -1,0 +1,73 @@
+{
+  "id": 2039782,
+  "hash": "ac8614cb9d935facd5796aceff6357a1",
+  "state": "IL",
+  "number": "HB4084",
+  "title": "GOVERNMENT OFFICIAL PRIVACY",
+  "description": "Amends the Judicial Privacy Act. Changes the name of the short title of the Act to the Government Official Privacy Act. Provides that the Act applies to a government official. Defines \"government official\" as a judicial officer, legislative officer, or executive officer. Defines \"legislative officer\" and \"executive officer\". Amends various Acts to make conforming changes.",
+  "url": "https://legiscan.com/IL/bill/HB4084/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4084&GAID=18&DocTypeID=HB&LegId=163987&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-07-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-07-09",
+      "action": "Filed with the Clerk by Rep. Daniel Didech",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-15",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-10-15",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3264729,
+      "date": "2025-07-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB4084/id/3264729",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=205274&DocName=10400HB4084&DocNum=4084&DocTypeID=HB&LegID=163987&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

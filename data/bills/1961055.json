@@ -1,0 +1,324 @@
+{
+  "id": 1961055,
+  "hash": "d969d949088323b52b570e68f4c3e6f0",
+  "state": "CA",
+  "number": "AB446",
+  "title": "Surveillance pricing.",
+  "description": "An act to add Part 5.6 (commencing with Section 7200) to Division 4 of the Civil Code, relating to consumer protection.",
+  "url": "https://legiscan.com/CA/bill/AB446/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB446",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-05-12",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-06",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-02-07",
+      "action": "From printer. May be heard in committee March 9.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Coms. on P. & C.P. and JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on JUD. (Ayes 10. Noes 3.) (March 18).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Read second time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-03-28",
+      "action": "In committee: Hearing postponed by committee.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "From committee chair, with author's amendments: Amend, and re-refer to Com. on JUD. Read second time and amended.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-05",
+      "action": "Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Coauthors revised.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "From committee: Do pass. (Ayes 8. Noes 3.) (May 6).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-07",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-05-12",
+      "action": "Read third time. Passed. Ordered to the Senate. (Ayes 47. Noes 20. Page 1516.)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-05-13",
+      "action": "In Senate. Read first time. To Com. on RLS. for assignment.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Referred to Coms. on JUD. and APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-16",
+      "action": "From committee: Amend, and do pass as amended and re-refer to Com. on APPR. (Ayes 10. Noes 2.) (July 15).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-07-17",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-18",
+      "action": "In committee: Referred to suspense file.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-29",
+      "action": "From committee: Amend, and do pass as amended. (Ayes 4. Noes 2.) (August 29).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-08-29",
+      "action": "Read second time and amended. Ordered returned to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-02",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-10",
+      "action": "Ordered to inactive file at the request of Senator McNerney.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3107355,
+      "date": "2025-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB446/id/3107355",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB446#99INT"
+    },
+    {
+      "docId": 3183938,
+      "date": "2025-03-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB446/id/3183938",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB446#98AMD"
+    },
+    {
+      "docId": 3227556,
+      "date": "2025-05-01",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB446/id/3227556",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB446#97AMD"
+    },
+    {
+      "docId": 3262204,
+      "date": "2025-07-17",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB446/id/3262204",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB446#96AMD"
+    },
+    {
+      "docId": 3266865,
+      "date": "2025-08-29",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/AB446/id/3266865",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB446#95AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-18",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-05-06",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-07-15",
+      "time": "09:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 112",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-08-18",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-08-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Chris Ward",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Liz Ortega",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lori Wilson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2025-03-18",
+      "desc": "Do pass as amended and be re-referred to the Committee on [Judiciary]",
+      "yea": 10,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB446/id/1520418"
+    },
+    {
+      "date": "2025-05-06",
+      "desc": "Do pass",
+      "yea": 8,
+      "nay": 3,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB446/id/1566683"
+    },
+    {
+      "date": "2025-05-12",
+      "desc": "AB 446 Ward Assembly Third Reading",
+      "yea": 47,
+      "nay": 20,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/AB446/id/1569831"
+    },
+    {
+      "date": "2025-07-15",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 10,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB446/id/1598735"
+    },
+    {
+      "date": "2025-08-18",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB446/id/1599572"
+    },
+    {
+      "date": "2025-08-29",
+      "desc": "Do pass as amended",
+      "yea": 4,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/AB446/id/1600372"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

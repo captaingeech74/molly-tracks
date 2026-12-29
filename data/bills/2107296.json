@@ -1,0 +1,277 @@
+{
+  "id": 2107296,
+  "hash": "f4fe9d09ffccbfd0b3cf5b4feffaa4a8",
+  "state": "SD",
+  "number": "HB1298",
+  "title": "Prohibit the electronic publication of certain information about a judicial officer or law enforcement officer and provide a penalty therefor.",
+  "description": "Prohibit the electronic publication of certain information about a judicial officer or law enforcement officer and provide a penalty therefor.",
+  "url": "https://legiscan.com/SD/bill/HB1298/2026",
+  "stateUrl": "https://sdlegislature.gov/#/Session/Bill/27282",
+  "session": {
+    "id": 2231,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-30",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-04",
+      "action": "First Reading House H.J. 220",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to House Judiciary H.J. 237",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Scheduled for hearing",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Scheduled for hearing",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Judiciary Motion to amend, Passed H.J. 27 Amendment 1298A",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Judiciary Do Pass Amended, Passed, YEAS 13, NAYS 0. H.J. 27",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Certified uncontested, placed on consent H.J. 27",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Remove from Consent Calendar H.J. 423",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "House of Representatives Do Pass Amended, Passed, YEAS 64, NAYS 2. H.J. 431",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "First read in Senate and referred to Senate Judiciary S.J. 398",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Scheduled for hearing S.J. 1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Judiciary Do Pass, Passed, YEAS 7, NAYS 0. S.J. 32",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Certified uncontested, placed on consent S.J. 32",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Senate Do Pass Amended, Passed, YEAS 34, NAYS 0. S.J. 481",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-09",
+      "action": "Signed by the Speaker H.J. 542",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Signed by the President S.J. 512",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Delivered to the Governor on March 11, 2026 H.J. 556",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Signed by the Governor on March 30, 2026 H.J. 579",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3347764,
+      "date": "2026-02-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SD/text/HB1298/id/3347764",
+      "stateUrl": "https://mylrc.sdlegislature.gov/api/Documents/301183.pdf"
+    },
+    {
+      "docId": 3372870,
+      "date": "2026-02-23",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/SD/text/HB1298/id/3372870",
+      "stateUrl": "https://mylrc.sdlegislature.gov/api/Documents/304625.pdf"
+    },
+    {
+      "docId": 3388472,
+      "date": "2026-03-09",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/SD/text/HB1298/id/3388472",
+      "stateUrl": "https://mylrc.sdlegislature.gov/api/Documents/306452.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-18",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-02-23",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Judiciary Hearing"
+    },
+    {
+      "date": "2026-03-03",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Randy Deibert",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Matt Roby",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Amber Arlint",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Eric Emery",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Amber Hulse",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Erik Muckey",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Tim Reisch",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Sauder",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 8,
+  "votes": [
+    {
+      "date": "2026-02-23",
+      "desc": "Do Pass Amended",
+      "yea": 13,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/SD/rollcall/HB1298/id/1641546"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Do Pass Amended",
+      "yea": 64,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/SD/rollcall/HB1298/id/1643259"
+    },
+    {
+      "date": "2026-03-03",
+      "desc": "Do Pass",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/SD/rollcall/HB1298/id/1652304"
+    },
+    {
+      "date": "2026-03-05",
+      "desc": "Do Pass Amended",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/SD/rollcall/HB1298/id/1655467"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

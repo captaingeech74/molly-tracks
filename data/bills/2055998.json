@@ -1,0 +1,72 @@
+{
+  "id": 2055998,
+  "hash": "4fcf22d734fe663383b5229bf5cff9a2",
+  "state": "MO",
+  "number": "SB1027",
+  "title": "Enacts provisions relating to the use of automated license plate reader systems",
+  "description": "Enacts provisions relating to the use of automated license plate reader systems",
+  "url": "https://legiscan.com/MO/bill/SB1027/2026",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=485",
+  "session": {
+    "id": 2239,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-07",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation, Infrastructure and Public Safety",
+  "history": [
+    {
+      "date": "2025-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "S First Read",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Second Read and Referred S Transportation, Infrastructure and Public Safety Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3289040,
+      "date": "2025-12-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB1027/id/3289040",
+      "stateUrl": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1027.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Rick Brattin",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

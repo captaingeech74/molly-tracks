@@ -1,0 +1,66 @@
+{
+  "id": 2098541,
+  "hash": "c943ddc51af64002281b74a511b16b23",
+  "state": "NJ",
+  "number": "A3584",
+  "title": "Permits Government Records Council staff attorneys to adjudicate certain government records complaints.",
+  "description": "Permits Government Records Council staff attorneys to adjudicate certain government records complaints.",
+  "url": "https://legiscan.com/NJ/bill/A3584/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A3584",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "State and Local Government",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3337615,
+      "date": "2026-01-08",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A3584/id/3337615",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3584_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Louis Greenwald",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Christopher Tully",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

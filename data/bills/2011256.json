@@ -1,0 +1,72 @@
+{
+  "id": 2011256,
+  "hash": "6a3b774f678357c1f5376c5115232d50",
+  "state": "MN",
+  "number": "SF2850",
+  "title": "Use of cameras prohibition for traffic safety enforcement",
+  "description": "Use of cameras prohibition for traffic safety enforcement",
+  "url": "https://legiscan.com/MN/bill/SF2850/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2850/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-20",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2025-03-20",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Referred to Transportation",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3181871,
+      "date": "2025-03-19",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF2850/id/3181871",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2850/versions/0/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Bill Lieske",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Nathan Wesenberg",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

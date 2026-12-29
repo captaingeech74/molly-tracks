@@ -1,0 +1,84 @@
+{
+  "id": 2079939,
+  "hash": "923e7e926ee6899411ad750fdf3678b5",
+  "state": "KY",
+  "number": "HB375",
+  "title": "AN ACT relating to automated license plate readers.",
+  "description": "Create a new section of KRS Chapter 189 to define \"automated license plate reader\" or \"ALPR\"; prohibit the use, deployment, and maintenance of an ALPR system; allow a person to bring a civil action for a violation and allow recovery of actual and punitive damages; make the use, deployment, and maintenance of an ALPR system a Class D felony and set a fine of $10,000.",
+  "url": "https://legiscan.com/KY/bill/HB375/2026",
+  "stateUrl": "https://apps.legislature.ky.gov/record/26RS/hb375.html",
+  "session": {
+    "id": 2247,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-14",
+      "action": "to Committee on Committees (H)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "to Transportation (H)",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3316976,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KY/text/HB375/id/3316976",
+      "stateUrl": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb375/orig_bill.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "T.J. Roberts",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kimberly Banta",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daniel Grossberg",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

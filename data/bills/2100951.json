@@ -1,0 +1,379 @@
+{
+  "id": 2100951,
+  "hash": "e7ef844e92073cefe703883d6639df74",
+  "state": "CA",
+  "number": "SB923",
+  "title": "Consumer privacy requests: deletion request records and request submission methods.",
+  "description": "An act to amend Sections 1798.105 and 1798.130 of the Civil Code, relating to privacy.",
+  "url": "https://legiscan.com/CA/bill/SB923/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB923",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2026-09-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-28",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "From printer. May be acted upon on or after February 28.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Set for hearing April 6.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on P., D.T., & C.P.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 7. Noes 0. Page 3741.) (April 6). Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Set for hearing April 20.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-20",
+      "action": "April 20 hearing: Placed on APPR. suspense file.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-08",
+      "action": "Set for hearing May 14.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-14",
+      "action": "From committee: Do pass. (Ayes 5. Noes 0. Page 4257.) (May 14).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-14",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Read third time. Passed. (Ayes 31. Noes 0. Page 4484.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-27",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-04",
+      "action": "Referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-09",
+      "action": "June 16 set for first hearing canceled at the request of author.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-06-11",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on P. & C.P.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-06-24",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. (Ayes 11. Noes 2.) (June 23). Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-05",
+      "action": "August 5 set for first hearing. Placed on suspense file.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Assembly Rule 63 suspended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-13",
+      "action": "From committee: Do pass. (Ayes 11. Noes 2.) (August 13).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-08-13",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-20",
+      "action": "Read third time and amended.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-20",
+      "action": "Ordered to third reading.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-26",
+      "action": "Read third time. Passed. (Ayes 49. Noes 14. Page 6570.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-08-26",
+      "action": "In Senate. Concurrence in Assembly amendments pending.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-08-27",
+      "action": "Assembly amendments concurred in. (Ayes 37. Noes 0. Page 6023.) Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-09-02",
+      "action": "Enrolled and presented to the Governor at 3 p.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-27",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-09-27",
+      "action": "Chaptered by Secretary of State. Chapter 482, Statutes of 2026.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3340074,
+      "date": "2026-01-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB923/id/3340074",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB923#99INT"
+    },
+    {
+      "docId": 3402564,
+      "date": "2026-03-23",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB923/id/3402564",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB923#98AMD"
+    },
+    {
+      "docId": 3448002,
+      "date": "2026-06-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB923/id/3448002",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB923#97AMD"
+    },
+    {
+      "docId": 3456321,
+      "date": "2026-08-20",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB923/id/3456321",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB923#96AMD"
+    },
+    {
+      "docId": 3457450,
+      "date": "2026-08-30",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB923/id/3457450",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB923#95ENR"
+    },
+    {
+      "docId": 3460510,
+      "date": "2026-09-27",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB923/id/3460510",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB923#94CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-06",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Privacy, Digital Technologies, and Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-04-20",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-05-14",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2026-06-23",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Josh Becker",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-04-06",
+      "desc": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1678143"
+    },
+    {
+      "date": "2026-04-20",
+      "desc": "Placed on suspense file",
+      "yea": 7,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1685855"
+    },
+    {
+      "date": "2026-05-14",
+      "desc": "Do pass",
+      "yea": 5,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1698457"
+    },
+    {
+      "date": "2026-05-27",
+      "desc": "Senate 3rd Reading SB923 Becker",
+      "yea": 31,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1702560"
+    },
+    {
+      "date": "2026-06-23",
+      "desc": "Do pass and be re-referred to the Committee on [Appropriations]",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1711266"
+    },
+    {
+      "date": "2026-08-13",
+      "desc": "Do pass",
+      "yea": 11,
+      "nay": 2,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1724567"
+    },
+    {
+      "date": "2026-08-26",
+      "desc": "SB 923 Becker Senate Third Reading By Schiavo",
+      "yea": 49,
+      "nay": 14,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1726337"
+    },
+    {
+      "date": "2026-08-27",
+      "desc": "Unfinished Business SB923 Becker Concurrence",
+      "yea": 37,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB923/id/1726640"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,93 @@
+{
+  "id": 2129631,
+  "hash": "7622841379c7427d04323a092d5907ba",
+  "state": "MN",
+  "number": "HF3966",
+  "title": "Transit and bicycle related parking enforcement through use of transit obstruction camera systems authorized, penalty established, data practices provided, and money appropriated.",
+  "description": "Transit and bicycle related parking enforcement through use of transit obstruction camera systems authorized, penalty established, data practices provided, and money appropriated.",
+  "url": "https://legiscan.com/MN/bill/HF3966/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3966/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-03-05",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Transportation Finance and Policy",
+  "history": [
+    {
+      "date": "2026-03-05",
+      "action": "Introduction and first reading, referred to Transportation Finance and Policy",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3385854,
+      "date": "2026-03-05",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/HF3966/id/3385854",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3966/versions/0/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-16",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Transportation Finance and Policy"
+    },
+    {
+      "date": "2026-03-17",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Transportation Finance and Policy"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Katie Jones",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Larry Kraft",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Erin Koegel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julie Greene",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 2112432,
+  "hash": "3b3bb3535cb3f73af4962e0b3540fc02",
+  "state": "MD",
+  "number": "HB1045",
+  "title": "Prescription Drug Monitoring Program - Data Disclosure to Federal Law Enforcement - Limitation",
+  "description": "Altering the circumstances under which the Prescription Drug Monitoring Program is required to disclose prescription monitoring data to a federal law enforcement agency to prohibit the disclosure if the Protected Health Care Commission determines that the data is sensitive health services information that has been determined by the Secretary of Health to be legally protected health care.",
+  "url": "https://legiscan.com/MD/bill/HB1045/2026",
+  "stateUrl": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB1045?ys=2026RS",
+  "session": {
+    "id": 2240,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-09",
+      "action": "First Reading Health",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Hearing 2/26 at 1:00 p.m.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Hearing canceled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Withdrawn by Sponsor",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3356362,
+      "date": "2026-02-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MD/text/HB1045/id/3356362",
+      "stateUrl": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1045f.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-26",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "House Health Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Bonnie Cullison",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

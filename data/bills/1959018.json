@@ -1,0 +1,269 @@
+{
+  "id": 1959018,
+  "hash": "3baf0c33e2aee6e87215c5d89305d873",
+  "state": "IL",
+  "number": "HB2992",
+  "title": "HOPE PILOT PROGRAM",
+  "description": "Creates the Healing Opportunities through Psilocybin Equity Pilot Program Act. Details findings, purposes, statutory construction, and definitions. Establishes the Illinois Psilocybin Advisory Board within the Department of Financial and Professional Regulation. Provides duties of the Board. Provides that the Department of Public Health, the Department of Agriculture, the Department of Financial and Professional Regulation, the Illinois State Police, and the Department of Revenue have certain duties, functions, and powers under the Act. Provides for a program development period, with certain requirements. Provides for different types of licenses starting on or before July 1 of the year 3 years after the effective date of the Act, with certain requirements. Provides immunity from certain criminal civil liability for a licensee or licensee representative with respect to manufacture, delivery, and possession of psilocybin products. Provides requirements for psilocybin services. Provides for discipline of licensees. Provides for civil and criminal penalties for violations. Provides for certain administrative hearings. Limits home rule. Imposes a tax upon purchasers for the privilege of using psilocybin at a rate of 15% of the purchase price. Establishes the Psilocybin Control and Regulation Fund and the Illinois Psilocybin Fund as special funds in the State Treasury for certain purposes. Makes other provisions. Amends the Freedom of Information Act to exempt certain information under the Healing Opportunities through Psilocybin Equity Pilot Program Act from disclosure. Amends the State Finance Act and the Illinois Independent Tax Tribunal Act of 2012 to make conforming changes. Amends the Illinois Vehicle Code to add psilocybin or psilocin as defined in the Healing Opportunities Through Psilocybin Equity Pilot Program Act to provisions regarding driving while under the influence. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB2992/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2992&GAID=18&DocTypeID=HB&LegId=161253&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-02-06",
+      "action": "Filed with the Clerk by Rep. Theresa Mah",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-06",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-06",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Added Chief Co-Sponsor Rep. La Shawn K. Ford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added Chief Co-Sponsor Rep. Lindsey LaPointe",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added Chief Co-Sponsor Rep. Stephanie A. Kifowit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added Chief Co-Sponsor Rep. Harry Benton",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added Co-Sponsor Rep. Yolonda Morris",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added Co-Sponsor Rep. Sonya M. Harper",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-27",
+      "action": "Added Co-Sponsor Rep. Anna Moeller",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Hoan Huynh",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Nicolle Grasse",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Gregg Johnson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-21",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Assigned to Executive Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "To Cannabis & Intoxicating Products Subcommittee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3104602,
+      "date": "2025-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB2992/id/3104602",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201041&DocName=10400HB2992&DocNum=2992&DocTypeID=HB&LegID=161253&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-12",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2025-03-20",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 122B",
+      "description": "Executive Committee Hearing"
+    },
+    {
+      "date": "2026-03-26",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "Room 118",
+      "description": "House Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Theresa Mah",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "LaShawn Ford",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lindsey LaPointe",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Stephanie Kifowit",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Harry Benton",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Yolanda Morris",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sonya Harper",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Anna Moeller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Hoan Huynh",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nicolle Grasse",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Rick Ryan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Gregg Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 13,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 77,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

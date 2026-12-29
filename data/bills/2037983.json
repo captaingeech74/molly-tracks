@@ -1,0 +1,129 @@
+{
+  "id": 2037983,
+  "hash": "2a9f38122fc9e1f912c7ffd944db6055",
+  "state": "US",
+  "number": "SB2144",
+  "title": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff.",
+  "description": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff.",
+  "url": "https://legiscan.com/US/bill/SB2144/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2144/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 2,
+  "statusDate": "2025-10-10",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-06-23",
+      "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-29",
+      "action": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-29",
+      "action": "Measure laid before Senate by unanimous consent. (consideration: CR S6844)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-29",
+      "action": "S.Amdt.3916 Amendment SA 3916 agreed to in Senate by Unanimous Consent.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-29",
+      "action": "S.Amdt.3916 Amendment SA 3916 proposed by Senator Thune for Senator Klobuchar. In the nature of a substitute.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-09-29",
+      "action": "Passed Senate with an amendment by Unanimous Consent. (text: CR S6841-6842)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-08",
+      "action": "Message on Senate action sent to the House.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-10-10",
+      "action": "Received in the House.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-10-10",
+      "action": "Held at the desk.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3260628,
+      "date": "2025-07-03",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB2144/id/3260628",
+      "stateUrl": "https://www.congress.gov/119/bills/s2144/BILLS-119s2144is.pdf"
+    },
+    {
+      "docId": 3271180,
+      "date": "2025-09-30",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/US/text/SB2144/id/3271180",
+      "stateUrl": "https://www.congress.gov/119/bills/s2144/BILLS-119s2144es.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-07-30",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "SD-342",
+      "description": "Senate Homeland Security and Governmental Affairs Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Amy Klobuchar",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ted Cruz",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

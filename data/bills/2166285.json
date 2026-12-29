@@ -1,0 +1,184 @@
+{
+  "id": 2166285,
+  "hash": "947a09672e62abaa480a8b8fb03cfacb",
+  "state": "NJ",
+  "number": "A5828",
+  "title": "Modifies laws on data brokers and disclosure of personal information.",
+  "description": "Modifies laws on data brokers and disclosure of personal information.",
+  "url": "https://legiscan.com/NJ/bill/A5828/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5828",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 3,
+  "statusDate": "2026-12-17",
+  "body": "A",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "Introduced, Referred to Assembly State and Local Government Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Reported from Assembly Comm. as a Substitute, 2nd Reading",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Passed by the Assembly (46-22-0)",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Received in the Senate without Reference, 2nd Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Substituted for S5045 (SCS)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Passed Senate (Passed Both Houses) (36-3)",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469122,
+      "date": "2026-12-04",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/A5828/id/3469122",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5828_I1.HTM"
+    },
+    {
+      "docId": 3470949,
+      "date": "2026-12-11",
+      "type": "Amended",
+      "url": "https://legiscan.com/NJ/text/A5828/id/3470949",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5828_R1.HTM"
+    },
+    {
+      "docId": 3472452,
+      "date": "2026-12-15",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/NJ/text/A5828/id/3472452",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5828_U1.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Committee Room 16, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly State and Local Government Hearing"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:30",
+      "type": "Hearing",
+      "location": "Committee Room 11, 4th Floor, State House Annex, Trenton, NJ",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "William Moen",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "John McKeon",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Raj Mukherji",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-12-10",
+      "desc": "Assembly State and Local Government Committee: Reported with Amendments",
+      "yea": 5,
+      "nay": 1,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5828/id/1730047"
+    },
+    {
+      "date": "2026-12-14",
+      "desc": "Assembly Appropriations Committee: Reported with Substitution",
+      "yea": 10,
+      "nay": 4,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5828/id/1730213"
+    },
+    {
+      "date": "2026-12-17",
+      "desc": "Senate Floor: Substitute for S5045 (Voice Vote)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A5828/id/1730429"
+    },
+    {
+      "date": "2026-12-17",
+      "desc": "Assembly Floor: Third Reading - Final Passage",
+      "yea": 46,
+      "nay": 22,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/NJ/rollcall/A5828/id/1730536"
+    },
+    {
+      "date": "2026-12-17",
+      "desc": "Senate Floor: Third Reading - Final Passage",
+      "yea": 36,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/NJ/rollcall/A5828/id/1730537"
+    }
+  ],
+  "searchTopics": [
+    "data-brokers",
+    "comprehensive"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

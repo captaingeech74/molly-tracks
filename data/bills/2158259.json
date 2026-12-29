@@ -1,0 +1,132 @@
+{
+  "id": 2158259,
+  "hash": "dbeabc6c5d175081a750dbbbeb3c2399",
+  "state": "OH",
+  "number": "HB1009",
+  "title": "Enact the Stop Flock Abuse Act",
+  "description": "To enact sections 5507.01, 5507.02, and 5507.99 of the Revised Code to regulate the use of automated license plate recognition systems and mass surveillance technology and to name this act the Stop Flock Abuse Act.",
+  "url": "https://legiscan.com/OH/bill/HB1009/2025",
+  "stateUrl": "https://www.legislature.ohio.gov/legislation/136/hb1009",
+  "session": {
+    "id": 2190,
+    "name": "136th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-09-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "General Government",
+  "history": [
+    {
+      "date": "2026-09-14",
+      "action": "Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-10",
+      "action": "Referred to committee: General Government",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3459448,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/OH/text/HB1009/id/3459448",
+      "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1009/00_IN/pdf/"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Johnathan Newman",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Bernard Willis",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tim Barhorst",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gary Click",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Jack Daniels",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Thomas Hall",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Angela King",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Roy Klopfenstein",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Brian Lampton",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Beth Lear",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Bob Peterson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Tracy Richardson",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 12,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 96,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

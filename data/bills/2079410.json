@@ -1,0 +1,148 @@
+{
+  "id": 2079410,
+  "hash": "3bd66a6b2c6b19ae156e0829997ce5c2",
+  "state": "VA",
+  "number": "HB1250",
+  "title": "Technology Governance and Coordination Program; established, report, sunset.",
+  "description": "Department of Law; Technology Governance and Coordination Program; report. Directs the Office of the Attorney General to establish a Technology Governance and Coordination Program to support the Commonwealth's response to emergent technologies, including artificial intelligence, algorithmic systems, biometric systems, and automated decision-making tools. The bill requires the Office of the Attorney General to submit an annual report to the Joint Commission on Technology and Science by December 1, 2026.",
+  "url": "https://legiscan.com/VA/bill/HB1250/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB1250",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-14",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Appropriations",
+  "history": [
+    {
+      "date": "2026-01-14",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26105031D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-14",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Assigned HST sub: Communications",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Subcommittee recommends reporting (9-Y 0-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Reported from Communications, Technology and Innovation (20-Y 2-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Motion to refer to Appropriations agreed to",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Referred to Committee on Appropriations",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB1250)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Left in Committee Appropriations",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3316379,
+      "date": "2026-01-14",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB1250/id/3316379",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB1250/text/HB1250"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-09",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation: Communications Hearing"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "House Committee Room C - 206",
+      "description": "House Communications, Technology and Innovation Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Bonita Anthony",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-09",
+      "desc": "Subcommittee recommends reporting (9-Y 0-N)",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB1250/id/1626019"
+    },
+    {
+      "date": "2026-02-09",
+      "desc": "Reported from Communications, Technology and Innovation (20-Y 2-N)",
+      "yea": 20,
+      "nay": 2,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB1250/id/1626020"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

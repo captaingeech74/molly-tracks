@@ -1,0 +1,152 @@
+{
+  "id": 2101942,
+  "hash": "d26b9ac8bae1b73f9f4ab231d6e55119",
+  "state": "MI",
+  "number": "HB5493",
+  "title": "Law enforcement: other; guidelines for use of registration plate reader systems; provide for. Creates new act. TIE BAR WITH: HB 5492'26",
+  "description": "Law enforcement: other; guidelines for use of registration plate reader systems; provide for. Creates new act. TIE BAR WITH: HB 5492'26",
+  "url": "https://legiscan.com/MI/bill/HB5493/2025",
+  "stateUrl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5493",
+  "session": {
+    "id": 2183,
+    "name": "103rd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Introduced By Representative Rep. Jimmie Wilson Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Read A First Time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Referred To Committee On Judiciary",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Bill Electronically Reproduced 01/29/2026",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341215,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MI/text/HB5493/id/3341215",
+      "stateUrl": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5493.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-04-22",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 521, House Office Building",
+      "description": "House Judiciary"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Douglas Wozniak",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharon MacDonell",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julie Brixie",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Reggie Miller",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kelly Breen",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Matt Longjohn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mike McFall",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jaime Greene",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 24,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

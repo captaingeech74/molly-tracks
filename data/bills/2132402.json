@@ -1,0 +1,127 @@
+{
+  "id": 2132402,
+  "hash": "7e103ee95e0fef938df3b5078057f3a0",
+  "state": "HI",
+  "number": "SR56",
+  "title": "Urging The Division Of Boating And Ocean Recreation Of The Department Of Land And Natural Resources To Develop A Progressive Enforcement Framework For Parking Violations In Parking Lots Under Its Jurisdiction; Ensure Proper Use Of Parking Areas By Intended Users; And Improve The Prevalence And Clarity Of Signage Regarding Parking Regulations, Fees, And Penalties.",
+  "description": "Urging The Division Of Boating And Ocean Recreation Of The Department Of Land And Natural Resources To Develop A Progressive Enforcement Framework For Parking Violations In Parking Lots Under Its Jurisdiction; Ensure Proper Use Of Parking Areas By Intended Users; And Improve The Prevalence And Clarity Of Signage Regarding Parking Regulations, Fees, And Penalties.",
+  "url": "https://legiscan.com/HI/bill/SR56/2026",
+  "stateUrl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=56&year=2026",
+  "session": {
+    "id": 2245,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-03-12",
+      "action": "Offered.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-19",
+      "action": "Referred to WLA.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-27",
+      "action": "The committee(s) on WLA has scheduled a public hearing on 03-30-26 1:00PM; Conference Room 224 &amp; Videoconference.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "The committee(s) on WLA recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in WLA were as follows: 4 Aye(s): Senator(s) Lee, C., Inouye, Lamosao, DeCorte; Aye(s) with reservations: none ; 0 No(es): none; and 1 Excused: Senator(s) Chang.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-08",
+      "action": "Reported from WLA (Stand. Com. Rep. No. 3547) with recommendation of adoption, as amended (SD 1).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-08",
+      "action": "One Day Notice 04-09-26.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Report and Resolution Adopted, as amended (SD 1).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Certified copies of resolutions sent, 05-12-26.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3392106,
+      "date": "2026-03-11",
+      "type": "Introduced",
+      "url": "https://legiscan.com/HI/text/SR56/id/3392106",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SR56_.HTM"
+    },
+    {
+      "docId": 3414535,
+      "date": "2026-04-08",
+      "type": "Amended",
+      "url": "https://legiscan.com/HI/text/SR56/id/3414535",
+      "stateUrl": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SR56_SD1_.HTM"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-30",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Conference Room 224 & Videoconference",
+      "description": "Senate Water, Land, and Agriculture Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Sharon Moriwaki",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-30",
+      "desc": "Senate Water, Land, and Agriculture: Passed, With Amendments",
+      "yea": 4,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/HI/rollcall/SR56/id/1673571"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,146 @@
+{
+  "id": 2102267,
+  "hash": "9ba7b4ad90dabdabb7e10201958d6530",
+  "state": "IL",
+  "number": "SB3003",
+  "title": "PROP TX-INCOME PROPERTY",
+  "description": "Amends the Property Tax Code. Provides that, in counties in which the county board so provides, by ordinance or resolution, owners of income-producing properties in the county shall file physical descriptions of their properties with the chief county assessment officer upon request of the chief county assessment officer. Sets forth the period of time during which those provisions apply. Provides that the request for information shall include an individualized statement specifying all physical description information that the assessor's office has on record or recorded against the property and shall contain a statement that the owner may confirm the information if no changes are required. Imposes certain penalties if the property owner fails to respond to a request for information. Amends the Freedom of Information Act to provide that financial records and data related to real estate income, expenses, and occupancy submitted by or on behalf of a property owner to a chief county assessment officer, except if submitted as part of an assessment appeal, are exempt from disclosure. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB3003/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3003&GAID=18&DocTypeID=SB&LegId=165506&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-29",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-01-29",
+      "action": "Filed with Secretary by Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Added as Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Added as Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Added as Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-04",
+      "action": "Added as Co-Sponsor Sen. Robert Peters",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Michael W. Halpin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-23",
+      "action": "Added as Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3341699,
+      "date": "2026-01-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3003/id/3341699",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206853&DocName=10400SB3003&DocNum=3003&DocTypeID=SB&LegID=165506&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Celina Villanueva",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mark Walker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mattie Hunter",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Javier Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Robert Peters",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Halpin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 7,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

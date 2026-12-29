@@ -1,0 +1,73 @@
+{
+  "id": 2076413,
+  "hash": "17588857be5b392b52bcfb3cfb6725a7",
+  "state": "NJ",
+  "number": "S2783",
+  "title": "Expands protections under \"Daniel's Law\"; requires Office of Information Privacy to establish portal for prohibiting disclosure of personal information by private entities and establishes penalties for failure to comply.",
+  "description": "Expands protections under \"Daniel's Law\"; requires Office of Information Privacy to establish portal for prohibiting disclosure of personal information by private entities and establishes penalties for failure to comply.",
+  "url": "https://legiscan.com/NJ/bill/S2783/2026",
+  "stateUrl": "https://www.njleg.state.nj.us/bill-search/2026/S2783",
+  "session": {
+    "id": 2250,
+    "name": "2026-2027 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-13",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3313433,
+      "date": "2026-01-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NJ/text/S2783/id/3313433",
+      "stateUrl": "https://pub.njleg.gov/Bills/2026/S3000/2783_I1.HTM"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Gordon Johnson",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nilsa Cruz-Perez",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Patrick Diegnan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "comprehensive"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

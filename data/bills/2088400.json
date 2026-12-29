@@ -1,0 +1,293 @@
+{
+  "id": 2088400,
+  "hash": "d6ee091c6cb10c856e78e27ef14c1b17",
+  "state": "ID",
+  "number": "S1225",
+  "title": "Amends existing law to establish provisions regarding public university president searches and to revise provisions regarding certain records.",
+  "description": "EDUCATION -- Amends existing law to establish provisions regarding public university president searches and to revise provisions regarding certain records.",
+  "url": "https://legiscan.com/ID/bill/S1225/2026",
+  "stateUrl": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1225/",
+  "session": {
+    "id": 2246,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-02-23",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-21",
+      "action": "Introduced; read first time; referred to JR for Printing",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Reported Printed; referred to Education",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Reported out of committee; to 14th Order for amendment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Placed in the Committee of the Whole",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Reported out without recommendation, as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Amendments ordered printed; referred for engrossment",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Amendments reported printed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Reported engrossed, filed for first reading, as amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Read first time as amended, filed for Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-30",
+      "action": "Read second time as amended, filed for Third reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Read third time in full as amended -- PASSED 34-0-1",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Title apvd",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "to House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Received from the Senate, Filed for First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Read First Time, Referred to Education",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Reported out of Committee with Do Pass Recommendation, Filed for Second Reading",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Read second time; Filed for Third Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "U.C. to hold place on third reading calendar one legislative day",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Read Third Time in Full -- PASSED 67-1-2",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Title apvd",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-13",
+      "action": "Returned From House Passed; referred to enrolling",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-16",
+      "action": "Reported enrolled; signed by President; to House for signature of Speaker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Received from Senate; Signed by Speaker; Returned to Senate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Reported signed by the Speaker & ordered delivered to Governor",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Session Law Chapter 3 Effective: 02/23/2026",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3326142,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/ID/text/S1225/id/3326142",
+      "stateUrl": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/S1225.pdf"
+    },
+    {
+      "docId": 3335204,
+      "date": "",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/ID/text/S1225/id/3335204",
+      "stateUrl": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/S1225E1.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-26",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room WW55",
+      "description": "Senate Education Committee"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "10:30",
+      "type": "Executive Session",
+      "location": "Senate Floor",
+      "description": "14th Order Calendar"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "09:45",
+      "type": "Executive Session",
+      "location": "Senate Floor",
+      "description": "Second Reading Calendar"
+    },
+    {
+      "date": "2026-02-02",
+      "time": "11:00",
+      "type": "Executive Session",
+      "location": "Senate Floor",
+      "description": "Third Reading Calendar"
+    },
+    {
+      "date": "2026-02-09",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "Room EW41",
+      "description": "House Education Committee"
+    },
+    {
+      "date": "2026-02-10",
+      "time": "11:00",
+      "type": "Executive Session",
+      "location": "House Floor",
+      "description": "Second Reading Calendar"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "11:00",
+      "type": "Executive Session",
+      "location": "House Floor",
+      "description": "Third Reading Calendar"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "11:00",
+      "type": "Executive Session",
+      "location": "House Floor",
+      "description": "Third Reading Calendar"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Education Committee",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-02",
+      "desc": "Senate Third Reading",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/ID/rollcall/S1225/id/1621023"
+    },
+    {
+      "date": "2026-02-12",
+      "desc": "House Third Reading",
+      "yea": 67,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/ID/rollcall/S1225/id/1631876"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,894 @@
+{
+  "id": 1961586,
+  "hash": "7150799286d1a92059a00af5a4fd2f0d",
+  "state": "IL",
+  "number": "HB3363",
+  "title": "STATE PUBLIC DEFENDER",
+  "description": "Reinserts the provisions of the engrossed bill with the following changes. Deletes provision that the initial State Public defender shall be nominated by the Illinois Public Defender Association and appointed for a 2-year term by a majority vote of the Supreme Court. Provides that the initial State Public Defender shall be appointed for a 2-year term by a majority vote of the Illinois Supreme Court. Deletes provision that the State Public Defender shall adopt rules, instructions, and orders, consistent with the State Public Defender Act to further define the organization of the Office of State Public Defender and the duties of employees of the Office of the State Public Defender. Provides that the State Public Defender may (rather than shall) appoint a deputy public defender for each regional office. Provides that the Office of the State Public Defender may (rather than shall) hire and train new State-employed personnel to carry out the Office's duties under the Act. Provides that the State Public Defender must be an attorney licensed to practice law in the State whose practice of law has clearly demonstrated experience in the representation of persons accused of crime; who has been licensed to practice law in this State or in another state for at least 5 years; who has had administrative experience; and who is dedicated to the goals of providing high quality representation for eligible persons and to improving the quality of defense services generally (rather than have criminal defense experience). In the amendatory changes to the Counties Code, makes changes to the appointment provisions concerning the Chief County Public Defender and to the State reimbursement for the compensation of the Chief County Public Defender and Assistant Public Defenders. Makes other technical changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/HB3363/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3363&GAID=18&DocTypeID=HB&LegId=161896&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2025-08-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-07",
+      "action": "Filed with the Clerk by Rep. Dave Vella",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-03",
+      "action": "Added Chief Co-Sponsor Rep. Kevin John Olickal",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Lindsey LaPointe",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-06",
+      "action": "Added Co-Sponsor Rep. Kelly M. Cassidy",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-11",
+      "action": "Assigned to Judiciary - Criminal Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Do Pass / Short Debate Judiciary - Criminal Committee; 010-005-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Added Co-Sponsor Rep. Will Guzzardi",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Added Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Added Co-Sponsor Rep. Eva-Dina Delgado",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Added Co-Sponsor Rep. Angelica Guerrero-Cuellar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Removed Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Added Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-20",
+      "action": "Removed Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Added Co-Sponsor Rep. Jennifer Gong-Gershowitz",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-24",
+      "action": "Added Co-Sponsor Rep. Dagmara Avelar",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Daniel Didech",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Katie Stuart",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Rick Ryan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Tracy Katz Muhl",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Martha Deuter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Margaret Croke",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Janet Yang Rohr",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "Added Co-Sponsor Rep. Natalie A. Manley",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "House Floor Amendment No. 1 Filed with Clerk by Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "House Floor Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added Co-Sponsor Rep. Nabeela Syed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "House Floor Amendment No. 1 Rules Refers to Judiciary - Criminal Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Added Co-Sponsor Rep. Marcus C. Evans, Jr.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "House Floor Amendment No. 1 Recommends Be Adopted Judiciary - Criminal Committee; 008-005-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Chief Co-Sponsor Rep. Justin Slaughter",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Chief Co-Sponsor Rep. Lisa Davis",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Norma Hernandez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Lilian Jiménez",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Martin J. Moylan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "House Floor Amendment No. 1 Adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Placed on Calendar Order of 3rd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Third Reading - Short Debate - Passed 072-041-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Terra Costa Howard",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-09",
+      "action": "Added Co-Sponsor Rep. Michael J. Kelly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Arrive in Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Placed on Calendar Order of First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Chief Senate Sponsor Sen. Robert Peters",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-10",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Added as Alternate Co-Sponsor Sen. Cristina Castro",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Added as Alternate Co-Sponsor Sen. Laura Ellman",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-30",
+      "action": "Added as Alternate Co-Sponsor Sen. Adriane L. Johnson",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Added as Alternate Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-01",
+      "action": "Added as Alternate Co-Sponsor Sen. Mike Simmons",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-06",
+      "action": "Added as Alternate Co-Sponsor Sen. Robert F. Martwick",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Added as Alternate Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-08",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Rule 2-10 Committee Deadline Established As May 23, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Assigned to Executive",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Added as Alternate Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Added as Alternate Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Robert Peters",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-13",
+      "action": "Added as Alternate Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Added as Alternate Chief Co-Sponsor Sen. Willie Preston",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Added as Alternate Co-Sponsor Sen. Paul Faraci",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Added Co-Sponsor Rep. Sonya M. Harper",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-21",
+      "action": "Added as Alternate Co-Sponsor Sen. Lakesia Collins",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-22",
+      "action": "Added as Alternate Co-Sponsor Sen. Emil Jones, III",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-23",
+      "action": "Rule 2-10 Committee Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Added as Alternate Co-Sponsor Sen. Graciela Guzmán",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Added Co-Sponsor Rep. Michael Crawford",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Senate Committee Amendment No. 2 Filed with Secretary by Sen. Robert Peters",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-27",
+      "action": "Senate Committee Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Senate Committee Amendment No. 2 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate Committee Amendment No. 3 Filed with Secretary by Sen. Robert Peters",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate Committee Amendment No. 3 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate Committee Amendment No. 3 Assignments Refers to Executive",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Waive Posting Notice",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Rule 2-10 Third Reading/Passage Deadline Established As June 1, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate Committee Amendment No. 2 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Senate Committee Amendment No. 3 Adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Do Pass as Amended Executive; 008-004-000",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-29",
+      "action": "Placed on Calendar Order of 2nd Reading May 30, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Second Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-30",
+      "action": "Placed on Calendar Order of 3rd Reading May 31, 2025",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Third Reading - Passed; 036-019-000",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 1 Tabled Pursuant to Rule 5-4(a)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Arrived in House",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Placed on Calendar Order of Concurrence Senate Amendment(s) 2, 3",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 2 Motion Filed Concur Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 3 Motion Filed Concur Rep. Dave Vella",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 2 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 3 Motion to Concur Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 2 Motion to Concur Recommends Be Adopted Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 3 Motion to Concur Recommends Be Adopted Rules Committee; 005-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Added Co-Sponsor Rep. Matt Hanson",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Motion Filed to Suspend House Rule(s) for Immediate Consideration Rep. Bob Morgan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Motion Prevailed to Suspend Rule 073-039-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 2 House Concurs 077-036-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Senate Committee Amendment No. 3 House Concurs 077-036-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "House Concurs",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-05-31",
+      "action": "Passed Both Houses",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-06-24",
+      "action": "Sent to the Governor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Governor Approved",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Effective Date July 1, 2026; some provisions",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Effective Date January 1, 2027; some provisions",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-08-15",
+      "action": "Public Act . . . . . . . . . 104-0300",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3107791,
+      "date": "2025-02-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB3363/id/3107791",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201684&DocName=10400HB3363&DocNum=3363&DocTypeID=HB&LegID=161896&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3207933,
+      "date": "2025-04-09",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IL/text/HB3363/id/3207933",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201684&DocName=10400HB3363eng&DocNum=3363&DocTypeID=HB&LegID=161896&GAID=18&SessionID=114&SpecSess=&Session="
+    },
+    {
+      "docId": 3251482,
+      "date": "2025-06-04",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IL/text/HB3363/id/3251482",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201684&DocName=10400HB3363enr&DocNum=3363&DocTypeID=HB&LegID=161896&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-03-18",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Judiciary - Criminal Committee Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "Room D-1 Stratton Building",
+      "description": "Judiciary - Criminal Committee Hearing"
+    },
+    {
+      "date": "2025-05-29",
+      "time": "19:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Executive Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Dave Vella",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Kevin Olickal",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Justin Slaughter",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Davis",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lindsey LaPointe",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Kelly Cassidy",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Will Guzzardi",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Eva Dina Delgado",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angelica Guerrero-Cuellar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jennifer Gong-Gershowitz",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Dagmara Avelar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daniel Didech",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 46,
+  "votes": [
+    {
+      "date": "2025-04-09",
+      "desc": "Third Reading in House",
+      "yea": 72,
+      "nay": 41,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1542294"
+    },
+    {
+      "date": "2025-05-31",
+      "desc": "Third Reading in Senate",
+      "yea": 36,
+      "nay": 19,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1582633"
+    },
+    {
+      "date": "2025-05-31",
+      "desc": "Concurrence in House",
+      "yea": 77,
+      "nay": 36,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1582854"
+    },
+    {
+      "date": "2025-05-31",
+      "desc": "Concurrence in House",
+      "yea": 77,
+      "nay": 36,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1582855"
+    },
+    {
+      "date": "2025-03-18",
+      "desc": "House Judiciary - Criminal Committee",
+      "yea": 6,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1721406"
+    },
+    {
+      "date": "2025-04-08",
+      "desc": "House Judiciary - Criminal Committee",
+      "yea": 8,
+      "nay": 5,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1721407"
+    },
+    {
+      "date": "2025-05-29",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1721408"
+    },
+    {
+      "date": "2025-05-29",
+      "desc": "Senate Executive Committee",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1721409"
+    },
+    {
+      "date": "2025-05-29",
+      "desc": "Senate Executive Committee",
+      "yea": 8,
+      "nay": 4,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IL/rollcall/HB3363/id/1721410"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

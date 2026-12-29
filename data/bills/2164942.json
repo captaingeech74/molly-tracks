@@ -1,0 +1,60 @@
+{
+  "id": 2164942,
+  "hash": "46f2540978c6284883c16f997c55bdff",
+  "state": "MO",
+  "number": "SB84",
+  "title": "Creates provisions relating to the misuse of an automated license plate reader",
+  "description": "Creates provisions relating to the misuse of an automated license plate reader",
+  "url": "https://legiscan.com/MO/bill/SB84/2027",
+  "stateUrl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=241",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3469527,
+      "date": "2026-12-07",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/SB84/id/3469527",
+      "stateUrl": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB84.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Raychel Proudie",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

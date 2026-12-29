@@ -1,0 +1,396 @@
+{
+  "id": 2069282,
+  "hash": "bfd578ed59557e0bb07fbcec7859909b",
+  "state": "IN",
+  "number": "SB0291",
+  "title": "Court security.",
+  "description": "Court security. Establishes a procedure to prevent certain personal information of a protected judicial individual from being publically available by a public agency. Creates a civil cause of action against a public agency that fails to remove certain personal information of a protected individual. Repeals current code concerning the supreme court sheriff. Allows the supreme court and the court of appeals to each appoint a court marshal and allows each appointed court marshal to hire deputy court marshals. Requires a court marshal to ensure the safety and security of the court. Requires a supreme court marshal and a court of appeals court marshal to carry out certain responsibilities. Provides that a court marshal is entitled to qualified immunity for acts performed in the course of official duties. Specifies that a court marshal has limited police powers and is required to notify the local law enforcement agency as soon as practicable when a security threat is detected. Allows the marshal appointed by the court of appeals to provide for the safety and security of the tax court.",
+  "url": "https://legiscan.com/IN/bill/SB0291/2026",
+  "stateUrl": "https://iga.in.gov/legislative/2026/bills/senate/291/details",
+  "session": {
+    "id": 2234,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-03-05",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-12",
+      "action": "Authored by Senator Baldwin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "First reading: referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-12",
+      "action": "Senator Carrasco added as second author",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Committee report: do pass, adopted",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Senator Koch added as third author",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Senator Young M added as coauthor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Amendment #4 (Baldwin) prevailed; voice vote",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Second reading: amended, ordered engrossed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Senators Brown L, Freeman, Taylor G, Randolph added as coauthors",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Senator Pol added as coauthor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Senators Glick, Clark added as coauthors",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Third reading: passed; Roll Call 86: yeas 44, nays 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "House sponsor: Representative Steuerwald",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Cosponsor: Representative Jeter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senator Deery added as coauthor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senator Alexander added as coauthor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Senator Schmitt added as coauthor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Referred to the House",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "First reading: referred to Committee on Courts and Criminal Code",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Representative Haggard added as cosponsor",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Committee report: amend do pass, adopted",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Amendment #2 (Ireland) prevailed; voice vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Amendment #1 (Gore) prevailed; voice vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Second reading: amended, ordered engrossed",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Third reading: passed; Roll Call 230: yeas 95, nays 0",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Returned to the Senate with amendments",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-17",
+      "action": "Motion to concur filed",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Senate concurred with House amendments; Roll Call 288: yeas 47, nays 0",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Signed by the President Pro Tempore",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Signed by the Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-27",
+      "action": "Signed by the President of the Senate",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Signed by the Governor",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-05",
+      "action": "Public Law 139",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3303998,
+      "date": "2026-01-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IN/text/SB0291/id/3303998",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0291/SB0291.01.INTR.pdf"
+    },
+    {
+      "docId": 3319791,
+      "date": "2026-01-15",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/IN/text/SB0291/id/3319791",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0291/SB0291.02.COMS.pdf"
+    },
+    {
+      "docId": 3329754,
+      "date": "2026-01-22",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IN/text/SB0291/id/3329754",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0291/SB0291.03.ENGS.pdf"
+    },
+    {
+      "docId": 3349785,
+      "date": "2026-02-05",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/IN/text/SB0291/id/3349785",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0291/SB0291.04.COMH.pdf"
+    },
+    {
+      "docId": 3353218,
+      "date": "2026-02-09",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/IN/text/SB0291/id/3353218",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0291/SB0291.05.ENGH.pdf"
+    },
+    {
+      "docId": 3376544,
+      "date": "2026-02-25",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/IN/text/SB0291/id/3376544",
+      "stateUrl": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0291/SB0291.06.ENRH.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-14",
+      "time": "13:00",
+      "type": "Hearing",
+      "location": "Room 130",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2026-02-04",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Room 156-A",
+      "description": "House Courts and Criminal Code Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Scott Baldwin",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cyndi Carrasco",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Eric Koch",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Michael Young",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Brown",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Aaron Freeman",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Greg Taylor",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Lonnie Randolph",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Susan Glick",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Brett Clark",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rodney Pol",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Spencer Deery",
+      "party": "R",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 17,
+  "votes": [
+    {
+      "date": "2026-01-26",
+      "desc": "Senate - Third reading",
+      "yea": 44,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IN/rollcall/SB0291/id/1617132"
+    },
+    {
+      "date": "2026-02-10",
+      "desc": "House - Third reading",
+      "yea": 95,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IN/rollcall/SB0291/id/1628195"
+    },
+    {
+      "date": "2026-02-25",
+      "desc": "Senate - Senate concurred with House amendments",
+      "yea": 47,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/IN/rollcall/SB0291/id/1644898"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

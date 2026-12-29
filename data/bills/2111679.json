@@ -1,0 +1,78 @@
+{
+  "id": 2111679,
+  "hash": "e22bff41a0555ff1ffe5cca32d0cfac2",
+  "state": "WV",
+  "number": "HB5337",
+  "title": "Relating to protection of personal information",
+  "description": "The purpose of this bill is to provide that protection of personal information applies to members of the Legislature.",
+  "url": "https://legiscan.com/WV/bill/HB5337/2026",
+  "stateUrl": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5337&year=2026&sessiontype=RS&btype=bill",
+  "session": {
+    "id": 2254,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-09",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-02-09",
+      "action": "Filed for introduction",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "To Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-09",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-09",
+      "action": "To House Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3352867,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WV/text/HB5337/id/3352867",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb5337%20intr.htm&yr=2026&sesstype=RS&i=5337"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Kayla Young",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

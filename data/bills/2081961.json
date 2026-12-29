@@ -1,0 +1,126 @@
+{
+  "id": 2081961,
+  "hash": "39a5bb2bc7a76bba4264c59897c7b4e2",
+  "state": "AZ",
+  "number": "HB2630",
+  "title": "Election officers; privacy protections",
+  "description": "Election officers; privacy protections",
+  "url": "https://legiscan.com/AZ/bill/HB2630/2026",
+  "stateUrl": "https://apps.azleg.gov/BillStatus/BillOverview/84444",
+  "session": {
+    "id": 2235,
+    "name": "Fifty-seventh Legislature - Second Regular Session (2026)",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-22",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Federalism, Military Affairs & Elections",
+  "history": [
+    {
+      "date": "2026-01-22",
+      "action": "Introduced in House and read first time",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Assigned to House FMAE Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-22",
+      "action": "Assigned to House RULES Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "House read second time",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3319137,
+      "date": "2026-01-15",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/HB2630/id/3319137",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/hb2630p.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Lorena Austin",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Anna Abeytia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cesar Aguilar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Junelle Cavero",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Quanta Crews",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Brian Garcia",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Nancy Gutierrez",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarah Liguori",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Betty Villegas",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 9,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

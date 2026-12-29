@@ -1,0 +1,236 @@
+{
+  "id": 1940174,
+  "hash": "9a5cc512a0206e8c407e1424e06dc190",
+  "state": "IL",
+  "number": "HB1747",
+  "title": "VEH REGISTRATION-LICENSE REQ",
+  "description": "Amends the Illinois Vehicle Code. Requires every applicant for the registration of a motor vehicle to present, at the time of submission of an application for registration, a valid driver's license or identification card. Provides that if an applicant for the registration of a motor vehicle is registering via the mail or an Electronic Registration and Title transaction, the applicant may present a copy of the applicant's driver's license or identification card via the mail or an Electronic Registration and Title transaction.",
+  "url": "https://legiscan.com/IL/bill/HB1747/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1747&GAID=18&DocTypeID=HB&LegId=159101&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-01-24",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2025-01-24",
+      "action": "Filed with the Clerk by Rep. Joe C. Sosnowski",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-01-28",
+      "action": "First Reading",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-01-28",
+      "action": "Referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-02-18",
+      "action": "Assigned to Transportation: Regulation, Roads & Bridges",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-10",
+      "action": "House Committee Amendment No. 1 Filed with Clerk by Rep. Joe C. Sosnowski",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-10",
+      "action": "House Committee Amendment No. 1 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-12",
+      "action": "House Committee Amendment No. 1 Rules Refers to Transportation: Regulation, Roads & Bridges",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "House Committee Amendment No. 1 Adopted in Transportation: Regulation, Roads & Bridges; by Voice Vote",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-18",
+      "action": "Do Pass as Amended / Short Debate Transportation: Regulation, Roads & Bridges; 019-000-000",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-03-19",
+      "action": "Placed on Calendar 2nd Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Added Co-Sponsor Rep. Patrick Sheehan",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-03-26",
+      "action": "Held on Calendar Order of Second Reading - Short Debate",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "House Floor Amendment No. 2 Filed with Clerk by Rep. Joe C. Sosnowski",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "House Floor Amendment No. 2 Referred to Rules Committee",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-07",
+      "action": "House Floor Amendment No. 2 Rules Refers to Transportation: Regulation, Roads & Bridges",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-08",
+      "action": "House Floor Amendment No. 2 Recommends Be Adopted Transportation: Regulation, Roads & Bridges; 016-000-000",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Rule 19(a) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2025-04-11",
+      "action": "House Floor Amendment No. 2 Rule 19(c) / Re-referred to Rules Committee",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3077781,
+      "date": "2025-01-24",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/HB1747/id/3077781",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=198891&DocName=10400HB1747&DocNum=1747&DocTypeID=HB&LegID=159101&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-25",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 413 Stratton Building",
+      "description": "Transportation: Regulation, Roads & Bridges Hearing"
+    },
+    {
+      "date": "2025-03-04",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 413 Stratton Building",
+      "description": "Transportation: Regulation, Roads & Bridges Hearing"
+    },
+    {
+      "date": "2025-03-11",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 413 Stratton Building",
+      "description": "Transportation: Regulation, Roads & Bridges Hearing"
+    },
+    {
+      "date": "2025-03-18",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 114",
+      "description": "Transportation: Regulation, Roads & Bridges Hearing"
+    },
+    {
+      "date": "2025-03-19",
+      "time": "16:00",
+      "type": "Hearing",
+      "location": "114 and Virtual Room 1",
+      "description": "Transportation: Regulation, Roads & Bridges Hearing"
+    },
+    {
+      "date": "2025-04-08",
+      "time": "14:00",
+      "type": "Hearing",
+      "location": "Room 413 Stratton Building",
+      "description": "Transportation: Regulation, Roads & Bridges Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Joe Sosnowski",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Patrick Sheehan",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [
+    {
+      "date": "2025-03-18",
+      "desc": "House Trans: Regulation, Roads &amp; Bridges Committee",
+      "yea": 9,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB1747/id/1719159"
+    },
+    {
+      "date": "2025-04-08",
+      "desc": "House Trans: Regulation, Roads &amp; Bridges Committee",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/IL/rollcall/HB1747/id/1719160"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 92,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

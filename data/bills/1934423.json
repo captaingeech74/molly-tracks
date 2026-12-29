@@ -1,0 +1,365 @@
+{
+  "id": 1934423,
+  "hash": "cbf5fff2f756fa2b72b41a1015f16265",
+  "state": "NE",
+  "number": "LB525",
+  "title": "Adopt the Agricultural Data Privacy Act and the Conversational Artificial Intelligence Safety Act",
+  "description": "Adopt the Agricultural Data Privacy Act and the Conversational Artificial Intelligence Safety Act",
+  "url": "https://legiscan.com/NE/bill/LB525/2025",
+  "stateUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=59601",
+  "session": {
+    "id": 2185,
+    "name": "109th Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-17",
+  "body": "L",
+  "currentBody": "L",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-01-22",
+      "action": "Date of introduction",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2025-01-24",
+      "action": "Referred to Banking, Commerce and Insurance Committee",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2025-01-27",
+      "action": "Notice of hearing for February 03, 2025",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-07",
+      "action": "Title printed. Carryover bill",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Jacobson AM1710 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Notice of hearing for February 17, 2026 on AM1710",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Jacobson AM2076 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Jacobson priority bill",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Placed on General File with AM2221",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Banking, Commerce and Insurance AM2221 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-03",
+      "action": "Jacobson AM2284 to AM2221 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "McKinney MO508 Indefinitely postpone pursuant to Rule 6, Sec. 3(f) filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "McKinney MO509 Bracket until April 17, 2026 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-09",
+      "action": "McKinney MO510 Recommit to the Banking, Commerce and Insurance Committee filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Jacobson AM2444 to AM2221 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "McKinney MO508 withdrawn",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "McKinney MO509 withdrawn",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "McKinney MO510 withdrawn",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Jacobson AM2284 withdrawn",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Jacobson AM2444 adopted",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Cavanaugh, J. AM2849 to AM2221 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Cavanaugh, J. AM2849 adopted",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Banking, Commerce and Insurance AM2221 adopted",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Jacobson AM1710 withdrawn",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Jacobson AM2076 withdrawn",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-24",
+      "action": "Advanced to Enrollment and Review Initial",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Placed on Select File with ER166",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-03-30",
+      "action": "Enrollment and Review ER166 filed",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Enrollment and Review ER166 adopted",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-01",
+      "action": "Advanced to Enrollment and Review for Engrossment",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-04-07",
+      "action": "Placed on Final Reading",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Dispensing of reading at large approved",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "Passed on Final Reading 49-0-0",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-10",
+      "action": "President/Speaker signed",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Presented to Governor on April 10, 2026",
+      "chamber": "L",
+      "major": false
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Approved by Governor on April 14, 2026",
+      "chamber": "L",
+      "major": true
+    },
+    {
+      "date": "2026-04-17",
+      "action": "Provisions/portions of LB1185 amended into LB525 by AM2444",
+      "chamber": "L",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3071657,
+      "date": "2025-01-22",
+      "type": "Introduced",
+      "url": "https://legiscan.com/NE/text/LB525/id/3071657",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Intro/LB525.pdf"
+    },
+    {
+      "docId": 3412865,
+      "date": "2026-04-07",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/NE/text/LB525/id/3412865",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Final/LB525.pdf"
+    },
+    {
+      "docId": 3412866,
+      "date": "2026-04-07",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/NE/text/LB525/id/3412866",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Engrossed/LB525.pdf"
+    },
+    {
+      "docId": 3421062,
+      "date": "2026-04-17",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/NE/text/LB525/id/3421062",
+      "stateUrl": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB525.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Hearing"
+    },
+    {
+      "date": "2025-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Banking, Commerce and Insurance Hearing"
+    },
+    {
+      "date": "2026-02-17",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "Room 1507",
+      "description": "Banking, Commerce and Insurance Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Michael Jacobson",
+      "party": "N",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-03-24",
+      "desc": "Jacobson AM2444 adopted",
+      "yea": 31,
+      "nay": 0,
+      "passed": true,
+      "chamber": "L",
+      "url": "https://legiscan.com/NE/rollcall/LB525/id/1668553"
+    },
+    {
+      "date": "2026-03-24",
+      "desc": "Cavanaugh, J. AM2849 adopted",
+      "yea": 34,
+      "nay": 0,
+      "passed": true,
+      "chamber": "L",
+      "url": "https://legiscan.com/NE/rollcall/LB525/id/1668554"
+    },
+    {
+      "date": "2026-03-24",
+      "desc": "Banking, Commerce and Insurance AM2221 adopted",
+      "yea": 32,
+      "nay": 0,
+      "passed": true,
+      "chamber": "L",
+      "url": "https://legiscan.com/NE/rollcall/LB525/id/1668555"
+    },
+    {
+      "date": "2026-03-24",
+      "desc": "Advanced to Enrollment and Review Initial",
+      "yea": 35,
+      "nay": 0,
+      "passed": true,
+      "chamber": "L",
+      "url": "https://legiscan.com/NE/rollcall/LB525/id/1668556"
+    },
+    {
+      "date": "2026-04-10",
+      "desc": "Passed on Final Reading 49-0-0",
+      "yea": 49,
+      "nay": 0,
+      "passed": true,
+      "chamber": "L",
+      "url": "https://legiscan.com/NE/rollcall/LB525/id/1680234"
+    }
+  ],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

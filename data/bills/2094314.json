@@ -1,0 +1,431 @@
+{
+  "id": 2094314,
+  "hash": "0e0f98de6427abbef84e02c165cbcd49",
+  "state": "IL",
+  "number": "SB2906",
+  "title": "TRANSPORT NETWORK LABOR",
+  "description": "Creates the Transportation Network Driver Labor Relations Act. Defines \"transportation network driver\" as an individual who operates a motor vehicle that: (i) is owned, leased, or otherwise authorized for use by the individual; (ii) is not a taxicab or for-hire public passenger vehicle; (iii) is used to provide transportation network company services; and (iv) operates under the license of a transportation network company. Provides that transportation network drivers have the right of self-organization, to form, join, or assist transportation network driver organizations, and to bargain collectively. Sets forth provisions concerning unfair work practices; the prevention of unfair work practices; the designation of bargaining representatives; administrative fees; bargaining, impasse resolution procedures, and final determinations by the Department of Labor; applicability of other labor standards; rulemaking; and public records. Amends the Freedom of Information Act and the Labor Dispute Act to make conforming changes. Effective immediately.",
+  "url": "https://legiscan.com/IL/bill/SB2906/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2906&GAID=18&DocTypeID=SB&LegId=165253&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-27",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-01-27",
+      "action": "Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-27",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Assigned to Labor",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Added as Co-Sponsor Sen. Michael W. Halpin",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Added as Co-Sponsor Sen. Bill Cunningham",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Added as Co-Sponsor Sen. Mike Porfirio",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Added as Co-Sponsor Sen. Michael E. Hastings",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Added as Co-Sponsor Sen. Christopher Belt",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-11",
+      "action": "Added as Co-Sponsor Sen. Rachel Ventura",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Added as Co-Sponsor Sen. Paul Faraci",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate Committee Amendment No. 1 Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-06",
+      "action": "Senate Committee Amendment No. 1 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Committee Amendment No. 1 Assignments Refers to Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Added as Co-Sponsor Sen. Graciela Guzmán",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Senate Committee Amendment No. 1 Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Javier L. Cervantes",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Omar Aquino",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Mattie Hunter",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Celina Villanueva",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-11",
+      "action": "Added as Co-Sponsor Sen. Robert F. Martwick",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Added as Co-Sponsor Sen. Mary Edly-Allen",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-12",
+      "action": "Sponsor Removed Sen. Christopher Belt",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-13",
+      "action": "Rule 2-10 Committee Deadline Established As March 27, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-27",
+      "action": "Rule 2-10 Committee Deadline Established As April 24, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-14",
+      "action": "Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-24",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 15, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-30",
+      "action": "Added as Co-Sponsor Sen. Mark L. Walker",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Senate Committee Amendment No. 1 Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-05",
+      "action": "Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Senate Committee Amendment No. 2 Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-06",
+      "action": "Senate Committee Amendment No. 2 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-12",
+      "action": "Senate Committee Amendment No. 2 Pursuant to Senate Rule 3-8(b-1), the following amendments will remain in the Committee on Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-15",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 22, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Added as Co-Sponsor Sen. Emil Jones, III",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Senate Committee Amendment No. 1 Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-19",
+      "action": "Postponed - Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-20",
+      "action": "Added as Chief Co-Sponsor Sen. Mike Simmons",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-21",
+      "action": "Added as Co-Sponsor Sen. Karina Villa",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-22",
+      "action": "Rule 2-10 Committee/3rd Reading Deadline Established As May 31, 2026",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 3 Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 3 Referred to Assignments",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-27",
+      "action": "Senate Committee Amendment No. 3 Assignments Refers to Labor",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Committee Amendment No. 1 Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-06-01",
+      "action": "Senate Committee Amendment No. 3 Rule 3-9(a) / Re-referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3333039,
+      "date": "2026-01-27",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB2906/id/3333039",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206600&DocName=10400SB2906&DocNum=2906&DocTypeID=SB&LegID=165253&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-03-10",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Labor Committee Hearing"
+    },
+    {
+      "date": "2026-04-28",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Labor Committee Hearing"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "17:00",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Labor Committee Hearing"
+    },
+    {
+      "date": "2026-05-19",
+      "time": "16:30",
+      "type": "Hearing",
+      "location": "Room 212",
+      "description": "Senate Labor Committee Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ram Villivalam",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Mike Simmons",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Halpin",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "William Cunningham",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mike Porfirio",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Michael Hastings",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Rachel Ventura",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Paul Faraci",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Graciela Guzman",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Javier Cervantes",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Omar Aquino",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Mattie Hunter",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 18,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 73,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

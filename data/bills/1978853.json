@@ -1,0 +1,111 @@
+{
+  "id": 1978853,
+  "hash": "8fa0638de1c87d8b66eb6b563275fee4",
+  "state": "CA",
+  "number": "SB620",
+  "title": "Energy utility data.",
+  "description": "An act to add Section 25234 to the Public Resources Code, and to add Section 8382 to the Public Utilities Code, relating to energy.",
+  "url": "https://legiscan.com/CA/bill/SB620/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB620",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 6,
+  "statusDate": "2026-02-02",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-20",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-21",
+      "action": "From printer. May be acted upon on or after March 23.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-03-05",
+      "action": "Referred to Com. on E., U & C.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-11",
+      "action": "Set for hearing April 29.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "From committee with author's amendments. Read second time and amended. Re-referred to Com. on E., U & C.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-21",
+      "action": "April 29 set for first hearing canceled at the request of author.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Returned to Secretary of Senate pursuant to Joint Rule 56.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3135015,
+      "date": "2025-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB620/id/3135015",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB620#99INT"
+    },
+    {
+      "docId": 3217295,
+      "date": "2025-04-21",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB620/id/3217295",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB620#98AMD"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-29",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1200",
+      "description": "Senate Energy, Utilities and Communications Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Henry Stern",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 89,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

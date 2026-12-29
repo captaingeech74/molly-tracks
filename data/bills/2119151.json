@@ -1,0 +1,179 @@
+{
+  "id": 2119151,
+  "hash": "145fbe1f5e572600a19685c4c4ad0feb",
+  "state": "MN",
+  "number": "SF3699",
+  "title": "Omnibus Immigration Enforcement and Civil Remedies",
+  "description": "Omnibus Immigration Enforcement and Civil Remedies",
+  "url": "https://legiscan.com/MN/bill/SF3699/2025",
+  "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3699/",
+  "session": {
+    "id": 2151,
+    "name": "94th Legislature 2025-2026",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-19",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-02-19",
+      "action": "Introduction and first reading",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-19",
+      "action": "Referred to Judiciary and Public Safety",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Author added Hawj",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-26",
+      "action": "Author added Champion",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-02",
+      "action": "Author added Oumou Verbeten",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Comm report: To pass as amended",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-03-25",
+      "action": "Second reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-04-15",
+      "action": "Author added Murphy",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Author stricken Murphy",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-07",
+      "action": "Author added Fateh",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Special Order: Amended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-05-11",
+      "action": "Third reading Passed as amended",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3366448,
+      "date": "2026-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MN/text/SF3699/id/3366448",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3699/versions/0/pdf/"
+    },
+    {
+      "docId": 3404498,
+      "date": "2026-03-25",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF3699/id/3404498",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3699/versions/1/pdf/"
+    },
+    {
+      "docId": 3434902,
+      "date": "2026-05-12",
+      "type": "Engrossed",
+      "url": "https://legiscan.com/MN/text/SF3699/id/3434902",
+      "stateUrl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3699/versions/2/pdf/"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-02-20",
+      "time": "10:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary and Public Safety"
+    },
+    {
+      "date": "2026-03-19",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "",
+      "description": "Senate Judiciary and Public Safety"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Ronald Latz",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Foung Hawj",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Bobby Champion",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Clare Oumou Verbeten",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    },
+    {
+      "name": "Omar Fateh",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 5,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

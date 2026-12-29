@@ -1,0 +1,146 @@
+{
+  "id": 2068683,
+  "hash": "a55c7f9483dfc7a1ff3714e97b167ccd",
+  "state": "WA",
+  "number": "HB2332",
+  "title": "Concerning driver privacy protections.",
+  "description": "Concerning driver privacy protections.",
+  "url": "https://legiscan.com/WA/bill/HB2332/2025",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=2332&Year=2025&Initiative=false",
+  "session": {
+    "id": 2166,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Civil Rights & Judiciary",
+  "history": [
+    {
+      "date": "2026-01-08",
+      "action": "Prefiled for introduction.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-12",
+      "action": "First reading, referred to Civil Rights & Judiciary.",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Public hearing in the House Committee on Civil Rights & Judiciary at 10:30 AM.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3303306,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/HB2332/id/3303306",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2332.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-20",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "House Committee on Civil Rights & Judiciary",
+      "description": "House Committee on Civil Rights & Judiciary Public Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Osman Salahuddin",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Darya Farivar",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Liz Berry",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sharlett Mena",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Alex Ramel",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Julia Reed",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Janice Zahn",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Joe Fitzgibbon",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Chris Stearns",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lisa Callan",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Shelley Kloba",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Cindy Ryu",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 20,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

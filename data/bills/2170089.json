@@ -1,0 +1,66 @@
+{
+  "id": 2170089,
+  "hash": "5bbe24361816ca5f095d2b60aeaefe08",
+  "state": "SC",
+  "number": "H3683",
+  "title": "Automated License Plate Readers",
+  "description": "Amend The South Carolina Code Of Laws By Adding Section 23‑1‑235 So As To Define Terms Related To License Plate Reader Systems, To Provide That Only Certain Entities May Use An Automatic License Plate Reader System, And To Provide Guidelines For The Ways In Which Information Obtained Through The System May Be Used By Law Enforcement; And By Adding Section 57‑3‑786 So As To Authorize The Department Of Transportation To Permit Certain Cameras Used By Governmental Entities On Noninterstate Highway Rights Of Way.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3683/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3683&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-17",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3473962,
+      "date": "2026-12-17",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3683/id/3473962",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3683_20261217.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Joe White",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 2167983,
+  "hash": "6d3b9debafd1106a3243b2d10f8d8fe9",
+  "state": "SC",
+  "number": "H3635",
+  "title": "Technology Transparency",
+  "description": "Amend The South Carolina Code Of Laws By Adding Chapter 31 To Title 37 So As To Provide Definitions, To Provide That A Governmental Entity May Not Communicate With A Social Media Platform In Certain Instances, To Provide Applicability, To Provide Exemptions, To Provide For Certain Consumer Rights, To Provide For The Exercising Of Certain Rights, To Establish An Appeals Process, To Provide That Certain Contracts And Agreements That Waive Rights Are Void, To Provide That A Controller Shall Establish Methods To Submit Requests, To Provide For Duties For Controllers, To Provide For A Privacy Notice, To Provide For Duties Of A Processor, To Provide For A Data Protection Assessment, To Provide For Duties Of A Controller In Possession Of Deidentified Data, To Provide That A Controller May Not Engage In The Sale Of Certain Personal Data, To Provide For Actions That Are Not Restricted, To Provide For Third‑party Data Disclosure, To Provide That Certain Personal Data May Not Be Processed, And To Provide That A Violation Is An Unfair And Deceptive Trade Practice.view Full Text",
+  "url": "https://legiscan.com/SC/bill/H3635/2027",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3635&session=127&summary=B",
+  "session": {
+    "id": 2314,
+    "name": "127th General Assembly",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "Prefiled",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3471577,
+      "date": "2026-12-10",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/H3635/id/3471577",
+      "stateUrl": "https://www.scstatehouse.gov/sess127_2027-2028/prever/3635_20261210.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Brandon Guffey",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

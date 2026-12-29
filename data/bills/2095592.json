@@ -1,0 +1,96 @@
+{
+  "id": 2095592,
+  "hash": "834f4409f6afd629dc0c8e0fc5097d7a",
+  "state": "WV",
+  "number": "HB4868",
+  "title": "West Virginia Consumer Privacy Act of 2026",
+  "description": "The purpose of this bill is to enact the West Virginia Consumer Privacy Act of 2026.",
+  "url": "https://legiscan.com/WV/bill/HB4868/2026",
+  "stateUrl": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4868&year=2026&sessiontype=RS&btype=bill",
+  "session": {
+    "id": 2254,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-28",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-01-28",
+      "action": "Filed for introduction",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "To Judiciary",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-28",
+      "action": "Introduced in House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-28",
+      "action": "To House Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3334520,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WV/text/HB4868/id/3334520",
+      "stateUrl": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4868%20intr.htm&yr=2026&sesstype=RS&i=4868"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michael Hite",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Gary Howell",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Green",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Guy Ward",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 4,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

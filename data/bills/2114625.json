@@ -1,0 +1,132 @@
+{
+  "id": 2114625,
+  "hash": "0b609a855a60c5973440fcf0c1b8b617",
+  "state": "GA",
+  "number": "SB495",
+  "title": "\"Age-Appropriate Design Code Act\"; enact",
+  "description": "A BILL to be entitled an Act to amend Chapter 1 of Title 10 of the Official Code of Georgia Annotated, relating to selling and other trade practices, so as to enact the \"Age-Appropriate Design Code Act\"; to provide for definitions; to provide for effective dates; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "url": "https://legiscan.com/GA/bill/SB495/2025",
+  "stateUrl": "https://www.legis.ga.gov/legislation/73129",
+  "session": {
+    "id": 2167,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-11",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Children and Families",
+  "history": [
+    {
+      "date": "2026-02-11",
+      "action": "Senate Hopper",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-12",
+      "action": "Senate Read and Referred",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3359356,
+      "date": "2026-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/GA/text/SB495/id/3359356",
+      "stateUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/242364"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Sally Harrell",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Shawn Still",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ed Setzler",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Bo Hatchett",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Marty Harbin",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Carden Summers",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Frank Ginn",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ricky Williams",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Lee Anderson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Elena Parent",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Harold Jones",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Ben Watson",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 40,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

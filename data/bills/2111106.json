@@ -1,0 +1,74 @@
+{
+  "id": 2111106,
+  "hash": "7da4186bad351f886dbc048b2a3752c9",
+  "state": "IL",
+  "number": "SB3826",
+  "title": "HATE CRIMES-UNIFORM REPORTING",
+  "description": "Amends the Uniform Crime Reporting Act. Provides that each law enforcement agency shall submit a report to the Illinois State Police after receiving a complaint of a hate crime or other bias-related complaint within 2 weeks of receiving the complaint. Describes information to be contained in the report. Provides that, when handling a hate crime or bias-related complaint, each law enforcement agency shall (1) approach victims in a sensitive and supportive manner; (2) reassure victims that appropriate investigative and enforcement methods will be used by the law enforcement agency to properly address the bias incident; (3) as required by the facts and circumstances surrounding the suspected or confirmed bias incident, ensure that a thorough and complete initial response investigation and a follow-up investigation are conducted, including providing for appropriate community relations activities and crime prevention programs; (4) refer the victims and the witnesses to the appropriate Office of Victim-Witness Advocacy or the Division on Civil Rights; (5) interact with concerned community service organizations, civic groups, and religious institutions regarding the bias incident; and (6) effectively calm victims and reduce their fear and alienation through direct, ongoing official communication regarding the bias incident. Provides that the Illinois State Police must identify patterns and analyze the information reported to it for the purpose of connecting the information to other reported crimes or incidents, create a reporting form or process to receive this information, review all reports, and disseminate to potentially affected law enforcement agencies and create a process for the sharing of all the reported incidents with law enforcement agencies across the State. Provides that each law enforcement agency shall identify a point of contact in regard to hate crime reporting within the agency and provide the Illinois State Police with that person's name and contact information. Provides that the Illinois State Police shall adopt rules identifying other bias-related complaints that must be reported. Makes a conforming change. Amends the Freedom of Information Act to exempt reports and information received under the hate crime and bias-related incident reporting under the Uniform Crime Reporting Act.",
+  "url": "https://legiscan.com/IL/bill/SB3826/2025",
+  "stateUrl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3826&GAID=18&DocTypeID=SB&LegId=167234&SessionID=114",
+  "session": {
+    "id": 2176,
+    "name": "104th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-06",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Assignments",
+  "history": [
+    {
+      "date": "2026-02-06",
+      "action": "Filed with Secretary by Sen. Ram Villivalam",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-06",
+      "action": "First Reading",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-06",
+      "action": "Referred to Assignments",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3355718,
+      "date": "2026-02-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/IL/text/SB3826/id/3355718",
+      "stateUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208580&DocName=10400SB3826&DocNum=3826&DocTypeID=SB&LegID=167234&GAID=18&SessionID=114&SpecSess=&Session="
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ram Villivalam",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "topics": [
+    "daniels-law",
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 91,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

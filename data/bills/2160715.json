@@ -1,0 +1,96 @@
+{
+  "id": 2160715,
+  "hash": "9db0d51d35369f4be35f6adf8eb7227f",
+  "state": "VA",
+  "number": "HB1521",
+  "title": "Digital innovation & infrastructure; establishing rights in digital property & technology resources.",
+  "description": "Digital innovation and infrastructure; establishing rights in digital property and technology resources; requiring risk management policies for critical infrastructure facilities controlled by critical artificial intelligence systems; providing safe harbors; preempting local regulation; and providing for enforcement and remedies.",
+  "url": "https://legiscan.com/VA/bill/HB1521/2027",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB1521",
+  "session": {
+    "id": 2270,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-01-23",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Communications, Technology and Innovation",
+  "history": [
+    {
+      "date": "2026-01-23",
+      "action": "Presented and ordered printed 26106161D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-23",
+      "action": "Referred to Committee on Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Assigned HST sub: Communications",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Subcommittee recommends continuing to (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-07-21",
+      "action": "Continued from last session",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-11-17",
+      "action": "Left in Committee Communications, Technology and Innovation",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3463146,
+      "date": "2026-01-23",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB1521/id/3463146",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB1521/text/HB1521"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Wren Williams",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 86,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

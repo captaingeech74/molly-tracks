@@ -1,0 +1,334 @@
+{
+  "id": 2073073,
+  "hash": "5204154cdeb834a4ea5694ad9cef9666",
+  "state": "VA",
+  "number": "HB644",
+  "title": "FOIA; exemption for records of minors participating in certain programs run by state public bodies.",
+  "description": "Virginia Freedom of Information Act; exemption for records of minors participating in certain programs run by state bodies. Exempts from the mandatory disclosure requirements of the Virginia Freedom of Information Act the personal contact information of minors who are participating in a program, such as an apprenticeship or unpaid internship or externship, run by a state public body. The bill is a recommendation of the Virginia Freedom of Information Advisory Council.",
+  "url": "https://legiscan.com/VA/bill/HB644/2026",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB644",
+  "session": {
+    "id": 2237,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 4,
+  "statusDate": "2026-04-06",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-13",
+      "action": "Prefiled and ordered printed; Offered 01-14-2026 26100536D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-13",
+      "action": "Referred to Committee on General Laws",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB644)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-26",
+      "action": "Assigned HGL sub: Procurement/Open Government",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-27",
+      "action": "Subcommittee recommends reporting (10-Y 0-N)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-01-29",
+      "action": "Reported from General Laws (21-Y 0-N)",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-02",
+      "action": "Read first time",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Read second time and engrossed",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Read third time and passed House (97-Y 1-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Reconsideration of passage agreed to by House",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-04",
+      "action": "Passed House (98-Y 0-N 0-A)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Constitutional reading dispensed (on 1st reading)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-05",
+      "action": "Referred to Committee on General Laws and Technology",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-18",
+      "action": "Reported from General Laws and Technology (13-Y 1-N)",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Rules suspended",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Constitutional reading dispensed Block Vote (on 2nd reading) (40-Y 0-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-20",
+      "action": "Passed by for the day Block Vote (Voice Vote)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Read third time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-23",
+      "action": "Passed Senate (36-Y 2-N 0-A)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Enrolled",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Bill text as passed House and Senate (HB644ER)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Fiscal Impact Statement from Department of Planning and Budget (HB644)",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Signed by Speaker",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-02-25",
+      "action": "Signed by President",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Enrolled Bill communicated to Governor on March 10, 2026",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-03-10",
+      "action": "Governor's Action Deadline 11:59 p.m., April 13, 2026",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Approved by Governor-Chapter 189 (effective 7/1/2026)",
+      "chamber": "",
+      "major": true
+    },
+    {
+      "date": "2026-04-06",
+      "action": "Acts of Assembly Chapter text (CHAP0189)",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3308375,
+      "date": "2026-01-13",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB644/id/3308375",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB644/text/HB644"
+    },
+    {
+      "docId": 3374862,
+      "date": "2026-02-25",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/VA/text/HB644/id/3374862",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB644/text/HB644ER"
+    },
+    {
+      "docId": 3415670,
+      "date": "2026-04-06",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/VA/text/HB644/id/3415670",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20261/HB644/text/CHAP0189"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-27",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws: Procurement/Open Government Hearing"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "00:00",
+      "type": "Hearing",
+      "location": "House Committee Room B - 205",
+      "description": "House General Laws Hearing"
+    },
+    {
+      "date": "2026-02-18",
+      "time": "19:00",
+      "type": "Hearing",
+      "location": "Senate Room B, Room 306, General Assembly Building",
+      "description": "Senate General Laws and Technology Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Hillary Pugh Kent",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Nadarius Clark",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jackie Glass",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 3,
+  "votes": [
+    {
+      "date": "2026-01-27",
+      "desc": "Subcommittee recommends reporting (10-Y 0-N)",
+      "yea": 10,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1617850"
+    },
+    {
+      "date": "2026-01-29",
+      "desc": "Reported from General Laws (21-Y 0-N)",
+      "yea": 21,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1619970"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Read third time and passed House (97-Y 1-N 0-A)",
+      "yea": 97,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1623385"
+    },
+    {
+      "date": "2026-02-04",
+      "desc": "Passed House (98-Y 0-N 0-A)",
+      "yea": 98,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1623386"
+    },
+    {
+      "date": "2026-02-18",
+      "desc": "Reported from General Laws and Technology (13-Y 1-N)",
+      "yea": 13,
+      "nay": 1,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1637258"
+    },
+    {
+      "date": "2026-02-20",
+      "desc": "Constitutional reading dispensed Block Vote (on 2nd reading) (40-Y 0-N 0-A)",
+      "yea": 40,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1640056"
+    },
+    {
+      "date": "2026-02-23",
+      "desc": "Passed Senate (36-Y 2-N 0-A)",
+      "yea": 36,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/VA/rollcall/HB644/id/1641431"
+    }
+  ],
+  "searchTopics": [
+    "daniels-law"
+  ],
+  "topics": [
+    "daniels-law"
+  ],
+  "match": "weak",
+  "relevance": 97,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

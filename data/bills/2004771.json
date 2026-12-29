@@ -1,0 +1,87 @@
+{
+  "id": 2004771,
+  "hash": "94dbe91d225e4bcad60fd392a5bf4edd",
+  "state": "SC",
+  "number": "S0447",
+  "title": "License plate reader system",
+  "description": "Amend The South Carolina Code Of Laws By Adding Section 23-1-235 So As To Define Terms Related To License Plate Reader Systems, To Provide That Only Certain Entities May Use An Automatic License Plate Reader System, And To Provide Guidelines For The Ways In Which Information Obtained Through The System May Be Used By Law Enforcement; And By Adding Section 57-3-786 So As To Authorize The Department Of Transportation To Permit Certain Cameras Used By Governmental Entities On Non-interstate Highway Rights-of-way.",
+  "url": "https://legiscan.com/SC/bill/S0447/2025",
+  "stateUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0447&session=126&summary=B",
+  "session": {
+    "id": 2194,
+    "name": "126th General Assembly",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-03-12",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-03-12",
+      "action": "Introduced and read first time",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-12",
+      "action": "Referred to Committee on Judiciary",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-04-09",
+      "action": "Committee report: Favorable Judiciary",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3171186,
+      "date": "2025-03-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/SC/text/S0447/id/3171186",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/447_20250312.htm"
+    },
+    {
+      "docId": 3415165,
+      "date": "2026-04-09",
+      "type": "Comm Sub",
+      "url": "https://legiscan.com/SC/text/S0447/id/3415165",
+      "stateUrl": "https://www.scstatehouse.gov/sess126_2025-2026/prever/447_20260409.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-15",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "Gressette Room 105",
+      "description": "Senate Judiciary Subcommittee on 427, 447"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Brian Adams",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

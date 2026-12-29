@@ -1,0 +1,78 @@
+{
+  "id": 2038183,
+  "hash": "bc0daf2dd9ba52d13a64c0020176f308",
+  "state": "ME",
+  "number": "SP0800",
+  "title": "Joint Order, to Carry Over Certain Matters from the First Special Session of the 132nd Legislature",
+  "description": "Joint Order, to Carry Over Certain Matters from the First Special Session of the 132nd Legislature",
+  "url": "https://legiscan.com/ME/bill/SP0800/2025",
+  "stateUrl": "https://legislature.maine.gov/legis/bills/display_ps.asp?paper=SP0800&snum=132",
+  "session": {
+    "id": 2181,
+    "name": "132nd Legislature",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-06-25",
+  "body": "S",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-06-25",
+      "action": "On motion by Senator PIERCE of Cumberland READ and PASSED",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "Ordered sent down forthwith for concurrence",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "READ and PASSED.",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2025-06-25",
+      "action": "In concurrence. ORDERED SENT FORTHWITH.",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3258719,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/ME/text/SP0800/id/3258719",
+      "stateUrl": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0800&item=1&snum=132"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Teresa Pierce",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 93,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

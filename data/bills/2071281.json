@@ -1,0 +1,125 @@
+{
+  "id": 2071281,
+  "hash": "499a15c4d5e452a33ae9350a4a902a8f",
+  "state": "AZ",
+  "number": "SB1138",
+  "title": "Automated license plate readers",
+  "description": "Automated license plate readers",
+  "url": "https://legiscan.com/AZ/bill/SB1138/2026",
+  "stateUrl": "https://apps.azleg.gov/BillStatus/BillOverview/83915",
+  "session": {
+    "id": 2235,
+    "name": "Fifty-seventh Legislature - Second Regular Session (2026)",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-01-15",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Rules",
+  "history": [
+    {
+      "date": "2026-01-15",
+      "action": "Introduced in Senate and read first time",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Assigned to Senate ATT Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-15",
+      "action": "Assigned to Senate RULES Committee",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-01-20",
+      "action": "Senate read second time",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-02-24",
+      "action": "Senate ATT Committee action: do pass amended/strike-everything, voting: (6-3-1-0)",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3306035,
+      "date": "2026-01-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/AZ/text/SB1138/id/3306035",
+      "stateUrl": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1138p.htm"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-27",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "SHR 109",
+      "description": "Senate Appropriations, Transportation and Technology"
+    },
+    {
+      "date": "2026-02-03",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "SHR 109",
+      "description": "Senate Appropriations, Transportation and Technology"
+    },
+    {
+      "date": "2026-02-24",
+      "time": "08:00",
+      "type": "Hearing",
+      "location": "SHR 109",
+      "description": "Senate Appropriations, Transportation and Technology"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Mark Finchem",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2026-02-03",
+      "desc": "Senate Appropriations, Transportation and Technology Committee Action (HELD)",
+      "yea": 0,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AZ/rollcall/SB1138/id/1622579"
+    },
+    {
+      "date": "2026-02-24",
+      "desc": "Senate Appropriations, Transportation and Technology Committee Action (DPA/SE)",
+      "yea": 6,
+      "nay": 3,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/AZ/rollcall/SB1138/id/1643039"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

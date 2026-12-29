@@ -1,0 +1,66 @@
+{
+  "id": 2112004,
+  "hash": "1969778b30fbbd32aa71e453dfec8e48",
+  "state": "KS",
+  "number": "SB499",
+  "title": "Enacting the Kansas age-appropriate design code act to require businesses to assess and mitigate risks of compulsive use in minors, enacting the Kansas stopping likeness abuse by nonconsensual digital replicas act to create a private right of action for the unauthorized digital replication and distribution of individuals' digital likenesses and enacting the Kansas saving human connection act to prohibit deceptive practices and ensure transparency in chatbot interactions.",
+  "description": "Enacting the Kansas age-appropriate design code act to require businesses to assess and mitigate risks of compulsive use in minors, enacting the Kansas stopping likeness abuse by nonconsensual digital replicas act to create a private right of action for the unauthorized digital replication and distribution of individuals' digital likenesses and enacting the Kansas saving human connection act to prohibit deceptive practices and ensure transparency in chatbot interactions.",
+  "url": "https://legiscan.com/KS/bill/SB499/2025",
+  "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/sb499/",
+  "session": {
+    "id": 2178,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2026-02-09",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Federal and State Affairs",
+  "history": [
+    {
+      "date": "2026-02-09",
+      "action": "Senate Introduced",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-10",
+      "action": "Senate Referred to Committee on Federal and State Affairs",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3353184,
+      "date": "2026-02-09",
+      "type": "Introduced",
+      "url": "https://legiscan.com/KS/text/SB499/id/3353184",
+      "stateUrl": "https://kslegislature.gov/li/b2025_26/measures/documents/sb499_00_0000.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Federal and State Affairs",
+      "party": "",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+  "id": 2121526,
+  "hash": "7a7dcdd46f75549e8f5f54457bf5eeec",
+  "state": "CA",
+  "number": "AB2449",
+  "title": "Schoolbuses: stop signal arm enforcement system.",
+  "description": "An act to amend, repeal, and add Section 22454 of, to add and repeal Sections 22454.3 and 22454.6 of, and to repeal, add, repeal, and add Section 22454.5 of, the Vehicle Code, relating to schoolbuses.",
+  "url": "https://legiscan.com/CA/bill/AB2449/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2449",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-02-20",
+  "body": "A",
+  "currentBody": "A",
+  "committee": "Transportation",
+  "history": [
+    {
+      "date": "2026-02-20",
+      "action": "Read first time. To print.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2026-02-21",
+      "action": "From printer. May be heard in committee March 23.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2026-03-16",
+      "action": "Referred to Coms. on TRANS. and P. & C.P.",
+      "chamber": "A",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3371069,
+      "date": "2026-02-20",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/AB2449/id/3371069",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2449#99INT"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Michelle Rodriguez",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 95,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

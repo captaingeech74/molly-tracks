@@ -1,0 +1,66 @@
+{
+  "id": 2066152,
+  "hash": "2b72a6a9aecc9877e64ffbe5f3c825a3",
+  "state": "MS",
+  "number": "SB2015",
+  "title": "Mississippi Consumer Data Privacy Act; enact.",
+  "description": "An Act To Create The \"mississippi Consumer Data Privacy Act\"; To Authorize Consumers To Request That Businesses Disclose Certain Information; To Authorize Consumers To Request That Businesses Delete Personal Information Collected By Businesses; To Require Businesses To Disclose Certain Information To Consumers, To Inform Consumers Of Their Right To Request That Personal Information Be Deleted, And To Delete Personal Information Collected About Consumers Upon Request; To Authorize Consumers To Instruct Businesses To Not Sell The Consumers' Personal Information; To Authorize Consumers To Bring Civil Actions Against Businesses That Violate This Act; To Authorize The Attorney General To Bring Civil Actions Against Businesses That Violate This Act; To Require The Attorney General To Adopt Regulations To Further The Purposes Of This Act; And For Related Purposes.",
+  "url": "https://legiscan.com/MS/bill/SB2015/2026",
+  "stateUrl": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2015.xml",
+  "session": {
+    "id": 2249,
+    "name": "2026 Regular Session",
+    "yearStart": 2026,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 6,
+  "statusDate": "2026-02-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-01-06",
+      "action": "Referred To Judiciary, Division A",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2026-02-03",
+      "action": "Died In Committee",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3300615,
+      "date": "2026-01-06",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MS/text/SB2015/id/3300615",
+      "stateUrl": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2001-2099/SB2015IN.htm"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Angela Turner-Ford",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

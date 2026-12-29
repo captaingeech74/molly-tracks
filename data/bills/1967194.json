@@ -1,0 +1,126 @@
+{
+  "id": 1967194,
+  "hash": "66062f755663c69c6d8161d24c69726b",
+  "state": "VT",
+  "number": "H0210",
+  "title": "An act relating to an age-appropriate design code",
+  "description": "An act relating to an age-appropriate design code",
+  "url": "https://legiscan.com/VT/bill/H0210/2025",
+  "stateUrl": "https://legislature.vermont.gov/bill/status/2026/H.210",
+  "session": {
+    "id": 2195,
+    "name": "2025-2026 Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": true
+  },
+  "status": 1,
+  "statusDate": "2025-02-12",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Commerce and Economic Development",
+  "history": [
+    {
+      "date": "2025-02-12",
+      "action": "Read first time and referred to the Committee on Commerce and Economic Development",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3115818,
+      "date": "2025-02-12",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VT/text/H0210/id/3115818",
+      "stateUrl": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0210/H-0210%20As%20Introduced.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Monique Priestley",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    },
+    {
+      "name": "Michael Marcotte",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Angela Arsenault",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Sarita Austin",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Daisy Berbeco",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michelle Bos-Lun",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "David Bosch",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Michael Boutin",
+      "party": "R",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Lucy Boyden",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Jana Brown",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Mollie Burke",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    },
+    {
+      "name": "Elizabeth Burrows",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 53,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "weak",
+  "relevance": 98,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}

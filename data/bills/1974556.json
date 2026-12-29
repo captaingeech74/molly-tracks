@@ -1,0 +1,317 @@
+{
+  "id": 1974556,
+  "hash": "8e18a2445e8a10d1312a229cb5c4309a",
+  "state": "CA",
+  "number": "SB446",
+  "title": "Data breaches: customer notification.",
+  "description": "An act to amend Section 1798.82 of the Civil Code, relating to personal information.",
+  "url": "https://legiscan.com/CA/bill/SB446/2025",
+  "stateUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB446",
+  "session": {
+    "id": 2172,
+    "name": "2025-2026 Regular Session",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 4,
+  "statusDate": "2025-10-03",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2025-02-18",
+      "action": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-02-19",
+      "action": "From printer. May be acted upon on or after March 21.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-02-26",
+      "action": "Referred to Coms. on JUD. and APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-03-25",
+      "action": "Set for hearing April 1.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-02",
+      "action": "From committee: Do pass as amended and re-refer to Com. on APPR. (Ayes 12. Noes 0. Page 610.) (April 1).",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-03",
+      "action": "Read second time and amended. Re-referred to Com. on APPR.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-04-08",
+      "action": "Set for hearing April 21.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-21",
+      "action": "From committee: Be ordered to second reading pursuant to Senate Rule 28.8.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-04-22",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Read third time and amended.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-14",
+      "action": "Ordered to second reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-15",
+      "action": "Read second time. Ordered to third reading.",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2025-05-28",
+      "action": "Read third time. Passed. (Ayes 39. Noes 0. Page 1297.) Ordered to the Assembly.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-05-28",
+      "action": "In Assembly. Read first time. Held at Desk.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-06-05",
+      "action": "Referred to Coms. on P. & C.P., JUD., and APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-06-25",
+      "action": "From committee: Do pass and re-refer to Com. on JUD. with recommendation: To consent calendar. (Ayes 15. Noes 0.) (June 24). Re-referred to Com. on JUD.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-07-09",
+      "action": "From committee: Do pass and re-refer to Com. on APPR. with recommendation: To consent calendar. (Ayes 12. Noes 0.) (July 8). Re-referred to Com. on APPR.",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-08-20",
+      "action": "From committee: Do pass. Ordered to consent calendar. (Ayes 15. Noes 0.) (August 20).",
+      "chamber": "A",
+      "major": true
+    },
+    {
+      "date": "2025-08-21",
+      "action": "Read second time. Ordered to consent calendar.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-08-28",
+      "action": "Read third time. Passed. (Ayes 74. Noes 0. Page 2776.) Ordered to the Senate.",
+      "chamber": "A",
+      "major": false
+    },
+    {
+      "date": "2025-08-28",
+      "action": "In Senate. Ordered to engrossing and enrolling.",
+      "chamber": "S",
+      "major": true
+    },
+    {
+      "date": "2025-09-03",
+      "action": "Enrolled and presented to the Governor at 11 a.m.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-03",
+      "action": "Approved by the Governor.",
+      "chamber": "",
+      "major": false
+    },
+    {
+      "date": "2025-10-03",
+      "action": "Chaptered by Secretary of State. Chapter 319, Statutes of 2025.",
+      "chamber": "",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3129453,
+      "date": "2025-02-18",
+      "type": "Introduced",
+      "url": "https://legiscan.com/CA/text/SB446/id/3129453",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB446#99INT"
+    },
+    {
+      "docId": 3201535,
+      "date": "2025-04-03",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB446/id/3201535",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB446#98AMD"
+    },
+    {
+      "docId": 3237472,
+      "date": "2025-05-14",
+      "type": "Amended",
+      "url": "https://legiscan.com/CA/text/SB446/id/3237472",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB446#97AMD"
+    },
+    {
+      "docId": 3266810,
+      "date": "2025-08-29",
+      "type": "Enrolled",
+      "url": "https://legiscan.com/CA/text/SB446/id/3266810",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB446#96ENR"
+    },
+    {
+      "docId": 3272003,
+      "date": "2025-10-03",
+      "type": "Chaptered",
+      "url": "https://legiscan.com/CA/text/SB446/id/3272003",
+      "stateUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB446#95CHP"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2025-04-01",
+      "time": "15:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2100",
+      "description": "Senate Judiciary Hearing"
+    },
+    {
+      "date": "2025-04-21",
+      "time": "10:30",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 2200",
+      "description": "Senate Appropriations Hearing"
+    },
+    {
+      "date": "2025-06-24",
+      "time": "13:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Privacy And Consumer Protection Hearing"
+    },
+    {
+      "date": "2025-07-08",
+      "time": "08:30",
+      "type": "Hearing",
+      "location": "State Capitol, Room 437",
+      "description": "Assembly Judiciary Hearing"
+    },
+    {
+      "date": "2025-08-20",
+      "time": "09:00",
+      "type": "Hearing",
+      "location": "1021 O Street, Room 1100",
+      "description": "Assembly Appropriations Hearing"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Melissa Hurtado",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [
+    {
+      "date": "2025-04-01",
+      "desc": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB446/id/1534989"
+    },
+    {
+      "date": "2025-05-28",
+      "desc": "Senate 3rd Reading SB446 Hurtado",
+      "yea": 39,
+      "nay": 0,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/CA/rollcall/SB446/id/1580545"
+    },
+    {
+      "date": "2025-06-24",
+      "desc": "Do pass and be re-referred to the Committee on [Judiciary] with recommendation: To Consent Calendar",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB446/id/1594667"
+    },
+    {
+      "date": "2025-07-08",
+      "desc": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB446/id/1597819"
+    },
+    {
+      "date": "2025-08-20",
+      "desc": "Do pass. To Consent Calendar",
+      "yea": 15,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB446/id/1599724"
+    },
+    {
+      "date": "2025-08-28",
+      "desc": "SB 446 Hurtado Consent Calendar Second Day Regular Session",
+      "yea": 74,
+      "nay": 0,
+      "passed": true,
+      "chamber": "A",
+      "url": "https://legiscan.com/CA/rollcall/SB446/id/1600196"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 94,
+  "firstSeen": "2026-12-29",
+  "updated": "2026-12-29"
+}
