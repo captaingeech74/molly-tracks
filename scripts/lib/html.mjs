@@ -278,7 +278,7 @@ export function hearingRow(store, h) {
 
 // One article from the news watch. Opens the article itself.
 export function newsRow(store, n, { rep = false } = {}) {
-  return `<a class="brow${rep ? ' rep' : ''}" href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer" data-date="${esc(n.published)}">
+  return `<a class="brow${rep ? ' rep' : ''}" href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer" data-date="${esc(n.published)}" data-watch="${esc(n.watch)}">
     ${dateMark(store, n.published)}
     <span class="main">
       <span class="ttl">${esc(truncate(n.title, 160))}</span>
@@ -288,12 +288,30 @@ export function newsRow(store, n, { rep = false } = {}) {
   </a>`;
 }
 
-export function topicFilter(store, counts, { total = 0 } = {}) {
+// Topic chips. With watch: true, each watched news subject comes first as a chip of its own;
+// choosing it swaps the bills for that subject's articles (see watchRows).
+export function topicFilter(store, counts, { total = 0, watch = false } = {}) {
   const chips = store.config.topics
     .filter((t) => counts[t.slug])
     .map((t) => `<button type="button" class="chip t-${esc(t.slug)}" data-filter="${esc(t.slug)}" aria-pressed="false"><i class="dot t-${esc(t.slug)}"></i>${esc(t.name)}<span>${counts[t.slug]}</span></button>`);
-  if (chips.length < 2) return '';
-  return `<div class="filters" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-filter="" aria-pressed="true">All${total ? `<span>${total}</span>` : ''}</button>${chips.join('')}</div>`;
+  const watched = (watch ? store.config.watch || [] : []).map((w) => {
+    const fresh = store.freshNews.some((n) => n.watch === w.slug);
+    return `<button type="button" class="chip watch" data-filter="watch:${esc(w.slug)}" aria-pressed="false" title="${esc(w.name)} in the news">${fresh ? '<i class="live" aria-hidden="true"></i>' : ''}${esc(w.name)}<span>${store.news.filter((n) => n.watch === w.slug).length}</span></button>`;
+  });
+  if (chips.length < 2 && !watched.length) return '';
+  return `<div class="filters" role="group" aria-label="Filter by topic">${watched.join('')}<button type="button" class="chip" data-filter="" aria-pressed="true">All${total ? `<span>${total}</span>` : ''}</button>${chips.join('')}</div>`;
+}
+
+// The articles a watch chip reveals, newest first. Hidden until its chip is chosen.
+export function watchRows(store, { heading = false } = {}) {
+  if (!store.config.watch?.length) return '';
+  const names = store.config.watch.map((w) => w.name).join(', ');
+  const rows = store.news.length
+    ? store.news.map((n, j) => newsRow(store, n, { rep: j > 0 && store.news[j - 1].published === n.published })).join('\n')
+    : '<div class="quiet"><p>No coverage found yet.</p><span>Checked every morning.</span></div>';
+  return heading
+    ? `<section class="sec" id="s-news" data-watch-sec hidden><h2>${esc(names)} in the news<span>${store.news.length}</span></h2>${rows}</section>`
+    : `<div class="rows" data-watch-sec hidden>${rows}</div>`;
 }
 
 // Time period: one dropdown, shown with the other filters. It filters rows by the date in their margin.

@@ -72,13 +72,19 @@
   }
 
   function applyFilters() {
-    const rows = $$('.item, .brow[data-topics]');
+    // A news watch chip ("watch:<slug>") swaps the bills for that subject's articles.
+    const watch = filter.topic.startsWith('watch:') ? filter.topic.slice(6) : '';
+    const bills = $$('.item, .brow[data-topics]');
+    const news = $$('[data-watch-sec] .brow');
+    const rows = watch ? news : bills;
+    for (const el of watch ? bills : news) el.classList.add('filtered');
+    for (const sec of $$('[data-watch-sec]')) sec.hidden = !watch;
     const [from, to] = timeRange();
     const timed = !!(from || to);
     let shown = 0;
     for (const el of rows) {
       const topics = (el.dataset.topics || '').split(' ');
-      let ok = !filter.topic || topics.includes(filter.topic);
+      let ok = watch ? el.dataset.watch === watch : !filter.topic || topics.includes(filter.topic);
       if (ok && timed && el.dataset.date !== undefined) {
         const d = el.dataset.date;
         ok = !!d && (!from || d >= from) && (!to || d <= to);
@@ -120,6 +126,7 @@
       const span = from && to ? `${nice(from)} – ${nice(to)}` : from ? `Since ${nice(from)}` : to ? `Up to ${nice(to)}` : '';
       $('span', note).textContent = `${span} · ${shown} of ${rows.length}`;
       const more = $('[data-time-link]', note);
+      if (more) more.hidden = !!watch;
       if (more) more.href = filter.time === 'custom' ? `/bills?from=${from}&to=${to}` : `/bills?t=${filter.time}`;
     }
     const none = $('[data-none]');

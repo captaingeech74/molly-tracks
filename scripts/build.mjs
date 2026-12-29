@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
 import { buildEmail } from './lib/mail.mjs';
 import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
-import { layout, eventItem, billRow, hearingRow, newsRow, hearingLine, topicFilter, timeSelect, timeExtras, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
+import { layout, eventItem, billRow, hearingRow, newsRow, hearingLine, topicFilter, watchRows, timeSelect, timeExtras, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
 
 const config = await loadConfig();
 const today = todayIn(config.site.timezone);
@@ -95,7 +95,7 @@ function digestBody(day, i, { home = false } = {}) {
     <aside class="rail">
       ${sections.length ? `<nav class="toc" aria-label="Sections">${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
       ${day.main.length ? `<div class="times">${timeSelect()}${timeExtras({ link: true })}</div>` : ''}
-      ${topicFilter(store, countTopics(day.main), { total: day.main.length })}
+      ${topicFilter(store, countTopics(day.main), { total: day.main.length, watch: true })}
       <p class="state-filter" data-state-pill hidden><span></span><button type="button" data-clear-state aria-label="Clear state filter">Clear</button></p>
     </aside>
     <div class="feed">
@@ -103,6 +103,7 @@ function digestBody(day, i, { home = false } = {}) {
         ? sections.map((s) => `<section class="sec" id="s-${s.key}"><h2>${esc(s.label)}<span>${s.items.length}</span></h2>${s.items.map((e, j) => eventItem(store, e, n++, { rep: j > 0 && s.items[j - 1].actionDate === e.actionDate })).join('\n')}</section>`).join('\n')
         : `<div class="quiet"><p>${day.baseline ? 'The tracker is set up and watching.' : 'A quiet day.'}</p><span>Nothing changed among ${plural(confirmed.length, 'tracked bill')}.</span></div>`}
       ${day.related.length ? `<details class="related sec" id="s-related"><summary><h2>Possibly related<span>${day.related.length}</span></h2></summary><p class="note">These bills mention a tracked topic somewhere in their text but not in their title or summary, so they may be only loosely connected.</p>${day.related.map((e, j) => eventItem(store, e, 0, { rep: j > 0 && day.related[j - 1].actionDate === e.actionDate })).join('\n')}</details>` : ''}
+      ${watchRows(store, { heading: true })}
       <p class="empty" data-none hidden>Nothing matches that filter. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>
     </div>
     <aside class="aside">
@@ -190,7 +191,7 @@ function spanOf(list) {
 const sortBills = (list) => [...list].sort((a, b) => (b.lastAction?.date || '').localeCompare(a.lastAction?.date || '') || a.state.localeCompare(b.state));
 const stateOptions = [...new Set(confirmed.map((b) => b.state))].sort();
 
-function billList(list, { states = true } = {}) {
+function billList(list, { states = true, watch = false } = {}) {
   if (!list.length) return empty('No bills here yet.');
   return `<div class="controls">
     <div class="selects">
@@ -198,17 +199,18 @@ function billList(list, { states = true } = {}) {
       ${states ? `<label>State<select data-select="state"><option value="">All</option>${stateOptions.filter((s) => list.some((b) => b.state === s)).map((s) => `<option value="${s}">${esc(stateName(s))}</option>`).join('')}</select></label>` : ''}
       <label>Status<select data-select="status"><option value="">All</option><option value="open">Still moving</option><option value="4">Enacted</option><option value="5">Vetoed</option><option value="6">Failed</option></select></label>
     </div>
-    ${topicFilter(store, countTopics(list), { total: list.length })}
+    ${topicFilter(store, countTopics(list), { total: list.length, watch })}
   </div>
   <div class="times">${timeExtras()}</div>
   <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
+  ${watch ? watchRows(store) : ''}
   <p class="empty" data-none hidden>Nothing matches those filters. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>`;
 }
 
 await page('/bills', {
   title: 'All bills',
   active: 'bills',
-  body: `<article class="list">${hero({ kicker: 'Bills', title: 'Everything tracked', lede: `${plural(confirmed.length, 'bill')} across ${plural(stateOptions.length, 'state')}, with activity from <b class="span">${esc(spanOf(confirmed).range)}</b>. Most recently active first.` })}${billList(confirmed)}</article>`,
+  body: `<article class="list">${hero({ kicker: 'Bills', title: 'Everything tracked', lede: `${plural(confirmed.length, 'bill')} across ${plural(stateOptions.length, 'state')}, with activity from <b class="span">${esc(spanOf(confirmed).range)}</b>. Most recently active first.` })}${billList(confirmed, { watch: true })}</article>`,
 });
 
 for (const b of visible) {
