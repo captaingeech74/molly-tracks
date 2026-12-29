@@ -27,6 +27,17 @@
   }
   $('[data-theme-toggle]')?.addEventListener('click', toggleTheme);
 
+  // ---------- phone menu: Email, Search and theme fold behind one button ----------
+  const tools = $('[data-menu]');
+  const menuBtn = $('[data-menu-toggle]');
+  if (tools && menuBtn) {
+    const setMenu = (open) => { tools.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', String(open)); };
+    menuBtn.addEventListener('click', () => setMenu(!tools.classList.contains('open')));
+    $('.tools-items', tools).addEventListener('click', () => setMenu(false));
+    document.addEventListener('click', (ev) => { if (!tools.contains(ev.target)) setMenu(false); });
+    document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') setMenu(false); });
+  }
+
   // ---------- filters: topic chips, state (map or select), status ----------
   const filter = { topic: '', state: '', status: '', time: '', from: '', to: '' };
   const statePill = $('[data-state-pill]');
@@ -86,7 +97,7 @@
       const name = $(`[data-state-filter="${filter.state}"]`)?.title.split(':')[0];
       $('span', statePill).textContent = filter.state ? `Showing ${name || filter.state}` : '';
     }
-    for (const c of $$('[data-time]')) c.setAttribute('aria-pressed', String(c.dataset.time === filter.time));
+    for (const s of $$('[data-time-select]')) s.value = filter.time;
     for (const box of $$('[data-time-custom]')) box.hidden = filter.time !== 'custom';
     for (const note of $$('[data-time-note]')) {
       note.hidden = !timed;
@@ -99,8 +110,8 @@
     if (none) none.hidden = shown > 0 || rows.length === 0;
   }
 
-  for (const chip of $$('[data-time]')) {
-    chip.addEventListener('click', () => { filter.time = chip.dataset.time; applyFilters(); });
+  for (const sel of $$('[data-time-select]')) {
+    sel.addEventListener('change', () => { filter.time = sel.value; applyFilters(); });
   }
   for (const input of $$('[data-time-from], [data-time-to]')) {
     input.addEventListener('change', () => {
@@ -109,7 +120,7 @@
     });
   }
   // A period can arrive in the address, e.g. /bills?t=30 from a digest.
-  if ($('[data-time]')) {
+  if ($('[data-time-select]')) {
     const q = new URLSearchParams(location.search);
     if (['7', '30', '90', 'year'].includes(q.get('t'))) filter.time = q.get('t');
     else if (isYmd(q.get('from')) || isYmd(q.get('to'))) {

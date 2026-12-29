@@ -75,9 +75,9 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
 <div style="display:none;max-height:0;overflow:hidden;">${esc(counts.join(' · ') || 'No tracked bills changed.')}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.bg};"><tr><td align="center" style="padding:32px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
-  <tr><td style="font:500 11px ${mono};letter-spacing:1.5px;text-transform:uppercase;color:${C.muted};">Molly Tracks · ${esc(fmtDate(today, 'weekday'))}${days.length > 1 ? ` · ${days.length} days` : ''}</td></tr>
-  <tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding:16px 0 8px;"><span style="color:#ffffff;background:${C.ink};padding:3px 6px;border-radius:4px;">TL;DR</span>${win ? ` &nbsp;Activity ${esc(fmtRange(win.from, win.to))}` : ''}</td></tr>
+  <tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding-bottom:12px;"><span style="color:#ffffff;background:${C.ink};padding:3px 6px;border-radius:4px;">TL;DR</span> &nbsp;Molly Tracks · ${esc(fmtDate(today, 'weekday'))}${days.length > 1 ? ` · ${days.length} days` : ''}</td></tr>
   ${ledes.map((d) => `<tr><td style="font:400 23px/1.28 Georgia,'Times New Roman',serif;color:${C.ink};padding-bottom:8px;">${ledes.length > 1 ? `<span style="font:500 12px ${mono};color:${C.muted};">${esc(fmtDate(d.date, 'short'))}</span> &nbsp;` : ''}${esc(d.lede)}</td></tr>`).join('')}
+  ${win ? `<tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding:4px 0 8px;">${esc(fmtRange(win.from, win.to, { year: false }))}</td></tr>` : ''}
   <tr><td style="font:400 14px/1.5 ${font};color:${C.muted};padding:2px 0 8px;">${events.length ? `${esc(counts.join(' · '))} · ${plural(new Set(events.map((e) => e.state)).size, 'state')}` : 'No tracked bills changed in this period. Every source was checked.'}</td></tr>
   ${sections.map((s) => `${head(s.label, s.items.length)}${s.items.map(item).join('')}`).join('')}
   ${store.upcoming.length ? `${head('Coming up', store.upcoming.length)}
@@ -88,8 +88,8 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
 
   const text = [
     `Molly Tracks · ${range}`,
-    ...(win ? [`TL;DR (activity from ${fmtRange(win.from, win.to)})`] : []),
-    ...ledes.map((d) => (ledes.length > 1 ? `${fmtDate(d.date, 'short')}: ` : '') + d.lede),
+    ...ledes.map((d) => `TL;DR${ledes.length > 1 ? ` ${fmtDate(d.date, 'short')}` : ''}: ${d.lede}`),
+    ...(win ? [fmtRange(win.from, win.to, { year: false })] : []),
     counts.join(' · ') || 'No tracked bills changed.',
     '',
     ...sections.flatMap((s) => [s.label.toUpperCase(), ...s.items.map((e) => `- ${e.actionDate ? `${fmtDate(e.actionDate, 'short')} · ` : ''}${e.bill.state} ${e.bill.number}: ${truncate(e.bill.title, 100)}\n  ${e.headline}\n  ${site}/d/${e.day}#b${e.bill.id}`), '']),

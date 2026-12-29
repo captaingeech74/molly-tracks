@@ -82,10 +82,13 @@ export function layout(store, { title, description, path, active = '', body, wid
     <nav aria-label="Main">
       ${nav.map(([href, label, key]) => `<a href="${href}"${key === active ? ' aria-current="page"' : ''}>${label}</a>`).join('\n      ')}
     </nav>
-    <div class="tools">
-      ${mail ? `<button class="mail-btn" type="button" data-open-mail aria-label="Preview the email digest" title="${esc(scheduleLine(store.config))}">${mailIcon}<span>Email</span></button>` : ''}
-      <button class="search-btn" type="button" data-open-search aria-label="Search bills"><span>Search</span><kbd>⌘K</kbd></button>
-      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark"><span class="theme-ico" aria-hidden="true"></span></button>
+    <div class="tools" data-menu>
+      <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Menu" aria-expanded="false" aria-controls="tools-menu"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      <div class="tools-items" id="tools-menu">
+        ${mail ? `<button class="mail-btn" type="button" data-open-mail aria-label="Preview the email digest" title="${esc(scheduleLine(store.config))}">${mailIcon}<span>Email</span></button>` : ''}
+        <button class="search-btn" type="button" data-open-search aria-label="Search bills"><span>Search</span><kbd>⌘K</kbd></button>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark"><span class="theme-ico" aria-hidden="true"></span><span class="lbl">Light or dark</span></button>
+      </div>
     </div>
   </div>
 </header>
@@ -251,15 +254,17 @@ export function topicFilter(store, counts, { total = 0 } = {}) {
   return `<div class="filters" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-filter="" aria-pressed="true">All${total ? `<span>${total}</span>` : ''}</button>${chips.join('')}</div>`;
 }
 
-// Time period chips, shown with the topic filter. They filter rows by the date in their margin.
+// Time period: one dropdown, shown with the other filters. It filters rows by the date in their margin.
+export function timeSelect() {
+  const opts = [['', 'Any time'], ['7', 'This week'], ['30', '30 days'], ['90', '90 days'], ['year', 'This year'], ['custom', 'Custom…']];
+  return `<label class="time-pick">When<select data-time-select>${opts.map(([v, label]) => `<option value="${v}">${label}</option>`).join('')}</select></label>`;
+}
+
+// What the dropdown needs below it: custom dates, and a line saying what the chosen period covers.
 // link: on a digest, which only holds that day's changes, also point to the full bill list for the period.
-export function timeFilter({ link = false } = {}) {
-  const opts = [['', 'Any time'], ['7', 'This week'], ['30', '30 days'], ['90', '90 days'], ['year', 'This year'], ['custom', 'Custom']];
-  return `<div class="times">
-    <div class="filters" role="group" aria-label="Filter by time">${opts.map(([v, label]) => `<button type="button" class="chip" data-time="${v}" aria-pressed="${v === ''}">${label}</button>`).join('')}</div>
-    <div class="time-custom" data-time-custom hidden><label>From<input type="date" data-time-from></label><label>To<input type="date" data-time-to></label></div>
-    <p class="time-note" data-time-note hidden><span></span>${link ? '<a href="/bills" data-time-link>Every bill active in this period →</a>' : ''}</p>
-  </div>`;
+export function timeExtras({ link = false } = {}) {
+  return `<div class="time-custom" data-time-custom hidden><label>From<input type="date" data-time-from></label><label>To<input type="date" data-time-to></label></div>
+    <p class="time-note" data-time-note hidden><span></span>${link ? '<a href="/bills" data-time-link>Every bill active in this period →</a>' : ''}</p>`;
 }
 
 export const countTopics = (items, get = (x) => x.topics) =>

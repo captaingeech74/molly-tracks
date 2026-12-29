@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
 import { buildEmail } from './lib/mail.mjs';
 import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
-import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, timeFilter, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
+import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, timeSelect, timeExtras, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
 
 const config = await loadConfig();
 const today = todayIn(config.site.timezone);
@@ -32,10 +32,9 @@ const tileBg = (slugs) => {
   const step = 100 / list.length;
   return `linear-gradient(135deg, ${list.map((s, i) => `${topicVar(s)} ${i * step}% ${(i + 1) * step}%`).join(', ')})`;
 };
-const hero = ({ kicker, pre = '', title, lede = '', extra = '', side = '', small = false, head = false }) => `<header class="hero${side ? ' split' : ''}">
+const hero = ({ kicker, title, lede = '', extra = '', side = '', small = false, head = false }) => `<header class="hero${side ? ' split' : ''}">
     <div class="hero-text">
       <p class="kicker">${kicker}</p>
-      ${pre}
       <h1${small ? ' class="small"' : head ? ' class="head"' : ''}>${title}</h1>
       ${lede ? `<p class="lede">${lede}</p>` : ''}
       ${extra}
@@ -72,11 +71,10 @@ function digestBody(day, i, { home = false } = {}) {
   let n = 0;
   return `<article class="digest" data-digest="${day.date}">
   ${hero({
-    kicker,
-    pre: `<p class="tldr-head"><b>TL;DR</b>${win ? `<span>Activity from ${esc(fmtRange(win.from, win.to))}</span>` : ''}</p>`,
+    kicker: `<b class="pill">TL;DR</b>${kicker}`,
     title: `<span class="vt-day">${esc(lede)}</span>`,
     head: true,
-    extra: `${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}`,
+    extra: `${win ? `<p class="range" title="Dates of the activity below">${esc(fmtRange(win.from, win.to, { year: false }))}</p>` : ''}${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}`,
     side: `${map}<p class="map-note">${byState.size ? 'Coloured states had activity. Select one to filter.' : 'No activity on the map for this day.'}</p>`,
   })}
   <div class="scrub">
@@ -88,7 +86,7 @@ function digestBody(day, i, { home = false } = {}) {
     <aside class="rail">
       ${sections.length ? `<nav class="toc" aria-label="Sections">${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
       ${topicFilter(store, countTopics(day.main), { total: day.main.length })}
-      ${day.main.length ? timeFilter({ link: true }) : ''}
+      ${day.main.length ? `<div class="times">${timeSelect()}${timeExtras({ link: true })}</div>` : ''}
       <p class="state-filter" data-state-pill hidden><span></span><button type="button" data-clear-state aria-label="Clear state filter">Clear</button></p>
     </aside>
     <div class="feed">
@@ -190,9 +188,10 @@ function billList(list, { states = true } = {}) {
     <div class="selects">
       ${states ? `<label>State<select data-select="state"><option value="">All</option>${stateOptions.filter((s) => list.some((b) => b.state === s)).map((s) => `<option value="${s}">${esc(stateName(s))}</option>`).join('')}</select></label>` : ''}
       <label>Status<select data-select="status"><option value="">All</option><option value="open">Still moving</option><option value="4">Enacted</option><option value="5">Vetoed</option><option value="6">Failed</option></select></label>
+      ${timeSelect()}
     </div>
   </div>
-  ${timeFilter()}
+  <div class="times">${timeExtras()}</div>
   <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
   <p class="empty" data-none hidden>Nothing matches those filters. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>`;
 }

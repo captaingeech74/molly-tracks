@@ -76,7 +76,9 @@ h1, h2, h3, p { margin: 0; }
 .top nav a { text-decoration: none; color: var(--muted); font-size: .9rem; padding: .38rem .7rem; border-radius: 999px; white-space: nowrap; transition: color .15s, background .15s; }
 .top nav a:hover { color: var(--ink); }
 .top nav a[aria-current] { color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
-.tools { display: flex; align-items: center; gap: .4rem; }
+.tools, .tools-items { display: flex; align-items: center; gap: .4rem; }
+/* On phones the three tools fold into a menu button; see the narrow-screen rules. */
+.menu-btn, .icon-btn .lbl { display: none; }
 .mail-btn { display: inline-flex; align-items: center; gap: .45rem; height: 2.1rem; padding: 0 .85rem; font-size: .85rem; }
 .mail-btn:hover { color: var(--ink); border-color: var(--faint); }
 .search-btn, .icon-btn, .mail-btn { color: var(--muted); background: color-mix(in srgb, var(--surface) 70%, transparent); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; transition: color .15s, border-color .15s, transform .15s; }
@@ -102,10 +104,10 @@ main { max-width: var(--page); margin: 0 auto; padding: clamp(2.2rem, 6vw, 4.5re
 h1 { font: 400 clamp(2.9rem, 8vw, 5.4rem)/.98 var(--serif); letter-spacing: -.025em; text-wrap: balance; }
 h1 .yr { color: var(--faint); font-style: italic; margin-left: .28em; font-size: .5em; vertical-align: .42em; letter-spacing: 0; }
 h1.small { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.08; letter-spacing: -.015em; max-width: 52rem; }
-/* Digest heading: the TL;DR sentence itself, under a small label that says which dates it covers. */
-h1.head { margin-top: .9rem; font-size: clamp(1.7rem, 3.3vw, 2.5rem); line-height: 1.16; letter-spacing: -.012em; max-width: 46rem; text-wrap: pretty; }
-.tldr-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; font: 500 .72rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.tldr-head b { font-weight: 500; color: var(--bg); background: var(--ink); padding: .3rem .5rem; border-radius: 6px; }
+/* Digest heading: the TL;DR sentence itself, with the dates it covers on a small line underneath. */
+h1.head { font-size: clamp(1.7rem, 3.3vw, 2.5rem); line-height: 1.16; letter-spacing: -.012em; max-width: 46rem; text-wrap: pretty; }
+.pill { font-weight: 500; letter-spacing: .1em; color: var(--bg); background: var(--ink); padding: .3rem .5rem; border-radius: 6px; margin-right: .15rem; }
+.range { margin-top: .85rem; font: 500 .72rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .vt-day { view-transition-name: day-title; }
 .lede { margin-top: 1.5rem; font-size: 1.16rem; line-height: 1.55; max-width: 38rem; text-wrap: pretty; }
 .lede a { color: var(--accent); }
@@ -196,10 +198,11 @@ a.bar:hover i { background: var(--ink); transform: scaleY(1.06); }
 .state-filter { display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-size: .84rem; padding: .5rem .7rem; border-radius: 8px; background: color-mix(in srgb, var(--accent) 9%, transparent); }
 .state-filter button, .linkish { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font-size: inherit; }
 .state-filter button:hover, .linkish:hover { text-decoration: underline; }
-/* Time period: chips, optional custom dates, and a line saying what the period covers. */
+/* Time period: one dropdown, optional custom dates, and a line saying what the period covers. */
 .times { display: grid; gap: .6rem; }
-.list .times { margin-bottom: 1.25rem; }
-.rail .times { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.list .time-custom, .list .time-note { margin-bottom: .75rem; }
+.time-pick { display: inline-flex; align-items: center; gap: .45rem; font-size: .82rem; color: var(--muted); }
+.rail .time-pick { justify-content: space-between; padding: 0 .7rem; }
 .time-custom { display: flex; flex-wrap: wrap; gap: .5rem .9rem; font-size: .8rem; color: var(--muted); }
 .time-custom[hidden], .time-note[hidden] { display: none; }
 .time-custom label { display: inline-flex; align-items: center; justify-content: space-between; gap: .45rem; }
@@ -212,7 +215,7 @@ input[type="date"] { font: inherit; color: var(--ink); background: var(--surface
 .time-note a { color: var(--accent); text-decoration: none; }
 .time-note a:hover { text-decoration: underline; }
 .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin-bottom: 1.25rem; }
-.selects { display: flex; gap: 1rem; font-size: .82rem; color: var(--muted); }
+.selects { display: flex; flex-wrap: wrap; gap: .6rem 1rem; font-size: .82rem; color: var(--muted); }
 .selects label { display: inline-flex; align-items: center; gap: .45rem; }
 select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .35rem .5rem; cursor: pointer; }
 
@@ -470,11 +473,17 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
 @media (max-width: 40rem) {
   .top-in { gap: .5rem; padding: .55rem 1rem; }
   main { padding-inline: 1rem; }
-  .search-btn span, .search-btn kbd { display: none; }
-  .search-btn { width: 2.1rem; height: 2.1rem; min-width: 0; padding: 0; justify-content: center; }
+  .tools { position: relative; }
+  .menu-btn { display: grid; }
+  .tools-items { display: none; position: absolute; right: 0; top: calc(100% + .6rem); width: 13rem; padding: .4rem; flex-direction: column; align-items: stretch; gap: .1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+  .tools.open .tools-items { display: flex; }
+  .anim .tools.open .tools-items { animation: palette .2s var(--ease); }
+  .tools-items > button { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; width: 100%; height: auto; min-width: 0; padding: .75rem .8rem; border: 0; border-radius: 10px; background: transparent; color: var(--ink); font-size: .95rem; }
+  .tools-items > button:active { background: var(--raise); transform: none; }
+  .tools-items svg, .tools-items .theme-ico, .search-btn::before { flex: none; width: 1rem; text-align: center; }
+  .search-btn kbd { display: none; }
   .search-btn::before { content: "⌕"; font-size: 1.15rem; line-height: 1; }
-  .mail-btn { width: 2.1rem; padding: 0; justify-content: center; }
-  .mail-btn span { display: none; }
+  .icon-btn .lbl { display: inline; }
   .sched { padding: 1rem; gap: .9rem 1.25rem; }
   .sched-go { margin-left: 0; }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem 1rem; margin-left: 0; overflow: visible; }

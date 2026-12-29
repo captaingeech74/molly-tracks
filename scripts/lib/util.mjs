@@ -78,10 +78,12 @@ export function fmtDate(ymd, style = 'long') {
 }
 
 // "Dec 15 – Dec 28, 2026", or a single date when both ends match.
-export function fmtRange(from, to) {
+// year: false drops the year, for places where it is obvious.
+export function fmtRange(from, to, { year = true } = {}) {
   if (!from || !to) return '';
-  if (from === to) return fmtDate(to, 'medium');
-  return `${fmtDate(from, from.slice(0, 4) === to.slice(0, 4) ? 'short' : 'medium')} – ${fmtDate(to, 'medium')}`;
+  const end = fmtDate(to, year ? 'medium' : 'short');
+  if (from === to) return end;
+  return `${fmtDate(from, !year || from.slice(0, 4) === to.slice(0, 4) ? 'short' : 'medium')} – ${end}`;
 }
 
 // ---------- text ----------
