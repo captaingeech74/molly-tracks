@@ -1,5 +1,1731 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:51:16.270Z",
-  "events": []
+  "generatedAt": "2026-12-29T16:52:04.109Z",
+  "baselineDays": 14,
+  "events": [
+    {
+      "billId": 2046632,
+      "state": "IL",
+      "number": "SB2715",
+      "title": "OPEN MTGS-STATEWIDE ASSOC",
+      "topics": [
+        "daniels-law",
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "enacted",
+      "isNew": false,
+      "headline": "Public Act . . . . . . . . . 104-0858",
+      "actionDate": "2026-12-18",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Sent to the Governor",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-18",
+          "action": "Governor Approved",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-18",
+          "action": "Public Act . . . . . . . . . 104-0858",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": 4,
+      "statusTo": 4,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2051493,
+      "state": "OH",
+      "number": "HB565",
+      "title": "Enact the Grand Jury Privacy and Protection Act",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "enacted",
+      "isNew": false,
+      "headline": "Signed By The Governor",
+      "actionDate": "2026-12-28",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Passed",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Concurred in Senate amendments",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Reported - Substitute: Judiciary",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Sent To The Governor",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Signed By The Governor",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": 4,
+      "statusTo": 4,
+      "newTexts": [
+        {
+          "docId": 3282989,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/OH/text/HB565/id/3282989",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/00_IN/pdf/"
+        },
+        {
+          "docId": 3439415,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB565/id/3439415",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/01_RH/pdf/"
+        },
+        {
+          "docId": 3439879,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB565/id/3439879",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/02_PH/pdf/"
+        },
+        {
+          "docId": 3473127,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB565/id/3473127",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/03_RS/pdf/"
+        },
+        {
+          "docId": 3473275,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB565/id/3473275",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/04_PS/pdf/"
+        },
+        {
+          "docId": 3474724,
+          "date": "",
+          "type": "Enrolled",
+          "url": "https://legiscan.com/OH/text/HB565/id/3474724",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb565/05_EN/pdf/"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2046169,
+      "state": "DC",
+      "number": "B26-0425",
+      "title": "St. Elizabeths East Parcels 7, 8, and 9 Surplus Declaration and Disposition Approval Act of 2025",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Final Reading",
+      "actionDate": "2026-12-15",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "Amendment (White)",
+          "chamber": "C",
+          "major": false
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Final Reading",
+          "chamber": "C",
+          "major": false
+        }
+      ],
+      "statusFrom": 2,
+      "statusTo": 2,
+      "newTexts": [
+        {
+          "docId": 3474856,
+          "date": "2026-12-15",
+          "type": "Enrolled",
+          "url": "https://legiscan.com/DC/text/B26-0425/id/3474856",
+          "stateUrl": "https://lims.dccouncil.gov/downloads/LIMS/60492/Meeting2/Enrollment/B26-0425-Enrollment2.pdf"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2141990,
+      "state": "DC",
+      "number": "B26-0655",
+      "title": "Protecting Judicial Privacy Act of 2026",
+      "topics": [
+        "daniels-law"
+      ],
+      "match": "strong",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Final Reading",
+      "actionDate": "2026-12-15",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "Final Reading",
+          "chamber": "C",
+          "major": false
+        }
+      ],
+      "statusFrom": 2,
+      "statusTo": 2,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2107132,
+      "state": "IL",
+      "number": "HB4950",
+      "title": "REAL ESTATE-VARIOUS",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Sent to the Governor",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Sent to the Governor",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": 3,
+      "statusTo": 3,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2096535,
+      "state": "NJ",
+      "number": "A3887",
+      "title": "Authorizes use of school bus monitoring systems; establishes certain enforcement procedures for violations captured by school bus monitoring systems.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Passed by the Assembly (75-0-0)",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Passed by the Assembly (75-0-0)",
+          "chamber": "A",
+          "major": true
+        }
+      ],
+      "statusFrom": 2,
+      "statusTo": 2,
+      "newTexts": [
+        {
+          "docId": 3472439,
+          "date": "2026-12-15",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/NJ/text/A3887/id/3472439",
+          "stateUrl": "https://pub.njleg.gov/Bills/2026/A4000/3887_U1.HTM"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2130987,
+      "state": "NJ",
+      "number": "A4532",
+      "title": "Prohibits sharing automated license plate recognition information with out-of-State law enforcement agency for purposes of criminal investigation involving certain reproductive health care services.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Passed by the Assembly (53-21-0)",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Passed by the Assembly (53-21-0)",
+          "chamber": "A",
+          "major": true
+        }
+      ],
+      "statusFrom": 2,
+      "statusTo": 2,
+      "newTexts": [
+        {
+          "docId": 3472431,
+          "date": "2026-12-15",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/NJ/text/A4532/id/3472431",
+          "stateUrl": "https://pub.njleg.gov/Bills/2026/A5000/4532_U1.HTM"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2166285,
+      "state": "NJ",
+      "number": "A5828",
+      "title": "Modifies laws on data brokers and disclosure of personal information.",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Passed Senate (Passed Both Houses) (36-3)",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Passed by the Assembly (46-22-0)",
+          "chamber": "A",
+          "major": true
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Received in the Senate without Reference, 2nd Reading",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Substituted for S5045 (SCS)",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Passed Senate (Passed Both Houses) (36-3)",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": 3,
+      "statusTo": 3,
+      "newTexts": [
+        {
+          "docId": 3472452,
+          "date": "2026-12-15",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/NJ/text/A5828/id/3472452",
+          "stateUrl": "https://pub.njleg.gov/Bills/2026/A6000/5828_U1.HTM"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 1966320,
+      "state": "OH",
+      "number": "HB96",
+      "title": "Make state operating appropriations for FY 2026-27",
+      "topics": [
+        "daniels-law",
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Item passed notwithstanding objections of the Governor",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Objection of the Governor sustained",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Objection of the Governor sustained",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Objection of the Governor sustained",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Objection of the Governor sustained",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Item passed notwithstanding objections of the Governor",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": 4,
+      "statusTo": 4,
+      "newTexts": [
+        {
+          "docId": 3114838,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/OH/text/HB96/id/3114838",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/00_IN/pdf/"
+        },
+        {
+          "docId": 3206671,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB96/id/3206671",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/01_RH/pdf/"
+        },
+        {
+          "docId": 3207469,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB96/id/3207469",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/02_PH/pdf/"
+        },
+        {
+          "docId": 3250816,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB96/id/3250816",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/03_PSC/pdf/"
+        },
+        {
+          "docId": 3254255,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB96/id/3254255",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/04_RS/pdf/"
+        },
+        {
+          "docId": 3254837,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB96/id/3254837",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/05_PS/pdf/"
+        },
+        {
+          "docId": 3259145,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB96/id/3259145",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/06_CR/pdf/"
+        },
+        {
+          "docId": 3259417,
+          "date": "",
+          "type": "Enrolled",
+          "url": "https://legiscan.com/OH/text/HB96/id/3259417",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/pdf/"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 1981175,
+      "state": "OH",
+      "number": "HB127",
+      "title": "Permit schools to withhold directory information",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Sent To The Governor",
+      "actionDate": "2026-12-21",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "Reported - Substitute: Education",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Passed",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Concurred in Senate amendments",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Sent To The Governor",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": 3,
+      "statusTo": 3,
+      "newTexts": [
+        {
+          "docId": 3138325,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/OH/text/HB127/id/3138325",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/00_IN/pdf/"
+        },
+        {
+          "docId": 3237138,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB127/id/3237138",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/01_RH/pdf/"
+        },
+        {
+          "docId": 3247063,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB127/id/3247063",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/02_PH/pdf/"
+        },
+        {
+          "docId": 3472466,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB127/id/3472466",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/03_RS/pdf/"
+        },
+        {
+          "docId": 3473270,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB127/id/3473270",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/04_PS/pdf/"
+        },
+        {
+          "docId": 3474324,
+          "date": "",
+          "type": "Amended",
+          "url": "https://legiscan.com/OH/text/HB127/id/3474324",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/05_CH/pdf/"
+        },
+        {
+          "docId": 3475124,
+          "date": "",
+          "type": "Enrolled",
+          "url": "https://legiscan.com/OH/text/HB127/id/3475124",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/06_EN/pdf/"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2113106,
+      "state": "OH",
+      "number": "HB689",
+      "title": "Align and modernize fingerprinting and disposition reporting",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Sent To The Governor",
+      "actionDate": "2026-12-21",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Reported - Substitute: Judiciary",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Passed",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Concurred in Senate amendments",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Sent To The Governor",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": 3,
+      "statusTo": 3,
+      "newTexts": [
+        {
+          "docId": 3356263,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/OH/text/HB689/id/3356263",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/00_IN/pdf/"
+        },
+        {
+          "docId": 3438927,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB689/id/3438927",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/01_RH/pdf/"
+        },
+        {
+          "docId": 3439874,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB689/id/3439874",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/02_PH/pdf/"
+        },
+        {
+          "docId": 3473273,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/HB689/id/3473273",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/03_RS/pdf/"
+        },
+        {
+          "docId": 3473274,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/HB689/id/3473274",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/04_PS/pdf/"
+        },
+        {
+          "docId": 3475290,
+          "date": "",
+          "type": "Amended",
+          "url": "https://legiscan.com/OH/text/HB689/id/3475290",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/05_CH/pdf/"
+        },
+        {
+          "docId": 3475291,
+          "date": "",
+          "type": "Enrolled",
+          "url": "https://legiscan.com/OH/text/HB689/id/3475291",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/06_EN/pdf/"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2037693,
+      "state": "OH",
+      "number": "SB225",
+      "title": "Expand the Address Confidentiality Program",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Sent To The Governor",
+      "actionDate": "2026-12-21",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Passed",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Reported - Substitute: General Government",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Concurred in House amendments",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Sent To The Governor",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": 3,
+      "statusTo": 3,
+      "newTexts": [
+        {
+          "docId": 3257224,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/OH/text/SB225/id/3257224",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/00_IN/pdf/"
+        },
+        {
+          "docId": 3439671,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/SB225/id/3439671",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/01_RS/pdf/"
+        },
+        {
+          "docId": 3439672,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/SB225/id/3439672",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/02_PS/pdf/"
+        },
+        {
+          "docId": 3473059,
+          "date": "",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/OH/text/SB225/id/3473059",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/03_RH/pdf/"
+        },
+        {
+          "docId": 3474126,
+          "date": "",
+          "type": "Engrossed",
+          "url": "https://legiscan.com/OH/text/SB225/id/3474126",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/04_PH/pdf/"
+        },
+        {
+          "docId": 3475111,
+          "date": "",
+          "type": "Enrolled",
+          "url": "https://legiscan.com/OH/text/SB225/id/3475111",
+          "stateUrl": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/05_EN/pdf/"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2146507,
+      "state": "DC",
+      "number": "B26-0670",
+      "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "Amendment (Nadeau)",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Amendment (Mendelson)",
+          "chamber": "C",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Motion to Table (Pinto)",
+          "chamber": "C",
+          "major": false
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Amendment (Nadeau)",
+          "chamber": "C",
+          "major": false
+        }
+      ],
+      "statusFrom": 2,
+      "statusTo": 2,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2163704,
+      "state": "MT",
+      "number": "SB23",
+      "title": "Generally revise privacy laws",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(S) Hearing (S) Energy and Telecommunications",
+      "actionDate": "2026-12-18",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "action": "(S) Referred to Committee (S) Energy and Telecommunications",
+          "chamber": "S",
+          "major": true
+        },
+        {
+          "date": "2026-12-18",
+          "action": "(S) Hearing (S) Energy and Telecommunications",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [
+        {
+          "docId": 3466457,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/MT/text/SB23/id/3466457",
+          "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0504?open_tab=docs#16809557"
+        }
+      ],
+      "hearings": [
+        {
+          "date": "2027-01-05",
+          "time": "15:00",
+          "type": "Hearing",
+          "location": "Room 317",
+          "description": "Senate Energy and Telecommunications Hearing"
+        }
+      ]
+    },
+    {
+      "billId": 2166271,
+      "state": "MT",
+      "number": "SB52",
+      "title": "Revise laws related to geolocation data and online marketplaces",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(LC) Draft On Hold",
+      "actionDate": "2026-12-28",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "action": "(S) Referred to Committee (S) Energy and Telecommunications",
+          "chamber": "S",
+          "major": true
+        },
+        {
+          "date": "2026-12-28",
+          "action": "(LC) Draft On Hold",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [
+        {
+          "docId": 3469114,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/MT/text/SB52/id/3469114",
+          "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0098?open_tab=docs#16894553"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2167054,
+      "state": "MT",
+      "number": "SB79",
+      "title": "Establish limited program for speed enforcement cameras in work zones",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(S) Referred to Committee (S) Highways and Transportation",
+      "actionDate": "2026-12-18",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "action": "(S) Referred to Committee (S) Highways and Transportation",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [
+        {
+          "docId": 3470411,
+          "date": "",
+          "type": "Introduced",
+          "url": "https://legiscan.com/MT/text/SB79/id/3470411",
+          "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0536?open_tab=docs#16924588"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2164642,
+      "state": "NJ",
+      "number": "S5045",
+      "title": "Modifies laws on data brokers and disclosure of personal information.",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "Substituted by A5828 (ACS)",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Substituted by A5828 (ACS)",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [
+        {
+          "docId": 3472494,
+          "date": "2026-12-15",
+          "type": "Comm Sub",
+          "url": "https://legiscan.com/NJ/text/S5045/id/3472494",
+          "stateUrl": "https://pub.njleg.gov/Bills/2026/S5500/5045_U1.HTM"
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "billId": 2169566,
+      "state": "FL",
+      "number": "H0069",
+      "title": "Automated License Plate Recognition Systems on Private Property",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Filed",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Filed",
+          "chamber": "H",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170127,
+      "state": "IN",
+      "number": "HB1054",
+      "title": "Automated license plate readers.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "First reading: referred to Committee on Roads and Transportation",
+      "actionDate": "2027-01-11",
+      "actions": [
+        {
+          "date": "2027-01-11",
+          "action": "Coauthored by Representatives Shonkwiler, Lawson, Judy",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2027-01-11",
+          "action": "Authored by Representative Pressel",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2027-01-11",
+          "action": "First reading: referred to Committee on Roads and Transportation",
+          "chamber": "H",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2168773,
+      "state": "MI",
+      "number": "HB6541",
+      "title": "Crimes: penalties; penalties for misuse of license plate reader data; provide for. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 494a.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Bill Electronically Reproduced 12/15/2026",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "Read A First Time",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Referred To Committee On Judiciary",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Bill Electronically Reproduced 12/15/2026",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2168831,
+      "state": "MI",
+      "number": "HB6542",
+      "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for misuse of license plate reader data; provide for. Amends sec. 16x, ch. XVII of 1927 PA 175 (MCL 777.16x). TIE BAR WITH: HB 6541'26",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Bill Electronically Reproduced 12/15/2026",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "Read A First Time",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Referred To Committee On Judiciary",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Bill Electronically Reproduced 12/15/2026",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171058,
+      "state": "MO",
+      "number": "HB684",
+      "title": "Imposes certain limitations on the use of automatic license plate reader systems by law enforcement and establishes certain offenses relating to the misuse of such systems and of data generated from such systems",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled (H)",
+      "actionDate": "2026-12-22",
+      "actions": [
+        {
+          "date": "2026-12-22",
+          "action": "Prefiled (H)",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2172179,
+      "state": "MO",
+      "number": "HB703",
+      "title": "Modifies the offense of tampering with a judicial officer",
+      "topics": [
+        "daniels-law"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled (H)",
+      "actionDate": "2026-12-28",
+      "actions": [
+        {
+          "date": "2026-12-28",
+          "action": "Prefiled (H)",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170973,
+      "state": "NY",
+      "number": "A00056",
+      "title": "Restricts the disclosure of personal information by businesses; provides that a business that retains a customer's personal information shall make available to the customer free of charge access to, or copies of, all of the customer's personal information retained by the business.",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "referred to consumer affairs and protection",
+      "actionDate": "2027-01-06",
+      "actions": [
+        {
+          "date": "2027-01-06",
+          "action": "referred to consumer affairs and protection",
+          "chamber": "A",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171223,
+      "state": "NY",
+      "number": "A00071",
+      "title": "Prohibits automatic license plate reader users from selling, sharing, allowing access to, or transferring automatic license plate reader information to any state or local jurisdiction for the purpose of investigating or enforcing a law that denies or interferes with a person's right to choose or obtain reproductive health care services or any lawful health care services.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "referred to consumer affairs and protection",
+      "actionDate": "2027-01-06",
+      "actions": [
+        {
+          "date": "2027-01-06",
+          "action": "referred to consumer affairs and protection",
+          "chamber": "A",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171546,
+      "state": "NY",
+      "number": "A00132",
+      "title": "Prohibits the use of automatic license plate reader systems or captured plate data by government entities except for certain purposes.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "referred to consumer affairs and protection",
+      "actionDate": "2027-01-06",
+      "actions": [
+        {
+          "date": "2027-01-06",
+          "action": "referred to consumer affairs and protection",
+          "chamber": "A",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2163750,
+      "state": "OK",
+      "number": "HB1001",
+      "title": "Surveillance and biometric technology; Oklahoma Freedom of Movement and Government Surveillance Prohibition Act; governmental entities; automated license plate reader system; effective date.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "First Reading",
+      "actionDate": "2027-02-01",
+      "actions": [
+        {
+          "date": "2027-02-01",
+          "action": "First Reading",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2027-02-01",
+          "action": "Authored by Representative Gann",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170275,
+      "state": "SC",
+      "number": "H3680",
+      "title": "Automated license plate readers",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Prefiled",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Referred to Committee on Judiciary",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170089,
+      "state": "SC",
+      "number": "H3683",
+      "title": "Automated License Plate Readers",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Prefiled",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Referred to Committee on Judiciary",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170104,
+      "state": "SC",
+      "number": "H3739",
+      "title": "Automated license plate readers",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Prefiled",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Referred to Committee on Judiciary",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2169989,
+      "state": "SC",
+      "number": "H3767",
+      "title": "Automatic license plate readers",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Prefiled",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Referred to Committee on Judiciary",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2169282,
+      "state": "TX",
+      "number": "HB1506",
+      "title": "Relating to requests for data brokers registered in this state to delete and cease collection of an individual's data; authorizing a fee.",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Filed",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Filed",
+          "chamber": "H",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171875,
+      "state": "US",
+      "number": "HB11618",
+      "title": "PLATE Act Preventing License Plate And Tracking Exploitation Act",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Introduced in House",
+      "actionDate": "2026-12-24",
+      "actions": [
+        {
+          "date": "2026-12-24",
+          "action": "Introduced in House",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-24",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "chamber": "H",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171882,
+      "state": "US",
+      "number": "HB11622",
+      "title": "Identifying Vulnerabilities in Surveillance Technologies Act",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Introduced in House",
+      "actionDate": "2026-12-24",
+      "actions": [
+        {
+          "date": "2026-12-24",
+          "action": "Introduced in House",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-24",
+          "action": "Referred to the House Permanent Select Committee on Intelligence.",
+          "chamber": "H",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170289,
+      "state": "UT",
+      "number": "HB0140",
+      "title": "License Plate Reader Amendments",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "LFA/ bill assigned to staff for fiscal analysis for HB0140 in Legislative Fiscal Analyst",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-17",
+          "action": "LFA/ bill sent to agencies for fiscal input for HB0140 in Legislative Fiscal Agency",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171189,
+      "state": "UT",
+      "number": "HB0145",
+      "title": "Surveillance Amendments",
+      "topics": [
+        "data-brokers",
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "actionDate": "2026-12-22",
+      "actions": [
+        {
+          "date": "2026-12-22",
+          "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-22",
+          "action": "LFA/ bill assigned to staff for fiscal analysis for HB0145 in Legislative Fiscal Analyst",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-22",
+          "action": "LFA/ bill sent to agencies for fiscal input for HB0145 in Legislative Fiscal Agency",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2168734,
+      "state": "UT",
+      "number": "SB0076",
+      "title": "Unfair and Deceptive Pricing Amendments",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "actionDate": "2026-12-15",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-15",
+          "action": "LFA/ bill assigned to staff for fiscal analysis for SB0076 in Legislative Fiscal Analyst",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-15",
+          "action": "LFA/ bill sent to agencies for fiscal input for SB0076 in Legislative Fiscal Agency",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171188,
+      "state": "VA",
+      "number": "SB883",
+      "title": "App store age rating; civil penalties; civil action.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled and ordered printed; Offered 01-13-2027 27101267D",
+      "actionDate": "2026-12-22",
+      "actions": [
+        {
+          "date": "2026-12-22",
+          "action": "Prefiled and ordered printed; Offered 01-13-2027 27101267D",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-22",
+          "action": "Referred to Committee on General Laws and Technology",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2169346,
+      "state": "WA",
+      "number": "HB1090",
+      "title": "Concerning worker data.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled for introduction.",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Prefiled for introduction.",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170102,
+      "state": "WA",
+      "number": "HB1107",
+      "title": "Protecting personal data privacy.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled for introduction.",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Prefiled for introduction.",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170282,
+      "state": "WA",
+      "number": "HB1108",
+      "title": "Creating a data broker registry.",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled for introduction.",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Prefiled for introduction.",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171018,
+      "state": "WA",
+      "number": "SB5142",
+      "title": "Concerning worker data.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled for introduction.",
+      "actionDate": "2026-12-21",
+      "actions": [
+        {
+          "date": "2026-12-21",
+          "action": "Prefiled for introduction.",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170647,
+      "state": "WY",
+      "number": "SF0028",
+      "title": "Wyoming Personal Data Ownership Act.",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Received for Introduction",
+      "actionDate": "2026-12-28",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "action": "Bill Number Assigned",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Received for Introduction",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    }
+  ]
 }

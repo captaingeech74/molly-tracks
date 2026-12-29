@@ -42,7 +42,7 @@ function digestBody(day, i, { home = false } = {}) {
   const stateCount = new Set(day.main.map((e) => e.state)).size;
   const top = day.main[0];
   const lede = day.lede
-    || (day.baseline && !day.main.length ? `Tracking began today with ${plural(confirmed.length, 'bill')} on file. Changes will appear here from tomorrow.` : '')
+    || (day.baseline ? `Tracking began today with ${plural(confirmed.length, 'bill')} on file.${day.main.length ? ' Below is everything that moved in the two weeks before, as a starting point.' : ' Changes will appear here from tomorrow.'}` : '')
     || (top && ['enacted', 'advanced'].includes(top.kind) ? `${stateName(top.state)} ${top.number}: ${top.headline}` : '')
     || (day.main.length ? '' : 'No tracked bills changed. Every source was checked.');
 

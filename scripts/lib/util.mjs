@@ -118,6 +118,8 @@ export const STATES = {
   OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota',
   TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington',
   WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming',
+  // LegiScan's nationwide search also returns these two.
+  DC: 'District of Columbia', US: 'US Congress',
 };
 
 // LegiScan bill status codes -> plain language and a 0-3 stage for the progress bar.

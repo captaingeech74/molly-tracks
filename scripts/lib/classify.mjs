@@ -77,7 +77,7 @@ const ACTION_RULES = [
   ['enacted', /\bveto/],
   ['enacted', /signed by (the )?gov|approved by (the )?gov|governor (signed|approved)|signed into law|became law|becomes law|chaptered|chapter (no\.? ?)?\d|public act|act no\.? ?\d|assigned (act|chapter|public)|enacted into law|law without (the )?(governor'?s? )?signature/],
   ['failed', /fail|died|dead\b|indefinitely postponed|postponed indefinitely|withdrawn|defeated|stricken|laid on (the )?table|tabled|inexpedient to legislate|lost\b|rejected|do not pass|unfavorable/],
-  ['advanced', /sent to (the )?gov|transmitted to (the )?gov|presented to (the )?gov|delivered to (the )?gov|to (the )?governor|enrolled|passed|third reading[^.]*(adopt|approv)|adopted|concurr/],
+  ['advanced', /sent to (the )?gov|transmitted to (the )?gov|presented to (the )?gov|delivered to (the )?gov|to (the )?governor|enrolled|passed|final (reading|passage)|third reading[^.]*(adopt|approv)|adopted|concurr/],
   ['advanced', /do pass|reported (favorabl|out|with|as|do pass|from)|favorable|recommend[^.]*pass|ought to pass|report[^.]*adopt|committee report|voted out/],
   ['hearings', /hearing|scheduled|set for|placed on[^.]*(calendar|agenda)|work session|on agenda|calendar/],
   ['hearings', /amend|substitute/],
