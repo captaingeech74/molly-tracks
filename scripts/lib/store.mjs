@@ -71,7 +71,6 @@ export async function loadStore(config, today) {
     days.push({
       date: day.date,
       generatedAt: day.generatedAt,
-      title: digest.title || '',
       lede: digest.lede || '',
       events,
       main: events.filter((e) => e.confirmed),

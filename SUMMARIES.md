@@ -34,11 +34,9 @@ to someone who cares about **compliance** (what would a business have to do?) an
      existing law in other states if you are sure of the comparison, and what to watch next.
    - Plain text only: no markdown, HTML, links or quotation of long passages.
 5. If today's file exists in `data/events/` and has events but `data/digests/<today>.json` does not
-   exist, write `{ "title": "...", "lede": "..." }`. Use the events file for facts.
-   - **title**: a headline of 2-10 words for the single most significant thing that happened, in
-     sentence case with no full stop, e.g. "New Jersey's data broker bill clears both houses".
-   - **lede**: the TL;DR, one sentence of 5-40 words covering the most significant changes. It
-     appears under the title, so it should add to the title, not repeat it.
+   exist, write `{ "lede": "..." }`: the TL;DR, one sentence of 5-40 words covering the most
+   significant changes that day. It is shown large as the heading of the digest and the email, so
+   keep it tight (under 30 words where you can). Use the events file for facts.
 6. `node scripts/check-summaries.mjs` must pass. Fix any file it reports.
 7. `node scripts/build.mjs` must succeed.
 8. Commit only files under `data/summaries/` and `data/digests/` with the message

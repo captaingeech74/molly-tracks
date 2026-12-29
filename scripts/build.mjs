@@ -1,5 +1,6 @@
 // Static site generator: reads data/ and writes dist/. No dependencies.
-import { cp, rm, mkdir } from 'node:fs/promises';
+import { cp, rm, mkdir, readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
 import { buildEmail } from './lib/mail.mjs';
 import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
@@ -8,6 +9,8 @@ import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, timeF
 const config = await loadConfig();
 const today = todayIn(config.site.timezone);
 const store = await loadStore(config, today);
+// Stylesheet and script links carry a hash of their contents, so a browser never pairs a new page with old styles.
+store.assetVersion = createHash('sha1').update(await readFile(join(ROOT, 'site', 'styles.css'))).update(await readFile(join(ROOT, 'site', 'app.js'))).digest('hex').slice(0, 10);
 const { days, confirmed, visible, upcoming } = store;
 
 await rm(DIST, { recursive: true, force: true });
@@ -29,9 +32,10 @@ const tileBg = (slugs) => {
   const step = 100 / list.length;
   return `linear-gradient(135deg, ${list.map((s, i) => `${topicVar(s)} ${i * step}% ${(i + 1) * step}%`).join(', ')})`;
 };
-const hero = ({ kicker, title, lede = '', extra = '', side = '', small = false, head = false }) => `<header class="hero${side ? ' split' : ''}">
+const hero = ({ kicker, pre = '', title, lede = '', extra = '', side = '', small = false, head = false }) => `<header class="hero${side ? ' split' : ''}">
     <div class="hero-text">
       <p class="kicker">${kicker}</p>
+      ${pre}
       <h1${small ? ' class="small"' : head ? ' class="head"' : ''}>${title}</h1>
       ${lede ? `<p class="lede">${lede}</p>` : ''}
       ${extra}
@@ -46,12 +50,7 @@ function digestBody(day, i, { home = false } = {}) {
   const next = days[i + 1];
   const sections = sectionsOf(day.main);
   const stateCount = new Set(day.main.map((e) => e.state)).size;
-  const top = day.main[0];
-  // Headline and TL;DR come from the summaries task when it has run; otherwise they are built from the events.
-  const title = day.title
-    || (day.baseline && !day.lede ? 'Tracking begins' : '')
-    || (top && ['enacted', 'advanced'].includes(top.kind) ? `${stateName(top.state)} ${top.number}: ${truncate(top.headline, 60)}` : '')
-    || (day.main.length ? `${plural(day.main.length, 'change')} in ${plural(stateCount, 'state')}` : 'A quiet day');
+  // The TL;DR is the page's heading. It comes from the summaries task when it has run; otherwise from the counts.
   const lede = day.lede
     || (day.baseline ? `Tracking began today with ${plural(confirmed.length, 'bill')} on file.${day.main.length ? ' Below is everything that moved in the two weeks before, as a starting point.' : ' Changes will appear here from tomorrow.'}` : '')
     || (day.main.length ? `${countsLine(day.main).join(', ')} across ${plural(stateCount, 'state')}.` : 'No tracked bills changed. Every source was checked.');
@@ -74,9 +73,10 @@ function digestBody(day, i, { home = false } = {}) {
   return `<article class="digest" data-digest="${day.date}">
   ${hero({
     kicker,
-    title: `<span class="vt-day">${esc(title)}</span>`,
+    pre: `<p class="tldr-head"><b>TL;DR</b>${win ? `<span>Activity from ${esc(fmtRange(win.from, win.to))}</span>` : ''}</p>`,
+    title: `<span class="vt-day">${esc(lede)}</span>`,
     head: true,
-    extra: `<div class="tldr"><p class="tldr-head"><b>TL;DR</b>${win ? `<span>Activity from ${esc(fmtRange(win.from, win.to))}</span>` : ''}</p><p class="lede">${esc(lede)}</p></div>${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}`,
+    extra: `${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}`,
     side: `${map}<p class="map-note">${byState.size ? 'Coloured states had activity. Select one to filter.' : 'No activity on the map for this day.'}</p>`,
   })}
   <div class="scrub">
