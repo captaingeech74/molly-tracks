@@ -63,6 +63,7 @@ function aboutDialog(store) {
     <li><b>Possibly related.</b> A topic appears only in the bill's full text.</li>
     <li><b>Left out.</b> The automated review finds the bill off-topic.</li>
     <li><b>Reported.</b> Introductions (last ${limits.introducedWindowDays} days), hearings, amendments, votes, signings, vetoes, failures.</li>
+    ${(store.config.watch || []).map((w) => `<li><b>News watch.</b> ${esc(w.about)}</li>`).join('')}
     <li><b>Email.</b> ${esc(scheduleLine(store.config))}.</li>
   </ul>
   <p class="about-more"><a href="/about">How it works, in full <span aria-hidden="true">→</span></a></p>
@@ -77,6 +78,7 @@ export function layout(store, { title, description, path, active = '', body, wid
     ['/bills', 'Bills', 'bills'],
     ['/states', 'States', 'states'],
     ['/upcoming', 'Upcoming', 'upcoming'],
+    ...(store.config.watch?.length ? [['/news', 'News', 'news']] : []),
     ['/archive', 'Archive', 'archive'],
   ];
   return `<!doctype html>
@@ -271,6 +273,18 @@ export function hearingRow(store, h) {
       <span class="meta"><b>${esc(b.number)}</b>${hearingLine(h)}</span>
     </span>
     <span class="side">${topicDots(store, b.topics)}</span>
+  </a>`;
+}
+
+// One article from the news watch. Opens the article itself.
+export function newsRow(store, n, { rep = false } = {}) {
+  return `<a class="brow${rep ? ' rep' : ''}" href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer" data-date="${esc(n.published)}">
+    ${dateMark(store, n.published)}
+    <span class="main">
+      <span class="ttl">${esc(truncate(n.title, 160))}</span>
+      <span class="meta"><b>${esc(n.source)}</b>${esc(n.note)}</span>
+    </span>
+    <span class="side"><span class="out" aria-hidden="true">↗</span></span>
   </a>`;
 }
 

@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "watch": "thomson-reuters",
+      "title": "Thomson Reuters to share American information with ICE in new deal",
+      "source": "Canada's National Observer",
+      "url": "https://www.nationalobserver.com/2026/07/21/news/thomson-reuters-ice-information-deal",
+      "published": "2026-07-21",
+      "found": "2026-12-29",
+      "note": "Reports a new deal under which Thomson Reuters supplies its CLEAR data product to US immigration authorities."
+    },
+    {
+      "watch": "thomson-reuters",
+      "title": "She raised concerns about her company's contracts with ICE. Then she lost her job",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/04/21/nx-s1-5786915/ice-immigration-enforcement-data-thomson-reuters",
+      "published": "2026-04-21",
+      "found": "2026-12-29",
+      "note": "A former Thomson Reuters attorney editor says she lost her job after objecting to the company supplying data to ICE."
+    }
+  ]
+}

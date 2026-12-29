@@ -89,7 +89,15 @@ export async function loadStore(config, today) {
     .flatMap((b) => b.calendar.filter((c) => c.date >= today && c.date <= until).map((c) => ({ ...c, bill: b })))
     .sort((a, b) => a.date.localeCompare(b.date) || a.bill.state.localeCompare(b.bill.state));
 
-  return { config, topicMap, status, index, bills, visible, confirmed, days, upcoming, today };
+  // News watch: articles the daily task found about a watched subject (config.watch), newest first.
+  // "Fresh" ones were found in the last week and published in the last month; they raise the alert.
+  const watchMap = new Map((config.watch || []).map((w) => [w.slug, w]));
+  const news = ((await readJson(join(DATA, 'news.json')))?.items || [])
+    .filter((n) => watchMap.has(n.watch))
+    .sort((a, b) => b.published.localeCompare(a.published) || a.title.localeCompare(b.title));
+  const freshNews = news.filter((n) => n.found >= addDays(today, -7) && n.published >= addDays(today, -30));
+
+  return { config, topicMap, status, index, bills, visible, confirmed, days, upcoming, today, news, freshNews, watchMap };
 }
 
 // The dates a set of events actually happened on: { from, to }, or null when there are none.

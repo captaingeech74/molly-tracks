@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
 import { buildEmail } from './lib/mail.mjs';
 import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
-import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, timeSelect, timeExtras, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
+import { layout, eventItem, billRow, hearingRow, newsRow, hearingLine, topicFilter, timeSelect, timeExtras, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
 
 const config = await loadConfig();
 const today = todayIn(config.site.timezone);
@@ -45,6 +45,11 @@ const hero = ({ kicker, title, lede = '', extra = '', side = '', small = false, 
     ${side ? `<div class="hero-side">${side}</div>` : ''}
   </header>`;
 
+// Banner on the home page when a watched subject (config.watch) has fresh coverage.
+const newsAlert = store.freshNews.length
+  ? `<a class="alert" href="/news"><span class="live" aria-hidden="true"></span><b>${esc([...new Set(store.freshNews.map((n) => store.watchMap.get(n.watch).name))].join(', '))} in the news</b><span class="alert-t">${esc(truncate(store.freshNews[0].title, 110))}</span><em>${plural(store.freshNews.length, 'new article')} <span aria-hidden="true">→</span></em></a>`
+  : '';
+
 // ---------- digest pages ----------
 
 function digestBody(day, i, { home = false } = {}) {
@@ -73,6 +78,7 @@ function digestBody(day, i, { home = false } = {}) {
 
   let n = 0;
   return `<article class="digest" data-digest="${day.date}">
+  ${home ? newsAlert : ''}
   ${hero({
     kicker: `<b class="pill">TL;DR</b>${kicker}`,
     title: `<span class="vt-day">${esc(lede)}</span>`,
@@ -345,6 +351,21 @@ await page('/upcoming', {
   </article>`,
 });
 
+// ---------- news watch ----------
+
+if (config.watch?.length) {
+  const rows = (list) => list.map((n, j) => newsRow(store, n, { rep: j > 0 && list[j - 1].published === n.published })).join('\n');
+  const earlier = store.news.filter((n) => !store.freshNews.includes(n));
+  await page('/news', {
+    title: 'In the news',
+    active: 'news',
+    body: `<article class="list">${hero({ kicker: 'News watch', title: 'In the news', lede: `${config.watch.map((w) => esc(w.about)).join(' ')} Checked every morning; anything new is flagged on the home page and in the email.` })}
+    <section class="sec"><h2>New this week<span>${store.freshNews.length}</span></h2>${store.freshNews.length ? rows(store.freshNews) : `<div class="quiet"><p>Nothing new this week.</p><span>New coverage appears here the morning after it is published.</span></div>`}</section>
+    ${earlier.length ? `<section class="sec"><h2>Earlier<span>${earlier.length}</span></h2>${rows(earlier)}</section>` : ''}
+    </article>`,
+  });
+}
+
 // ---------- about ----------
 
 await page('/about', {
@@ -374,7 +395,7 @@ const searchIndex = [
   ...Object.entries(STATES).map(([code, name]) => ({ k: 'state', t: name, d: 'State', u: `/state/${code.toLowerCase()}`, x: code })),
   ...config.topics.map((t) => ({ k: 'topic', t: t.name, d: t.long, u: `/topic/${t.slug}`, x: '' })),
   ...[...days].reverse().slice(0, 120).map((d) => ({ k: 'day', t: fmtDate(d.date, 'medium'), d: 'Digest', u: `/d/${d.date}`, x: d.date })),
-  ...[['Today', '/'], ['All bills', '/bills'], ['States', '/states'], ['Upcoming hearings', '/upcoming'], ['Archive', '/archive'], ['How this works', '/about']].map(([t, u]) => ({ k: 'page', t, d: 'Page', u, x: '' })),
+  ...[['Today', '/'], ['All bills', '/bills'], ['States', '/states'], ['Upcoming hearings', '/upcoming'], ...(config.watch?.length ? [['In the news', '/news']] : []), ['Archive', '/archive'], ['How this works', '/about']].map(([t, u]) => ({ k: 'page', t, d: 'Page', u, x: '' })),
 ];
 await writeText(join(DIST, 'search.json'), JSON.stringify(searchIndex));
 await writeText(join(DIST, 'build.json'), JSON.stringify({ build: store.build }));

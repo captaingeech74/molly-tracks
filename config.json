@@ -16,6 +16,18 @@
     ],
     "hourLocal": 7
   },
+  "watch": [
+    {
+      "slug": "thomson-reuters",
+      "name": "Thomson Reuters",
+      "about": "Media coverage of Thomson Reuters in connection with data brokers: its CLEAR product, the sale or sharing of personal data, and related lawsuits, contracts and legislation.",
+      "searches": [
+        "\"Thomson Reuters\" \"data broker\"",
+        "\"Thomson Reuters\" \"data brokers\"",
+        "\"Thomson Reuters\" CLEAR personal data privacy"
+      ]
+    }
+  ],
   "limits": {
     "maxBillFetchesPerRun": 500,
     "monthlyQueryBudget": 9000,

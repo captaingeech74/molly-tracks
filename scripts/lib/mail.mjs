@@ -16,7 +16,8 @@ export function emailPeriod(state, today) {
 }
 
 // preview: true adds <base target="_blank"> so links open outside the on-site preview frame.
-export function buildEmail(store, { state = null, preview = false } = {}) {
+// alert: true builds the short news alert sent between digests, with no bills in it.
+export function buildEmail(store, { state = null, preview = false, alert = false } = {}) {
   const { config, today } = store;
   const site = config.site.url;
   const from = emailPeriod(state, today);
@@ -58,12 +59,28 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
   </td></tr>`;
   };
 
+  // News watch: articles not yet emailed. A digest takes everything found since the last one; an alert, the last few days.
+  const emailed = new Set(state?.newsAlerted || []);
+  const news = store.news.filter((n) => !emailed.has(n.url) && n.found >= (alert ? addDays(today, -3) : from) && n.published >= addDays(today, -30));
+  const newsNames = [...new Set(news.map((n) => store.watchMap.get(n.watch).name))].join(', ');
+  const newsItem = (n, i, all) => `<tr><td style="padding:14px 0;border-bottom:1px solid ${C.line};">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      ${dateCell(n.published, i > 0 && all[i - 1].published === n.published)}
+      <td valign="top">
+        <a href="${esc(safeUrl(n.url))}" style="font:600 16px/1.4 ${font};color:${C.ink};text-decoration:none;">${esc(truncate(n.title, 160))}</a>
+        <div style="font:400 14px/1.5 ${font};color:${C.muted};padding-top:3px;"><span style="font:500 12px ${mono};color:${C.ink};">${esc(n.source)}</span>&nbsp; ${esc(n.note)}</div>
+      </td>
+    </tr></table>
+  </td></tr>`;
+
   const first = days[0]?.date || today;
   const range = first !== today ? `${fmtDate(first, 'short')} – ${fmtDate(today, 'short')}` : fmtDate(today, 'medium');
   const counts = countsLine(events);
-  const subject = events.length
-    ? `Molly Tracks · ${range}: ${counts.slice(0, 3).join(', ')}`
-    : `Molly Tracks · ${range}: no changes`;
+  const subject = alert
+    ? `Molly Tracks alert · ${newsNames} in the news`
+    : events.length
+      ? `Molly Tracks · ${range}: ${counts.slice(0, 3).join(', ')}`
+      : `Molly Tracks · ${range}: no changes`;
   const sections = sectionsOf(events);
   // Top of the email: a TL;DR label with the dates the items actually happened on, then each day's summary.
   const ledes = [...days].reverse().filter((d) => d.lede);
@@ -75,28 +92,36 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
 <div style="display:none;max-height:0;overflow:hidden;">${esc(counts.join(' · ') || 'No tracked bills changed.')}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.bg};"><tr><td align="center" style="padding:32px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
+  ${alert ? `<tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding-bottom:12px;"><span style="color:#ffffff;background:${C.accent};padding:3px 6px;border-radius:4px;">News alert</span> &nbsp;Molly Tracks · ${esc(fmtDate(today, 'weekday'))}</td></tr>
+  <tr><td style="font:400 23px/1.28 Georgia,'Times New Roman',serif;color:${C.ink};padding-bottom:4px;">${esc(newsNames)} in the news</td></tr>
+  ${news.map(newsItem).join('')}` : `
   <tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding-bottom:12px;"><span style="color:#ffffff;background:${C.ink};padding:3px 6px;border-radius:4px;">TL;DR</span> &nbsp;Molly Tracks · ${esc(fmtDate(today, 'weekday'))}${days.length > 1 ? ` · ${days.length} days` : ''}</td></tr>
   ${ledes.map((d) => `<tr><td style="font:400 23px/1.28 Georgia,'Times New Roman',serif;color:${C.ink};padding-bottom:8px;">${ledes.length > 1 ? `<span style="font:500 12px ${mono};color:${C.muted};">${esc(fmtDate(d.date, 'short'))}</span> &nbsp;` : ''}${esc(d.lede)}</td></tr>`).join('')}
   ${win ? `<tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding:4px 0 8px;">${esc(fmtRange(win.from, win.to, { year: false }))}</td></tr>` : ''}
   <tr><td style="font:400 14px/1.5 ${font};color:${C.muted};padding:2px 0 8px;">${events.length ? `${esc(counts.join(' · '))} · ${plural(new Set(events.map((e) => e.state)).size, 'state')}` : 'No tracked bills changed in this period. Every source was checked.'}</td></tr>
+  ${news.length ? `${head(`${newsNames} in the news`, news.length)}${news.map(newsItem).join('')}` : ''}
   ${sections.map((s) => `${head(s.label, s.items.length)}${s.items.map(item).join('')}`).join('')}
   ${store.upcoming.length ? `${head('Coming up', store.upcoming.length)}
-  ${store.upcoming.slice(0, 8).map((h) => `<tr><td style="font:400 14px/1.5 ${font};color:${C.ink};padding:10px 0;border-bottom:1px solid ${C.line};"><span style="font:500 12px ${mono};color:${C.muted};">${esc(fmtDate(h.date, 'weekday'))}</span> &nbsp; <a href="${esc(site + h.bill.path)}" style="color:${C.ink};text-decoration:none;"><b>${esc(h.bill.state)} ${esc(h.bill.number)}</b> ${esc(truncate(h.bill.title, 80))}</a></td></tr>`).join('')}` : ''}
+  ${store.upcoming.slice(0, 8).map((h) => `<tr><td style="font:400 14px/1.5 ${font};color:${C.ink};padding:10px 0;border-bottom:1px solid ${C.line};"><span style="font:500 12px ${mono};color:${C.muted};">${esc(fmtDate(h.date, 'weekday'))}</span> &nbsp; <a href="${esc(site + h.bill.path)}" style="color:${C.ink};text-decoration:none;"><b>${esc(h.bill.state)} ${esc(h.bill.number)}</b> ${esc(truncate(h.bill.title, 80))}</a></td></tr>`).join('')}` : ''}`}
   <tr><td style="padding:28px 0 0;"><a href="${esc(site)}" style="display:inline-block;font:600 14px ${font};color:#ffffff;background:${C.ink};text-decoration:none;padding:11px 18px;border-radius:999px;">Open Molly Tracks</a></td></tr>
   <tr><td style="font:400 12px/1.6 ${font};color:${C.faint};padding:28px 0 0;">Legislative data from LegiScan (CC BY 4.0). Summaries are automated and may contain errors: check the source before relying on them. Not legal advice.</td></tr>
 </table></td></tr></table></body></html>`;
 
-  const text = [
+  const newsText = news.length
+    ? [`${newsNames.toUpperCase()} IN THE NEWS`, ...news.map((n) => `- ${fmtDate(n.published, 'short')} · ${n.source}: ${truncate(n.title, 120)}\n  ${n.note}\n  ${n.url}`), '']
+    : [];
+  const text = alert ? [`Molly Tracks alert · ${fmtDate(today, 'medium')}`, '', ...newsText, site].join('\n') : [
     `Molly Tracks · ${range}`,
     ...ledes.map((d) => `TL;DR${ledes.length > 1 ? ` ${fmtDate(d.date, 'short')}` : ''}: ${d.lede}`),
     ...(win ? [fmtRange(win.from, win.to, { year: false })] : []),
     counts.join(' · ') || 'No tracked bills changed.',
     '',
+    ...newsText,
     ...sections.flatMap((s) => [s.label.toUpperCase(), ...s.items.map((e) => `- ${e.actionDate ? `${fmtDate(e.actionDate, 'short')} · ` : ''}${e.bill.state} ${e.bill.number}: ${truncate(e.bill.title, 100)}\n  ${e.headline}\n  ${site}/d/${e.day}#b${e.bill.id}`), '']),
     site,
   ].join('\n');
 
-  return { subject, html, text, range, items: events.length, dayCount: days.length };
+  return { subject, html, text, range, items: alert ? news.length : events.length, dayCount: days.length, news: news.map((n) => n.url) };
 }
 
 // "Mon, Wed and Fri at 7am" for the preview's caption.

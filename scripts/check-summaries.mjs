@@ -33,6 +33,31 @@ for (const f of await listJson(join(DATA, 'digests'))) {
   if (!plain(d.lede) || words(d.lede) < 5 || words(d.lede) > 40) problems.push(`${where}: "lede" must be 5-40 words of plain text`);
 }
 
+// News watch: every item must be a real article with a link, a date and a short neutral note.
+if (existsSync(join(DATA, 'news.json'))) {
+  const where = 'data/news.json';
+  let news;
+  try { news = await readJson(join(DATA, 'news.json')); } catch (err) { problems.push(`${where}: ${err.message}`); }
+  if (news && !Array.isArray(news.items)) problems.push(`${where}: must be { "items": [...] }`);
+  const watched = new Set((config.watch || []).map((w) => w.slug));
+  const urls = new Set();
+  for (const [i, n] of (news?.items || []).entries()) {
+    const at = `${where} item ${i + 1}`;
+    if (!watched.has(n.watch)) problems.push(`${at}: "watch" must be one of ${[...watched].join(', ')}`);
+    if (!plain(n.title) || n.title.length < 8 || n.title.length > 220) problems.push(`${at}: "title" must be the article's headline as plain text`);
+    if (!plain(n.source) || !n.source.trim() || n.source.length > 80) problems.push(`${at}: "source" must be the publication's name`);
+    if (typeof n.url !== 'string' || !/^https:\/\/[^\s"<>]+$/.test(n.url)) problems.push(`${at}: "url" must be an https link`);
+    if (urls.has(n.url)) problems.push(`${at}: the same url is listed twice`);
+    urls.add(n.url);
+    if (!isYmd(n.published)) problems.push(`${at}: "published" must be a date like 2026-12-29`);
+    if (!isYmd(n.found)) problems.push(`${at}: "found" must be a date like 2026-12-29`);
+    if (isYmd(n.published) && isYmd(n.found) && n.published > n.found) problems.push(`${at}: "published" cannot be after "found"`);
+    if (!plain(n.note) || words(n.note) < 5 || words(n.note) > 40) problems.push(`${at}: "note" must be 5-40 words of plain text`);
+    const extra = Object.keys(n).filter((k) => !['watch', 'title', 'source', 'url', 'published', 'found', 'note'].includes(k));
+    if (extra.length) problems.push(`${at}: unexpected fields ${extra.join(', ')}`);
+  }
+}
+
 if (problems.length) {
   console.error(problems.join('\n'));
   process.exit(1);

@@ -397,6 +397,16 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
 .warn { color: var(--bad); font-weight: 500; }
 .live { display: inline-block; width: .45rem; height: .45rem; border-radius: 50%; background: var(--good); margin-right: .5rem; box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 60%, transparent); animation: pulse 2.4s infinite; vertical-align: .08em; }
 
+/* ---------- news watch ---------- */
+.alert { display: flex; align-items: center; gap: .65rem; margin-bottom: 1.5rem; padding: .65rem .9rem; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: 12px; background: color-mix(in srgb, var(--accent) 7%, transparent); font-size: .88rem; text-decoration: none; }
+.alert .live { flex: none; margin: 0; background: var(--accent); }
+.alert b { flex: none; font-weight: 600; }
+.alert-t { flex: 1 1 0; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+.alert em { flex: none; font-style: normal; color: var(--accent); white-space: nowrap; }
+.alert:hover { border-color: var(--accent); }
+.out { color: var(--faint); font-size: .9rem; }
+.brow:hover .out { color: var(--ink); }
+
 /* ---------- about ---------- */
 .about { width: min(34rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.6rem 1.7rem 1.5rem; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--ink); box-shadow: 0 40px 120px -20px rgb(0 0 0 / .55); font-size: .92rem; line-height: 1.5; }
 .anim .about[open] { animation: palette .26s var(--ease); }
@@ -494,6 +504,9 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
 @media (max-width: 40rem) {
   .top-in { gap: .5rem; padding: .55rem 1rem; }
   main { padding-inline: 1rem; }
+  .alert { flex-wrap: wrap; gap: .3rem .65rem; }
+  .alert-t { flex-basis: 100%; order: 3; white-space: normal; }
+  .alert em { margin-left: auto; }
   .tools { position: relative; }
   .tools .menu-btn { display: grid; }
   .tools .about-btn { display: flex; margin-top: .3rem; padding-top: .85rem; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; cursor: pointer; }
