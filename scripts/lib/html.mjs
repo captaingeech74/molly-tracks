@@ -1,5 +1,6 @@
 // Page layout and reusable components. Everything interpolated goes through esc().
 import { esc, fmtDate, truncate, safeUrl, STATES, STAGES, plural, addDays } from './util.mjs';
+import { scheduleLine } from './mail.mjs';
 
 export const stateName = (code) => STATES[code] || code;
 
@@ -8,7 +9,41 @@ const link = (href, label, cls = '') => {
   return url ? `<a${cls ? ` class="${cls}"` : ''} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>` : '';
 };
 
-export function layout(store, { title, description, path, active = '', body, wide = false }) {
+const mailIcon = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><rect x="1.75" y="3.25" width="12.5" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 4.5 8 8.75l5.5-4.25" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const WEEK = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const hourLabel = (h) => `${((h + 11) % 12) + 1}${h < 12 ? 'am' : 'pm'}`;
+
+// The email preview popup, opened from the top bar on every page. mail is buildEmail()'s result.
+// The schedule editor saves by opening a pre-filled GitHub issue (see .github/workflows/schedule.yml),
+// so only the repository owner can change it and the site needs no server or stored secret.
+function mailDialog(store, mail) {
+  const { email, site } = store.config;
+  const hours = [...new Set([...Array.from({ length: 16 }, (_, i) => i + 6), email.hourLocal])].sort((a, b) => a - b);
+  return `<dialog class="mail" aria-labelledby="mail-title">
+  <header class="mail-bar">
+    <div class="mail-meta">
+      <p class="kicker">Email preview</p>
+      <h2 id="mail-title">${esc(mail.subject)}</h2>
+      <p class="mail-sub"><span>${esc(scheduleLine(store.config))}</span>${site.repo ? '<button type="button" class="linkish" data-sched-toggle aria-expanded="false" aria-controls="sched">Change</button>' : ''}<span class="sep">·</span>Covers ${esc(mail.range)}<span class="sep">·</span>${plural(mail.items, 'item')}</p>
+    </div>
+    <div class="mail-tools">
+      <div class="seg" role="group" aria-label="Preview width"><button type="button" data-mail-size="desktop" aria-pressed="true">Desktop</button><button type="button" data-mail-size="phone" aria-pressed="false">Phone</button></div>
+      <a class="btn" href="/email-preview" target="_blank" rel="noopener">Open in tab <span aria-hidden="true">↗</span></a>
+      <button class="icon-btn" type="button" data-close-mail aria-label="Close preview"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    </div>
+  </header>
+  ${site.repo ? `<form class="sched" id="sched" hidden data-repo="${esc(site.repo)}">
+    <div class="sched-f"><span class="sched-l">Days</span><div class="sched-days" role="group" aria-label="Days to send">${WEEK.map((d) => `<button type="button" class="chip" data-day="${d}" aria-pressed="${email.days.includes(d)}">${d}</button>`).join('')}</div></div>
+    <div class="sched-f"><label class="sched-l" for="sched-hour">Time</label><select id="sched-hour">${hours.map((h) => `<option value="${h}"${h === email.hourLocal ? ' selected' : ''}>${hourLabel(h)} Central</option>`).join('')}</select></div>
+    <div class="sched-f"><span class="sched-l">Email</span><div class="seg" role="group" aria-label="Email on or off"><button type="button" data-sched-on="1" aria-pressed="${email.enabled}">On</button><button type="button" data-sched-on="0" aria-pressed="${!email.enabled}">Off</button></div></div>
+    <div class="sched-go"><button class="btn primary" type="submit">Save on GitHub <span aria-hidden="true">↗</span></button><button class="btn" type="button" data-sched-toggle>Cancel</button></div>
+    <p class="sched-note" data-sched-note>Saving opens a pre-filled request on GitHub. Submit it while signed in as the repository owner, and the new schedule shows here about a minute later.</p>
+  </form>` : ''}
+  <div class="mail-stage"><iframe title="Email preview" data-src="/email-preview"></iframe></div>
+</dialog>`;
+}
+
+export function layout(store, { title, description, path, active = '', body, wide = false, mail = null }) {
   const { site } = store.config;
   const full = title ? `${title} · ${site.name}` : `${site.name}: ${site.tagline}`;
   const nav = [
@@ -48,6 +83,7 @@ export function layout(store, { title, description, path, active = '', body, wid
       ${nav.map(([href, label, key]) => `<a href="${href}"${key === active ? ' aria-current="page"' : ''}>${label}</a>`).join('\n      ')}
     </nav>
     <div class="tools">
+      ${mail ? `<button class="mail-btn" type="button" data-open-mail aria-label="Preview the email digest" title="${esc(scheduleLine(store.config))}">${mailIcon}<span>Email</span></button>` : ''}
       <button class="search-btn" type="button" data-open-search aria-label="Search bills"><span>Search</span><kbd>⌘K</kbd></button>
       <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark"><span class="theme-ico" aria-hidden="true"></span></button>
     </div>
@@ -67,6 +103,7 @@ ${body}
   <ul role="listbox"></ul>
   <p class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> move <kbd>↵</kbd> open <kbd>esc</kbd> close</p>
 </dialog>
+${mail ? mailDialog(store, mail) : ''}
 <div class="toast" role="status" aria-live="polite"></div>
 <script src="/assets/app.js" defer></script>
 </body>

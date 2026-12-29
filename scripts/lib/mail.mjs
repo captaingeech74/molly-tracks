@@ -80,7 +80,7 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
   <tr><td style="font:500 11px ${mono};letter-spacing:1.5px;text-transform:uppercase;color:${C.muted};">Molly Tracks · ${esc(fmtDate(today, 'weekday'))}${days.length > 1 ? ` · ${days.length} days` : ''}</td></tr>
   <tr><td style="font:400 30px/1.12 Georgia,'Times New Roman',serif;color:${C.ink};padding:10px 0 4px;">${esc(headline)}</td></tr>
-  <tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding:14px 0 6px;"><span style="color:#ffffff;background:${C.ink};padding:3px 6px;border-radius:4px;">TL;DR</span>${win ? ` &nbsp;Activity from ${esc(fmtRange(win.from, win.to))}` : ''}</td></tr>
+  <tr><td style="font:500 11px ${mono};letter-spacing:1.2px;text-transform:uppercase;color:${C.muted};padding:14px 0 6px;"><span style="color:#ffffff;background:${C.ink};padding:3px 6px;border-radius:4px;">TL;DR</span>${win ? ` &nbsp;Activity ${esc(fmtRange(win.from, win.to))}` : ''}</td></tr>
   ${ledes.map((d) => `<tr><td style="font:400 16px/1.5 ${font};color:${C.ink};padding-bottom:6px;">${ledes.length > 1 ? `<b>${esc(fmtDate(d.date, 'short'))}:</b> ` : ''}${esc(d.lede)}</td></tr>`).join('')}
   <tr><td style="font:400 14px/1.5 ${font};color:${C.muted};padding:2px 0 8px;">${events.length ? `${esc(counts.join(' · '))} · ${plural(new Set(events.map((e) => e.state)).size, 'state')}` : 'No tracked bills changed in this period. Every source was checked.'}</td></tr>
   ${sections.map((s) => `${head(s.label, s.items.length)}${s.items.map(item).join('')}`).join('')}

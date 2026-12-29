@@ -1,0 +1,72 @@
+name: Email schedule
+
+# Changes when the email digest is sent (config.json: email.days, email.hourLocal, email.enabled).
+# The "Save on GitHub" button in the site's email preview opens a pre-filled issue titled
+# "Set email schedule". Only an issue opened by the repository owner is acted on; anyone else's
+# is ignored. The issue body reaches the script through an environment variable and is validated
+# there, so nothing in it is ever run as a command.
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Days to send, e.g. Mon, Wed, Fri'
+        required: true
+        default: 'Mon, Wed, Fri'
+      hour:
+        description: 'Hour to send in Central time, 0-23'
+        required: true
+        default: '7'
+      enabled:
+        description: 'Send the email'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: molly-data
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.title == 'Set email schedule' && github.event.issue.user.login == github.repository_owner)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Apply the schedule
+        id: apply
+        env:
+          SCHEDULE_TEXT: ${{ github.event.issue.body }}
+          SCHEDULE_DAYS: ${{ inputs.days }}
+          SCHEDULE_HOUR: ${{ inputs.hour }}
+          SCHEDULE_ENABLED: ${{ inputs.enabled }}
+        run: node scripts/set-schedule.mjs
+      - name: Commit
+        if: steps.apply.outputs.changed == 'true'
+        env:
+          MESSAGE: ${{ steps.apply.outputs.message }}
+        run: |
+          git config user.name "captaingeech74"
+          git config user.email "223563118+captaingeech74@users.noreply.github.com"
+          git add config.json
+          git commit -m "$MESSAGE"
+          git pull --rebase origin main
+          git push
+      - name: Reply and close the request
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          MESSAGE: ${{ steps.apply.outputs.message || 'The schedule could not be changed. See the workflow run for details.' }}
+        run: gh issue close "$NUMBER" --comment "$MESSAGE"

@@ -3,6 +3,7 @@
     "name": "Molly Tracks",
     "tagline": "US state data-privacy legislation, tracked daily",
     "url": "https://molly-tracks.vercel.app",
+    "repo": "captaingeech74/molly-tracks",
     "timezone": "America/Chicago"
   },
   "email": {

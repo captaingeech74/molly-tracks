@@ -1,11 +1,11 @@
 name: Email digest
 
 # Sends the digest on the days and hour set in config.json (email.days, email.hourLocal).
-# Two UTC slots cover 7am Central in both winter and summer; the script sends once.
-# If email.hourLocal changes, change these hours to match.
+# Checks every hour so the schedule can be changed without touching this file; the script sends
+# once, on the first check at or after the chosen hour on a chosen day.
 on:
   schedule:
-    - cron: '0 12,13 * * *'
+    - cron: '5 * * * *'
   workflow_dispatch:
     inputs:
       force:

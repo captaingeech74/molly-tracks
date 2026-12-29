@@ -1,7 +1,7 @@
 // Static site generator: reads data/ and writes dist/. No dependencies.
 import { cp, rm, mkdir } from 'node:fs/promises';
 import { DATA, DIST, ROOT, join, loadConfig, readJson, writeText, todayIn, esc, fmtDate, fmtRange, truncate, plural, STATES, safeUrl, addDays } from './lib/util.mjs';
-import { buildEmail, scheduleLine } from './lib/mail.mjs';
+import { buildEmail } from './lib/mail.mjs';
 import { loadStore, sectionsOf, countsLine, windowOf } from './lib/store.mjs';
 import { layout, eventItem, billRow, hearingRow, hearingLine, topicFilter, countTopics, topicTags, stepper, billLinks, stateName, link, tileMap, dayStrip } from './lib/html.mjs';
 
@@ -17,24 +17,9 @@ await cp(join(ROOT, 'site'), join(DIST, 'assets'), { recursive: true });
 // The email that would go out today, published as a page so the site can preview it.
 const mail = buildEmail(store, { state: await readJson(join(DATA, 'email-state.json')), preview: true });
 await writeText(join(DIST, 'email-preview.html'), mail.html);
-const mailIcon = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><rect x="1.75" y="3.25" width="12.5" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 4.5 8 8.75l5.5-4.25" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const mailDialog = `<dialog class="mail" aria-labelledby="mail-title">
-  <header class="mail-bar">
-    <div class="mail-meta">
-      <p class="kicker">Email preview</p>
-      <h2 id="mail-title">${esc(mail.subject)}</h2>
-      <p class="mail-sub">${esc(scheduleLine(config))}<span class="sep">·</span>Covers ${esc(mail.range)}<span class="sep">·</span>${plural(mail.items, 'item')}</p>
-    </div>
-    <div class="mail-tools">
-      <div class="seg" role="group" aria-label="Preview width"><button type="button" data-mail-size="desktop" aria-pressed="true">Desktop</button><button type="button" data-mail-size="phone" aria-pressed="false">Phone</button></div>
-      <a class="btn" href="/email-preview" target="_blank" rel="noopener">Open in tab <span aria-hidden="true">↗</span></a>
-      <button class="icon-btn" type="button" data-close-mail aria-label="Close preview"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-    </div>
-  </header>
-  <div class="mail-stage"><iframe title="Email preview" data-src="/email-preview"></iframe></div>
-</dialog>`;
 
-const page = (path, opts) => writeText(join(DIST, path === '/' ? 'index.html' : `${path.slice(1)}.html`), layout(store, { path, wide: true, ...opts }));
+// Every page carries the email preview popup, opened from the top bar.
+const page = (path, opts) => writeText(join(DIST, path === '/' ? 'index.html' : `${path.slice(1)}.html`), layout(store, { path, wide: true, mail, ...opts }));
 const empty = (text) => `<p class="empty">${text}</p>`;
 const topicVar = (slug) => `var(--t-${slug})`;
 const tileBg = (slugs) => {
@@ -73,7 +58,7 @@ function digestBody(day, i, { home = false } = {}) {
   const win = windowOf(day.main, day.date);
   const stamp = (opts) => new Intl.DateTimeFormat('en-US', { timeZone: config.site.timezone, ...opts }).format(new Date(day.generatedAt));
   const kicker = home
-    ? `Latest digest<span class="sep">·</span>${day.generatedAt ? `Updated ${esc(stamp({ weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}` : esc(fmtDate(day.date, 'weekday'))}`
+    ? `${day.generatedAt ? `Updated ${esc(stamp({ weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}` : esc(fmtDate(day.date, 'weekday'))}`
     : `Digest<span class="sep">·</span>${esc(fmtDate(day.date, 'long'))}${day.generatedAt ? `<span class="sep">·</span>Updated ${esc(stamp({ hour: 'numeric', minute: '2-digit' }))}` : ''}`;
 
   const byState = new Map();
@@ -91,7 +76,7 @@ function digestBody(day, i, { home = false } = {}) {
     kicker,
     title: `<span class="vt-day">${esc(title)}</span>`,
     head: true,
-    extra: `<div class="tldr"><p class="tldr-head"><b>TL;DR</b>${win ? `<span>Activity from ${esc(fmtRange(win.from, win.to))}</span>` : ''}</p><p class="lede">${esc(lede)}</p></div>${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}${home ? `<div class="hero-actions"><button class="btn" type="button" data-open-mail>${mailIcon}Preview today's email</button><span>${esc(scheduleLine(config))}</span></div>` : ''}`,
+    extra: `<div class="tldr"><p class="tldr-head"><b>TL;DR</b>${win ? `<span>Activity from ${esc(fmtRange(win.from, win.to))}</span>` : ''}</p><p class="lede">${esc(lede)}</p></div>${sections.length ? `<div class="stats">${sections.map((s) => `<a class="stat k-${s.key}" href="#s-${s.key}"><b>${s.items.length}</b><span>${esc(s.short)}</span></a>`).join('')}<span class="stat"><b>${stateCount}</b><span>${stateCount === 1 ? 'State' : 'States'}</span></span></div>` : ''}`,
     side: `${map}<p class="map-note">${byState.size ? 'Coloured states had activity. Select one to filter.' : 'No activity on the map for this day.'}</p>`,
   })}
   <div class="scrub">
@@ -124,7 +109,6 @@ function digestBody(day, i, { home = false } = {}) {
       </section>
     </aside>
   </div>
-  ${home ? mailDialog : ''}
 </article>`;
 }
 
@@ -391,7 +375,7 @@ const searchIndex = [
 await writeText(join(DIST, 'search.json'), JSON.stringify(searchIndex));
 
 await writeText(join(DIST, '404.html'), layout(store, {
-  title: 'Not found', path: '/404', wide: true,
+  title: 'Not found', path: '/404', wide: true, mail,
   body: `<article class="digest">${hero({ kicker: '404', title: 'Nothing here', lede: `That page does not exist. <a href="/">Go to today's digest</a>.` })}</article>`,
 }));
 

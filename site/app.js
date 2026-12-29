@@ -173,6 +173,38 @@
         for (const b of $$('[data-mail-size]', mail)) b.setAttribute('aria-pressed', String(b === btn));
       });
     }
+
+    // Schedule editor. Saving opens a pre-filled GitHub issue; a workflow there applies it for the repo owner.
+    const sched = $('.sched', mail);
+    if (sched) {
+      const toggles = $$('[data-sched-toggle]', mail);
+      const pressed = (b) => b.getAttribute('aria-pressed') === 'true';
+      for (const t of toggles) {
+        t.addEventListener('click', () => {
+          sched.hidden = !sched.hidden;
+          toggles[0].setAttribute('aria-expanded', String(!sched.hidden));
+        });
+      }
+      for (const b of $$('[data-day]', sched)) b.addEventListener('click', () => b.setAttribute('aria-pressed', String(!pressed(b))));
+      for (const b of $$('[data-sched-on]', sched)) {
+        b.addEventListener('click', () => { for (const o of $$('[data-sched-on]', sched)) o.setAttribute('aria-pressed', String(o === b)); });
+      }
+      sched.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        const days = $$('[data-day]', sched).filter(pressed).map((b) => b.dataset.day);
+        const on = pressed($('[data-sched-on="1"]', sched));
+        const note = $('[data-sched-note]', sched);
+        if (on && !days.length) {
+          note.textContent = 'Pick at least one day, or switch the email off.';
+          note.classList.add('warn');
+          return;
+        }
+        const body = `days: ${days.join(', ')}\nhour: ${$('select', sched).value}\nenabled: ${on}\n\nSubmit this issue to apply the change. Only the repository owner can change the schedule.`;
+        window.open(`https://github.com/${sched.dataset.repo}/issues/new?title=${encodeURIComponent('Set email schedule')}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
+        note.classList.remove('warn');
+        note.textContent = 'Opened GitHub in a new tab. Submit the request there, then reload this page in about a minute to see the new schedule.';
+      });
+    }
   }
 
   // ---------- search palette ----------
