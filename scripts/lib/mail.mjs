@@ -21,18 +21,32 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
   const site = config.site.url;
   const from = emailPeriod(state, today);
   const days = store.days.filter((d) => d.date >= from && d.date <= today);
-  const events = days.flatMap((d) => d.main);
+  // Newest first, so the dates down the margin read as a timeline.
+  const events = days.flatMap((d) => d.main).sort((a, b) => (b.actionDate || '').localeCompare(a.actionDate || '') || a.state.localeCompare(b.state));
 
-  const item = (e) => {
+  // Margin date: month over day, with the year when it isn't this one. A date repeating the row above is dimmed.
+  const dateCell = (ymd, rep) => {
+    if (!ymd) return '<td width="46" valign="top">&nbsp;</td>';
+    const [mon, day] = fmtDate(ymd, 'short').split(' ');
+    const year = ymd.slice(0, 4);
+    return `<td width="46" valign="top" style="padding-top:2px;">
+        <div style="font:500 10px/1 ${mono};letter-spacing:1px;text-transform:uppercase;color:${rep ? C.faint : C.muted};">${esc(mon)}</div>
+        <div style="font:500 17px/1 ${mono};color:${rep ? C.faint : C.ink};padding-top:4px;">${esc(day)}</div>
+        ${year !== today.slice(0, 4) ? `<div style="font:400 10px/1 ${mono};color:${C.faint};padding-top:4px;">${esc(year)}</div>` : ''}
+      </td>`;
+  };
+
+  const item = (e, i, all) => {
     const b = e.bill;
     const url = `${site}/d/${e.day}#b${b.id}`;
     const source = safeUrl(b.stateUrl) || safeUrl(b.url);
     return `<tr><td style="padding:14px 0;border-bottom:1px solid ${C.line};">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-      <td width="44" valign="top" style="font:500 12px ${mono};color:${e.kind === 'enacted' ? C.good : C.muted};padding-top:3px;">${esc(b.state)}</td>
+      ${dateCell(e.actionDate, i > 0 && all[i - 1].actionDate === e.actionDate)}
+      <td width="38" valign="top" style="font:500 12px ${mono};color:${e.kind === 'enacted' ? C.good : C.muted};padding-top:3px;">${esc(b.state)}</td>
       <td valign="top">
         <a href="${esc(url)}" style="font:600 16px/1.4 ${font};color:${C.ink};text-decoration:none;">${esc(truncate(b.title, 140))}</a>
-        <div style="font:400 14px/1.5 ${font};color:${C.muted};padding-top:3px;"><span style="font:500 12px ${mono};color:${C.ink};">${esc(b.number)}</span>&nbsp; ${esc(e.headline)}${e.actionDate ? ` <span style="color:${C.faint};">${esc(fmtDate(e.actionDate, 'short'))}</span>` : ''}</div>
+        <div style="font:400 14px/1.5 ${font};color:${C.muted};padding-top:3px;"><span style="font:500 12px ${mono};color:${C.ink};">${esc(b.number)}</span>&nbsp; ${esc(e.headline)}</div>
         ${b.summary ? `<div style="font:400 14px/1.55 ${font};color:${C.ink};padding-top:8px;">${esc(truncate(b.summary, 320))}</div>` : ''}
         ${b.why ? `<div style="font:400 14px/1.55 ${font};color:${C.ink};padding-top:8px;"><b>Why it matters:</b> ${esc(truncate(b.why, 320))}</div>` : ''}
         <div style="font:400 13px/1.5 ${font};padding-top:8px;">
@@ -72,7 +86,7 @@ export function buildEmail(store, { state = null, preview = false } = {}) {
     `Molly Tracks · ${range}`,
     counts.join(' · ') || 'No tracked bills changed.',
     '',
-    ...sections.flatMap((s) => [s.label.toUpperCase(), ...s.items.map((e) => `- ${e.bill.state} ${e.bill.number}: ${truncate(e.bill.title, 100)}\n  ${e.headline}\n  ${site}/d/${e.day}#b${e.bill.id}`), '']),
+    ...sections.flatMap((s) => [s.label.toUpperCase(), ...s.items.map((e) => `- ${e.actionDate ? `${fmtDate(e.actionDate, 'short')} · ` : ''}${e.bill.state} ${e.bill.number}: ${truncate(e.bill.title, 100)}\n  ${e.headline}\n  ${site}/d/${e.day}#b${e.bill.id}`), '']),
     site,
   ].join('\n');
 

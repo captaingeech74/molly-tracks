@@ -44,6 +44,14 @@
       el.classList.toggle('filtered', !ok);
       if (ok) shown++;
     }
+    // Dim a margin date that repeats the visible row above it, so each change of date stands out.
+    let prev = null, group = null;
+    for (const el of rows) {
+      if (el.classList.contains('filtered')) continue;
+      if (el.parentElement !== group) { group = el.parentElement; prev = null; }
+      el.classList.toggle('rep', !!el.dataset.date && el.dataset.date === prev);
+      prev = el.dataset.date;
+    }
     for (const sec of $$('.sec')) {
       const kids = $$('.item, .brow[data-topics]', sec);
       if (kids.length) sec.classList.toggle('filtered', kids.every((k) => k.classList.contains('filtered')));

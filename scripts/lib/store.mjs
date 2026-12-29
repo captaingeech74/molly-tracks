@@ -67,7 +67,7 @@ export async function loadStore(config, today) {
       .map((e) => ({ ...e, bill: bills.get(e.billId) }))
       .filter((e) => e.bill && !e.bill.hidden)
       .map((e) => ({ ...e, day: day.date, number: e.bill.number, title: e.bill.title, topics: e.bill.topics, confirmed: e.bill.confirmed }))
-      .sort((a, b) => SECTION_RANK[a.kind] - SECTION_RANK[b.kind] || a.state.localeCompare(b.state) || a.number.localeCompare(b.number, 'en', { numeric: true }));
+      .sort((a, b) => SECTION_RANK[a.kind] - SECTION_RANK[b.kind] || (b.actionDate || '').localeCompare(a.actionDate || '') || a.state.localeCompare(b.state) || a.number.localeCompare(b.number, 'en', { numeric: true }));
     days.push({
       date: day.date,
       generatedAt: day.generatedAt,

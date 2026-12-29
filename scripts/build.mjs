@@ -98,9 +98,9 @@ function digestBody(day, i, { home = false } = {}) {
     </aside>
     <div class="feed">
       ${sections.length
-        ? sections.map((s) => `<section class="sec" id="s-${s.key}"><h2>${esc(s.label)}<span>${s.items.length}</span></h2>${s.items.map((e) => eventItem(store, e, n++)).join('\n')}</section>`).join('\n')
+        ? sections.map((s) => `<section class="sec" id="s-${s.key}"><h2>${esc(s.label)}<span>${s.items.length}</span></h2>${s.items.map((e, j) => eventItem(store, e, n++, { rep: j > 0 && s.items[j - 1].actionDate === e.actionDate })).join('\n')}</section>`).join('\n')
         : `<div class="quiet"><p>${day.baseline ? 'The tracker is set up and watching.' : 'A quiet day.'}</p><span>Nothing changed among ${plural(confirmed.length, 'tracked bill')}.</span></div>`}
-      ${day.related.length ? `<details class="related sec" id="s-related"><summary><h2>Possibly related<span>${day.related.length}</span></h2></summary><p class="note">These bills mention a tracked topic somewhere in their text but not in their title or summary, so they may be only loosely connected.</p>${day.related.map((e) => eventItem(store, e, 0)).join('\n')}</details>` : ''}
+      ${day.related.length ? `<details class="related sec" id="s-related"><summary><h2>Possibly related<span>${day.related.length}</span></h2></summary><p class="note">These bills mention a tracked topic somewhere in their text but not in their title or summary, so they may be only loosely connected.</p>${day.related.map((e, j) => eventItem(store, e, 0, { rep: j > 0 && day.related[j - 1].actionDate === e.actionDate })).join('\n')}</details>` : ''}
       <p class="empty" data-none hidden>Nothing matches that filter. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>
     </div>
     <aside class="aside">
@@ -172,6 +172,20 @@ await page('/archive', {
 
 // ---------- bills ----------
 
+// The time window a list of bills covers: its first recorded action to its latest, plus the session(s) they sit in.
+function spanOf(list) {
+  const firsts = list.map((b) => b.history[0]?.date).filter(Boolean).sort();
+  // Prefiled bills can carry a future date (the day their session opens); the window ends at the latest date so far.
+  const all = list.map((b) => b.lastAction?.date).filter(Boolean).sort();
+  const lasts = all.some((d) => d <= today) ? all.filter((d) => d <= today) : all;
+  if (!firsts.length) return { range: '', sessions: '' };
+  const names = [...new Set(list.map((b) => b.session?.name).filter(Boolean))];
+  return {
+    range: `${fmtDate(firsts[0], 'medium')} to ${fmtDate(lasts.at(-1), 'medium')}`,
+    sessions: names.length === 1 ? `Session: ${names[0]}.` : names.length === 2 ? `Sessions: ${names.join(' and ')}.` : '',
+  };
+}
+
 const sortBills = (list) => [...list].sort((a, b) => (b.lastAction?.date || '').localeCompare(a.lastAction?.date || '') || a.state.localeCompare(b.state));
 const stateOptions = [...new Set(confirmed.map((b) => b.state))].sort();
 
@@ -184,14 +198,14 @@ function billList(list, { states = true } = {}) {
       <label>Status<select data-select="status"><option value="">All</option><option value="open">Still moving</option><option value="4">Enacted</option><option value="5">Vetoed</option><option value="6">Failed</option></select></label>
     </div>
   </div>
-  <div class="rows" data-rows>${sortBills(list).map((b) => billRow(store, b)).join('\n')}</div>
+  <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
   <p class="empty" data-none hidden>Nothing matches those filters. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>`;
 }
 
 await page('/bills', {
   title: 'All bills',
   active: 'bills',
-  body: `<article class="list">${hero({ kicker: 'Bills', title: 'Everything tracked', lede: `${plural(confirmed.length, 'bill')} across ${plural(stateOptions.length, 'state')}, most recently active first.` })}${billList(confirmed)}</article>`,
+  body: `<article class="list">${hero({ kicker: 'Bills', title: 'Everything tracked', lede: `${plural(confirmed.length, 'bill')} across ${plural(stateOptions.length, 'state')}, with activity from <b class="span">${esc(spanOf(confirmed).range)}</b>. Most recently active first.` })}${billList(confirmed)}</article>`,
 });
 
 for (const b of visible) {
@@ -282,13 +296,14 @@ await page('/states', {
 for (const code of Object.keys(STATES)) {
   const list = confirmed.filter((b) => b.state === code);
   const recent = days.flatMap((d) => d.main.filter((e) => e.state === code)).reverse().slice(0, 12);
+  const span = spanOf(list);
   await page(`/state/${code.toLowerCase()}`, {
     title: STATES[code],
     active: 'states',
     body: `<article class="list">${hero({
       kicker: '<a href="/states">States</a>',
       title: esc(STATES[code]),
-      lede: list.length ? `${plural(list.length, 'bill')} tracked.` : 'No tracked bills yet.',
+      lede: list.length ? `${plural(list.length, 'bill')} tracked${span.range ? `, with activity from <b class="span">${esc(span.range)}</b>` : ''}.${span.sessions ? ` ${esc(span.sessions)}` : ''}` : 'No tracked bills yet.',
       extra: list.length ? `<div class="stats"><span class="stat k-enacted"><b>${enactedIn(list).length}</b><span>Enacted</span></span><span class="stat"><b>${movingIn(list).length}</b><span>Still moving</span></span><span class="stat"><b>${list.length - enactedIn(list).length - movingIn(list).length}</b><span>Failed or vetoed</span></span></div>` : '',
     })}
     ${recent.length ? `<section class="sec"><h2>Recent activity</h2>${recent.map((e) => `<a class="drow" href="/d/${e.day}#b${e.billId}"><span class="when">${esc(fmtDate(e.day, 'short'))}</span><span class="what"><b>${esc(e.number)}</b>${esc(e.headline)}</span></a>`).join('\n')}</section>` : ''}
@@ -313,7 +328,7 @@ for (const t of config.topics) {
     body: `<article class="list">${hero({
       kicker: `<i class="dot t-${t.slug}"></i>Topic`,
       title: esc(t.long),
-      lede: esc(t.blurb),
+      lede: `${esc(t.blurb)}${list.length ? ` Activity runs from <b class="span">${esc(spanOf(list).range)}</b>.` : ''}`,
       extra: `<div class="stats"><span class="stat"><b>${list.length}</b><span>Bills</span></span><span class="stat"><b>${new Set(list.map((b) => b.state)).size}</b><span>States</span></span><span class="stat k-enacted"><b>${enactedIn(list).length}</b><span>Enacted</span></span><span class="stat"><b>${movingIn(list).length}</b><span>Still moving</span></span></div>`,
       side: topicStateMap,
     })}

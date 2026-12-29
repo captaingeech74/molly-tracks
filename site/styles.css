@@ -103,6 +103,7 @@ h1.small { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.08; letter-spac
 .vt-day { view-transition-name: day-title; }
 .lede { margin-top: 1.5rem; font-size: 1.16rem; line-height: 1.55; max-width: 38rem; text-wrap: pretty; }
 .lede a { color: var(--accent); }
+.lede .span { font-weight: 500; }
 /* Dividers sit on each stat's left edge; the container clips the one at the start of every row. */
 .stats { display: flex; flex-wrap: wrap; row-gap: 1.5rem; margin: 2rem 0 0 -1.5rem; overflow: hidden; }
 .stat { display: grid; gap: .3rem; padding: 0 1.5rem; margin-left: -1px; border-left: 1px solid var(--line); text-decoration: none; transition: transform .2s var(--ease); }
@@ -208,12 +209,20 @@ select { font: inherit; color: var(--ink); background: var(--surface); border: 1
 /* ---------- items ---------- */
 .item { border-bottom: 1px solid var(--line); transition: margin .28s var(--ease), border-color .2s; }
 .item > summary, .brow {
-  display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) auto; gap: 1rem; align-items: start;
+  display: grid; grid-template-columns: 2.3rem 2.6rem minmax(0, 1fr) auto; gap: 1rem; align-items: start;
   padding: 1.05rem .75rem; margin: 0 -.75rem; border-radius: 12px; cursor: pointer; list-style: none;
   text-decoration: none; transition: background .15s;
 }
 .item > summary::-webkit-details-marker { display: none; }
 .item > summary:hover, .brow:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.brow.plain { grid-template-columns: 2.6rem minmax(0, 1fr) auto; }
+/* The date an item happened, in the margin: month over day. A date that repeats the row above is dimmed. */
+.dt { display: grid; justify-items: center; gap: .2rem; font-family: var(--mono); color: var(--muted); transition: opacity .2s; }
+.dt span { font-size: .6rem; line-height: 1; letter-spacing: .1em; text-transform: uppercase; }
+.dt b { font: 500 1.02rem/1 var(--mono); letter-spacing: -.03em; color: var(--ink); }
+.dt i { font-style: normal; font-size: .6rem; line-height: 1; color: var(--faint); }
+.rep .dt { opacity: .32; }
+.rep:hover .dt, .item.rep[open] .dt { opacity: 1; }
 .st { font: 500 .72rem/1 var(--mono); letter-spacing: .04em; color: var(--muted); border: 1px solid var(--line); border-radius: 7px; padding: .42rem 0; text-align: center; margin-top: .1rem; background: var(--surface); transition: all .2s; }
 .main { min-width: 0; display: grid; gap: .28rem; }
 .ttl { font-weight: 500; font-size: 1.02rem; line-height: 1.38; letter-spacing: -.008em; text-wrap: pretty; }
@@ -233,7 +242,7 @@ select { font: inherit; color: var(--ink); background: var(--surface); border: 1
 .item:has(+ .item[open]) { border-bottom-color: transparent; }
 .item::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size .32s var(--ease), opacity .22s, content-visibility .32s allow-discrete; }
 .item[open]::details-content { block-size: auto; opacity: 1; }
-.body { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; gap: 1.25rem 2rem; padding: .35rem 0 1.5rem 3.6rem; }
+.body { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; gap: 1.25rem 2rem; padding: .35rem 0 1.5rem 6.9rem; }
 .body-main { display: grid; gap: 1rem; align-content: start; min-width: 0; }
 .body-side { display: grid; gap: 1.05rem; align-content: start; padding-left: 1.5rem; border-left: 1px solid var(--line); }
 .sum { line-height: 1.64; text-wrap: pretty; }
@@ -436,7 +445,9 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   .stat { padding: 0; margin: 0; border: 0; }
   .stat b { font-size: 2.1rem; }
   .top nav { mask-image: linear-gradient(90deg, #000 80%, transparent); }
-  .item > summary, .brow { grid-template-columns: 2.4rem minmax(0, 1fr) auto; gap: .75rem; }
+  .item > summary, .brow { grid-template-columns: 1.9rem 2.3rem minmax(0, 1fr) auto; gap: .65rem; }
+  .brow.plain { grid-template-columns: 2.3rem minmax(0, 1fr) auto; }
+  .dt b { font-size: .95rem; }
   .item[open] { margin-inline: -.5rem; padding-inline: .5rem; }
   .body { grid-template-columns: 1fr; padding-left: 0; }
   .body-side { padding: 1rem 0 0; border-left: 0; border-top: 1px solid var(--line); grid-template-columns: 1fr 1fr; }

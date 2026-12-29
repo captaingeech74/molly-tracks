@@ -132,18 +132,28 @@ export function billLinks(bill, { history = true } = {}) {
 export const hearingLine = (h) =>
   [fmtDate(h.date, 'weekday'), h.time, h.description || h.type, h.location].filter(Boolean).map(esc).join(' · ');
 
+// Calendar-style date for the left margin: month over day, plus the year when it isn't the current one.
+export function dateMark(store, ymd) {
+  if (!ymd) return '<span class="dt"></span>';
+  const [mon, day] = fmtDate(ymd, 'short').split(' ');
+  const year = ymd.slice(0, 4);
+  return `<time class="dt" datetime="${esc(ymd)}" title="${esc(fmtDate(ymd, 'long'))}"><span>${esc(mon)}</span><b>${esc(day)}</b>${year !== store.today.slice(0, 4) ? `<i>${esc(year)}</i>` : ''}</time>`;
+}
+
 // ---------- digest item ----------
 
-export function eventItem(store, e, i = 0) {
+// rep marks a date that repeats the row above, so it is dimmed and each change of date stands out.
+export function eventItem(store, e, i = 0, { rep = false } = {}) {
   const b = e.bill;
   const blurb = b.summary || (b.description && b.description.toLowerCase() !== b.title.toLowerCase() ? truncate(b.description, 520) : '');
   const next = b.calendar.filter((c) => c.date >= store.today).sort((x, y) => x.date.localeCompare(y.date))[0];
-  return `<details class="item k-${esc(e.kind)}" style="--i:${Math.min(i, 14)}" data-topics="${esc(e.topics.join(' '))}" data-state="${esc(b.state)}" data-key="${esc(`${e.day || ''}:${b.id}`)}" id="b${b.id}">
+  return `<details class="item k-${esc(e.kind)}${rep ? ' rep' : ''}" style="--i:${Math.min(i, 14)}" data-topics="${esc(e.topics.join(' '))}" data-state="${esc(b.state)}" data-date="${esc(e.actionDate || '')}" data-key="${esc(`${e.day || ''}:${b.id}`)}" id="b${b.id}">
   <summary>
+    ${dateMark(store, e.actionDate)}
     <span class="st" title="${esc(stateName(b.state))}">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 150))}</span>
-      <span class="meta"><b>${esc(b.number)}</b>${esc(e.headline)}${e.actionDate ? ` <time datetime="${esc(e.actionDate)}">${esc(fmtDate(e.actionDate, 'short'))}</time>` : ''}</span>
+      <span class="meta"><b>${esc(b.number)}</b>${esc(e.headline)}</span>
     </span>
     <span class="side">${topicDots(store, e.topics)}<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   </summary>
@@ -166,13 +176,14 @@ export function eventItem(store, e, i = 0) {
 
 // ---------- rows ----------
 
-export function billRow(store, b) {
+export function billRow(store, b, { rep = false } = {}) {
   const last = b.lastAction;
-  return `<a class="brow" href="${esc(b.path)}" data-topics="${esc(b.topics.join(' '))}" data-state="${esc(b.state)}" data-open="${b.info.open ? 1 : 0}" data-status="${b.status}">
+  return `<a class="brow${rep ? ' rep' : ''}" href="${esc(b.path)}" data-topics="${esc(b.topics.join(' '))}" data-state="${esc(b.state)}" data-date="${esc(last?.date || '')}" data-open="${b.info.open ? 1 : 0}" data-status="${b.status}">
+    ${dateMark(store, last?.date)}
     <span class="st">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 130))}</span>
-      <span class="meta"><b>${esc(b.number)}</b>${last ? `${esc(truncate(last.action, 90))} <time>${esc(fmtDate(last.date, 'short'))}</time>` : esc(b.info.label)}</span>
+      <span class="meta"><b>${esc(b.number)}</b>${last ? esc(truncate(last.action, 90)) : esc(b.info.label)}</span>
     </span>
     <span class="side">${miniStage(b)}${topicDots(store, b.topics)}</span>
   </a>`;
@@ -185,7 +196,7 @@ function miniStage(b) {
 
 export function hearingRow(store, h) {
   const b = h.bill;
-  return `<a class="brow" href="${esc(b.path)}" data-topics="${esc(b.topics.join(' '))}">
+  return `<a class="brow plain" href="${esc(b.path)}" data-topics="${esc(b.topics.join(' '))}">
     <span class="st">${esc(b.state)}</span>
     <span class="main">
       <span class="ttl">${esc(truncate(b.title, 120))}</span>
