@@ -1,0 +1,11 @@
+{
+  "relevant": true,
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "summary": "Amends California's data broker law on the accessible deletion mechanism to address deletion of personal information of elected officials and judges.",
+  "why": "Data brokers should check what added deletion duties apply for officials and judges. It links data broker compliance with protected-person privacy.",
+  "hash": "16e1783f7d9cd3123aa3ef464c63729a",
+  "updatedAt": "2026-12-30T11:34:51.217Z"
+}

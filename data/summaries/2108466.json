@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Would create an Illinois law on automated license plate recognition systems covering authorized and prohibited uses, data retention, disclosure, data collection, reporting, admissibility, privacy, penalties and a private right of action.",
+  "why": "A private right of action would expose users of plate readers to lawsuits, not only government enforcement. Agencies and vendors should check retention and disclosure limits closely.",
+  "hash": "294671e22222ea2ddfb97c2e189b792b",
+  "updatedAt": "2026-12-30T11:34:51.217Z"
+}

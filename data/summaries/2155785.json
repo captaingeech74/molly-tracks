@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Would prohibit data brokers from selling and transferring certain sensitive data; the title points to health and location data.",
+  "why": "Data brokers dealing in health or location data would face a sales ban rather than only notice or opt-out duties. Check the definitions and exceptions.",
+  "hash": "f30863ef8c6fb14bc0c732549ef378c8",
+  "updatedAt": "2026-12-30T11:34:51.217Z"
+}

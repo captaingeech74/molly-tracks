@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Would require data brokers to delete certain data when a consumer asks, and would establish a Data Broker Fund.",
+  "why": "Data brokers handling New Jersey consumers' data would need a way to receive and carry out deletion requests. Check the text for which data and which brokers are covered.",
+  "hash": "c560f2d81fc89d6051462ddbee632e68",
+  "updatedAt": "2026-12-30T11:34:51.217Z"
+}

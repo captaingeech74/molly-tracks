@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Would limit how long automated license plate reader data may be retained in New Jersey.",
+  "why": "Agencies and others holding plate data would need to adjust deletion schedules. The retention period and any exceptions are the points for advocates to examine.",
+  "hash": "03f65c83c2e31dd51c9d7c4a36ee7cb2",
+  "updatedAt": "2026-12-30T11:34:51.217Z"
+}
