@@ -1,0 +1,132 @@
+{
+  "id": 2168961,
+  "hash": "357a7dd1a0d6034dfa5870cc7da028c0",
+  "state": "MT",
+  "number": "HB153",
+  "title": "Revise judicial data privacy laws for the judiciary",
+  "description": "Revise judicial data privacy laws for the judiciary",
+  "url": "https://legiscan.com/MT/bill/HB153/2027",
+  "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0464",
+  "session": {
+    "id": 2285,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-15",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "Judiciary",
+  "history": [
+    {
+      "date": "2026-09-23",
+      "action": "(LC) Drafter Assigned",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-11",
+      "action": "(LC) Draft in Legal Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-11",
+      "action": "(LC) Drafter Assigned",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-11",
+      "action": "(LC) Draft in Legal Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-12",
+      "action": "(LC) Draft in Edit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-13",
+      "action": "(LC) Draft in Input/Proofing",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "(LC) Draft in Final Drafter Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "(LC) Draft in Assembly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "(LC) Draft Ready for Delivery",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "(LC) Draft Delivered to Requester",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-15",
+      "action": "(H) Introduced",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-15",
+      "action": "(H) Introduced",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-28",
+      "action": "(H) Referred to Committee (H) Judiciary",
+      "chamber": "H",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477182,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MT/text/HB153/id/3477182",
+      "stateUrl": "https://docs.legmt.gov/download-ticket?ticketId=55d26392-3cc5-44b2-a3cb-7bd406625c26"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Stacy Zinn",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 94,
+  "firstSeen": "2026-12-30",
+  "updated": "2026-12-30"
+}

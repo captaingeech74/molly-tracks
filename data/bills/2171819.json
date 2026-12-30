@@ -1,0 +1,120 @@
+{
+  "id": 2171819,
+  "hash": "e1fad16cb31c372f2f131acd75ddc69a",
+  "state": "MT",
+  "number": "SB145",
+  "title": "Revise agricultural data privacy laws",
+  "description": "Revise agricultural data privacy laws",
+  "url": "https://legiscan.com/MT/bill/SB145/2027",
+  "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC3096",
+  "session": {
+    "id": 2285,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-24",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "action": "(LC) Drafter Assigned",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-10",
+      "action": "(LC) Draft On Hold",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-13",
+      "action": "(LC) Draft Taken Off Hold",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "(LC) Draft in Legal Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-14",
+      "action": "(LC) Draft in Edit",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "(LC) Draft in Input/Proofing",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "(LC) Draft in Final Drafter Review",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "(LC) Draft in Assembly",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "(LC) Draft Ready for Delivery",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-22",
+      "action": "(LC) Draft Delivered to Requester",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-24",
+      "action": "(S) Introduced",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3476843,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MT/text/SB145/id/3476843",
+      "stateUrl": "https://docs.legmt.gov/download-ticket?ticketId=8d66f733-f78d-401a-8b5a-3577a22bebd5"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Llew Jones",
+      "party": "R",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 100,
+  "firstSeen": "2026-12-30",
+  "updated": "2026-12-30"
+}

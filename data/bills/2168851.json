@@ -1,6 +1,6 @@
 {
   "id": 2168851,
-  "hash": "827fc9f0ef02632201d5443991004199",
+  "hash": "7f9f9335138643f271ea348a4416961d",
   "state": "VA",
   "number": "SB880",
   "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
@@ -31,6 +31,12 @@
       "action": "Referred to Committee on General Laws and Technology",
       "chamber": "S",
       "major": true
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Fiscal Impact statement From VCSC (12/29/2026 11:38 am)",
+      "chamber": "S",
+      "major": false
     }
   ],
   "texts": [
@@ -62,5 +68,5 @@
   "match": "weak",
   "relevance": 79,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

@@ -1,0 +1,66 @@
+{
+  "id": 2172791,
+  "hash": "5cc09fa9cf8602b450aa6a4fdfb6b9a8",
+  "state": "VA",
+  "number": "HB1581",
+  "title": "Consumer Data Protection Act; artificial intelligence systems; training data; data retention.",
+  "description": "Consumer Data Protection Act; artificial intelligence systems; training data; data retention. Allows a consumer, as defined in the Consumer Data Protection Act, to exercise the right to opt out of the processing of the consumer's personal data for purposes of use as training data for an artificial intelligence system, as those terms are defined in the bill. The bill also requires a controller to not process personal data for longer than is reasonably necessary for a controller to provide an online service, product, or feature to any consumer. Existing law only applies this requirement to any known child.",
+  "url": "https://legiscan.com/VA/bill/HB1581/2027",
+  "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB1581",
+  "session": {
+    "id": 2270,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "action": "Prefiled and ordered printed; Offered 01-13-2027 27100308D",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Committee Referral Pending",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477253,
+      "date": "2026-12-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/VA/text/HB1581/id/3477253",
+      "stateUrl": "https://lis.virginia.gov/bill-details/20271/HB1581/text/HB1581"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Virgil Thornton",
+      "party": "D",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-30",
+  "updated": "2026-12-30"
+}

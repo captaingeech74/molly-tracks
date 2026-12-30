@@ -1,20 +1,20 @@
 {
   "ok": true,
-  "date": "2026-12-29",
-  "startedAt": "2026-12-29T16:48:17.091Z",
+  "date": "2026-12-30",
+  "startedAt": "2026-12-30T17:27:27.004Z",
   "usage": {
     "month": "2026-12",
-    "queries": 915
+    "queries": 955
   },
-  "queriesRun": 858,
-  "searchHits": 851,
-  "fetched": 826,
+  "queriesRun": 40,
+  "searchHits": 855,
+  "fetched": 8,
   "pending": 0,
-  "events": 0,
+  "events": 8,
   "errors": [],
-  "finishedAt": "2026-12-29T16:51:16.273Z",
-  "billsTracked": 851,
+  "finishedAt": "2026-12-30T17:27:39.641Z",
+  "billsTracked": 855,
   "statesCovered": 51,
   "baselineDone": true,
-  "lastSuccess": "2026-12-29T16:51:16.273Z"
+  "lastSuccess": "2026-12-30T17:27:39.641Z"
 }

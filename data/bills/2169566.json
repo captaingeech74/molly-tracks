@@ -1,6 +1,6 @@
 {
   "id": 2169566,
-  "hash": "9beea89b800603e7099c1540098ad915",
+  "hash": "946c90cc4487c05783dbf5bfbea38a59",
   "state": "FL",
   "number": "H0069",
   "title": "Automated License Plate Recognition Systems on Private Property",
@@ -18,13 +18,37 @@
   "statusDate": "2026-12-16",
   "body": "H",
   "currentBody": "H",
-  "committee": "",
+  "committee": "Criminal Justice Subcommittee",
   "history": [
     {
       "date": "2026-12-16",
       "action": "Filed",
       "chamber": "H",
       "major": true
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Referred to Criminal Justice Subcommittee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Referred to Advanced Technology & Digital Security Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Referred to Commerce Committee",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Now in Criminal Justice Subcommittee",
+      "chamber": "H",
+      "major": false
     }
   ],
   "texts": [
@@ -47,11 +71,14 @@
   ],
   "sponsorCount": 1,
   "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
   "topics": [
     "alpr"
   ],
   "match": "strong",
   "relevance": 100,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

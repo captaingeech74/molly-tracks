@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T17:27:39.638Z",
+  "events": [
+    {
+      "billId": 2146507,
+      "state": "DC",
+      "number": "B26-0670",
+      "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "advanced",
+      "isNew": false,
+      "headline": "Final Reading",
+      "actionDate": "2026-12-16",
+      "actions": [
+        {
+          "date": "2026-12-16",
+          "action": "Final Reading",
+          "chamber": "C",
+          "major": false
+        }
+      ],
+      "statusFrom": 2,
+      "statusTo": 2,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2169566,
+      "state": "FL",
+      "number": "H0069",
+      "title": "Automated License Plate Recognition Systems on Private Property",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "Now in Criminal Justice Subcommittee",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Referred to Criminal Justice Subcommittee",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Referred to Advanced Technology & Digital Security Committee",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Referred to Commerce Committee",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Now in Criminal Justice Subcommittee",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171819,
+      "state": "MT",
+      "number": "SB145",
+      "title": "Revise agricultural data privacy laws",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "(S) Introduced",
+      "actionDate": "2026-12-24",
+      "actions": [
+        {
+          "date": "2026-12-22",
+          "action": "(LC) Draft Ready for Delivery",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-22",
+          "action": "(LC) Draft Delivered to Requester",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-24",
+          "action": "(S) Introduced",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2172045,
+      "state": "NH",
+      "number": "SB223",
+      "title": "Limiting the use of facial verification and facial recognition technology by the department of safety relative to photographs and images collected for driver's licenses or nondriver identification cards.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": false,
+      "headline": "To Be Introduced 01/06/2027 and Referred to Transportation; Senate Journal 2",
+      "actionDate": "2026-12-28",
+      "actions": [
+        {
+          "date": "2026-12-28",
+          "action": "To Be Introduced 01/06/2027 and Referred to Transportation; Senate Journal 2",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": 0,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2172798,
+      "state": "VA",
+      "number": "HB1580",
+      "title": "Internet publication of personal information of employees of state or local department of social services.",
+      "topics": [
+        "daniels-law"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled and ordered printed; Offered 01-13-2027 27100707D",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Prefiled and ordered printed; Offered 01-13-2027 27100707D",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Committee Referral Pending",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2172791,
+      "state": "VA",
+      "number": "HB1581",
+      "title": "Consumer Data Protection Act; artificial intelligence systems; training data; data retention.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled and ordered printed; Offered 01-13-2027 27100308D",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Prefiled and ordered printed; Offered 01-13-2027 27100308D",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Committee Referral Pending",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2168961,
+      "state": "MT",
+      "number": "HB153",
+      "title": "Revise judicial data privacy laws for the judiciary",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "other",
+      "isNew": true,
+      "headline": "Now tracked. Last action: (H) Introduced",
+      "actionDate": "2026-12-15",
+      "actions": [
+        {
+          "date": "2026-12-15",
+          "action": "(H) Introduced",
+          "chamber": "H",
+          "major": true
+        },
+        {
+          "date": "2026-12-15",
+          "action": "(H) Introduced",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-28",
+          "action": "(H) Referred to Committee (H) Judiciary",
+          "chamber": "H",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2168851,
+      "state": "VA",
+      "number": "SB880",
+      "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "other",
+      "isNew": false,
+      "headline": "Fiscal Impact statement From VCSC (12/29/2026 11:38 am)",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Fiscal Impact statement From VCSC (12/29/2026 11:38 am)",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    }
+  ]
+}

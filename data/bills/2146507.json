@@ -1,6 +1,6 @@
 {
   "id": 2146507,
-  "hash": "a506dbb3af93da5e9ecf4412552b88d0",
+  "hash": "152decacda69c58de334f0f492cb36c9",
   "state": "DC",
   "number": "B26-0670",
   "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
@@ -83,6 +83,12 @@
     {
       "date": "2026-12-16",
       "action": "Motion to Table (Pinto)",
+      "chamber": "C",
+      "major": false
+    },
+    {
+      "date": "2026-12-16",
+      "action": "Final Reading",
       "chamber": "C",
       "major": false
     },
@@ -182,6 +188,15 @@
       "passed": true,
       "chamber": "C",
       "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1730315"
+    },
+    {
+      "date": "2026-12-16",
+      "desc": "Final Reading",
+      "yea": 12,
+      "nay": 0,
+      "passed": true,
+      "chamber": "C",
+      "url": "https://legiscan.com/DC/rollcall/B26-0670/id/1730772"
     }
   ],
   "searchTopics": [
@@ -193,5 +208,5 @@
   "match": "strong",
   "relevance": 92,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
