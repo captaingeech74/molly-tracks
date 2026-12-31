@@ -1,6 +1,6 @@
 {
   "id": 2166271,
-  "hash": "bca5e520a1a34dfb7c28d630f71c9ab6",
+  "hash": "2f3b88927350c1ad201239c2c18ba023",
   "state": "MT",
   "number": "SB52",
   "title": "Revise laws related to geolocation data and online marketplaces",
@@ -17,7 +17,7 @@
   "status": 1,
   "statusDate": "2026-12-04",
   "body": "S",
-  "currentBody": "H",
+  "currentBody": "S",
   "committee": "",
   "history": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-18",
-      "action": "(S) Referred to Committee (S) Energy and Telecommunications",
+      "action": "(S) Referred to Committee (S) Energy, Technology and Federal Relations",
       "chamber": "S",
       "major": true
     },
@@ -84,6 +84,12 @@
       "date": "2026-12-28",
       "action": "(LC) Draft On Hold",
       "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-30",
+      "action": "(S) Bill Withdrawn",
+      "chamber": "S",
       "major": false
     }
   ],
@@ -93,7 +99,7 @@
       "date": "",
       "type": "Introduced",
       "url": "https://legiscan.com/MT/text/SB52/id/3469114",
-      "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0098?open_tab=docs#16894553"
+      "stateUrl": "https://docs.legmt.gov/download-ticket?ticketId=54dcef50-a8a9-48a8-b45c-ceff8afc8969"
     }
   ],
   "calendar": [],
@@ -116,5 +122,5 @@
   "match": "weak",
   "relevance": 97,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2026-12-31"
 }

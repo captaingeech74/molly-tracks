@@ -1,0 +1,60 @@
+{
+  "id": 2173115,
+  "hash": "66e117636144a5d91d1faee51b5568be",
+  "state": "WA",
+  "number": "SB5166",
+  "title": "Protecting children's data privacy.",
+  "description": "Protecting children's data privacy.",
+  "url": "https://legiscan.com/WA/bill/SB5166/2027",
+  "stateUrl": "https://app.leg.wa.gov/billsummary?BillNumber=5166&Year=2027&Initiative=false",
+  "session": {
+    "id": 2316,
+    "name": "2027-2028 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2028,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "action": "Prefiled for introduction.",
+      "chamber": "S",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477587,
+      "date": "2026-12-30",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WA/text/SB5166/id/3477587",
+      "stateUrl": "https://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/Senate%20Bills/5166.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "T'wina Nobles",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
+  "topics": [
+    "comprehensive"
+  ],
+  "match": "strong",
+  "relevance": 98,
+  "firstSeen": "2026-12-31",
+  "updated": "2026-12-31"
+}

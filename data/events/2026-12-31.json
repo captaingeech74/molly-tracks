@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T17:41:28.144Z",
+  "events": [
+    {
+      "billId": 1981175,
+      "state": "OH",
+      "number": "HB127",
+      "title": "Permit schools to withhold directory information",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "enacted",
+      "isNew": false,
+      "headline": "Signed By The Governor",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Signed By The Governor",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": 3,
+      "statusTo": 4,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2168961,
+      "state": "MT",
+      "number": "HB153",
+      "title": "Revise judicial data privacy laws for the judiciary",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(H) Hearing (H) Judiciary",
+      "actionDate": "2026-12-30",
+      "actions": [
+        {
+          "date": "2026-12-30",
+          "action": "(H) Hearing (H) Judiciary",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": [
+        {
+          "date": "2027-01-14",
+          "time": "08:00",
+          "type": "Hearing",
+          "location": "Room 102",
+          "description": "House Judiciary Hearing"
+        }
+      ]
+    },
+    {
+      "billId": 2163704,
+      "state": "MT",
+      "number": "SB23",
+      "title": "Generally revise privacy laws",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(S) Hearing (S) Energy, Technology and Federal Relations",
+      "actionDate": "2026-12-18",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "action": "(S) Referred to Committee (S) Energy, Technology and Federal Relations",
+          "chamber": "S",
+          "major": true
+        },
+        {
+          "date": "2026-12-18",
+          "action": "(S) Hearing (S) Energy, Technology and Federal Relations",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": [
+        {
+          "date": "2027-01-05",
+          "time": "15:00",
+          "type": "Hearing",
+          "location": "Room 317",
+          "description": "Senate Energy, Technology and Federal Relations Hearing"
+        }
+      ]
+    },
+    {
+      "billId": 2166271,
+      "state": "MT",
+      "number": "SB52",
+      "title": "Revise laws related to geolocation data and online marketplaces",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(S) Bill Withdrawn",
+      "actionDate": "2026-12-30",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "action": "(S) Referred to Committee (S) Energy, Technology and Federal Relations",
+          "chamber": "S",
+          "major": true
+        },
+        {
+          "date": "2026-12-30",
+          "action": "(S) Bill Withdrawn",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2171819,
+      "state": "MT",
+      "number": "SB145",
+      "title": "Revise agricultural data privacy laws",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "hearings",
+      "isNew": false,
+      "headline": "(S) Referred to Committee (S) Agriculture, Livestock and Irrigation",
+      "actionDate": "2026-12-30",
+      "actions": [
+        {
+          "date": "2026-12-30",
+          "action": "(S) Referred to Committee (S) Agriculture, Livestock and Irrigation",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": 1,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2172862,
+      "state": "MA",
+      "number": "H5759",
+      "title": "Making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
+      "topics": [
+        "alpr"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Laid before the Governor",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Enacted - 141 YEAS to 0 NAYS (See YEA and NAY No. 289 )",
+          "chamber": "H",
+          "major": false
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Enacted -see Roll Call #249 (Yeas 38 to Nays 2)",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-29",
+          "action": "Laid before the Governor",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 3,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2172361,
+      "state": "MO",
+      "number": "HB745",
+      "title": "Establishes provisions relating to comprehensive genetic testing, including insurance coverage and a research gene library",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled (H)",
+      "actionDate": "2026-12-29",
+      "actions": [
+        {
+          "date": "2026-12-29",
+          "action": "Prefiled (H)",
+          "chamber": "H",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2170535,
+      "state": "US",
+      "number": "SB6041",
+      "title": "Banning Surveillance Advertising Act of 2026",
+      "topics": [
+        "data-brokers"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-12-17",
+      "actions": [
+        {
+          "date": "2026-12-17",
+          "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2173041,
+      "state": "UT",
+      "number": "HB0155",
+      "title": "Cash Payments Amendments",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "weak",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+      "actionDate": "2026-12-30",
+      "actions": [
+        {
+          "date": "2026-12-30",
+          "action": "Numbered Bill Publicly Distributed in Legislative Research and General Counsel",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-30",
+          "action": "LFA/ bill assigned to staff for fiscal analysis for HB0155 in Legislative Fiscal Analyst",
+          "chamber": "",
+          "major": false
+        },
+        {
+          "date": "2026-12-30",
+          "action": "LFA/ bill sent to agencies for fiscal input for HB0155 in Legislative Fiscal Agency",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2173210,
+      "state": "VA",
+      "number": "SB898",
+      "title": "Automatic license plate recognition systems; warrant required; exceptions.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled and ordered printed; Offered 01-13-2027 27101535D",
+      "actionDate": "2026-12-31",
+      "actions": [
+        {
+          "date": "2026-12-31",
+          "action": "Prefiled and ordered printed; Offered 01-13-2027 27101535D",
+          "chamber": "S",
+          "major": false
+        },
+        {
+          "date": "2026-12-31",
+          "action": "Referred to Committee for Courts of Justice",
+          "chamber": "S",
+          "major": true
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 1,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2173115,
+      "state": "WA",
+      "number": "SB5166",
+      "title": "Protecting children's data privacy.",
+      "topics": [
+        "comprehensive"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Prefiled for introduction.",
+      "actionDate": "2026-12-30",
+      "actions": [
+        {
+          "date": "2026-12-30",
+          "action": "Prefiled for introduction.",
+          "chamber": "S",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    },
+    {
+      "billId": 2173084,
+      "state": "WY",
+      "number": "HB0054",
+      "title": "Automatic license plate readers-regulation.",
+      "topics": [
+        "alpr"
+      ],
+      "match": "strong",
+      "kind": "introduced",
+      "isNew": true,
+      "headline": "Bill Number Assigned",
+      "actionDate": "2026-12-30",
+      "actions": [
+        {
+          "date": "2026-12-30",
+          "action": "Bill Number Assigned",
+          "chamber": "",
+          "major": false
+        }
+      ],
+      "statusFrom": null,
+      "statusTo": 0,
+      "newTexts": [],
+      "hearings": []
+    }
+  ]
+}

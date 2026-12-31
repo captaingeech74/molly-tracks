@@ -1,0 +1,60 @@
+{
+  "id": 2172361,
+  "hash": "800bdbe273ddd2ddc667b0930e25caf2",
+  "state": "MO",
+  "number": "HB745",
+  "title": "Establishes provisions relating to comprehensive genetic testing, including insurance coverage and a research gene library",
+  "description": "Establishes provisions relating to comprehensive genetic testing, including insurance coverage and a research gene library",
+  "url": "https://legiscan.com/MO/bill/HB745/2027",
+  "stateUrl": "https://house.mo.gov/Bill.aspx?bill=HB745&year=2027&code=R",
+  "session": {
+    "id": 2287,
+    "name": "2027 Regular Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "action": "Prefiled (H)",
+      "chamber": "H",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477797,
+      "date": "2026-12-29",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MO/text/HB745/id/3477797",
+      "stateUrl": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/1954H.01I.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Jeff Vernetti",
+      "party": "R",
+      "role": "Rep",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 87,
+  "firstSeen": "2026-12-31",
+  "updated": "2026-12-31"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2173084,
+  "hash": "c2460ae170d8e5ce6a990a07b2d10de7",
+  "state": "WY",
+  "number": "HB0054",
+  "title": "Automatic license plate readers-regulation.",
+  "description": "AN ACT relating to motor vehicles; prohibiting the use of automatic license plate reader systems; providing exceptions for specified governmental and private uses; establishing requirements for license plate number lists used by automatic license plate reader systems; specifying retention and deletion requirements for captured license plate data; providing vendor obligations; providing a civil cause of action and attorney general enforcement authority; providing definitions; making conforming amendments; specifying applicability; and providing for an effective date.",
+  "url": "https://legiscan.com/WY/bill/HB0054/2027",
+  "stateUrl": "https://www.wyoleg.gov/Legislation/2027/HB0054",
+  "session": {
+    "id": 2318,
+    "name": "2027 General Session",
+    "yearStart": 2027,
+    "yearEnd": 2027,
+    "sineDie": false
+  },
+  "status": 0,
+  "statusDate": "",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "action": "Bill Number Assigned",
+      "chamber": "",
+      "major": false
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477532,
+      "date": "",
+      "type": "Introduced",
+      "url": "https://legiscan.com/WY/text/HB0054/id/3477532",
+      "stateUrl": "https://www.wyoleg.gov/2027/Introduced/HB0054.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Blockchain, Financial Technology and Digital Innovation Technology",
+      "party": "",
+      "role": "Jnt",
+      "primary": true
+    }
+  ],
+  "sponsorCount": 1,
+  "votes": [],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "strong",
+  "relevance": 99,
+  "firstSeen": "2026-12-31",
+  "updated": "2026-12-31"
+}

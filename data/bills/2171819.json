@@ -1,6 +1,6 @@
 {
   "id": 2171819,
-  "hash": "e1fad16cb31c372f2f131acd75ddc69a",
+  "hash": "91ee796755a681b0258c29c2b415fde5",
   "state": "MT",
   "number": "SB145",
   "title": "Revise agricultural data privacy laws",
@@ -18,7 +18,7 @@
   "statusDate": "2026-12-24",
   "body": "S",
   "currentBody": "S",
-  "committee": "",
+  "committee": "Agriculture, Livestock, and Irrigation",
   "history": [
     {
       "date": "2026-12-10",
@@ -85,6 +85,12 @@
       "action": "(S) Introduced",
       "chamber": "S",
       "major": true
+    },
+    {
+      "date": "2026-12-30",
+      "action": "(S) Referred to Committee (S) Agriculture, Livestock and Irrigation",
+      "chamber": "S",
+      "major": true
     }
   ],
   "texts": [
@@ -116,5 +122,5 @@
   "match": "strong",
   "relevance": 100,
   "firstSeen": "2026-12-30",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }

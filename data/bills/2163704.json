@@ -1,6 +1,6 @@
 {
   "id": 2163704,
-  "hash": "52176ff51fa7082973fc5045e8ba79ad",
+  "hash": "1818b29d70973f89edf9831478ad176a",
   "state": "MT",
   "number": "SB23",
   "title": "Generally revise privacy laws",
@@ -18,7 +18,7 @@
   "statusDate": "2026-11-16",
   "body": "S",
   "currentBody": "S",
-  "committee": "Energy and Telecommunications",
+  "committee": "Energy, Technology and Federal Relations",
   "history": [
     {
       "date": "2026-09-25",
@@ -88,13 +88,13 @@
     },
     {
       "date": "2026-12-18",
-      "action": "(S) Referred to Committee (S) Energy and Telecommunications",
+      "action": "(S) Referred to Committee (S) Energy, Technology and Federal Relations",
       "chamber": "S",
       "major": true
     },
     {
       "date": "2026-12-18",
-      "action": "(S) Hearing (S) Energy and Telecommunications",
+      "action": "(S) Hearing (S) Energy, Technology and Federal Relations",
       "chamber": "S",
       "major": false
     }
@@ -105,7 +105,7 @@
       "date": "",
       "type": "Introduced",
       "url": "https://legiscan.com/MT/text/SB23/id/3466457",
-      "stateUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0504?open_tab=docs#16809557"
+      "stateUrl": "https://docs.legmt.gov/download-ticket?ticketId=801f6cfe-fe13-4a49-8faf-f9be2dd4c2e0"
     }
   ],
   "calendar": [
@@ -114,7 +114,7 @@
       "time": "15:00",
       "type": "Hearing",
       "location": "Room 317",
-      "description": "Senate Energy and Telecommunications Hearing"
+      "description": "Senate Energy, Technology and Federal Relations Hearing"
     }
   ],
   "sponsors": [
@@ -127,11 +127,14 @@
   ],
   "sponsorCount": 1,
   "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
   "topics": [
     "comprehensive"
   ],
-  "match": "weak",
+  "match": "strong",
   "relevance": 100,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2026-12-31"
 }

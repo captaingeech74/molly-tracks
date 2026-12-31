@@ -1,0 +1,66 @@
+{
+  "id": 2170535,
+  "hash": "7225e09caeafd3cc988ec29fe772c02d",
+  "state": "US",
+  "number": "SB6041",
+  "title": "Banning Surveillance Advertising Act of 2026",
+  "description": "A bill to prohibit targeted advertising by advertisers and advertising facilitators, and for other purposes.",
+  "url": "https://legiscan.com/US/bill/SB6041/2025",
+  "stateUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6041/all-info",
+  "session": {
+    "id": 2199,
+    "name": "119th Congress",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 1,
+  "statusDate": "2026-12-17",
+  "body": "S",
+  "currentBody": "S",
+  "committee": "Commerce, Science, And Transportation",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477771,
+      "date": "2026-12-31",
+      "type": "Introduced",
+      "url": "https://legiscan.com/US/text/SB6041/id/3477771",
+      "stateUrl": "https://www.congress.gov/119/bills/s6041/BILLS-119s6041is.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [
+    {
+      "name": "Ron Wyden",
+      "party": "D",
+      "role": "Sen",
+      "primary": true
+    },
+    {
+      "name": "Cory Booker",
+      "party": "D",
+      "role": "Sen",
+      "primary": false
+    }
+  ],
+  "sponsorCount": 2,
+  "votes": [],
+  "searchTopics": [
+    "data-brokers"
+  ],
+  "topics": [
+    "data-brokers"
+  ],
+  "match": "weak",
+  "relevance": 88,
+  "firstSeen": "2026-12-31",
+  "updated": "2026-12-31"
+}

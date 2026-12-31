@@ -1,0 +1,147 @@
+{
+  "id": 2172862,
+  "hash": "249a7c337a2cacdb8986271b64ce9f80",
+  "state": "MA",
+  "number": "H5759",
+  "title": "Making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
+  "description": "Making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
+  "url": "https://legiscan.com/MA/bill/H5759/2025",
+  "stateUrl": "https://malegislature.gov/Bills/194/H5759",
+  "session": {
+    "id": 2182,
+    "name": "194th General Court",
+    "yearStart": 2025,
+    "yearEnd": 2026,
+    "sineDie": false
+  },
+  "status": 3,
+  "statusDate": "2026-12-29",
+  "body": "H",
+  "currentBody": "H",
+  "committee": "",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "action": "Reported from the committee of conference",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-28",
+      "action": "Reported on a part of H5700",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-28",
+      "action": "Referred to the committee on House Steering, Policy and Scheduling",
+      "chamber": "H",
+      "major": true
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Committee reported that the matter be placed in the Orders of the Day for the next sitting, the question being on acceptance",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Rules suspended",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Committee of conference report accepted - 144 YEAS to 1 NAYS (See YEA and NAY No. 282 )",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Committee of conference report accepted, in concurrence",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Emergency preamble adopted",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Emergency preamble adopted",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Enacted - 141 YEAS to 0 NAYS (See YEA and NAY No. 289 )",
+      "chamber": "H",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Enacted -see Roll Call #249 (Yeas 38 to Nays 2)",
+      "chamber": "S",
+      "major": false
+    },
+    {
+      "date": "2026-12-29",
+      "action": "Laid before the Governor",
+      "chamber": "S",
+      "major": true
+    }
+  ],
+  "texts": [
+    {
+      "docId": 3477317,
+      "date": "2026-12-28",
+      "type": "Introduced",
+      "url": "https://legiscan.com/MA/text/H5759/id/3477317",
+      "stateUrl": "https://malegislature.gov/Bills/194/H5759.pdf"
+    }
+  ],
+  "calendar": [],
+  "sponsors": [],
+  "sponsorCount": 0,
+  "votes": [
+    {
+      "date": "2026-12-29",
+      "desc": "Senate Enacted Roll Call #249",
+      "yea": 38,
+      "nay": 2,
+      "passed": true,
+      "chamber": "S",
+      "url": "https://legiscan.com/MA/rollcall/H5759/id/1730790"
+    },
+    {
+      "date": "2026-12-29",
+      "desc": "House Committee of conference report accepted - 144 YEAS to 1 NAYS",
+      "yea": 144,
+      "nay": 1,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MA/rollcall/H5759/id/1730791"
+    },
+    {
+      "date": "2026-12-29",
+      "desc": "House Enacted - 141 YEAS to 0 NAYS",
+      "yea": 141,
+      "nay": 0,
+      "passed": true,
+      "chamber": "H",
+      "url": "https://legiscan.com/MA/rollcall/H5759/id/1730792"
+    }
+  ],
+  "searchTopics": [
+    "alpr"
+  ],
+  "topics": [
+    "alpr"
+  ],
+  "match": "weak",
+  "relevance": 67,
+  "firstSeen": "2026-12-31",
+  "updated": "2026-12-31"
+}
