@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Prohibits deployers from training artificial intelligence on a user's data and keeping that training data indefinitely unless specified conditions are met, with a private right of action and Consumer Fraud Act enforcement.",
+  "why": "AI deployers would need defined retention limits for user training data, and the private right of action raises litigation exposure.",
+  "hash": "6323e075345511cb0a325052faddfc89",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

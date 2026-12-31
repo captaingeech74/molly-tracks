@@ -1,0 +1,12 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers",
+    "alpr",
+    "comprehensive"
+  ],
+  "summary": "Requires data broker registration and a consumer deletion mechanism, amends the Connecticut Data Privacy Act including a ban on selling precise geolocation data and facial recognition rules, and limits sharing of license plate reader data under state and municipal contracts.",
+  "why": "A wide package touching brokers, privacy-law controllers, plate reader contractors and users of algorithmic pricing. Connecticut businesses should map which new duties apply to them.",
+  "hash": "596899e4231f356ccefdb0958e4c2429",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

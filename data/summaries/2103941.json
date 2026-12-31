@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Requires data brokers operating in Illinois to register with the Attorney General by January 31 each year, pay a fee and provide specified information, with a public registry and civil penalties.",
+  "why": "Brokers would need to add an Illinois filing to their registry calendar. It offers public visibility into brokers but the description mentions no deletion right.",
+  "hash": "e5debc93ecc32c8a849b92ce8ea4c26c",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Addresses data brokers and personal information. The available description does not detail the requirements it sets.",
+  "why": "Vermont already registers data brokers, so brokers should read the text to see what duties change.",
+  "hash": "ad40aa4a2525fb7caf2408d6f4789029",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

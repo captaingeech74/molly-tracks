@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Revises the definition of automated license plate reader and lets law enforcement keep detection records for five years, archiving them after 90 days, with approval needed for later access and no out-of-state searches of archived records.",
+  "why": "Police agencies would need new archiving, access approval and destruction procedures. The five-year retention period is a likely focus for privacy advocates.",
+  "hash": "5e44ebfa81d2eb6b52fabc5eaa06f1f9",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

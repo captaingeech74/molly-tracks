@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Creates a license plate recognition act covering authorized and prohibited uses, data retention, disclosure, data collection and reporting, admissibility and penalties, with a private right of action.",
+  "why": "Plate reader users would need documented use and retention policies, and the private right of action would let individuals enforce the rules.",
+  "hash": "1d3cc913921b82b0d7c30e81ed498615",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

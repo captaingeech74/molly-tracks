@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Creates a health data privacy act requiring regulated entities to publish a health data privacy policy, limiting collection, sharing and storage of health data, and requiring signed authorization before health data is sold.",
+  "why": "Companies handling Illinois health data would need new consent, authorization and record-keeping practices. It is a Senate counterpart in substance to a similar House bill.",
+  "hash": "69eeef72b74c95e5165633b4d53c0d4b",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

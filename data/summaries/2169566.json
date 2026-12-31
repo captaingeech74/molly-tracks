@@ -3,8 +3,8 @@
   "topics": [
     "alpr"
   ],
-  "summary": "Requires private-property operators of license plate recognition systems to post clear signs at every entrance, bars capturing plates of vehicles on public rights-of-way, and sets other requirements with criminal penalties.",
+  "summary": "Requires private-property operators of license plate recognition systems to post clear signs at every entrance, bars capturing plate data from vehicles on public rights-of-way, and sets other operator requirements with criminal penalties.",
   "why": "Property owners and vendors running plate readers in Florida would need compliant signage and camera placement, with criminal exposure for violations.",
-  "hash": "9beea89b800603e7099c1540098ad915",
-  "updatedAt": "2026-12-29T16:53:46.156Z"
+  "hash": "946c90cc4487c05783dbf5bfbea38a59",
+  "updatedAt": "2026-12-31T11:34:52Z"
 }

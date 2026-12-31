@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Amends Virginia's Consumer Data Protection Act to let consumers opt out of having their personal data used to train AI systems, and extends to all consumers a limit on retaining data longer than reasonably necessary, which currently covers only known children.",
+  "why": "Covered businesses would need a training-data opt-out and tighter retention practices. Privacy advocates could weigh in on an expansion that reaches beyond children's data.",
+  "hash": "5cc09fa9cf8602b450aa6a4fdfb6b9a8",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

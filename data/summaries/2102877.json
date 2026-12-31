@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Requires data brokers to register, regulates their practices, creates a data deletion mechanism for consumers and imposes penalties for violations.",
+  "why": "Brokers handling New Yorkers' data would face registration and deletion-request duties, similar in concept to California's deletion mechanism. Advocates can weigh in on its scope and exemptions.",
+  "hash": "8ddcde0555192ae1d16328c6ec2ad354",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

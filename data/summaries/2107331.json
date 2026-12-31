@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Establishes a Missouri act regulating automatic license plate readers. The available description does not detail use limits, retention periods or penalties.",
+  "why": "Agencies and vendors using plate readers in Missouri should review the text; advocates can watch for retention and data-sharing limits.",
+  "hash": "998112da413717baec827c5bbcf96879",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}

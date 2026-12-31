@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Requires data brokers to register, regulates their practices, creates a data deletion mechanism for consumers and imposes penalties for violations.",
+  "why": "Brokers handling New Yorkers' data would face registration and deletion-request duties. It is worth comparing with the Senate's data broker bill.",
+  "hash": "e2029044a7fbc9f41e1b3759abc18ed6",
+  "updatedAt": "2026-12-31T11:34:52Z"
+}
