@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Restricts automated license plate reader use and data sale, limits retention to 90 days unless tied to an investigation or preservation notice, requires public written law enforcement policies, requires permits for readers on highway rights-of-way and sets penalties.",
+  "why": "Users would need retention schedules, written policies and permits. Advocates should note the exceptions, including availability of data to the National Insurance Crime Bureau.",
+  "hash": "a83b287ad92a1e5affb71c6743b8c3de",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

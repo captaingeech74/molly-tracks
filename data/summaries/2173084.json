@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Prohibits automatic license plate reader systems, with exceptions for specified government and private uses. Sets rules for plate lists, data retention and deletion, and vendor obligations, and provides a civil lawsuit right and attorney general enforcement.",
+  "why": "Public and private users and their vendors would need to fit an exception and meet deletion duties or face lawsuits and enforcement. Advocates should examine how broad the exceptions are.",
+  "hash": "c2460ae170d8e5ce6a990a07b2d10de7",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

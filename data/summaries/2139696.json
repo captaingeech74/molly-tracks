@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Prohibits various government and private entities from selling sensitive personal data to a data broker or private entity to make a profit, unless the data is used for a permitted purpose.",
+  "why": "Covered sellers would need to review data sale arrangements against the permitted purposes, and brokers could lose a source of sensitive data. How those purposes are defined is the key question.",
+  "hash": "a9a312e3c2d695bfa5e6d36ddcf76a75",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

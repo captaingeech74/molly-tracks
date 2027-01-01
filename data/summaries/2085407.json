@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Amends Virginia's Consumer Data Protection Act to prohibit controllers from selling or offering to sell consumers' precise geolocation data.",
+  "why": "Controllers covered by the Virginia law would have to stop location data sales, including reviewing partner and software kit arrangements. It is a flat ban rather than a consent requirement.",
+  "hash": "0629d8c6684fc48cf8eb7f3783c4eda4",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

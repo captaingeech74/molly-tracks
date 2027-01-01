@@ -1,5 +1,10 @@
 {
-  "relevant": false,
-  "hash": "357a7dd1a0d6034dfa5870cc7da028c0",
-  "updatedAt": "2026-12-31T11:34:52Z"
+  "relevant": true,
+  "topics": [
+    "daniels-law"
+  ],
+  "summary": "Revises Montana's data privacy laws concerning the judiciary. The available description does not say which protections change or who would be covered.",
+  "why": "Changes to judicial privacy rules can affect what companies and agencies may disclose about judges and court personnel. Read the bill text before assessing compliance impact, and watch the Judiciary committee.",
+  "hash": "33ebb4a693e8d3cc6bab26412b98296e",
+  "updatedAt": "2027-01-01T11:34:43Z"
 }

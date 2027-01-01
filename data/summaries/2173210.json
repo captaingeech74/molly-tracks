@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Bars law enforcement from using automatic license plate recognition without a search warrant, with exceptions for imminent threats, missing or endangered persons and other legally authorized reasons. Exceptions must be documented, including the facts, approving supervisor and search scope.",
+  "why": "A warrant standard would tightly limit routine plate searches, and agencies would need approval and documentation procedures for exceptions. The Courts of Justice committee is the place to weigh in, including on the broad exception for other legally authorized reasons.",
+  "hash": "aaacaf3b4cfd15b079ff9526249031f7",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

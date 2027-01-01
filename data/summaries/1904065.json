@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Addresses automatic license plate readers, requiring policies to be posted and annual reports to be made about their use.",
+  "why": "Reader users would need published policies and a reporting process. Public reporting would give advocates data on how plate readers are used.",
+  "hash": "1be4a436e070ae43972ee2dd708e5c40",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

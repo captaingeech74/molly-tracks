@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Provides for enforcing red light violations using automatic license plate reader systems.",
+  "why": "This would widen plate reader use into traffic enforcement. Agencies would need procedures for the captured data, and advocates should check limits on retention and secondary use.",
+  "hash": "d01bb19cd863c23ad0530b1d663cd356",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "comprehensive"
+  ],
+  "summary": "Bars certain controllers from knowingly selling consumer data to government units involved in civil immigration enforcement in some circumstances. Also sets immigration-related safeguards for public records requests and a message switching system.",
+  "why": "Data sellers would need to screen government buyers, and record custodians would need to check request purposes. Advocates should examine the conditions that trigger each restriction.",
+  "hash": "b21f91a437be7213138e53a06cc819fd",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

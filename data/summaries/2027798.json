@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Bars license plate reader users from selling, sharing or giving other state or local jurisdictions access to reader data for investigating or enforcing laws that deny or interfere with reproductive or other lawful health care.",
+  "why": "Agencies and other reader users would need to screen out-of-state access requests and data sharing arrangements. It is a significant safeguard for people traveling to New York for care.",
+  "hash": "6356c1b00f70336d41420ea1cb42c8ef",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

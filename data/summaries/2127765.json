@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Addresses the use and retention of data from automated license plate reader systems, as part of a broader measure on democracy and government accountability.",
+  "why": "Agencies and vendors handling plate data should check the text for use and retention limits. Advocates should look at the plate reader sections separately from the rest of the measure.",
+  "hash": "211464be3f66f493e377b01879ba3d24",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}

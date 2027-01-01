@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Limits which entities may use automatic license plate readers, sets guidelines for law enforcement use of the data, and allows the Department of Transportation to permit certain government cameras on non-interstate highway rights-of-way.",
+  "why": "Agencies would need to follow use guidelines and obtain permits for some installations, while other entities could be excluded. Advocates should examine retention and sharing terms.",
+  "hash": "94dbe91d225e4bcad60fd392a5bf4edd",
+  "updatedAt": "2027-01-01T11:34:43Z"
+}
