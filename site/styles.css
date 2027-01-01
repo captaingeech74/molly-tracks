@@ -556,3 +556,8 @@ a.cal-day:hover { transform: scale(1.15); outline: 1.5px solid var(--ink); }
   .item::details-content { block-size: auto; opacity: 1; content-visibility: visible; }
   body::before { display: none; }
 }
+
+/* News watch rows listed with the bills */
+.more-news { display: block; margin-top: .9rem; font-size: .85rem; }
+.controls ~ .sec[data-watch-sec] { margin-top: 1.5rem; }
+.sec[data-watch-sec] + .rows { margin-top: 2.5rem; }

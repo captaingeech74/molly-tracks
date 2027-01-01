@@ -20,11 +20,13 @@
     {
       "slug": "thomson-reuters",
       "name": "Thomson Reuters",
-      "about": "Media coverage of Thomson Reuters in connection with data brokers: its CLEAR product, the sale or sharing of personal data, and related lawsuits, contracts and legislation.",
+      "about": "Media coverage that mentions Thomson Reuters where data brokers, data privacy or a related matter is discussed: the sale or sharing of personal data, surveillance, its CLEAR product, and lawsuits, contracts or legislation about them. A mention is enough; Thomson Reuters need not be the main subject.",
       "searches": [
         "\"Thomson Reuters\" \"data broker\"",
         "\"Thomson Reuters\" \"data brokers\"",
-        "\"Thomson Reuters\" CLEAR personal data privacy"
+        "\"Thomson Reuters\" \"data privacy\"",
+        "\"Thomson Reuters\" CLEAR personal data",
+        "\"Thomson Reuters\" surveillance OR privacy lawsuit OR contract OR bill"
       ]
     }
   ],

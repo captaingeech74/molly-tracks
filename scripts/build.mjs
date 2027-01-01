@@ -62,6 +62,9 @@ function digestBody(day, i, { home = false } = {}) {
     || (day.baseline ? `Tracking began today with ${plural(confirmed.length, 'bill')} on file.${day.main.length ? ' Below is everything that moved in the two weeks before, as a starting point.' : ' Changes will appear here from tomorrow.'}` : '')
     || (day.main.length ? `${countsLine(day.main).join(', ')} across ${plural(stateCount, 'state')}.` : 'No tracked bills changed. Every source was checked.');
   const win = windowOf(day.main, day.date);
+  // Articles belong to a digest when they were published in the period its bills cover, up to the day itself.
+  const newsWin = { from: win?.from || addDays(day.date, -7), to: day.date };
+  const newsCount = store.news.filter((n) => n.published >= newsWin.from && n.published <= newsWin.to).length;
   const stamp = (opts) => new Intl.DateTimeFormat('en-US', { timeZone: config.site.timezone, ...opts }).format(new Date(day.generatedAt));
   const kicker = home
     ? `${day.generatedAt ? `Updated ${esc(stamp({ weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}` : esc(fmtDate(day.date, 'weekday'))}`
@@ -93,17 +96,17 @@ function digestBody(day, i, { home = false } = {}) {
   </div>
   <div class="cols">
     <aside class="rail">
-      ${sections.length ? `<nav class="toc" aria-label="Sections">${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
-      ${day.main.length ? `<div class="times">${timeSelect(win ? { all: fmtRange(win.from, win.to, { year: false }) } : {})}${timeExtras({ link: true })}</div>` : ''}
+      ${sections.length ? `<nav class="toc" aria-label="Sections">${config.watch?.length ? `<a href="#s-news" data-spy="s-news"${newsCount ? '' : ' class="filtered"'}><span>In the news</span><b data-watch-count>${newsCount}</b></a>` : ''}${sections.map((s) => `<a href="#s-${s.key}" data-spy="s-${s.key}"><span>${esc(s.label)}</span><b>${s.items.length}</b></a>`).join('')}${day.related.length ? `<a href="#s-related" data-spy="s-related"><span>Possibly related</span><b>${day.related.length}</b></a>` : ''}</nav>` : ''}
+      ${day.main.length || store.news.length ? `<div class="times">${timeSelect({ all: win ? fmtRange(win.from, win.to, { year: false }) : fmtRange(newsWin.from, newsWin.to, { year: false }) })}${timeExtras({ link: true })}</div>` : ''}
       ${topicFilter(store, countTopics(day.main), { total: day.main.length, watch: true })}
       <p class="state-filter" data-state-pill hidden><span></span><button type="button" data-clear-state aria-label="Clear state filter">Clear</button></p>
     </aside>
     <div class="feed">
+      ${watchRows(store, newsWin)}
       ${sections.length
         ? sections.map((s) => `<section class="sec" id="s-${s.key}"><h2>${esc(s.label)}<span>${s.items.length}</span></h2>${s.items.map((e, j) => eventItem(store, e, n++, { rep: j > 0 && s.items[j - 1].actionDate === e.actionDate })).join('\n')}</section>`).join('\n')
-        : `<div class="quiet"><p>${day.baseline ? 'The tracker is set up and watching.' : 'A quiet day.'}</p><span>Nothing changed among ${plural(confirmed.length, 'tracked bill')}.</span></div>`}
+        : `<div class="quiet" data-quiet><p>${day.baseline ? 'The tracker is set up and watching.' : 'A quiet day.'}</p><span>Nothing changed among ${plural(confirmed.length, 'tracked bill')}.</span></div>`}
       ${day.related.length ? `<details class="related sec" id="s-related"><summary><h2>Possibly related<span>${day.related.length}</span></h2></summary><p class="note">These bills mention a tracked topic somewhere in their text but not in their title or summary, so they may be only loosely connected.</p>${day.related.map((e, j) => eventItem(store, e, 0, { rep: j > 0 && day.related[j - 1].actionDate === e.actionDate })).join('\n')}</details>` : ''}
-      ${watchRows(store, { heading: true })}
       <p class="empty" data-none hidden>Nothing matches that filter. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>
     </div>
     <aside class="aside">
@@ -202,8 +205,8 @@ function billList(list, { states = true, watch = false } = {}) {
     ${topicFilter(store, countTopics(list), { total: list.length, watch })}
   </div>
   <div class="times">${timeExtras()}</div>
-  <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
   ${watch ? watchRows(store) : ''}
+  <div class="rows" data-rows>${sortBills(list).map((b, j, all) => billRow(store, b, { rep: j > 0 && all[j - 1].lastAction?.date === b.lastAction?.date })).join('\n')}</div>
   <p class="empty" data-none hidden>Nothing matches those filters. <button type="button" class="linkish" data-clear-all>Clear filters</button></p>`;
 }
 

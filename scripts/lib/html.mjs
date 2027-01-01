@@ -63,7 +63,7 @@ function aboutDialog(store) {
     <li><b>Possibly related.</b> A topic appears only in the bill's full text.</li>
     <li><b>Left out.</b> The automated review finds the bill off-topic.</li>
     <li><b>Reported.</b> Introductions (last ${limits.introducedWindowDays} days), hearings, amendments, votes, signings, vetoes, failures.</li>
-    ${(store.config.watch || []).map((w) => `<li><b>News watch.</b> ${esc(w.about)}</li>`).join('')}
+    ${(store.config.watch || []).map((w) => `<li><b>News watch.</b> ${esc(w.about)} Articles are listed with the bills when their date falls in the period shown, and on their own under the ${esc(w.name)} filter.</li>`).join('')}
     <li><b>Email.</b> ${esc(scheduleLine(store.config))}.</li>
   </ul>
   <p class="about-more"><a href="/about">How it works, in full <span aria-hidden="true">→</span></a></p>
@@ -277,8 +277,8 @@ export function hearingRow(store, h) {
 }
 
 // One article from the news watch. Opens the article itself.
-export function newsRow(store, n, { rep = false } = {}) {
-  return `<a class="brow${rep ? ' rep' : ''}" href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer" data-date="${esc(n.published)}" data-watch="${esc(n.watch)}">
+export function newsRow(store, n, { rep = false, hide = false } = {}) {
+  return `<a class="brow${rep ? ' rep' : ''}${hide ? ' filtered' : ''}" href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer" data-date="${esc(n.published)}" data-watch="${esc(n.watch)}">
     ${dateMark(store, n.published)}
     <span class="main">
       <span class="ttl">${esc(truncate(n.title, 160))}</span>
@@ -302,16 +302,27 @@ export function topicFilter(store, counts, { total = 0, watch = false } = {}) {
   return `<div class="filters" role="group" aria-label="Filter by topic">${watched.join('')}<button type="button" class="chip" data-filter="" aria-pressed="true">All${total ? `<span>${total}</span>` : ''}</button>${chips.join('')}</div>`;
 }
 
-// The articles a watch chip reveals, newest first. Hidden until its chip is chosen.
-export function watchRows(store, { heading = false } = {}) {
-  if (!store.config.watch?.length) return '';
-  const names = store.config.watch.map((w) => w.name).join(', ');
-  const rows = store.news.length
-    ? store.news.map((n, j) => newsRow(store, n, { rep: j > 0 && store.news[j - 1].published === n.published })).join('\n')
-    : '<div class="quiet"><p>No coverage found yet.</p><span>Checked every morning.</span></div>';
-  return heading
-    ? `<section class="sec" id="s-news" data-watch-sec hidden><h2>${esc(names)} in the news<span>${store.news.length}</span></h2>${rows}</section>`
-    : `<div class="rows" data-watch-sec hidden>${rows}</div>`;
+// Watched-subject articles, newest first. They sit with the bills whenever their date falls in
+// the period being shown (from/to is the page's own period before any time filter is chosen),
+// capped so they never crowd the bills out; the subject's chip shows them all on their own.
+// The page is rendered in that starting state, and app.js keeps it in step with the filters.
+export function watchRows(store, { from = '', to = '', cap = 3 } = {}) {
+  const watch = store.config.watch || [];
+  if (!watch.length) return '';
+  const inWin = (n) => (!from || n.published >= from) && (!to || n.published <= to);
+  const total = store.news.filter(inWin).length;
+  let seen = 0, prev = null;
+  const rows = store.news.map((n) => {
+    const hide = !inWin(n) || ++seen > cap;
+    const row = newsRow(store, n, { rep: !hide && prev === n.published, hide });
+    if (!hide) prev = n.published;
+    return row;
+  }).join('\n');
+  return `<section class="sec${total ? '' : ' filtered'}" id="s-news" data-watch-sec data-from="${esc(from)}" data-to="${esc(to)}" data-cap="${cap}">
+    <h2>${esc(watch.map((w) => w.name).join(', '))} in the news<span data-watch-count>${total}</span></h2>
+    ${rows}
+    <button type="button" class="linkish more-news" data-filter="watch:${esc(watch[0].slug)}" data-watch-more${total > cap ? '' : ' hidden'}>Show all ${total} →</button>
+  </section>`;
 }
 
 // Time period: one dropdown, shown with the other filters. It filters rows by the date in their margin.

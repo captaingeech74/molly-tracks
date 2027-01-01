@@ -17,6 +17,51 @@
       "published": "2026-04-21",
       "found": "2026-12-29",
       "note": "A former Thomson Reuters attorney editor says she lost her job after objecting to the company supplying data to ICE."
+    },
+    {
+      "watch": "thomson-reuters",
+      "title": "Union Pressures Thomson Reuters to Rethink Selling Tools to ICE",
+      "source": "The Tyee",
+      "url": "https://thetyee.ca/News/2026/03/30/Union-Pressures-Thomson-Reuters-Tools-ICE/",
+      "published": "2026-03-30",
+      "found": "2027-01-01",
+      "note": "Reports a union's push for Thomson Reuters to reconsider selling its investigative data tools to US immigration authorities."
+    },
+    {
+      "watch": "thomson-reuters",
+      "title": "How Thomson Reuters Powers ICE and Palantir",
+      "source": "404 Media",
+      "url": "https://www.404media.co/how-thomson-reuters-powers-ice-and-palantir/",
+      "published": "2026-03-31",
+      "found": "2027-01-01",
+      "note": "Describes how Thomson Reuters data products feed the systems that ICE and Palantir use."
+    },
+    {
+      "watch": "thomson-reuters",
+      "title": "No Human Rights Review for Thomson Reuters’ Big Contracts with ICE",
+      "source": "The Tyee",
+      "url": "https://thetyee.ca/News/2026/06/12/No-Human-Rights-Review-Thomson-Reuters-ICE/",
+      "published": "2026-06-12",
+      "found": "2027-01-01",
+      "note": "Reports that Thomson Reuters shareholders rejected a proposal for a human rights review of the company's contracts with ICE."
+    },
+    {
+      "watch": "thomson-reuters",
+      "title": "ICE is using a major data broker to mine for ‘fraud’",
+      "source": "The Week",
+      "url": "https://theweek.com/politics/ice-major-data-broker-mine-fraud",
+      "published": "2026-07-27",
+      "found": "2027-01-01",
+      "note": "Explains ICE's renewed contract with a Thomson Reuters subsidiary for data tools meant to identify unaccompanied minors and fraud."
+    },
+    {
+      "watch": "thomson-reuters",
+      "title": "Brennan Center Joins Coalition Letter Urging Congress to Close Data Broker Loophole",
+      "source": "Brennan Center for Justice",
+      "url": "https://www.brennancenter.org/our-work/research-reports/brennan-center-joins-coalition-letter-urging-congress-close-data-broker",
+      "published": "2026-08-13",
+      "found": "2027-01-01",
+      "note": "A coalition letter urging Congress to pass the Fourth Amendment Is Not For Sale Act after reports that DHS and ICE use Thomson Reuters' CLEAR data platform."
     }
   ]
 }

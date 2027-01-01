@@ -58,10 +58,15 @@ watched subject is in the news, so false alarms and made-up articles are both co
    - It is news or analysis from a media outlet, law firm, advocacy group or government body.
      Skip the subject's own marketing pages, press releases, product pages, job posts and
      regulatory filings.
-   - It is about the subject in the way `about` describes. An article that merely mentions the
-     name, or one written by the Reuters news agency about something else, does not count.
+   - It names the subject in the way `about` describes. The subject does not have to be the
+     main topic: a mention in an article about data brokers, data privacy or a related matter
+     counts. What does not count: the name appearing only as a byline, photo credit or wire
+     label (for example "Reuters" or "Thomson Reuters Foundation" as the reporter), and mentions
+     that have nothing to do with personal data or privacy (earnings, legal-research or AI
+     product news).
    - You can tell its publication date (from the result or the link), and that date is within
-     the last 7 days.
+     the last 30 days. Search for the last 7 days first; the longer limit is there to catch an
+     article an earlier run missed.
    - Its link is not already in `data/news.json`. The same story republished by another outlet
      counts once: keep the original or the best-known outlet.
 3. Add each kept article to the `items` array in `data/news.json`:

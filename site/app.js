@@ -72,19 +72,18 @@
   }
 
   function applyFilters() {
-    // A news watch chip ("watch:<slug>") swaps the bills for that subject's articles.
+    // A news watch chip ("watch:<slug>") shows that subject's articles on their own. Otherwise the
+    // articles sit with the bills, as long as nothing but the period is being filtered.
     const watch = filter.topic.startsWith('watch:') ? filter.topic.slice(6) : '';
     const bills = $$('.item, .brow[data-topics]');
     const news = $$('[data-watch-sec] .brow');
-    const rows = watch ? news : bills;
-    for (const el of watch ? bills : news) el.classList.add('filtered');
-    for (const sec of $$('[data-watch-sec]')) sec.hidden = !watch;
+    const rows = [...news, ...bills];
     const [from, to] = timeRange();
     const timed = !!(from || to);
-    let shown = 0;
-    for (const el of rows) {
+    let shown = 0, newsShown = 0;
+    for (const el of bills) {
       const topics = (el.dataset.topics || '').split(' ');
-      let ok = watch ? el.dataset.watch === watch : !filter.topic || topics.includes(filter.topic);
+      let ok = !watch && (!filter.topic || topics.includes(filter.topic));
       if (ok && timed && el.dataset.date !== undefined) {
         const d = el.dataset.date;
         ok = !!d && (!from || d >= from) && (!to || d <= to);
@@ -95,6 +94,24 @@
       }
       el.classList.toggle('filtered', !ok);
       if (ok) shown++;
+    }
+    const newsOn = watch || (!filter.topic && !filter.state && !filter.status);
+    for (const sec of $$('[data-watch-sec]')) {
+      // With no period chosen, a page shows the articles from its own period; the chip shows them all.
+      const [nf, nt] = timed || watch ? [from, to] : [sec.dataset.from || '', sec.dataset.to || ''];
+      const cap = watch ? Infinity : Number(sec.dataset.cap) || 3;
+      let n = 0;
+      for (const el of $$('.brow', sec)) {
+        const d = el.dataset.date;
+        const ok = !!newsOn && (!watch || el.dataset.watch === watch) && (!nf || d >= nf) && (!nt || d <= nt);
+        if (ok) n++;
+        el.classList.toggle('filtered', !ok || n > cap);
+      }
+      sec.classList.toggle('filtered', n === 0);
+      for (const c of $$('[data-watch-count]')) c.textContent = n;
+      const more = $('[data-watch-more]', sec);
+      if (more) { more.hidden = n <= cap; more.textContent = `Show all ${n} →`; }
+      newsShown += Math.min(n, cap);
     }
     // Dim a margin date that repeats the visible row above it, so each change of date stands out.
     let prev = null, group = null;
@@ -126,13 +143,15 @@
     for (const note of $$('[data-time-note]')) {
       note.hidden = !timed;
       const span = from && to ? `${nice(from)} – ${nice(to)}` : from ? `Since ${nice(from)}` : to ? `Up to ${nice(to)}` : '';
-      $('span', note).textContent = `${span} · ${shown} of ${rows.length}`;
+      const onNews = watch || !bills.length;
+      $('span', note).textContent = `${span} · ${onNews ? newsShown : shown} of ${onNews ? news.length : bills.length}`;
       const more = $('[data-time-link]', note);
       if (more) more.hidden = !!watch;
       if (more) more.href = filter.time === 'custom' ? `/bills?from=${from}&to=${to}` : `/bills?t=${filter.time}`;
     }
+    for (const q of $$('[data-quiet]')) q.classList.toggle('filtered', !!watch);
     const none = $('[data-none]');
-    if (none) none.hidden = shown > 0 || rows.length === 0;
+    if (none) none.hidden = shown + newsShown > 0 || rows.length === 0;
   }
 
   for (const sel of $$('[data-time-select]')) {
