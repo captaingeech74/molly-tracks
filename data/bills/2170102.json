@@ -1,6 +1,6 @@
 {
   "id": 2170102,
-  "hash": "ef5a6ae8fc0f3253706d36dbc518ae64",
+  "hash": "b80f1277d4d807ff570bb8c690e84472",
   "state": "WA",
   "number": "HB1107",
   "title": "Protecting personal data privacy.",
@@ -73,15 +73,24 @@
       "party": "D",
       "role": "Rep",
       "primary": false
+    },
+    {
+      "name": "Tarra Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
     }
   ],
-  "sponsorCount": 6,
+  "sponsorCount": 7,
   "votes": [],
+  "searchTopics": [
+    "comprehensive"
+  ],
   "topics": [
     "comprehensive"
   ],
   "match": "strong",
   "relevance": 100,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2027-01-01"
 }

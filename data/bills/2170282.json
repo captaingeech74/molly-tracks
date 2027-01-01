@@ -1,6 +1,6 @@
 {
   "id": 2170282,
-  "hash": "3e2eb03bb5b8a230a0b8886f3b6f6316",
+  "hash": "dd7a49f359b5bf0409b6ba5f98d3a1b2",
   "state": "WA",
   "number": "HB1108",
   "title": "Creating a data broker registry.",
@@ -85,9 +85,15 @@
       "party": "D",
       "role": "Rep",
       "primary": false
+    },
+    {
+      "name": "Tarra Simmons",
+      "party": "D",
+      "role": "Rep",
+      "primary": false
     }
   ],
-  "sponsorCount": 8,
+  "sponsorCount": 9,
   "votes": [],
   "searchTopics": [
     "data-brokers",
@@ -99,5 +105,5 @@
   "match": "strong",
   "relevance": 99,
   "firstSeen": "2026-12-29",
-  "updated": "2026-12-29"
+  "updated": "2027-01-01"
 }
