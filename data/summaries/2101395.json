@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Restricts law enforcement use of automated license plate readers to authorized purposes, generally limits retention of plate data to 30 days absent an ongoing investigation or court case, requires vendor-related policies and lets people sue ALPR vendors for misuse or improper release of their data.",
+  "why": "Oregon agencies need compliant policies and retention schedules, and vendors face private lawsuits. The private right of action is a notable model for advocates in other states.",
+  "hash": "53f768075cb2f594c79690aed975e2b1",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

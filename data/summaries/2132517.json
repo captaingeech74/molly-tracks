@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Imposes requirements on public agency contracts involving automated license plate reader information, governing how contractors may store or use it, requiring confidentiality and addressing which jurisdiction's law applies in disputes.",
+  "why": "ALPR vendors serving Connecticut public agencies would need to meet new contract terms; advocates can watch whether limits on contractor reuse and sharing of plate data are strengthened or weakened.",
+  "hash": "f3c1b4bd2411e01e472acae401e6de7d",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

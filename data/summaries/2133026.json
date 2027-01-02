@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Tightens restrictions on automated license plate reader data, centralizes the data in the Bureau of Criminal Apprehension and regulates use of the readers by private entities.",
+  "why": "Private ALPR operators in Minnesota would become regulated, and agencies would change where plate data is held. Advocates should weigh the effects of centralizing it.",
+  "hash": "16e32aab84b7256683d525f4694f02a4",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

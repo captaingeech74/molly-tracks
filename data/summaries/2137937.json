@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Updates Minnesota's automated license plate reader provisions to address the role of third-party service providers. The available title does not describe the specific changes.",
+  "why": "Vendors that host or process plate data for Minnesota agencies could face new conditions; advocates should check how access and sharing are treated.",
+  "hash": "bed41a4fe7f06d91b49608326a461b4e",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

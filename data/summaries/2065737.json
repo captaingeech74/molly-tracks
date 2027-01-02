@@ -1,0 +1,11 @@
+{
+  "relevant": true,
+  "topics": [
+    "daniels-law",
+    "data-brokers"
+  ],
+  "summary": "Lets certain public employees and officials send data brokers written notice to block disclosure of specified personal data about themselves and related people, with civil suits, damages and costs for noncompliance. Public availability of the information is no defense.",
+  "why": "Brokers would need reliable suppression processes and could not rely on public sources as a defense. The damages provisions make this Daniel's Law-style measure a significant litigation risk.",
+  "hash": "82054aa6cd6883b7e03c625a91ae3a48",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

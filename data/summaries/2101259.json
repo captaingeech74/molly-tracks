@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Bars Oregon public bodies from disclosing personally identifiable information to a data broker unless the broker attests it will not go to anyone using it for federal immigration enforcement. Exceptions cover public records law, court orders and information available to the public on the same terms.",
+  "why": "Brokers buying Oregon government data must make the attestation and control downstream transfers; agencies need to update disclosure agreements. Advocates can watch how attestations are checked.",
+  "hash": "8b455a45187cc3842dc1d1ab7c794cda",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

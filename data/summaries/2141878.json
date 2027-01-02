@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "data-brokers"
+  ],
+  "summary": "Prohibits data brokers from selling, without consent, personal information of current and former military servicemembers or members of their households.",
+  "why": "Brokers would need to identify military-connected records in New York data and obtain consent before selling them; the definitions and enforcement provisions will determine how burdensome that is.",
+  "hash": "d92c486d8a957e11594014edfb40d8bb",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

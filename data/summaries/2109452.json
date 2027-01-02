@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Lets law enforcement use state-approved license plate readers only for specified investigations, missing-person matters and alerts, requires deleting captured data after 21 days and audit trail data after two years, limits disclosure and requires records for public reporting.",
+  "why": "Illinois agencies and ALPR vendors would need approved systems, purge schedules and audit trails. Advocates can weigh in on the permitted uses and disclosure rules.",
+  "hash": "735f9930017ba954e15d0f970761bd8c",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}

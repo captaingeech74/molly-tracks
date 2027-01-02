@@ -1,0 +1,10 @@
+{
+  "relevant": true,
+  "topics": [
+    "alpr"
+  ],
+  "summary": "Restricts the collection, use, sale, transfer and sharing of automated license plate recognition data for commercial purposes in Ohio.",
+  "why": "Private companies gathering or selling plate data, including vendors and resellers, would face new limits; advocates should check the exceptions and enforcement terms.",
+  "hash": "660bf90cad6bd082f15bd5e5820c0e11",
+  "updatedAt": "2027-01-02T11:34:48Z"
+}
